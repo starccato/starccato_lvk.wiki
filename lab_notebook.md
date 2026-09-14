@@ -29,10 +29,15 @@
 
 **Plots**
 
-- [PCA vs VAE: development ROC](images/progress_20260914_pca_vae_roc.png)
-- [Multimodality: chains in the same vs different basins](images/image52.png)
-- [Confirmation: lnBCR vs recovered SNR](images/progress_20260914_confirmation_roc.png)
-- [PCA posterior reconstructions](images/progress_20260914_reconstruction.png) — illustrative, not a coverage test.
+![PCA vs VAE: development ROC](images/progress_20260914_pca_vae_roc.png)
+
+![Multimodality: chains in the same vs different basins](images/image52.png)
+
+![Confirmation: lnBCR vs recovered SNR](images/progress_20260914_confirmation_roc.png)
+
+![PCA posterior reconstructions](images/progress_20260914_reconstruction.png)
+
+*The posterior reconstructions are illustrative, not a coverage test.*
 
 ## 7th Sept
 
