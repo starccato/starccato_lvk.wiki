@@ -4,7 +4,7 @@
 | :---- | :---- |
 | **Paper PDF build**  | [https://starccato.github.io/lnz\_draft/ms.pdf](https://starccato.github.io/lnz_draft/ms.pdf) |
 | **Overleaf** | [https://www.overleaf.com/3331231783vdycsqmgvqyf\#79bd0c](https://www.overleaf.com/3331231783vdycsqmgvqyf#79bd0c) |
-| **Google doc** | [https://docs.google.com/document/d/1ysCuhDSV25rfuHzp1RGTlIvI6Hq3jkS4TWU6k2mqsVg/edit?usp=sharing](https://docs.google.com/document/d/1ysCuhDSV25rfuHzp1RGTlIvI6Hq3jkS4TWU6k2mqsVg/edit?usp=sharing) |
+| **Notes ** | [https://github.com/starccato/starccato_lvk/wiki/lab_notebook](https://github.com/starccato/starccato_lvk/wiki/lab_notebook) |
 
  ​​[https://colab.research.google.com/drive/1EvaOD2VjHdi6x1J2QflEj0rsjVztPtpL](https://colab.research.google.com/drive/1EvaOD2VjHdi6x1J2QflEj0rsjVztPtpL)
 
