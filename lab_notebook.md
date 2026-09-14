@@ -12,20 +12,19 @@
 
 ## 14 September 2026 — main progress
 
-- **Do we need a VAE? Probably not for this paper.** No established network-ranking advantage over PCA in the 98-group comparison. Keep it as a secondary comparison.
-- **VAE is slower:** median matched-case cost **3.17× PCA**; median analysis times **11.41 vs 3.47 min**. Includes repeats/audits; excludes acquisition, initialization and queues.
-- **NUTS + MorphZ unreliable in the affected runs:** multimodal posteriors, chains stuck in different modes. Apparently good within-mode convergence does not give correct mode weights; MorphZ cannot fix missing posterior coverage.
-- **NS is usable:** PCA confirmation completed **285 cases / 95 groups**; five groups unavailable. All final numerical checks and 60 higher-effort reference comparisons passed. Still need repeat/reference checks—dlogZ alone is insufficient.
-- **Use PCA8:** Gaussian coefficients integrated analytically; NS handles remaining parameters. Simpler, cheaper, adequate for current ranking study—not proof of universally better waveform modelling.
+- **Do we need a VAE? Probably not for this paper.** No established network-ranking advantage over PCA in the 98-group comparison. Maybe we keep it as a secondary comparison.
+- **VAE is slower:** median matched-case cost **3.17× PCA**; median analysis times **11.41 vs 3.47 min**. Includes repeats/audits. excludes acquisition, initialization and queues.
+- **NUTS + MorphZ unreliable in the affected runs:** multimodal posteriors, chains stuck in different modes. good ``within mode'' convergence does not give correct mode weights. MorphZ cannot fix missing posterior coverage. Sadness.
+- **NS is usable:** PCA completed **285 cases / 95 groups**.
+- **Use PCA8:** Gaussian coefficients integrated analytically. NS handles remaining parameters. Simpler, cheaper, adequate for current ranking study—not proof of universally better waveform modelling.
 
 **Other things figured out / done**
 
-- **Fixed blip training leakage:** split by physical event before denoising/sign augmentation; retrained three VAE candidates. Still no clear blip-VAE advantage.
-- **Fixed taper leakage:** 10 ms → 0.4 s taper; substantial improvement in affected backgrounds/injection scores.
+- **Fixed blip training leakage:** split by physical event before denoising/sign augmentation. retrained three VAE candidates. Still no clear blip-VAE advantage.
+- **Fixed taper leakage:** 10 ms → 0.4 s taper. substantial improvement in affected backgrounds/injection scores.
 - **Better alternative hypothesis:** include independent CCSN-shaped transients, so a CCSN-like glitch need not favour the coherent signal model.
 - **Confirmation trade-off:** lnBCR improves signal/blip AUC **0.305 → 0.957** versus recovered SNR, but worsens signal/background AUC **0.948 → 0.869**. Different blip/injection loudness distributions.
-- **Keep full waveforms:** early-only / split-tail models gave no consistent improvement; tail representation and timing remain imperfect.
-- **Paper:** confirmation, numerical audit, figures and initial draft done. Focus on evidence ratios/coherence; PCA baseline, VAE secondary.
+- **Keep full waveforms:** early-only / split-tail models gave no consistent improvement. tail representation and timing remain imperfect.
 - **Scope:** selected blips, restricted CCSN catalogue, known sky, synthetic detector pairing. No calibrated search false-alarm rate or unseen-family validation yet.
 
 **Plots**
