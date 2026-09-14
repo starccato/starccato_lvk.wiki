@@ -10,68 +10,30 @@
 
 ## 
 
-## 14 September 2026 — progress and where this leaves the VAE
+## 14 September 2026 — main progress
 
-**We probably do not need a VAE for the current evidence-ranking paper. Use PCA8 as the working baseline, with nested sampling for the remaining numerical integrals.** The VAE is still an interesting compact waveform representation, but we have not demonstrated a network-ranking benefit that justifies its extra cost. The useful result is becoming clearer: the choice of coherent and incoherent hypotheses matters more than whether the surrogate is a neural network.
+- **Do we need a VAE? Probably not for this paper.** No established network-ranking advantage over PCA in the 98-group comparison. Keep it as a secondary comparison.
+- **VAE is slower:** median matched-case cost **3.17× PCA**; median analysis times **11.41 vs 3.47 min**. Includes repeats/audits; excludes acquisition, initialization and queues.
+- **NUTS + MorphZ unreliable in the affected runs:** multimodal posteriors, chains stuck in different modes. Apparently good within-mode convergence does not give correct mode weights; MorphZ cannot fix missing posterior coverage.
+- **NS is usable:** PCA confirmation completed **285 cases / 95 groups**; five groups unavailable. All final numerical checks and 60 higher-effort reference comparisons passed. Still need repeat/reference checks—dlogZ alone is insufficient.
+- **Use PCA8:** Gaussian coefficients integrated analytically; NS handles remaining parameters. Simpler, cheaper, adequate for current ranking study—not proof of universally better waveform modelling.
 
-### VAE versus PCA: what we actually measured
+**Other things figured out / done**
 
-The development comparison completed **98 available event groups, with 294 cases per model**: a real blip, an off-trigger background, and a CCSN injection for each group. Two of the original 100 groups were unavailable. Both model choices passed the configured repeat, termination and projection checks on the available cases.
+- **Fixed blip training leakage:** split by physical event before denoising/sign augmentation; retrained three VAE candidates. Still no clear blip-VAE advantage.
+- **Fixed taper leakage:** 10 ms → 0.4 s taper; substantial improvement in affected backgrounds/injection scores.
+- **Better alternative hypothesis:** include independent CCSN-shaped transients, so a CCSN-like glitch need not favour the coherent signal model.
+- **Confirmation trade-off:** lnBCR improves signal/blip AUC **0.305 → 0.957** versus recovered SNR, but worsens signal/background AUC **0.948 → 0.869**. Different blip/injection loudness distributions.
+- **Keep full waveforms:** early-only / split-tail models gave no consistent improvement; tail representation and timing remain imperfect.
+- **Paper:** confirmation, numerical audit, figures and initial draft done. Focus on evidence ratios/coherence; PCA baseline, VAE secondary.
+- **Scope:** selected blips, restricted CCSN catalogue, known sky, synthetic detector pairing. No calibrated search false-alarm rate or unseen-family validation yet.
 
-| Development result | PCA8 | VAE5 |
-| :---- | ----: | ----: |
-| Network signal-versus-blip AUC | 0.9645 | 0.9544 |
-| Network signal-versus-background AUC | 0.8976 | 0.8786 |
-| Median recorded analysis time per case | 3.47 min | 11.41 min |
+**Plots**
 
-The paired uncertainty intervals on the VAE-minus-PCA AUC differences include zero for both network comparisons. **There is no established VAE network-ranking advantage here.** This comparison changes the CCSN surrogate while retaining a PCA blip model; it does not test every possible VAE/glitch combination. An exploratory H1-only morphology comparison did favour the VAE, so “PCA wins everywhere” would also overstate the result.
-
-The median matched-case VAE/PCA cost ratio is **3.17**. These costs include both sampler seeds, required refinements and projection audits, but exclude acquisition, process/model initialization and queueing. Common blip terms are charged to each standalone method even though they were reused in the comparison. This is the cost of the checked analysis, not online latency.
-
-PCA helps because Gaussian waveform coefficients can be integrated analytically, conditional on amplitude, time, polarization and noise scales. NS handles the remaining variables. The nonlinear VAE requires numerical latent exploration and decoder evaluations. PCA and VAE define different waveform priors: we compare their ranking, reconstruction and cost, rather than expecting equal evidences.
-
-![PCA and VAE network ROC curves on the 98-group development sample](images/progress_20260914_pca_vae_roc.png)
-
-*Development cohort; shading shows pointwise 95% group-bootstrap intervals. These are empirical classification curves, not search false-alarm rates.*
-
-### NUTS + MorphZ: the posterior samples were the problem
-
-The September 7 multistart and chain diagnostics overturned the earlier assumption that the relevant posteriors were approximately Gaussian. Chains initialized in different basins can remain separated; chains initialized together can look well mixed while exploring only one basin. A good-looking R-hat within that basin does not establish the relative probability masses of the other modes.
-
-**Treat the affected NUTS + MorphZ evidence estimates as unreliable.** MorphZ cannot repair posterior samples that miss modes or represent their masses incorrectly. Multimodality does not make either method mathematically invalid in every application; it invalidates our use of these inadequately explored samples as evidence for the full posterior. Simply pooling chains from different optima does not supply the missing mode weights.
-
-![Archived chain diagnostic: same-basin initialization looks converged while split-basin initialization exposes disagreement](images/image52.png)
-
-*Existing notebook image: same-basin chains give R-hat about 1.01, whereas split-basin chains give about 4.46. This illustrates why a local convergence diagnostic cannot certify global exploration.*
-
-### Nested sampling is usable, with the numerical checks
-
-We have now completed a separate **PCA confirmation cohort: 95/100 usable groups, 285 cases, and 1,425 final evidence-term pairs**. All final pairs passed the configured checks; one required the prescribed refinement. Five unavailable groups remain recorded. The higher-effort reference gate passed all 60 term comparisons, with a maximum mean-log-evidence difference of 0.4328 nat.
-
-This supports using the tested NS workflow for the present study. It does not mean every NS run is automatically correct: earlier VAE runs disagreed between seeds despite reaching the requested dlogZ stop. Analytic controls also exposed problems with a poorly adapting slice configuration on strongly unequal parameter scales. Keep repeat seeds, higher-effort reference checks, direct likelihood/projection audits, and failed attempts in the record. The new PCA confirmation does not retrospectively validate old VAE integrals.
-
-### What else we figured out and fixed
-
-- **Blip training leakage:** the historical row split put opposite-sign copies of the same physical event in training and validation; the denoiser also saw validation events. We repaired the split before learned preprocessing and sign augmentation, then trained three VAE candidates. On the corrected split, PCA5/PCA8 validation MSEs were 0.02325/0.01178 versus 0.02635 for the selected VAE5. Fits to the existing 84-event O3b development sample likewise showed no clear blip-VAE advantage. These are reconstruction diagnostics, not classification rates.
-- **FFT taper:** the 10 ms taper caused serious boundary spectral leakage. A 0.4 s taper removed the large excess band power in the checked backgrounds and substantially changed several injection scores. Successful sampler diagnostics alone would not have caught this input problem. The confirmation uses the longer taper.
-- **The alternative hypothesis matters:** a loud single-detector blip can resemble a CCSN while an allowed antenna orientation suppresses the coherent model in the other detector. Adding independent CCSN-shaped transients to the incoherent alternative addresses this weakness. The confirmation also finds similar blip AUC after removing the dedicated blip component (0.954 versus 0.957), so that component has not yet shown a necessary extra network benefit.
-- **Do not simply discard the CCSN tail:** early-only and split early/late PCA variants did not consistently improve ranking. Some signals have substantial late power, and both PCA and VAE can have poor in-band fits or timing ambiguity on difficult examples. A strong ranking score is not proof of faithful waveform or bounce-time recovery.
-
-### Confirmation result and paper direction
-
-On the new 95-group confirmation sample, network lnBCR improves signal-versus-blip AUC from **0.305 for recovered coherent SNR to 0.957**, while signal-versus-background AUC decreases from **0.948 to 0.869**. There is a real trade-off: better rejection of the selected loud blips, weaker discrimination against ordinary background. Blips and injections have different loudness distributions, so this is not an equal-SNR morphology experiment.
-
-![Confirmation network ROC comparing recovered coherent SNR and lnBCR](images/progress_20260914_confirmation_roc.png)
-
-The confirmation's median recorded evidence cost is **188.8 s/case**, including five terms, two repeats, refinement and recorded projection audits; acquisition, imports, queues and the extra reference campaign are excluded. This is a separate cohort/accounting result from the PCA/VAE timing table above.
-
-![PCA posterior reconstructions for an H1 blip and an SNR-16 CCSN injection in H1 and L1](images/progress_20260914_reconstruction.png)
-
-*Group H1_1173, selected as the first available SNR-16 group in frozen order before inspecting reconstructions. Both coherent CCSN and independent blip fits are shown. The main burst is better represented than some later injection structure; these conditional bands are illustrative, not a coverage validation.*
-
-**Working decision: keep PCA8 and finish the focused evidence-ratio paper.** The confirmation, numerical audit, figures and an initial eight-page manuscript are completed. Retain the VAE as a secondary representation/cost comparison; further architecture searches are not needed to finish this study. Scope the claims to known sky, unknown polarization, the restricted CCSN catalogue and selected blips. Synthetic detector pairing, previously examined waveform families and finite background counts preclude a blind family-generalization or calibrated search-FAR claim.
-
-Source records in the workspace: `starccato_lvk/out_roc_100/cluster_results/{roc_summary.json,followup_report.md}`, `starccato_lvk/docs/{integration_diagnosis,grouped_blip_and_frozen_coherence,automatic_taper_tail_rounds,paper_validation_plan}.md`, and `starccato_lvk/out_burst_confirmation/assessment.md`. The three new figures are copied from the corresponding development/confirmation output directories; `images/image52.png` is the inspected historical chain diagnostic. Older entries below remain a chronological record of our earlier understanding.
+- [PCA vs VAE: development ROC](images/progress_20260914_pca_vae_roc.png)
+- [Multimodality: chains in the same vs different basins](images/image52.png)
+- [Confirmation: lnBCR vs recovered SNR](images/progress_20260914_confirmation_roc.png)
+- [PCA posterior reconstructions](images/progress_20260914_reconstruction.png) — illustrative, not a coverage test.
 
 ## 7th Sept
 
