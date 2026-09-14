@@ -39,6 +39,12 @@
 
 *The posterior reconstructions are illustrative, not a coverage test.*
 
+
+BTW here is some plots from the richers catalog of "signals" that look like glitches:
+
+<img width="1620" height="1440" alt="image" src="https://github.com/user-attachments/assets/b209beae-1eaa-4bf6-9efa-5cbf89398671" />
+
+
 ## 7th Sept
 
 The posteriors are NOT normally distributed as I previously thought.   
