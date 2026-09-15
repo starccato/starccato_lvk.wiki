@@ -10,7 +10,129 @@
 
 ## 
 
-## 15 September 2026 — related work: PCA evidence and GW VAEs
+## 15 September 2026 — coherent signal overlapping a real glitch: PCA pilot
+
+**Result: joint recovery works in these selected cases, but the gain over using only the clean detector is modest.** This is a feasibility result for a possible paper direction, not a demonstrated sensitivity gain or general glitch robustness.
+
+**Question:** can we recover a coherent CCSN signal when a blip overlaps it in one detector? The previous ranking study treated signal and glitch as separate cases. Here the contaminated detector contains `response × signal + glitch + noise`; the other contains `response × signal + noise`.
+
+### Test setup
+
+- **Two real O3b blips:** `H1_403` and `L1_406`, the first available group for each host in the existing frozen confirmation order, without fit-based selection. Two validation waveform rows from the rotating-CCSN catalogue; no retraining or new waveform-family holdout.
+- **Six mixed cases:** network SNR 8 and 16 at zero nominal offset, and SNR 16 at +20 ms, for each blip. The offset is relative to the catalogue trigger, not a guarantee of exact peak alignment.
+- **Six controls:** signal-only, glitch-only and off-trigger noise for each group. These are **12 cases from two episodes**, not 12 independent events.
+- **Frozen PCA8 signal and PCA8 blip models.** Integrate all 16 Gaussian coefficients jointly, retaining the signal–glitch cross terms and posterior correlations. Nested sampling handles four parameters: separate signal/glitch amplitudes and arrival times.
+- **Known sky, polarization and glitch host; fixed measured off-source PSD.** Band 300–800 Hz. Signal time prior ±30 ms around the predicted host arrival; glitch time prior ±10 ms. Both log amplitudes have a uniform `[-8, 4]` prior multiplying the existing `1e-21` strain scale. These are pilot assumptions, not the full production model.
+
+Compare joint inference with ignoring the glitch and with using only the clean detector. The clean-detector fit uses the same source prior and predicts the signal in both detectors. All recovery errors use the same PSD-weighted network norm and known injected signal; the real glitch waveform itself is unknown.
+
+### Recovery results
+
+Relative error is `||posterior-mean signal − injected truth|| / ||truth||`; lower is better. Values below come from the initial runs, using 192 posterior waveform draws.
+
+| Glitch host | Network SNR | Offset (ms) | Clean-detector SNR | Joint error | Ignore glitch | Clean only |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| H1 | 8 | 0 | 6.99 | 0.192 | 1.362 | 0.250 |
+| H1 | 16 | 0 | 13.97 | 0.127 | 0.705 | 0.127 |
+| H1 | 16 | 20 | 13.97 | 0.158 | 0.150 | 0.160 |
+| L1 | 8 | 0 | 4.94 | 0.339 | 3.005 | 0.352 |
+| L1 | 16 | 0 | 9.88 | 0.264 | 1.315 | 0.283 |
+| L1 | 16 | 20 | 9.88 | 0.252 | 1.708 | 0.284 |
+
+Joint waveform overlaps are **0.954–0.992**. Joint inference largely removes the severe bias from ignoring the glitch. The offset H1 case is an exception: ignoring the glitch already reconstructs the signal about as well. Gains over the clean detector are small; H1 at SNR 16 and zero offset is effectively tied. Independent repeats support the broad finding, but some small differences are comparable to posterior sampling variation. For example, the H1 SNR-8 joint/clean errors change from `0.192 / 0.250` to `0.187 / 0.214` in the repeat.
+
+![PCA joint recovery compared with ignoring the glitch and using only the clean detector](images/progress_20260915_joint_pca_recovery.png)
+
+![Joint PCA signal and glitch reconstruction for H1_403 with an SNR-16 injection](images/progress_20260915_joint_pca_reconstruction.png)
+
+*Reconstruction example selected as the first host, SNR 16, zero nominal offset. Blue bands are 90% pointwise signal credible bands conditional on the assumed model; they are not a coverage validation. The dotted glitch curve is an inferred component, not known glitch truth.*
+
+### The hypothesis set matters
+
+Give equal prior mass to noise (`N`), signal (`S`), glitch (`G`) and signal plus glitch (`SG`). The illustrative signal-present odds are:
+
+```text
+(Z_S + Z_SG) / (Z_N + Z_G)
+```
+
+For the six overlapping injections, the exclusive comparison `Z_S / (Z_N + Z_G)` gives log ratios **−251 to −173**. Allowing `SG` gives signal-present log odds **+9.8 to +118.3**. The exclusive comparison omits the process that generated these data. This simplified comparison is **not a rerun of the production BCR**, whose alternative also includes independent CCSN-shaped transients.
+
+Glitch-only and noise-only controls have weak negative signal-present log odds (**−0.48 to −0.75**). They do not favor adding a signal, but this tiny background sample does not calibrate a detection threshold or false-alarm rate.
+
+### Numerical checks, cost and next step
+
+- **48/48 initial fits passed:** 250 live points, remaining-evidence target `dlogZ = 0.1`, plus direct Fourier likelihood audits. Maximum initial likelihood discrepancy: **1.51e-5 nat**.
+- **18/18 independent references passed:** 500 live points, repeating every joint fit and all six mixed-case clean-detector fits. Evidence agreement tolerance was `max(0.5 nat, 3 × combined logZ error)`. This checks numerical repeatability; `dlogZ` does not guarantee mode discovery or bound total evidence error.
+- **Three independent tests passed:** joint Gaussian integral/conditional covariance, Fourier correlation normalization/time-shift sign, and retained uncertainty for inseparable signal/glitch components.
+- **Median initial joint evidence fit: 5.01 s.** Includes the likelihood audit, but excludes imports, data preparation, correlation tables, waveform reconstruction and reference runs. No matched BayesWave timing or end-to-end speedup claim.
+
+**Paper implication:** simultaneous recovery is worth pursuing, but the strongest claim would require useful information from the contaminated detector when the signal is weak in the clean detector. That is the next targeted test. Broader claims also require more independent episodes and waveform families, uncertain polarization/sky, PSD and prior sensitivity checks, and a matched comparator. Joint signal–glitch inference already exists in BayesWave and in the learned-glitch work discussed below; this pilot does not establish novelty by itself.
+
+**Reproducibility:** local `starccato_lvk` files: `studies/joint_pca_glitch_pilot.py`, `studies/joint_pca_glitch_assess.py`, `tests/test_joint_pca_glitch_pilot.py` and `docs/joint_pca_glitch_pilot.md`. Saved inputs/provenance, posterior samples, evidence checks, figures and the full `assessment.md` are under `out_joint_pca_glitch_pilot/`. Production settings and manuscript were not changed.
+
+## 15 September 2026 — conditional VAE posterior pilot (option B)
+
+**Result: very fast posterior draws, but neither trained model is accurate enough yet.** Both fail all four prespecified comparisons against independently repeated PCA-reference runs. This is a failed first accuracy gate, not a demonstrated inference speedup.
+
+**What did we try?** Train a conditional VAE (CVAE) to map noisy H1/L1 data directly to posterior samples. This is a new inference network, distinct from our existing VAE that generates waveforms inside a sampler. Both the simulator and reference use the **same frozen PCA8 waveform prior**: we are testing approximate inference, not whether a VAE represents waveforms better than PCA.
+
+- Known sky, fixed measured off-source PSDs, simulated Gaussian noise; 300–800 Hz analysis band.
+- Infer eight waveform coefficients, amplitude, arrival time and polarization. Arrival offset is restricted to ±10 ms; the pilot log-amplitude prior has width 0.5, narrower than the production prior.
+- Train on independent simulations; assess pooled coverage on 256 fresh simulations per model and detailed reference agreement on the first four, selected before inspecting results.
+
+| Inference model | Training time | Warm time for 2,048 joint posterior draws | Reference accuracy checks passed |
+| :--- | ---: | ---: | ---: |
+| Full CVAE: learns all 11 parameters | 49.5 s | 3.8 ms | 0 / 4 |
+| Factorized: CVAE learns 3 nuisance parameters, then analytic coefficient draws | 201.9 s | 13.7 ms | 0 / 4 |
+
+Timings start from prepared 344-component data summaries and exclude acquisition, Fourier projection, compilation and training. The runs used different seeds and training budgets, so differences cannot be attributed to factorization alone.
+
+### How does the PCA reference get a posterior?
+
+PCA provides a **linear waveform model**, not a posterior by itself: `h = mean + Bz`, with eight coefficients having prior `z ~ Normal(0, I)`. The likelihood and priors turn this into Bayesian inference.
+
+At fixed amplitude, arrival time and polarization (collectively `lambda`), the whitened detector data satisfy:
+
+```text
+y = m0(lambda) + M(lambda) z + noise,       noise ~ Normal(0, I)
+```
+
+Here `m0` is the projected mean waveform and `M` contains the projected PCA basis waveforms, including detector response, amplitude and time shift. Because this is linear in `z`, with Gaussian noise and a Gaussian prior, its conditional posterior is available analytically:
+
+```text
+K = I + M^T M
+m = K^(-1) M^T (y - m0)
+z | lambda, y ~ Normal(m, K^(-1))
+```
+
+The implementation uses an 8×8 Cholesky solve rather than explicitly inverting `K`. The full procedure is:
+
+1. **Integrate out `z` analytically** to evaluate the likelihood for each proposed `lambda`.
+2. **Run nested sampling** on the three remaining parameters to obtain their weighted posterior samples. This pilot fixes noise scales; the production coherent calculation described below samples five remaining parameters.
+3. Resample those weights, then **draw `z` from its data-conditioned Gaussian for each nuisance draw**. These are not prior draws or a single best-fit coefficient vector.
+4. Generate a waveform from each joint draw to obtain posterior reconstructions and credible bands.
+
+The resulting joint posterior can be multimodal: it mixes different conditional Gaussians over possible arrival times and polarizations. Only the coefficient calculation is exact; the numerical nuisance posterior still needs convergence and repeat checks. The fourth factorized reference initially failed its repeat check at 500 live points. Two new 1,000-live-point runs agreed and confirmed the CVAE failure.
+
+### Why is the VAE doing badly here?
+
+**Observed:** the networks do not reproduce the event-specific timing and polarization distributions. In the factorized SNR-25 example, the 90% arrival-time interval is **4.34 times wider** than the reference. Drawing the coefficients exactly cannot repair incorrect probabilities assigned to arrival times or polarization modes.
+
+![Full conditional VAE versus PCA reference: arrival time and polarization for all four prespecified cases](images/progress_20260915_conditional_posterior.png)
+
+*Full CVAE pilot: blue is the PCA reference, orange the learned posterior, dotted lines the injected values. The overly broad or misplaced probability is visible even where the true value falls inside a wide interval.*
+
+**Why did coverage look reasonable?** Across the 256 test simulations, nominal 90% marginal intervals covered approximately 86–93% of injected values. This pools different events: even returning the prior can achieve nominal coverage when injections come from that prior. It does not show that the network extracted the information in an individual event. We therefore also checked distribution shapes, interval widths, mean shifts and waveform recovery against the reference.
+
+**Possible causes, not established explanations:** the small network and its data representation may struggle with narrow peaks and multiple modes. In the SNR-25 case, the decoder's timing standard deviation approaches its imposed 0.015 minimum in transformed coordinates; that floor limits timing resolution. Revisiting this floor, using more time-resolved features and testing a more expressive conditional distribution are concrete next experiments. None is a demonstrated fix, and the timing floor alone does not explain the polarization failures.
+
+Independent checks of the Gaussian integral, conditional coefficient covariance, noise projection and detector response passed. This supports diagnosing the learned approximation, but does not prove that all VAEs fail. Training on waveform overlap alone would not establish correct posterior uncertainty or mode probabilities either.
+
+**Decision:** resolve this known-sky accuracy failure before adding sky-position conditioning. These runs do not establish real-noise performance, unseen-waveform-family generalization, evidence estimation or a publishable speed advantage.
+
+**Reproducibility:** local `starccato_lvk` files: `studies/conditional_posterior_pilot.py` and `docs/conditional_posterior_pilot.md`. Saved weights, simulations, reference samples and reports are in `out_conditional_posterior_pilot/` and `out_conditional_posterior_factorized_run1/`; the latter's `reference_refinement/summary.json` records the successful reference repeat and persistent neural failure.
+
+## 15 September 2026 — related work: PCA evidence, GW VAEs and blip models
 
 **PCA + lnZ already has a CCSN precedent: SMEE**
 
@@ -28,7 +150,17 @@
 - **Different role from our VAE:** their decoder produces parameter distributions conditioned on data; ours generates waveform shapes used inside a likelihood.
 - **Posterior estimation, not a direct lnZ result:** the paper explicitly sets aside the evidence normalization for parameter estimation (Eq. 1 discussion). Its VAE training objective does not supply our signal/glitch Bayes factors.
 
-**Implication for our paper:** cite both precedents. Focus the contribution on the tested CCSN/glitch hypotheses, ranking trade-offs, numerical reliability and computational cost—not simply “PCA + evidence” or “VAE for GWs”.
+**Constructing a blip-glitch model from real data**
+
+[Malz & Veitch — *Joint inference for gravitational wave signals and glitches using a data-informed glitch model* (arXiv:2505.00657v2)](https://arxiv.org/html/2505.00657v2)
+
+- **Training data:** 1,785 O1 Gravity Spy blips; bandpass 20–400 Hz, whiten, cut to 1/8 s and apply a Hann window (Sec. III.1–2).
+- **Waveform basis:** SVD compression retaining 97% of the total training power; 12 basis coefficients for their chosen setup.
+- **Learned prior:** train a normalising flow on the joint coefficient distribution. Generate a glitch via `Gaussian draw → inverse flow → coefficients → linear combination of SVD basis waveforms` (Sec. III.3; Fig. 2).
+- **Inference:** unwhiten with the analysis-data ASD; add amplitude and time-shift parameters. Bilby + Nessai nested sampling jointly fits signal and glitch and computes model evidences (Sec. III.4).
+- **Connection to us:** a concrete precedent for learning a glitch prior over a compact linear basis. Their flow prior allows non-Gaussian coefficient distributions; our current Gaussian PCA prior enables the analytic coefficient integral described below. That analytic shortcut does not directly carry over to their flow prior.
+
+**Implication for our paper:** cite all three precedents. Focus the contribution on the tested CCSN/glitch hypotheses, ranking trade-offs, numerical reliability and computational cost—not simply “PCA + evidence”, “VAE for GWs” or a learned glitch model.
 
 ## 14 September 2026 — main progress
 
