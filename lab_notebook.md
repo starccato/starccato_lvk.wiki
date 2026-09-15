@@ -18,6 +18,16 @@
 - **NS is usable:** PCA completed **285 cases / 95 groups**.
 - **Use PCA8:** Gaussian coefficients integrated analytically. NS handles remaining parameters. Simpler, cheaper, adequate for current ranking study—not proof of universally better waveform modelling.
 
+**How is PCA lnZ calculated? (15 September)**
+
+- **Partly analytic; we still use nested sampling.** PCA waveform: `h = mean + Bz`, with eight Gaussian coefficients `z ~ Normal(0, I)`.
+- **Analytic part:** at fixed amplitude, arrival time, polarization and detector noise scales, the likelihood is Gaussian in `z`. Integrate all eight coefficients exactly using an 8×8 matrix solve and log-determinant. No sampling of `z` needed.
+- **Numerical part:** NS integrates the resulting likelihood over the remaining parameters. For coherent H1/L1: **five parameters**—log amplitude, arrival time, polarization, and two log noise scales. For each detector-local transient: **three**—log amplitude, arrival time, and one log noise scale. Sky position is fixed.
+- **Why faster:** remove eight waveform dimensions from NS and avoid repeated neural-network decoding. The remaining posterior can still be difficult; keep the numerical checks.
+- **Assumption:** linear waveform model + Gaussian coefficient prior. Per-waveform renormalization would break this linearity. The saved evidence terms are relative to the noise evidence, `ln(Z_model / Z_noise)`.
+
+Code: [analytic Gaussian integral](https://github.com/starccato/starccato_lvk/blob/e562e2ac3a15acd31083c45f5773c8c4d5327ea2/studies/evidence_comparison_models.py#L183), [remaining parameters and likelihood](https://github.com/starccato/starccato_lvk/blob/e562e2ac3a15acd31083c45f5773c8c4d5327ea2/studies/evidence_comparison_models.py#L197), [nested-sampling runner](https://github.com/starccato/starccato_lvk/blob/e562e2ac3a15acd31083c45f5773c8c4d5327ea2/studies/evidence_comparison.py#L30).
+
 **Other things figured out / done**
 
 - **Fixed blip training leakage:** split by physical event before denoising/sign augmentation. retrained three VAE candidates. Still no clear blip-VAE advantage.
