@@ -10,6 +10,26 @@
 
 ## 
 
+## 15 September 2026 — related work: PCA evidence and GW VAEs
+
+**PCA + lnZ already has a CCSN precedent: SMEE**
+
+[Powell, Szczepanczyk & Heng — *Inferring the core-collapse supernova explosion mechanism with three-dimensional gravitational-wave simulations* (2017)](https://arxiv.org/pdf/1709.00955)
+
+- **PCA waveform models:** linear combinations of principal components from CCSN simulation catalogues (Sec. III B).
+- **Evidence via nested sampling:** compute signal/noise Bayes factors and compare explosion mechanisms (Sec. III C). Also test coherent versus incoherent hypotheses and glitch models for transient rejection (Sec. III D).
+- **Relevance to us:** PCA-based CCSN evidence and Bayesian glitch rejection are established ideas. This paper is a precedent for PCA + NS; it does not establish our particular Gaussian-coefficient analytic marginalization.
+
+**VAEs have also been used for GW inference**
+
+[Gabbard et al. — *Bayesian parameter estimation using conditional variational autoencoders for gravitational-wave astronomy* (arXiv:1909.06296; first posted 2019)](https://arxiv.org/pdf/1909.06296)
+
+- **Conditional VAE:** noisy binary-black-hole data → approximate posterior samples for physical source parameters. Train once over a chosen prior, then reuse for fast inference.
+- **Different role from our VAE:** their decoder produces parameter distributions conditioned on data; ours generates waveform shapes used inside a likelihood.
+- **Posterior estimation, not a direct lnZ result:** the paper explicitly sets aside the evidence normalization for parameter estimation (Eq. 1 discussion). Its VAE training objective does not supply our signal/glitch Bayes factors.
+
+**Implication for our paper:** cite both precedents. Focus the contribution on the tested CCSN/glitch hypotheses, ranking trade-offs, numerical reliability and computational cost—not simply “PCA + evidence” or “VAE for GWs”.
+
 ## 14 September 2026 — main progress
 
 - **Do we need a VAE? Probably not for this paper.** No established network-ranking advantage over PCA in the 98-group comparison. Maybe we keep it as a secondary comparison.
