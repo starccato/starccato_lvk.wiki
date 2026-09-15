@@ -49,6 +49,21 @@ Code: [analytic Gaussian integral](https://github.com/starccato/starccato_lvk/bl
 
 *The posterior reconstructions are illustrative, not a coverage test.*
 
+
+BTW here is some plots from the richers catalog of "signals" that look like glitches:
+
+<img width="1620" height="1440" alt="image" src="https://github.com/user-attachments/assets/b209beae-1eaa-4bf6-9efa-5cbf89398671" />
+
+Comparing all 1,129 waveforms used against the H1 reconstruction:
+
+Training archive row | Normalized overlap
+-- | --
+800 | 0.9930
+642 | 0.9928
+1670 | 0.9907
+
+
+
 ## 7th Sept
 
 The posteriors are NOT normally distributed as I previously thought.   
