@@ -10,6 +10,454 @@
 
 ## 
 
+## 18 September 2026 — nonlinear waveforms and the joint VAE LnZ test
+
+*18 September 2026. Notes from the experiments on 15–17 September.*
+
+I started with a fairly simple expectation: if the waveform family is curved,
+PCA should need more coordinates than a VAE. That does happen in the toy tests.
+The harder question is whether the VAE puts probability on the right waveforms
+and gives a useful signal/glitch ranking.
+
+The project is still **VAE waveform priors for LnZ**. PCA is the comparison.
+I don't need the VAE to win every reconstruction plot, but I do need to understand
+what it adds to the evidence calculation.
+
+### The data we actually used
+
+| Data | What went into these tests | Things to remember |
+|---|---|---|
+| Richers | 1,705 waveforms after identity and time-coverage checks; EOS, differential rotation A and central angular velocity labels | The original release is larger. This is our usable subset, not the full catalogue. |
+| Mitra | 402 waveforms; four progenitor masses and five A labels | Downloaded, checksum checked and used. It is now development data. |
+| O3b detector data | Archived H1/L1 blips and nearby noise for the LnZ pilot | Real detector noise; the CCSN signals are simulated injections. |
+| Dimmelmeier | Catalogue format inspected | Not added to training or the evidence runs. |
+
+- [Richers paper](https://arxiv.org/abs/1701.02752) and
+  [original HDF5 release](https://zenodo.org/records/201145): rotating collapse,
+  bounce and early post-bounce signals. The release stores time relative to bounce
+  and strain multiplied by distance.
+- [Mitra paper](https://arxiv.org/abs/2209.14542) and
+  [CSV release](https://zenodo.org/records/7090935): rotating-collapse signals
+  labelled by progenitor mass, A and angular velocity. Native time range
+  −15 to +20 ms, sampled every 0.001 ms. The published quantity is a quadrupole
+  amplitude, so the raw columns cannot simply be treated as detector strain.
+- [Dimmelmeier catalogue](https://wwwmpa.mpa-garching.mpg.de/rel_hydro/wave_catalog.shtml):
+  another possible transfer test. Mitra was the easier first addition because
+  its fixed-mass/A rotation sequences are more populated in our inspection.
+
+For the combined study, both catalogues were put on the same 4,096 Hz grid over
+roughly −10 to +15 ms: 102 samples per waveform. Mitra was filtered before
+downsampling. Each waveform was centred and scaled to unit RMS. The evidence
+run then used a common taper and a separate amplitude prior. So this tests
+short-bounce **shapes**, not an astrophysical distribution of distances or amplitudes.
+
+**A data mistake worth keeping in the log:** the first Richers slice run joined
+waveforms and parameters by row order. That pairing was wrong. Some fractional
+rotation attributes were inconsistent too. The corrected loader checks original
+HDF5 group identities against the reduced parameter table. The preliminary
+Richers results were marked invalid and replaced. Equal row counts were not
+enough to establish the correspondence.
+
+### First: make sure PCA really can lose on a curved family
+
+Built linear-amplitude, time-shift and chirp families with one known physical
+parameter. Reused the PCA routines, waveform normalization, VAE training code
+and reconstruction metrics. Added an ordinary AE and saved the data splits,
+checkpoints, latent coordinates and reconstructed waveforms.
+
+- Linear control: one PCA component reconstructs it to numerical precision.
+- Shift/chirp: low-dimensional nonlinear models can be much better.
+- A later, denser interpolation test used 81 training waveforms and 257 unseen
+  analytic targets. At four latent coordinates, the current VAE had about
+  **102× lower shift MSE** and **41× lower chirp MSE** than PCA4.
+- A label-guided spline could describe these toys with one coordinate. That
+  uses the known physical parameter during training; it is not an unsupervised
+  VAE result.
+
+![PCA needs more coordinates for the shifted and chirping families](images/nonlinear_lnz_20260918/toy_dimensions.png)
+
+*Read this across each panel: increasing PCA dimension eventually closes the
+gap. The purple points are the VAE without hidden decoder LayerNorm. The dashed
+line is the supervised one-coordinate spline, not a VAE.*
+
+This cleared up part of the confusion. A curved arc can lie in a plane: it needs
+one coordinate along the arc, but only two PCA coordinates to describe the plane.
+Likewise, a shifted pulse is nonlinear in its shift, yet several PCA components
+can approximate it well. PCA catching up at larger dimension does not mean the
+family was linear.
+
+An alignment check gave the same message. Removing the **known** synthetic shift,
+fitting PCA, and putting the shift back reduced MSE from 0.340 for PCA2 to 0.000885.
+The corrected representation stores one PCA coefficient plus the shift. This was
+an oracle check; we have not shown that an inferred warp works equally well on CCSNe.
+
+### Then: try the real Richers slices with very little training data
+
+Held EOS and A fixed, varied rotation, and ordered the waveforms by that parameter.
+The corrected comparison had 13 A=300 km slices, each with 31 waveforms. Only
+19 were available for training in each slice.
+
+The first results were mixed: modest VAE improvements at two or four dimensions,
+but PCA was stronger at eight or sixteen. Neither AE nor VAE reliably recovered
+a single latent coordinate that tracked rotation and reconstructed well.
+
+Tried a smaller tanh AE, beta-VAEs, WAEs, removing hidden decoder LayerNorm,
+kernel PCA, shorter windows and sharing training across EOSs. The useful changes
+were **more shared training and concentrating on the bounce**.
+
+![Shared Richers training, comparing full and bounce windows](images/nonlinear_lnz_20260918/richers_shared.png)
+
+*Below one means lower mismatch than matched PCA4. On the reserved split,
+the current VAE's median bounce mismatch was 0.0284 versus 0.0547 for PCA.
+The full-window high-error tail was less convincing. These EOS slices share
+rotation levels, so the dots are not independent experiments.*
+
+Kernel PCA was also useful with only 19 local training waveforms. On the reserved
+split its median bounce mismatch/PCA ratio was 0.472, compared with 0.617 for the
+local VAE. It is worth keeping as a small-data reconstruction comparison. It
+doesn't yet provide the normalized generative prior needed for LnZ.
+
+### The catch: reconstruction and drawing from the prior are different tests
+
+A decoder can reconstruct examples well and still generate poor waveforms when
+fed random standard-normal latent samples. The chirp toy makes this easy to
+check because the exact waveform family is known.
+
+![Two chirp prior draws compared with their closest true family members](images/nonlinear_lnz_20260918/chirp_prior.png)
+
+*These are generated samples, not reconstructions of supplied waveforms.
+The dashed curve is the closest member of the known chirp family.*
+
+For this four-dimensional VAE ablation, median prior-to-family mismatch was
+0.164. Drawing along a curve through the training encodings, ordered by the
+physical parameter, reduced it to 0.014. Useful clue, but that changes the prior
+and uses labels. It does not repair the original Gaussian-prior VAE by itself.
+
+This is why I want to keep three questions separate in future plots:
+
+1. Can the model reconstruct an input waveform?
+2. What waveforms does its prior actually generate?
+3. Does averaging the detector likelihood over that prior improve ranking?
+
+### 17 September: add Mitra and check transfer
+
+Trained on Richers and tested on Mitra without using Mitra for training or
+checkpoint selection. Also trained on Mitra masses 12/15, selected checkpoints
+on mass 27, and tested on mass 40. These are separate comparisons.
+
+![Reconstruction on Richers, external Mitra, and held-out Mitra mass](images/nonlinear_lnz_20260918/transfer_errors.png)
+
+*At d=8, VAE MSE is about 30% lower on the Richers holdout and 17% lower in
+Richers-to-Mitra transfer. On held-out mass 40 it is about 17% higher. PCA16
+beats every tested neural configuration in all three comparisons. Bands show
+two training seeds, not confidence intervals. The error here is not PSD weighted.*
+
+![Rotation-coloured trajectory for the held-out Mitra s40/A1 slice](images/nonlinear_lnz_20260918/mitra_trajectory.png)
+
+*The VAE projection is smoother, which is interesting, but this only shows two
+coordinates from a four-dimensional model. It does not establish intrinsic
+dimension or say how much probability the prior puts along the curve.*
+
+Mitra gave us a real extra waveform catalogue, but not a completely different
+CCSN population. Both sets describe rotating collapse. A longer, 3D,
+two-polarization family would be a bigger change and needs different preparation.
+
+### 17 September: run the actual joint VAE LnZ test
+
+The next question was whether pooling helps the **signal prior**, even when it
+doesn't win every MSE comparison.
+
+- Kept the existing VAE8 architecture. Joint batches contained equal numbers
+  of Richers and Mitra waveforms. Trained a Richers-only VAE8 alongside it.
+- Two seeds each, 8,000 updates. Selected checkpoints using validation MSE
+  before computing evaluation evidence. Held out Richers EOS groups and Mitra
+  progenitor mass; these differ from the earlier transfer-screen splits.
+- Compared with pooled PCA8/PCA16 and an equal mixture of family-specific PCA8
+  priors. The mixture averages **evidences**, not log evidences.
+- Used 12 archived O3b episodes: six calibration, six evaluation. Each supplies
+  a real blip, nearby noise, and an injection at SNR 6 and 8. That is 48 cases,
+  with shared waveform/noise across the two SNRs.
+- Same glitch model, amplitude/time priors and 300–800 Hz likelihood for every
+  signal model. Single detector, fixed measured PSD.
+
+For the VAE calculation, amplitude was integrated analytically and arrival time
+on a refined grid. Importance sampling handled the latent coordinates, with
+independent reference integrations. This computes LnZ from the detector
+likelihood; the VAE training loss is not used as an evidence estimate.
+
+**288/288 final estimates passed the numerical checks.** Nine initially failed
+estimates needed finer integration or more samples. Those attempts are saved.
+The largest neural/reference disagreement was 0.021 in LnZ. The focused test
+suite had 17 passes. This establishes that the calculation works in this pilot,
+not that every possible waveform or noise realization will be easy.
+
+#### What pooling changed
+
+![Change in evidence after adding Mitra, and comparison with PCA8](images/nonlinear_lnz_20260918/pooling.png)
+
+*Joint minus Richers-only: every evaluated Mitra waveform improves, and every
+Richers waveform worsens, at both SNRs. The six dots per catalogue are three
+waveforms at two SNRs. The shared glitch denominator makes this difference
+in ranking score equal to the difference in signal LnZ.*
+
+At SNR 8, the median change is **+0.360 for Mitra** and **−0.314 for Richers**.
+So adding Mitra does something measurable. It also moves some glitch scores.
+The selected training seeds differ, so repeated seeds are still needed before
+attributing every change to pooling.
+
+#### Did it improve the ranking?
+
+The score was
+
+```text
+lnZ_signal − log(0.5 + 0.5 exp(lnZ_glitch))
+```
+
+Here evidence is relative to noise, so `lnZ_noise = 0`. The half-and-half weights
+are assumptions for this test, not measured astrophysical rates.
+
+| Model | Signal/blip AUC, SNR 6 | Signal/blip AUC, SNR 8 |
+|---|---:|---:|
+| Joint VAE8 | 0.972 | 0.944 |
+| Richers-only VAE8 | 0.972 | 0.972 |
+| Pooled PCA8 | 0.972 | 0.917 |
+| Pooled PCA16 | 0.944 | 0.917 |
+| Family PCA8 mixture | 0.972 | 0.917 |
+
+AUC is the fraction of signal/background pairs ordered correctly, with half
+credit for ties. There are only 36 such pairs here, built from six signals and
+six blips. The joint VAE's SNR-8 gain over PCA is one pair. The paired bootstrap
+intervals all include zero.
+
+![Ranking curves for the six evaluation episodes](images/nonlinear_lnz_20260918/ranking.png)
+
+*Left: discrimination against real blips. Right: against ordinary noise using
+the same combined score. Several curves overlap. These are descriptive curves,
+not a search false-alarm rate. Thresholds chosen on calibration data also accept
+different background fractions on evaluation data.*
+
+#### The more important problem showed up in the denominator
+
+![Signal/noise evidence compared with the score that also includes glitches](images/nonlinear_lnz_20260918/evidence_competition.png)
+
+*At SNR 8, signal/noise evidence alone separates all six injections from the
+six noise cases for every model. Adding the competing glitch hypothesis makes
+the ordering much worse. Above the diagonal on the right, the glitch model has
+higher evidence than the joint signal VAE.*
+
+The glitch hypothesis wins for **4/6 genuine injections** in that joint-VAE
+comparison. One Richers injection has signal LnZ 20.446 and glitch LnZ 24.209.
+It is clearly unlike ordinary noise, but its short waveform is even better
+supported by the glitch model. This happens with PCA too.
+
+This diagnostic was added after seeing the poor noise ranking. It gives a
+specific thing to investigate; it doesn't prove that changing the network
+statistic will solve it.
+
+### Where I would go next
+
+1. **Keep the trained VAE priors fixed for the next check.** Use the existing
+   multi-detector code to compare one coherent signal with detector-local
+   glitches and noise. Check a few cases carefully before scaling up.
+2. **Include balanced and weak-partner responses.** A result that only works
+   when both detectors see a loud signal won't answer the difficult case.
+   Keep both VAE versions and the PCA comparisons, with the same priors and
+   numerical checks. Earlier network experiments are already in the main log;
+   this follow-up is specifically for the new joint VAE8 models.
+3. **Then decide on the larger simulation study.** Use more waveform identities,
+   repeated noise realizations and fresh evaluation episodes. Check training-seed
+   variation and compare recovery at matched background acceptance.
+
+If the new network test remains a tie, a next modelling experiment could be a
+physical-parameter-conditioned decoder or an explicit mixture of family VAEs.
+That follows from the low-data/structured-prior results. It is still an idea to
+test, not a reason to assume the VAE will win.
+
+**Current view:** there is enough here to continue with VAE LnZ. Nonlinear
+compression works, pooling changes the prior, and the evidence calculations can
+be checked. A repeatable ranking gain is still missing. I would work on the
+signal/glitch ambiguity next, before another broad architecture search or bulk
+catalogue download. The proposed network follow-up has not been run here.
+
+### Papers to keep beside these notes
+
+The data papers are linked above. These explain why the comparisons matter:
+
+- [Powell et al. — SMEE, 2017](https://arxiv.org/abs/1709.00955): existing
+  Bayesian CCSN mechanism/noise discrimination, including a one-detector study.
+  Useful context when deciding what the VAE contribution actually is.
+- [Cornish & Littenberg — BayesWave](https://arxiv.org/abs/1410.3835): models
+  burst signals and instrumental glitches within Bayesian inference. A reminder
+  that the background model is part of the scientific problem.
+- [Tolstikhin et al. — Wasserstein Auto-Encoders](https://arxiv.org/abs/1711.01558):
+  the formulation behind the WAE/MMD alternative we tried. Those settings did
+  not give a clear win in our small-data screen.
+
+These are starting references, not a complete novelty review.
+
+### Local code and saved results
+
+These links point to the local workspace. The figures are copied into the wiki
+so they stay with the notes; the larger arrays and checkpoints remain with the
+studies. None of this update has been pushed to the online wiki.
+
+| Part | What was coded | Details / rerun instructions |
+|---|---|---|
+| Initial benchmark | [run_benchmark.py](/Users/avi/Documents/projects/starccato_jax/starccato_jax/docs/studies/nonlinear_manifold/run_benchmark.py): toys, physical slices, PCA/AE/VAE curves | [Methods](/Users/avi/Documents/projects/starccato_jax/starccato_jax/docs/studies/nonlinear_manifold/README.md) |
+| Geometry check | [probe.py](/Users/avi/Documents/projects/starccato_jax/starccato_jax/docs/studies/nonlinear_manifold/geometry_probe/probe.py): wider PCA dimension sweep, labelled spline, decoder search | [Results](/Users/avi/Documents/projects/starccato_jax/starccato_jax/docs/studies/nonlinear_manifold/geometry_probe/README.md) |
+| Low-data models | [models.py](/Users/avi/Documents/projects/starccato_jax/starccato_jax/docs/studies/nonlinear_manifold/low_data/models.py), [structured_prior.py](/Users/avi/Documents/projects/starccato_jax/starccato_jax/docs/studies/nonlinear_manifold/low_data/structured_prior.py) | [Results](/Users/avi/Documents/projects/starccato_jax/starccato_jax/docs/studies/nonlinear_manifold/low_data/RESULTS.md) |
+| Mitra transfer | [prepare_mitra.py](/Users/avi/Documents/projects/starccato_jax/starccato_jax/docs/studies/ranking_feasibility/prepare_mitra.py), [run_screen.py](/Users/avi/Documents/projects/starccato_jax/starccato_jax/docs/studies/ranking_feasibility/run_screen.py) | [Results](/Users/avi/Documents/projects/starccato_jax/starccato_jax/docs/studies/ranking_feasibility/SCREEN.md) |
+| Joint VAE evidence | [train_joint.py](/Users/avi/Documents/projects/starccato_jax/starccato_jax/docs/studies/joint_vae_lnz/train_joint.py), [joint_vae_lnz.py](/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/joint_vae_lnz.py) | [Results](/Users/avi/Documents/projects/starccato_jax/starccato_jax/docs/studies/joint_vae_lnz/RESULTS.md), [commands](/Users/avi/Documents/projects/starccato_jax/starccato_jax/docs/studies/joint_vae_lnz/README.md), [raw outputs](/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_joint_vae_lnz) |
+
+Some earlier study reports say to postpone LnZ. Those were the decisions at that
+stage. The later joint-prior pilot above is the completed follow-up; it does not
+erase the earlier reconstruction losses or failed numerical attempts.
+
+## 15 September 2026 — time marginalization rescues the small VAE importance pilot
+
+**Result: the VAE importance estimator works on this bounded conditional test after integrating out arrival time.** A cheap prior-pilot Gaussian or Student-t proposal passes the numerical screens without a flow or an expensive posterior-training run. This changes the conclusion of the first vectorized-IS pilot: the main failure was the way the narrow arrival-time coordinate was sampled, not vectorization itself. It does not yet establish competitive full-network evidence or population performance.
+
+### Why run one more test?
+
+The first benchmark evaluated the VAE cheaply, but its SNR-8 CCSN importance proposal had worst-batch ESS about 5 even with 262,144 draws per batch. Its initial 16,384-draw prior pilot had ESS only 3.2; resampling that pilot into more training points did not add support. At SNR 4 and 6 the pilot ESS values were 42 and 11. The saved candidate posterior also showed arrival time becoming much narrower with SNR.
+
+Rather than add a more complicated proposal, we removed arrival time from the sampled vector:
+
+```text
+L_bar(z) = integral L(d | z, amplitude, time) p(amplitude) p(time) d amplitude d time
+Z = E_{z ~ N(0,I)} [L_bar(z)]
+```
+
+Amplitude was already integrated analytically under the signed Gaussian prior. Arrival time is now averaged over a normalized trapezoidal grid, not maximized or fixed at the best fit. The decoder runs once per latent draw; the projected waveform is multiplied by all time correlations in a batch. Evidence weights and reductions remain float64.
+
+### Fixed experiment and checks
+
+- **Four cases / two underlying groups:** the same held-out CCSN waveform at SNR 4, 6 and 8 in shared Gaussian noise, plus one independent noise case. Historically examined development inputs; no new waveform-family or population claim. No blip or full-network case was added in this follow-up.
+- Same weighted VAE5 seed0, fixed one-detector PSD, 300–800 Hz band, signed amplitude `Normal(0,6^2)` in the benchmark's normalized coordinates, and arrival `Uniform(-10,+10) ms`. No model retraining or physical-prior change.
+- **Two independent proposal pilots**, each with 16,384 prior draws, followed by four independent evaluation batches at N=1,024, 4,096, 16,384 and 65,536. Each fitted Gaussian/t proposal retains 5% standard-normal prior support. Training draws are excluded from the evidence estimate.
+- Five approaches: scrambled prior Sobol; prior-pilot Gaussian; prior-pilot Student-t mixture; PCA posterior waveforms encoded into a fitted VAE-coordinate Gaussian; and a Gaussian fitted to each of the two archived VAE posterior samples.
+- The PCA encoder push-forward is only an initializer. The final proposal is an explicit normalized density in VAE coordinates; no identity between PCA and VAE latents, or unavailable encoder Jacobian, is assumed.
+- **Time checks:** 513-node evaluation with a paired 257-node check on every batch; separate 4,097-node audits on prior/posterior points. Reject paired evidence refinement ≥0.002 nat or sampled log-likelihood refinement ≥0.01 nat. The independent reference uses 1,025 nodes.
+- **Independent prior reference:** four new scrambled Sobol banks, independent of all proposal training/evaluation. SNR-6/8 use four batches of 1,048,576 latent draws, checked against four batches of 262,144; SNR-4/noise use four batches of 262,144. On SNR 6 and 8, budget changes are respectively 0.0000455 and 0.000756 nat; final batch scatter is 0.000161 and 0.000519 nat. These are numerical crosschecks, not exact integrals or a global convergence proof.
+- Retain the original importance gates: each batch ESS ≥100, ESS/N ≥0.01, maximum normalized weight <0.01, batch lnZ scatter <0.1 nat, and absolute error <0.1 nat against the independent checked reference. No thresholds were loosened to obtain a pass.
+
+### Outcome
+
+Time marginalization increases SNR-8 prior-pilot ESS from **3.2 to 331–349**, across the two new pilots. At SNR 6 it increases from 11 to 590–614. The larger pool of useful training draws makes the simple proposals much more effective.
+
+For the **prior-pilot Student-t proposal with four batches of 16,384 evaluation draws**, all four cases pass under both independent pilot seeds:
+
+| Case | Independent reference lnZ | Maximum absolute error across pilot seeds | Minimum batch ESS | Maximum weight | Maximum batch scatter | Median CPU seconds |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| CCSN SNR 4 | 2.297750 | 0.00267 | 9,351 | 0.00284 | 0.00683 | 0.547 |
+| CCSN SNR 6 | 11.563630 | 0.00681 | 9,033 | 0.00172 | 0.01036 | 0.536 |
+| CCSN SNR 8 | 25.007880 | 0.00403 | 7,780 | 0.00311 | 0.00933 | 0.583 |
+| Noise | -1.283768 | 0.00378 | 11,752 | 0.00024 | 0.00635 | 0.605 |
+
+The smallest ESS/N is 0.475. At 4,096 draws, one SNR-8 Student-t repeat still fails the maximum-weight gate (0.0126); it remains recorded. At 65,536 draws, both pilot repeats continue to pass.
+
+| Method, N=16,384 per batch | Passing case/pilot combinations | Largest absolute error | Median CPU seconds |
+| :--- | ---: | ---: | ---: |
+| Prior-pilot Gaussian | 8/8 | 0.0109 | 0.490 |
+| Prior-pilot Student-t mixture | 8/8 | 0.00681 | 0.546 |
+| PCA-encoder Gaussian | 4/8 | 0.0223 | 0.563 |
+| Archived-posterior Gaussian | 8/8 | 0.0128 | 41.6, including historical posterior acquisition |
+| Prior Sobol | 7/8 | 0.00968 | 0.409 |
+
+The PCA initializer did not help enough to keep developing in this bounded test. The archived-posterior proposal works but is unnecessary once time is integrated. Its displayed total charges the saved nested-run runtime; it is not a fresh end-to-end timing measurement. Sobol's failure is a weight-concentration gate, not a large measured error.
+
+![Time marginalization improves pilot support and evidence accuracy](images/progress_20260915_time_marginal_importance.png)
+
+*Left: previous sampled-time pilot versus the mean of two new time-integrated pilots. Middle/right: worst errors and ESS fractions across the four cases and two independent pilots. Curves retain failed settings. Weight, time-refinement and independent-batch screens remain necessary in addition to these plotted quantities.*
+
+### A correction to the earlier interpretation
+
+The SNR-6 Gaussian importance result previously differed from the nested candidate by about 0.18 nat despite healthy weight diagnostics. The new high-budget prior reference gives **lnZ=11.56363**, supporting the fast importance value. The old nested repeats were 11.6641 and 11.7934 with quoted errors about 0.10 each. That earlier discrepancy mostly reflects the candidate reference's limited accuracy; it was not evidence that the apparently healthy SNR-6 importance estimate was wrong. The SNR-8 sampled-time weight failure was much clearer and is directly improved here.
+
+### Timing, scope and decision
+
+CPU times include table preparation, cold JIT, the fresh proposal pilot and fit, and four evaluation batches. Shared model loading and independent validation/grid audits are separate. The reference calculation ran after the benchmark, not concurrently. Five focused mathematical tests pass, including time-prior normalization and draws from the exact conditional Gaussian PCA posterior.
+
+**Keep time marginalization and the simple proposals; stop this follow-up here rather than add flows or further initializer complexity.** The VAE now takes roughly 0.5–0.6 s for the checked setting, while the accurate conditional PCA integral previously took 0.08–0.09 s including table preparation. This is a reliability success on a small conditional example, not yet wall-time parity, a GPU result, or a general CCSN-specific BCR validation.
+
+The next useful experiment is a small frozen full-network/OzSTAR validation of this approach with the intended amplitude/PSD/polarization priors and the same H_C/H_I/H_N definitions. The larger real-noise/background/injection campaign remains gated. No production inference, model weights, dependencies, cluster jobs or external wiki publication were changed by this follow-up.
+
+Reproducibility (paths relative to `starccato_lvk`):
+
+- `studies/time_marginal_importance.py`: bounded experiment, Gaussian/t/PCA/posterior proposals, all per-batch diagnostics.
+- `studies/time_marginal_reference.py`: independent finer-grid scrambled-prior checks.
+- `studies/summarize_time_marginal_importance.py`: source-backed tables/figure.
+- `tests/test_time_marginal_importance.py`: independent normalization and conditional-Gaussian checks.
+- `out_time_marginal_followup/validated_comparison.csv`, `results.json`, `independent_pilot_checks.csv`, `summary.md`: every setting, including failures.
+- `out_time_marginal_reference/results.json`: reference moments, scatter, time refinement and budget checks.
+- Both output directories contain manifests with source, model and input hashes. Run the study with `uv run --no-sync python studies/time_marginal_importance.py --outdir NEW_DIRECTORY`, then the reference script with its own fresh output directory. The summary script currently targets the recorded output directory names.
+
+## 15 September 2026 — real O3b ranking: learned PCA priors, BCR and VAE/WAE
+
+**Result: no convincing low-SNR improvement over Gaussian-prior PCA.** The learned PCA mixture accepted fewer single-detector blips, but did not improve low-SNR signal recovery at the separately calibrated thresholds. Adding independent CCSN-like transients to the network denominator did not improve recovery. VAE/WAE results remain inconclusive because some evidence integrals failed their numerical checks.
+
+**Question:** can we combine the PCA evidence approach with Bayesian coherence/glitch rejection to obtain a better ranking statistic, especially for one detector or a weak partner detector? This study uses separate signal, glitch and noise cases; it does not test a signal overlapping a glitch, as in the joint-recovery entry below.
+
+### Data and comparison
+
+- **96 fresh O3b Gravity Spy blips:** 48 calibration episodes from the earlier period and 48 evaluation episodes from the later period, each split equally between H1 and L1. Select ML Blip confidence ≥0.9, catalogue SNR 7.5–30, peak frequency 300–800 Hz and duration ≤0.25 s. The labels are classifier outputs, not verified ground truth.
+- **Time-lagged partner data:** host glitch at `t`, partner at `t+128 s`; ordinary-noise controls at host `t−128 s` and partner `t+256 s`. All 384 source intervals are nonoverlapping and the 96 episodes occupy different 4096-s blocks. Retain 24 acquisition failures/exclusions; no score-based or quiet-partner selection.
+- **Measured noise:** 4-s strain segments at 4096 Hz, conditioned and analyzed over 300–800 Hz, with a separate 64-s off-source median-Welch PSD for each source. Require valid data and no CBC/burst/detector-characterization hardware injection; continuous-wave hardware injections are not vetoed.
+- **Frozen models:** PCA8 signal and blip models with standard-normal coefficients versus previously fitted Gaussian-mixture coefficient priors. No retraining or selection on these evaluation scores. The blip prior was trained on O3a.
+- **Injections at SNR 4, 6 and 8:** true single-detector SNR for the single-detector experiment; total network SNR for the network experiment. Evaluation uses 48 distinct validation waveform rows. Repeated SNRs share episode noise, so they are not independent events. These waveforms have historical development exposure; this is not a waveform-family holdout.
+- **Conditional network test:** known physical antenna responses and delays, one plus polarization, fixed PSDs. Choose balanced/weak partner responses from a sky bank using PSD sensitivity only, targeting partner/host ratios of 1 and 0.25. Actual waveform-specific detector SNRs are saved. No sky marginalization or upstream trigger search.
+
+### What changes in the Bayesian statistic?
+
+Write `B_S = Z_S / Z_N` and `B_G = Z_G / Z_N` for noise-relative signal and glitch evidences. For one detector, rank by:
+
+```text
+ln B_S − ln(0.5 + 0.5 B_G)
+```
+
+For the network, use a coherent signal numerator and the product of the detector-local background factors. The extended alternative adds independent CCSN-shaped transients:
+
+```text
+ordinary:  ln B_coherent − sum_i ln(0.5 + 0.5 B_G,i)
+extended:  ln B_coherent − sum_i ln(0.5 + 0.25 B_G,i + 0.25 B_S,i)
+```
+
+The weights are fixed assumptions, not measured population probabilities. This is a controlled comparison of hypothesis sets, not a rerun of every production BCR setting or a calibrated astrophysical probability.
+
+PCA coefficients integrate analytically within each Gaussian component. Amplitude and arrival time integrate numerically, using a signed scalar amplitude prior `Normal(0, (1e−22)^2)` and arrival time `Uniform(−0.25, +0.25) s`. PCA waveforms have variable RMS whereas neural waveforms are normalized: the induced waveform-amplitude priors differ, so this tests complete priors rather than architecture alone.
+
+### Held-out ranking results
+
+For each statistic, choose the larger calibration 90th-percentile threshold from noise and blips, using the higher empirical quantile and strict `score > threshold`. **Evaluation false-positive fractions differ between methods; these are not comparisons at an identical achieved false-alarm rate.** Every count below has denominator **48**.
+
+| Mode and statistic | Signals, SNR 4 | SNR 6 | SNR 8 | Blips accepted | Noise accepted |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| Single, Gaussian PCA | 2 | 9 | 22 | 7 | 2 |
+| Single, learned PCA mixture | 2 | 7 | 25 | 3 | 1 |
+| Network, Gaussian PCA | 7 | 19 | 27 | 0 | 4 |
+| Network, learned PCA mixture | 10 | 19 | 29 | 0 | 5 |
+| Network, Gaussian PCA + independent CCSN alternative | 5 | 18 | 22 | 0 | 3 |
+| Network, mixture + independent CCSN alternative | 6 | 18 | 25 | 0 | 3 |
+
+The single-detector mixture changes SNR-6 recovery by **−4.2 percentage points**, with paired 95% bootstrap interval **[−12.5, +16.7]**. At SNR 8 the change is **+6.3 points [−14.6, +18.8]**. Its reduction in accepted blips is **−8.3 points [−18.8, +4.2]**. The bootstrap resamples whole episodes within detector/period groups and recalibrates thresholds on every draw.
+
+![Recovery changes relative to Gaussian PCA, with paired 95% bootstrap intervals](images/progress_20260915_o3_ranking_difference.png)
+
+*Intervals include threshold recalibration. Small positive point estimates do not establish an improvement; the thresholds also produce different held-out background acceptance rates.*
+
+**Weak partner remains difficult:** at network SNR 6, Gaussian PCA and the learned mixture each recover **2/24**, while the extended mixture statistic recovers **1/24**. In the balanced subset, all three recover **17/24**. These are descriptive subgroup counts using the full calibration threshold.
+
+### Numerical checks and neural outcome
+
+- **All 6,720 recorded PCA evidence occurrences passed** amplitude/time refinement screens of 0.02 nat. Reused background terms appear in more than one case; this is not a count of independent computations.
+- **16 selected reference checks:** dense Fourier templates and adaptive amplitude integration agree within **0.001051 nat**. Maximum waveform compression errors are `2.36e−6` in the data inner product and `3.31e−8` relative in the waveform norm. Seven focused tests passed.
+- **VAE5/WAE5 subset:** four prespecified episodes per host/period, totaling 16 episodes, eight of them evaluation. Each model has 80 evidence estimates. **9/160 estimates failed** the fixed scrambled-Sobol precision/weight screens. A few samples can dominate these integrals.
+- **Both neural models have a failed background integral entering calibration.** Their ranking thresholds are therefore not validated. Retain all estimates and failures; do not interpret provisional neural recovery counts as superiority or infer that the waveform models themselves are necessarily worse.
+
+**Decision and paper scope:** retain Gaussian PCA as the reference. This pilot does not establish improved low-SNR sensitivity, a general detection-volume gain, or a search FAR. A stronger ranking claim needs a larger comparison at matched background acceptance, broader glitch backgrounds and waveform families, and reliable evidence estimates for every challenger. These results do not yet support a paper claiming that WAE/VAE or the learned mixture beats PCA.
+
+**Reproducibility:** local `starccato_lvk` report `docs/o3_gravityspy_prior_test.md`; scripts `studies/o3_gravityspy_acquire.py`, `studies/o3_gravityspy_fetch_parallel.py`, `studies/o3_gravityspy_test.py`, `studies/o3_prior_likelihood.py`, `studies/o3_neural_augment.py`, `studies/o3_prior_reference.py` and `studies/summarize_o3_gravityspy.py`; tests `tests/test_o3_prior_likelihood.py`. Frozen plans, source/data hashes, all 96 episode results, acquisition exclusions, numerical failures, reference checks, ranking tables and subgroup counts are under `out_o3_gravityspy_prior_test/`. The execution-only parallelization amendment preserves the statistical plan.
+
 ## 15 September 2026 — coherent signal overlapping a real glitch: PCA pilot
 
 **Result: joint recovery works in these selected cases, but the gain over using only the clean detector is modest.** This is a feasibility result for a possible paper direction, not a demonstrated sensitivity gain or general glitch robustness.

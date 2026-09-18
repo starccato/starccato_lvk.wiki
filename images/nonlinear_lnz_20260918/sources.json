@@ -1,0 +1,42 @@
+[
+  {
+    "image": "toy_dimensions.png",
+    "source": "starccato_jax/docs/studies/nonlinear_manifold/geometry_probe/summary/dimension_comparison.png",
+    "sha256": "d0b437d1ed33b5e150fe0ccd85fadd5afbd55aa76e0f113da8ea517d986346d5"
+  },
+  {
+    "image": "richers_shared.png",
+    "source": "starccato_jax/docs/studies/nonlinear_manifold/low_data/summary/confirmation_comparison.png",
+    "sha256": "ffccea890c128065206d9bd24aef2b7a5301c7e491bc3f91e7a85e4b4e43b6b8"
+  },
+  {
+    "image": "chirp_prior.png",
+    "source": "starccato_jax/docs/studies/nonlinear_manifold/low_data/summary/chirp_prior_examples.png",
+    "sha256": "39a38730a25d20597584be8bfe9bbc4ec269ddf4a154b6eaade172f0dee45519"
+  },
+  {
+    "image": "transfer_errors.png",
+    "source": "starccato_jax/docs/studies/ranking_feasibility/results/reconstruction.png",
+    "sha256": "48d341a23b22c0fe13d7de6356f19f9cdc9ee6ea1037cbe134657adeb723a661"
+  },
+  {
+    "image": "mitra_trajectory.png",
+    "source": "starccato_jax/docs/studies/ranking_feasibility/results/trajectory.png",
+    "sha256": "d6234efdb9f209a4450d9b416196085fbb540b2b269115149cf391e20ff37b8c"
+  },
+  {
+    "image": "pooling.png",
+    "source": "starccato_lvk/out_joint_vae_lnz/paired_scores.png",
+    "sha256": "6a1aeab85c26f7860206cb3ee5e925a073d4b87a3e94834fb35414ba56f8aff7"
+  },
+  {
+    "image": "ranking.png",
+    "source": "starccato_lvk/out_joint_vae_lnz/ranking.png",
+    "sha256": "3e336db6ab7e0de1f02f97e60841ff9a1032d05017d4c15836dc1380f345266f"
+  },
+  {
+    "image": "evidence_competition.png",
+    "source": "starccato_lvk/out_joint_vae_lnz/evidence_competition.png",
+    "sha256": "02352b95714ffa05aeaf52e0e4ebb272db9ee97d654b599547263f4f22c3f466"
+  }
+]
