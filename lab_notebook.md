@@ -10,6 +10,12 @@
 
 ## 
 
+## 29 September
+
+[VAE-LnZ Updates, 29 Sept 2026.pdf](https://github.com/user-attachments/files/32790784/VAE-LnZ.Updates.29.Sept.2026.pdf)
+
+
+
 ## 23 September 2026 — what the September explorations have established
 
 *Status review of work recorded on 15–18 September; no new evaluation results are implied by this entry.*
