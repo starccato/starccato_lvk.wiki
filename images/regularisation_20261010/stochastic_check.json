@@ -1,0 +1,10 @@
+{
+  "draws_per_waveform": 16,
+  "dropout_disabled": true,
+  "pairing": "identical epsilon from numpy.default_rng(20262010+seed) within each family/dimension/seed",
+  "metric": "MSE averaged over 16 q(z|heldout waveform) draws, then across time; per-waveform median/p90 and grand mean",
+  "warning": "This checks latent information use during stochastic reconstruction; it is not an event posterior or amplitude/prior-density calibration.",
+  "source_sha256": "5cb91fdd4246c10e69abe7233fca6c6c171ab455f42a18ea846bb6f771c09579",
+  "all_finite": true,
+  "checkpoints_restored": 48
+}

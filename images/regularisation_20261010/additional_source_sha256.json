@@ -1,0 +1,12 @@
+{
+  "starccato_jax/docs/studies/joint_vae_lnz/RESULTS.md": "d3e6f51741f570d0886d3132bd4326fc83d4f165e08e1d9ffb4deb6e9c3791a4",
+  "starccato_lvk/out_joint_vae_lnz/audit.json": "3827dc1626256fda243ef7881627111b7c816aca0558b2c2a703e9b0e571fa23",
+  "starccato_lvk/docs/time_marginal_importance.md": "7563c8c36665c6413c9a0a0437af624cce619871b9ce1aefde5d7d800affa0e2",
+  "starccato_lvk/studies/time_marginal_importance.py": "6ae369c4a01642e195252346fc45ab36674a04d8a728d331f1ca92a47ffd1345",
+  "starccato_lvk/out_time_marginal_followup/method_summary.csv": "19af571d97bcfbb8844b52b5a4d414ac8792b1eb53e525e9c95786815913fbe1",
+  "starccato_lvk/docs/conditional_posterior_pilot.md": "5c1e8c8af196ca9bf181cc4bb9495b82c786b0ec185b34e7405dddaea74075a8",
+  "starccato_lvk/docs/evidence_reliability_implementation.md": "8fbafbdf2d13f71bc2daecf276456c7ee89386501020cb23df331c97d0ce5561",
+  "starccato_jax/src/starccato_jax/vae/config.py": "f1820435013603c620420573b2004bb8e0e33d1dbbdd6c2a47f023788f2327c8",
+  "starccato_jax/src/starccato_jax/vae/core/loss.py": "866f619800a19e1278be83549406871ce9181991bf02e26b372a22e51c5a5f35",
+  "starccato_jax/src/starccato_jax/vae/core/model.py": "07fafcdf84a563f1955047ce2bce0802f531139cff7d1efd4e8177a35135f7c9"
+}

@@ -1,0 +1,461 @@
+{
+  "schema_version": 1,
+  "verified_at_utc": "2026-10-09T21:58:53.062343+00:00",
+  "method": "Read-only artifact inspection and standard-library scalar recomputation through uv; project files unchanged.",
+  "facts": [
+    {
+      "id": "richers_bounce",
+      "claim": "Matched d=4 pooled VAE improves reserved-split bounce reconstruction; full-window upper-tail gains are inconsistent. This is a reconstruction result, not detection or evidence validation.",
+      "sources": [
+        {
+          "path": "starccato_jax/docs/studies/nonlinear_manifold/low_data/out_confirm_budget/metrics.csv",
+          "sha256": "97a6167d8146ef76247ae611405538f9dbfe4103b0311e0c8a002285841ecf1e",
+          "bytes": 34090
+        },
+        {
+          "path": "starccato_jax/docs/studies/nonlinear_manifold/low_data/out_confirm_budget/manifest.json",
+          "sha256": "e03665178142f7e17512678f73c5bc489a666b250199e330695d869b1947ffeb",
+          "bytes": 1263
+        },
+        {
+          "path": "starccato_jax/docs/studies/nonlinear_manifold/low_data/summary/summary.csv",
+          "sha256": "b72e0b1528e09b88a5ae27fff5193f91a9cd6da84b9a243d2dc8ad793eeb1b21",
+          "bytes": 15156
+        }
+      ],
+      "recomputation": {
+        "performed": "Matched raw cells by case, target, window, split and dimension; recomputed median mismatch and median per-cell mismatch/PCA ratios across EOS and training-seed cells; compared saved summary. No model retraining or decoder replay.",
+        "max_absolute_saved_summary_discrepancy": 9.43689570931383e-16,
+        "metrics": [
+          {
+            "window": "bounce",
+            "method": "PCA",
+            "dimension": 4,
+            "source_cells": 13,
+            "mismatch_median": 0.054746541858723186,
+            "mismatch_median_ratio": 1.0,
+            "mismatch_p90": 0.16116994232809756,
+            "mismatch_p90_ratio": 1.0
+          },
+          {
+            "window": "bounce",
+            "method": "current_vae",
+            "dimension": 4,
+            "source_cells": 26,
+            "mismatch_median": 0.02840018634151431,
+            "mismatch_median_ratio": 0.4888194670688544,
+            "mismatch_p90": 0.12533184700849168,
+            "mismatch_p90_ratio": 0.7398280995792343
+          },
+          {
+            "window": "bounce",
+            "method": "no_ln_vae",
+            "dimension": 4,
+            "source_cells": 26,
+            "mismatch_median": 0.024332110535124407,
+            "mismatch_median_ratio": 0.4321390981062868,
+            "mismatch_p90": 0.11284854885473677,
+            "mismatch_p90_ratio": 0.7185307889447079
+          },
+          {
+            "window": "full",
+            "method": "PCA",
+            "dimension": 4,
+            "source_cells": 13,
+            "mismatch_median": 0.10754515404011711,
+            "mismatch_median_ratio": 1.0,
+            "mismatch_p90": 0.2365790441408243,
+            "mismatch_p90_ratio": 1.0
+          },
+          {
+            "window": "full",
+            "method": "current_vae",
+            "dimension": 4,
+            "source_cells": 26,
+            "mismatch_median": 0.060129218171600274,
+            "mismatch_median_ratio": 0.5656297279298256,
+            "mismatch_p90": 0.24173053317860907,
+            "mismatch_p90_ratio": 1.0106078694290486
+          },
+          {
+            "window": "full",
+            "method": "no_ln_vae",
+            "dimension": 4,
+            "source_cells": 26,
+            "mismatch_median": 0.05362383567559448,
+            "mismatch_median_ratio": 0.528980974120637,
+            "mismatch_p90": 0.21434214660680476,
+            "mismatch_p90_ratio": 1.0463487872852661
+          }
+        ]
+      }
+    },
+    {
+      "id": "bbh_factoring",
+      "claim": "Canonical VAE8 with explicit phase improves on matched PCA8 but loses to stronger weighted PCA16/32; fit costs are larger. These are prior-free aligned fits of the same projected traces under two PSDs, not network inference.",
+      "sources": [
+        {
+          "path": "starccato_lvk/studies/feasibility_20261004/bbh_followup/per_source.csv",
+          "sha256": "27963689b0d81486a7feb8d046b782c92d81b8baf492acf2c9c5c72a161a3218",
+          "bytes": 348119
+        },
+        {
+          "path": "starccato_lvk/studies/feasibility_20261004/bbh_followup/summary.json",
+          "sha256": "ba4bfa4c3e79b9e0bb652159fb69ecdeef711cac2f070b79b5a5e37a12b51795",
+          "bytes": 29688
+        },
+        {
+          "path": "starccato_lvk/studies/feasibility_20261004/bbh_followup/constraint_results.json",
+          "sha256": "12a822d7aef5214481d34980fa99045a78865e80933f84d7fd837a5d03faa4dd",
+          "bytes": 5050
+        }
+      ],
+      "recomputation": {
+        "performed": "Recomputed all 38 model/PSD fitting-factor medians from per_source.csv and compared summary.json; selected costs are read from recorded summary, not re-benchmarked.",
+        "model_psd_comparisons": 38,
+        "max_absolute_saved_median_discrepancy": 0,
+        "metrics": [
+          {
+            "psd_detector": "H1",
+            "model": "pca8_phase",
+            "projected_traces": 128,
+            "median_fitting_factor": 0.9746324142470162,
+            "recorded_seconds": 0.04167654099728679
+          },
+          {
+            "psd_detector": "H1",
+            "model": "pca16_phase",
+            "projected_traces": 128,
+            "median_fitting_factor": 0.9969583733787444,
+            "recorded_seconds": 0.05388454199419357
+          },
+          {
+            "psd_detector": "H1",
+            "model": "pca32_phase",
+            "projected_traces": 128,
+            "median_fitting_factor": 0.999992830320283,
+            "recorded_seconds": 0.09269124999991618
+          },
+          {
+            "psd_detector": "H1",
+            "model": "vae8_phase_seed0",
+            "projected_traces": 128,
+            "median_fitting_factor": 0.9930611600549746,
+            "recorded_seconds": 7.114972749994195
+          },
+          {
+            "psd_detector": "H1",
+            "model": "vae8_phase_seed1",
+            "projected_traces": 128,
+            "median_fitting_factor": 0.9924768051357833,
+            "recorded_seconds": 7.759776625003724
+          },
+          {
+            "psd_detector": "L1",
+            "model": "pca8_phase",
+            "projected_traces": 128,
+            "median_fitting_factor": 0.9743849942637428,
+            "recorded_seconds": 0.04266716699930839
+          },
+          {
+            "psd_detector": "L1",
+            "model": "pca16_phase",
+            "projected_traces": 128,
+            "median_fitting_factor": 0.996740327408787,
+            "recorded_seconds": 0.05610804100433597
+          },
+          {
+            "psd_detector": "L1",
+            "model": "pca32_phase",
+            "projected_traces": 128,
+            "median_fitting_factor": 0.9999922038854672,
+            "recorded_seconds": 0.09898841600079322
+          },
+          {
+            "psd_detector": "L1",
+            "model": "vae8_phase_seed0",
+            "projected_traces": 128,
+            "median_fitting_factor": 0.9933092007443325,
+            "recorded_seconds": 6.610431916997186
+          },
+          {
+            "psd_detector": "L1",
+            "model": "vae8_phase_seed1",
+            "projected_traces": 128,
+            "median_fitting_factor": 0.992029710058038,
+            "recorded_seconds": 6.2857637090055505
+          }
+        ]
+      }
+    },
+    {
+      "id": "chirp_prior",
+      "claim": "Training-calibrated VAE8 priors improve a synthetic family, but calibrated PCA32 has lower physical-reference evidence discrepancy and more stable integration; VAE off-family tails remain unresolved. Discrepancy combines prior/model difference with numerical error.",
+      "sources": [
+        {
+          "path": "starccato_jax/docs/studies/feasibility_20261004/prior_followup/out/per_case.csv",
+          "sha256": "7ce0c15c7ade8897b2a577af373ea8c400bf229633acfbc2572a37533e682a0c",
+          "bytes": 1094126
+        },
+        {
+          "path": "starccato_jax/docs/studies/feasibility_20261004/prior_followup/out/metrics.csv",
+          "sha256": "2919726ebc440299d8b14178eed055aedd777c8cd9ca20352867d9803bca47e0",
+          "bytes": 8500
+        },
+        {
+          "path": "starccato_jax/docs/studies/feasibility_20261004/prior_followup/out/precision_by_kind.csv",
+          "sha256": "b85a043ff584a7eae5a9a03678efef3049ce0423d3e2e91cfd5e039b5faa4f27",
+          "bytes": 14483
+        },
+        {
+          "path": "starccato_jax/docs/studies/feasibility_20261004/prior_followup/out/validation.json",
+          "sha256": "ea1d314fdc6bfffd89b4cb8edacb39428cc0e41a8512e655f4396c7f1783d1b3",
+          "bytes": 326
+        }
+      ],
+      "recomputation": {
+        "performed": "Recomputed SNR8 calibrated-prior signal median absolute logZ discrepancy and per-kind failures from per_case.csv with batch range >0.25 nat OR refinement >0.1 nat; compared saved summaries. No likelihood, quadrature or Monte Carlo rerun.",
+        "max_absolute_saved_discrepancy": 0,
+        "failure_count_mismatches": 0,
+        "metrics": [
+          {
+            "model": "time_VAE8",
+            "prior": "calibrated",
+            "snr": 8,
+            "median_absolute_physical_reference_logz_discrepancy": 0.46837881832014827,
+            "precision_by_kind": [
+              {
+                "kind": "signal",
+                "cases": 96,
+                "either_failure_count": 1,
+                "maximum_scramble_range": 0.27985556921757393
+              },
+              {
+                "kind": "noise",
+                "cases": 96,
+                "either_failure_count": 0,
+                "maximum_scramble_range": 0.21304611129059303
+              },
+              {
+                "kind": "off_family",
+                "cases": 48,
+                "either_failure_count": 18,
+                "maximum_scramble_range": 4.11472969656316
+              }
+            ]
+          },
+          {
+            "model": "haar_VAE8",
+            "prior": "calibrated",
+            "snr": 8,
+            "median_absolute_physical_reference_logz_discrepancy": 0.3731392340696953,
+            "precision_by_kind": [
+              {
+                "kind": "signal",
+                "cases": 96,
+                "either_failure_count": 0,
+                "maximum_scramble_range": 0.15971374336831445
+              },
+              {
+                "kind": "noise",
+                "cases": 96,
+                "either_failure_count": 0,
+                "maximum_scramble_range": 0.2303098295876289
+              },
+              {
+                "kind": "off_family",
+                "cases": 48,
+                "either_failure_count": 10,
+                "maximum_scramble_range": 2.189867351458499
+              }
+            ]
+          },
+          {
+            "model": "PCA8",
+            "prior": "calibrated",
+            "snr": 8,
+            "median_absolute_physical_reference_logz_discrepancy": 10.42230669073217,
+            "precision_by_kind": [
+              {
+                "kind": "signal",
+                "cases": 96,
+                "either_failure_count": 21,
+                "maximum_scramble_range": 1.3868723205104647
+              },
+              {
+                "kind": "noise",
+                "cases": 96,
+                "either_failure_count": 16,
+                "maximum_scramble_range": 0.49593827524956247
+              },
+              {
+                "kind": "off_family",
+                "cases": 48,
+                "either_failure_count": 39,
+                "maximum_scramble_range": 3.045624430039762
+              }
+            ]
+          },
+          {
+            "model": "PCA16",
+            "prior": "calibrated",
+            "snr": 8,
+            "median_absolute_physical_reference_logz_discrepancy": 2.0050341515409604,
+            "precision_by_kind": [
+              {
+                "kind": "signal",
+                "cases": 96,
+                "either_failure_count": 0,
+                "maximum_scramble_range": 0.025340836692180346
+              },
+              {
+                "kind": "noise",
+                "cases": 96,
+                "either_failure_count": 0,
+                "maximum_scramble_range": 0.023405108224661575
+              },
+              {
+                "kind": "off_family",
+                "cases": 48,
+                "either_failure_count": 0,
+                "maximum_scramble_range": 0.0751828285938565
+              }
+            ]
+          },
+          {
+            "model": "PCA32",
+            "prior": "calibrated",
+            "snr": 8,
+            "median_absolute_physical_reference_logz_discrepancy": 0.26038148825746,
+            "precision_by_kind": [
+              {
+                "kind": "signal",
+                "cases": 96,
+                "either_failure_count": 0,
+                "maximum_scramble_range": 0.0011908228257127007
+              },
+              {
+                "kind": "noise",
+                "cases": 96,
+                "either_failure_count": 0,
+                "maximum_scramble_range": 0.0008128225383821075
+              },
+              {
+                "kind": "off_family",
+                "cases": 48,
+                "either_failure_count": 0,
+                "maximum_scramble_range": 0.0015247761375540847
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "faithful_campaign",
+      "claim": "Frozen faithful PCA/VAE comparison is not yet a scored evaluation campaign; development evidence and normalization/posterior audits exist. This status combines the saved implementation statement with the current local artifact inventory.",
+      "sources": [
+        {
+          "path": "starccato_lvk/out_faithful_pca_vae/cases.json",
+          "sha256": "85a02df2a579a2211ee331a174b7f134a6c87d40a47d683f6272f98145b7f91f",
+          "bytes": 193191
+        },
+        {
+          "path": "starccato_lvk/out_faithful_pca_vae/data_audit.json",
+          "sha256": "4200eef849f122160dfc98283f6eceba6c7e6ffe6441d529282d97297568c45f",
+          "bytes": 669
+        },
+        {
+          "path": "starccato_lvk/out_faithful_pca_vae/manifest.json",
+          "sha256": "886fa071c972eb6733eee97acbf9aa5164c390d3a6a1c8b94ee4fef2d184b368",
+          "bytes": 20247
+        },
+        {
+          "path": "starccato_lvk/out_faithful_pca_vae/preflight_parity_summary.json",
+          "sha256": "0044bfb754697bc8ed53b342c738c24440ce22f8d3625f272f4f4b08ceb81460",
+          "bytes": 75
+        },
+        {
+          "path": "starccato_lvk/docs/faithful_pca_vae_implementation.md",
+          "sha256": "3be09f16a7e591c62aba3fab4adefd52e22eb37bd3ee8f7d11688f9bf7590082",
+          "bytes": 5929
+        }
+      ],
+      "recomputation": {
+        "performed": "Counted frozen cases and enumerated all local artifact paths, then parsed every completed development_evidence JSON for role and convergence. Negative observation is limited to this output tree; evidence integrals were not rerun.",
+        "frozen_case_count": 384,
+        "case_counts": {
+          "calibration/glitch": 48,
+          "calibration/noise": 48,
+          "evaluation/glitch": 48,
+          "evaluation/noise": 48,
+          "evaluation/signal": 192
+        },
+        "completed_development_json_count": 34,
+        "completed_evidence_role_counts": {
+          "development": 34
+        },
+        "running_marker_count": 34,
+        "artifact_file_count": 1160,
+        "sorted_relative_path_inventory_sha256": "46d46825d5cc5c78517a2c6ada5506e87c3f2ad8890c99866cdd3d90e7591fba",
+        "top_level_entries": [
+          "cases.json",
+          "control_cases.json",
+          "data_audit.json",
+          "development.json",
+          "development_evidence",
+          "episodes.json",
+          "evidence_sampled_gaussian.log",
+          "evidence_smee_smoke.log",
+          "evidence_smoke.log",
+          "evidence_vae_smoke.log",
+          "extension_d12.json",
+          "extension_d16.json",
+          "extension_d2.json",
+          "extension_d4.json",
+          "extension_d5.json",
+          "extension_d6.json",
+          "extension_d8.json",
+          "manifest.json",
+          "models",
+          "normalization_audit",
+          "parity.log",
+          "pca_candidates.json",
+          "preflight",
+          "preflight_cases.json",
+          "preflight_index.json",
+          "preflight_parity_summary.json",
+          "protocol.json",
+          "resume_check.log",
+          "smoke_models",
+          "training.log",
+          "vae_candidates.json",
+          "validation_injections.json",
+          "waveform_split.json",
+          "waveforms_checkpoint_validation.npz",
+          "waveforms_evaluation.npz",
+          "waveforms_evidence_validation.npz",
+          "waveforms_train.npz"
+        ],
+        "converged_completed_record_count": 34,
+        "development_record_metadata_sha256": "627da335af6a0343062f763cc38e6db04d62941b705e017f1a563f713756948f",
+        "representative_development_records": [
+          {
+            "path": "starccato_lvk/out_faithful_pca_vae/development_evidence/07b9f16e8d3993e31724.json",
+            "sha256": "d02b7b65a2d42123bbc6e78910c800d2db7a2288531c66cd2762cc2fbf2c7aae",
+            "role": "development",
+            "case_id": "dev_H1_409_noise_0",
+            "converged": true
+          },
+          {
+            "path": "starccato_lvk/out_faithful_pca_vae/development_evidence/0d4640bfa9b3de65856a.json",
+            "sha256": "cc342b6554652c6b290a415f6d8d854760005067bb2305b2ccfaa2bfd5875c57",
+            "role": "development",
+            "case_id": "dev_H1_409_signal_4",
+            "converged": true
+          }
+        ]
+      }
+    }
+  ]
+}

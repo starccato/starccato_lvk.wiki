@@ -10,6 +10,14 @@
 
 ## 
 
+## 10 October 2026 — VAE regularisation and posterior sanity
+
+- **Where we are:** useful VAE compression; no established detection advantage over stronger PCA. The faithful held-out ranking campaign remains unscored.
+- **Regularisation catch:** `beta` is ignored when `use_capacity=True`. A fresh matched check compares fixed β=0, fixed β=1 and the capacity objective explicitly.
+- **Posterior check:** PCA posterior waveforms encoded with the VAE are a diagnostic or proposal, rather than samples from the VAE detector posterior. Multiple modes can also arise from timing and polarization.
+- **Next:** validate waveform posteriors and priors on small, matched low-SNR cases before extending the ranking campaign.
+- **Details, results and open questions:** [VAE regularisation investigation](VAE_regularisation_investigation.md). Kept separately to keep this notebook short.
+
 ## 29 September
 
 [VAE-LnZ Updates, 29 Sept 2026.pdf](https://github.com/user-attachments/files/32790784/VAE-LnZ.Updates.29.Sept.2026.pdf)

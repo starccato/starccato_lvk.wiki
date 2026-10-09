@@ -1,0 +1,10 @@
+{
+  "neural_rows": 48,
+  "pca_rows": 17,
+  "independent_numpy_pca": true,
+  "all_input_hashes_match": true,
+  "all_launch_source_hashes_match": true,
+  "max_recomputed_mse_delta": 0.0,
+  "max_recomputed_kl_delta": 0.0,
+  "max_independent_pca_mse_delta": 5.146049528725882e-07
+}

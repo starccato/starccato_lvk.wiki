@@ -1,0 +1,61 @@
+{
+  "date": "2026-10-10",
+  "status": "complete",
+  "steps": 3000,
+  "dimensions": [
+    4,
+    8
+  ],
+  "seeds": [
+    0,
+    1
+  ],
+  "objectives": {
+    "beta0": "mean_feature_MSE + 0 * total_latent_KL",
+    "beta1": "mean_feature_MSE + 1 * total_latent_KL",
+    "capacity": "mean_feature_MSE + 5 * max(total_latent_KL - C(update), 0); C=12*min(update/500,1)"
+  },
+  "kl_free_bits": 0.0,
+  "batch_limit": 64,
+  "optimizer": "Adam with global gradient norm clipping at 1; cosine lr 3e-4 to 3e-5",
+  "initialization_rng": "PRNGKey(seed)",
+  "training_rng": "PRNGKey(seed+10000); paired batches/reparameterization/dropout across objectives",
+  "checkpoint": "lowest deterministic encoder-mean validation MSE; evaluated every update",
+  "normalization": "saved preprocessing; decoder output normalized except linear_amplitude",
+  "pca": "exact SVD fitted to training rows only; dimensions 4/8/12/16 and linear control 1",
+  "metrics": "per-waveform time MSE and unweighted full-band sign-invariant Fourier mismatch",
+  "prior_shape_check": "256 identical N(0,I) draws per seed/dimension; nearest absolute time overlap to 4096 exact standardized family waveforms",
+  "limits": [
+    "One source split per family; two initialization seeds are not population uncertainty.",
+    "Beta1 uses mean per-feature MSE plus total latent KL under existing code scaling, not a detector likelihood or calibrated ELBO.",
+    "No event posterior, low-SNR inference, evidence, orientation or mode-mass test.",
+    "Prior shape distance does not calibrate amplitude, family density or evidence."
+  ],
+  "versions": {
+    "jax": "0.10.2",
+    "numpy": "2.5.0",
+    "optax": "0.2.8"
+  },
+  "devices": [
+    "cpu:0"
+  ],
+  "git_head": "71c1dd9178a4b0b726e077e71e83e5553188b10f",
+  "source_sha256": {
+    "docs/studies/regularisation_20261010/run.py": "8d982bbce2c25023204537c344484b813e0ff8dd1e5ad2825a67e11aa1346bb2",
+    "docs/studies/nonlinear_manifold/run_benchmark.py": "dbdf06fce627f9d2d12de76230c50d560b527b317a5d2502638ed3dc13d1cc48",
+    "src/starccato_jax/vae/core/model.py": "07fafcdf84a563f1955047ce2bce0802f531139cff7d1efd4e8177a35135f7c9",
+    "src/starccato_jax/vae/core/loss.py": "866f619800a19e1278be83549406871ce9181991bf02e26b372a22e51c5a5f35",
+    "src/starccato_jax/vae/core/trainer/trainer.py": "edcff6012ef32b3ba941fdb12472774d98ab2e7a0a53e72fbe54c9923f8f8cbb",
+    "src/starccato_jax/pca/pca.py": "e26f4311722e95d3d79408e2af42be2ccd3b986c4604926f3a95d27f13e9ff01",
+    "src/starccato_jax/vae/core/diagnostics.py": "07d7997dacef28225b3802492087d1c33119a70d6afb577159dc21ea536d4895"
+  },
+  "input_sha256": {
+    "linear_amplitude": "08246a16a728cb11ae4000c59649273339a0bdf37e565d3401dfaa7cd41bee8a",
+    "time_shift": "3a97a9e9c87915809ba2e08784d9b53ee339aeba34384819e7e90a412443ad55",
+    "chirp": "d36a927401c4bac37ff2d129d87377d86d92e5e86650bbfaa357b3df083a6575",
+    "richers_SFHo_A300": "96273d2a40e7d77fa9ec64d428e9956a36a6fc63752a5ae6deb96132b5015101"
+  },
+  "wall_seconds": 148.64848283299943,
+  "neural_fits": 48,
+  "pca_fits": 17
+}

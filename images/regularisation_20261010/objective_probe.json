@@ -1,0 +1,9 @@
+{
+  "beta0_loss": 2.0600147247314453,
+  "beta1_loss": 2.2243432998657227,
+  "raw_kl": 0.1643286794424057,
+  "loss_increment_minus_kl": -1.043081283569336e-07,
+  "gradient_increment_minus_kl_max_abs": 5.960464477539063e-08,
+  "capacity_beta_switch_loss_difference": 0.0,
+  "capacity_beta_switch_gradient_max_abs": 0.0
+}
