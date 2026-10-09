@@ -10,6 +10,15 @@
 
 ## 
 
+## 10 October 2026 — VAE as a compressed search bank
+
+- **Trying the paper direction:** original training bank versus VAE4/8 and exact training-only PCA4/8/16/32, with identical template weights and nuisance priors.
+- **Storage:** VAE4/8 compress the 1,065-template bank by 6.6×/6.2× including the decoder; PCA32 gives 9.1×.
+- **Fidelity:** VAE4 improves the median over PCA4, but PCA32 is more faithful, smaller and faster to decode than the tested VAEs.
+- **Run completed:** 96 matched known-sky network cases; 90 passed integration checks. Severe endpoint leakage persists in some backgrounds; all apparent detections came from the invalid episode, so search performance remains unvalidated.
+- **Follow-up:** the native-band full-covariance probe passes Gaussian reference checks, while actual noise still has excess power. Validate covariance and PSD/noise-scale treatment, then rerun the same bank. Failed runs and negative comparisons are retained.
+- **Details and results:** [compressed-bank investigation](Compressed_bank_investigation.md).
+
 ## 10 October 2026 — VAE regularisation and posterior sanity
 
 - **Where we are:** useful VAE compression; no established detection advantage over stronger PCA. The faithful held-out ranking campaign remains unscored.

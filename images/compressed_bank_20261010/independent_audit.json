@@ -1,0 +1,659 @@
+{
+  "amendment": {
+    "archived_prior_audit": "failed_raw_rectangle/independent_audit.json",
+    "archived_prior_audit_sha256": "1810784b25bdfa069e7a6f0409c458e6471f572b9b646ab6fb10be9ca7b259fa",
+    "assignments_identical": true,
+    "filter": "Sixth-order50Hz SOS highpass, complete acquired strain sosfiltfilt, template zero-phase amplitude gain |H|^2, PSD power gain |H|^4",
+    "limitation": "Diagonal target is exact for the declared stationary periodic filtered-PSD model. Filtering a guarded nonperiodic record and cropping does not establish that model for real O3 noise; tapered full-covariance follow-up remains pending.",
+    "matches_plan": true,
+    "protocol_sha256": "1ec7759beefe8cd5d9894dcbb31dcba7fec1ded8a6b15ff3c1e10e40f3494ebd",
+    "source_ids_and_sky_unchanged": true
+  },
+  "code_hashes": {
+    "studies/compressed_bank_20261010/bank_math.py": "64c060bf559c4fc42734e119fa29bb6486bc76cc4fe3dd32ad517d3fb6582f7f",
+    "studies/compressed_bank_20261010/run.py": "b522a0e9ed68b182d0f88137e2ddf09c2a32b55d9ff8fb917e32b8a4fa39cc2a",
+    "studies/faithful_pilot/likelihood.py": "99ab663a592bbd0d6ee8247f468903a55d486bfc3d14034032f4b6df6ad3f640"
+  },
+  "exact_lattice_filter": {
+    "basis": "Embed template on integer sample lattice into20s zero-padded source; sosfiltfilt then crop central4s, demean, rFFT. Compare frequency proxy after removing fractional source offset. All methods, template532 and both detectors.",
+    "comparisons": [
+      {
+        "bank_index": 532,
+        "detector": "H1",
+        "fractional_source_offset_seconds": -7.789582014083862e-06,
+        "lattice_start_sample": 7989,
+        "max_relative_fd_error": 1.1081701620818016e-12,
+        "method": "original"
+      },
+      {
+        "bank_index": 532,
+        "detector": "H1",
+        "fractional_source_offset_seconds": -7.789582014083862e-06,
+        "lattice_start_sample": 7989,
+        "max_relative_fd_error": 1.4891975366502367e-12,
+        "method": "pca4"
+      },
+      {
+        "bank_index": 532,
+        "detector": "H1",
+        "fractional_source_offset_seconds": -7.789582014083862e-06,
+        "lattice_start_sample": 7989,
+        "max_relative_fd_error": 1.4728437562743396e-12,
+        "method": "pca8"
+      },
+      {
+        "bank_index": 532,
+        "detector": "H1",
+        "fractional_source_offset_seconds": -7.789582014083862e-06,
+        "lattice_start_sample": 7989,
+        "max_relative_fd_error": 1.4265446287285186e-12,
+        "method": "pca16"
+      },
+      {
+        "bank_index": 532,
+        "detector": "H1",
+        "fractional_source_offset_seconds": -7.789582014083862e-06,
+        "lattice_start_sample": 7989,
+        "max_relative_fd_error": 1.474732497537383e-12,
+        "method": "pca32"
+      },
+      {
+        "bank_index": 532,
+        "detector": "H1",
+        "fractional_source_offset_seconds": -7.789582014083862e-06,
+        "lattice_start_sample": 7989,
+        "max_relative_fd_error": 1.3675858433031448e-12,
+        "method": "vae4_s0"
+      },
+      {
+        "bank_index": 532,
+        "detector": "H1",
+        "fractional_source_offset_seconds": -7.789582014083862e-06,
+        "lattice_start_sample": 7989,
+        "max_relative_fd_error": 1.2919007104257368e-12,
+        "method": "vae4_s1"
+      },
+      {
+        "bank_index": 532,
+        "detector": "H1",
+        "fractional_source_offset_seconds": -7.789582014083862e-06,
+        "lattice_start_sample": 7989,
+        "max_relative_fd_error": 1.3722184025420289e-12,
+        "method": "vae4_s2"
+      },
+      {
+        "bank_index": 532,
+        "detector": "H1",
+        "fractional_source_offset_seconds": -7.789582014083862e-06,
+        "lattice_start_sample": 7989,
+        "max_relative_fd_error": 1.2929982449021627e-12,
+        "method": "vae8_s0"
+      },
+      {
+        "bank_index": 532,
+        "detector": "H1",
+        "fractional_source_offset_seconds": -7.789582014083862e-06,
+        "lattice_start_sample": 7989,
+        "max_relative_fd_error": 1.3031326153406988e-12,
+        "method": "vae8_s1"
+      },
+      {
+        "bank_index": 532,
+        "detector": "H1",
+        "fractional_source_offset_seconds": -7.789582014083862e-06,
+        "lattice_start_sample": 7989,
+        "max_relative_fd_error": 1.3363198142662639e-12,
+        "method": "vae8_s2"
+      },
+      {
+        "bank_index": 532,
+        "detector": "L1",
+        "fractional_source_offset_seconds": -7.789582014083862e-06,
+        "lattice_start_sample": 7989,
+        "max_relative_fd_error": 1.1089140134742387e-12,
+        "method": "original"
+      },
+      {
+        "bank_index": 532,
+        "detector": "L1",
+        "fractional_source_offset_seconds": -7.789582014083862e-06,
+        "lattice_start_sample": 7989,
+        "max_relative_fd_error": 1.4891975366502367e-12,
+        "method": "pca4"
+      },
+      {
+        "bank_index": 532,
+        "detector": "L1",
+        "fractional_source_offset_seconds": -7.789582014083862e-06,
+        "lattice_start_sample": 7989,
+        "max_relative_fd_error": 1.4729215344832998e-12,
+        "method": "pca8"
+      },
+      {
+        "bank_index": 532,
+        "detector": "L1",
+        "fractional_source_offset_seconds": -7.789582014083862e-06,
+        "lattice_start_sample": 7989,
+        "max_relative_fd_error": 1.4265446287285186e-12,
+        "method": "pca16"
+      },
+      {
+        "bank_index": 532,
+        "detector": "L1",
+        "fractional_source_offset_seconds": -7.789582014083862e-06,
+        "lattice_start_sample": 7989,
+        "max_relative_fd_error": 1.4749482308353564e-12,
+        "method": "pca32"
+      },
+      {
+        "bank_index": 532,
+        "detector": "L1",
+        "fractional_source_offset_seconds": -7.789582014083862e-06,
+        "lattice_start_sample": 7989,
+        "max_relative_fd_error": 1.3676246199065663e-12,
+        "method": "vae4_s0"
+      },
+      {
+        "bank_index": 532,
+        "detector": "L1",
+        "fractional_source_offset_seconds": -7.789582014083862e-06,
+        "lattice_start_sample": 7989,
+        "max_relative_fd_error": 1.2918220361646007e-12,
+        "method": "vae4_s1"
+      },
+      {
+        "bank_index": 532,
+        "detector": "L1",
+        "fractional_source_offset_seconds": -7.789582014083862e-06,
+        "lattice_start_sample": 7989,
+        "max_relative_fd_error": 1.372035469827553e-12,
+        "method": "vae4_s2"
+      },
+      {
+        "bank_index": 532,
+        "detector": "L1",
+        "fractional_source_offset_seconds": -7.789582014083862e-06,
+        "lattice_start_sample": 7989,
+        "max_relative_fd_error": 1.2931931658065788e-12,
+        "method": "vae8_s0"
+      },
+      {
+        "bank_index": 532,
+        "detector": "L1",
+        "fractional_source_offset_seconds": -7.789582014083862e-06,
+        "lattice_start_sample": 7989,
+        "max_relative_fd_error": 1.3031326153406988e-12,
+        "method": "vae8_s1"
+      },
+      {
+        "bank_index": 532,
+        "detector": "L1",
+        "fractional_source_offset_seconds": -7.789582014083862e-06,
+        "lattice_start_sample": 7989,
+        "max_relative_fd_error": 1.3363198142662639e-12,
+        "method": "vae8_s2"
+      }
+    ],
+    "maximum_relative_fd_error": 1.4891975366502367e-12,
+    "passed": true,
+    "test_dtype": "float64 before physical-strain multiplication",
+    "tolerance": 1e-09
+  },
+  "first_episode_conditioned_power": [
+    {
+      "band_power_to_gaussian_expectation": 1.5615304974295652,
+      "dd": 5999.400171124389,
+      "detector": "H1",
+      "episode": "H1_1258965492",
+      "median_whitened_power": 0.861527923926726,
+      "retained_bins": 1921
+    },
+    {
+      "band_power_to_gaussian_expectation": 1.672639163072232,
+      "dd": 6443.006056154238,
+      "detector": "L1",
+      "episode": "H1_1258965492",
+      "median_whitened_power": 1.1475131736805295,
+      "retained_bins": 1926
+    }
+  ],
+  "input_hashes": {
+    "manifest.json": "886fa071c972eb6733eee97acbf9aa5164c390d3a6a1c8b94ee4fef2d184b368",
+    "waveforms_evidence_validation.npz": "1c1d5043fb32960ede5d4c5f465f3220f544d0aca4d060785d31f335076ddb04",
+    "waveforms_train.npz": "bd68fd76b89181a1de42c6821135b4e8872aca0672565ed92be92555def3a888"
+  },
+  "input_plan_hash_checks": {
+    "manifest.json": true,
+    "waveforms_evidence_validation.npz": true,
+    "waveforms_train.npz": true
+  },
+  "model_hash_checks": {
+    "vae4_s0": true,
+    "vae4_s1": true,
+    "vae4_s2": true,
+    "vae8_s0": true,
+    "vae8_s1": true,
+    "vae8_s2": true
+  },
+  "optimized_polarization_sum": {
+    "cases": [
+      {
+        "declared_full_pi_nodes": 32,
+        "dtype": "float64",
+        "max_abs_error": 5.684341886080802e-14,
+        "offset": 0.0,
+        "templates": 70,
+        "time_nodes": 17
+      },
+      {
+        "declared_full_pi_nodes": 32,
+        "dtype": "float64",
+        "max_abs_error": 1.4210854715202004e-14,
+        "offset": 0.5,
+        "templates": 70,
+        "time_nodes": 17
+      },
+      {
+        "declared_full_pi_nodes": 64,
+        "dtype": "float64",
+        "max_abs_error": 4.263256414560601e-14,
+        "offset": 0.0,
+        "templates": 70,
+        "time_nodes": 17
+      },
+      {
+        "declared_full_pi_nodes": 64,
+        "dtype": "float64",
+        "max_abs_error": 2.842170943040401e-14,
+        "offset": 0.5,
+        "templates": 70,
+        "time_nodes": 17
+      },
+      {
+        "declared_full_pi_nodes": 128,
+        "dtype": "float64",
+        "max_abs_error": 1.4210854715202004e-14,
+        "offset": 0.0,
+        "templates": 70,
+        "time_nodes": 17
+      },
+      {
+        "declared_full_pi_nodes": 128,
+        "dtype": "float64",
+        "max_abs_error": 1.0658141036401503e-14,
+        "offset": 0.5,
+        "templates": 70,
+        "time_nodes": 17
+      }
+    ],
+    "passed": true,
+    "seed": 2026101011,
+    "tolerance": 1e-10
+  },
+  "pca_replay": {
+    "basis": "Fresh double-precision centered training-only NumPy SVD normalized after same local taper; float32 deployment replay comparison",
+    "passed": true,
+    "results": [
+      {
+        "bank_max_abs_error": 9.285600557240592e-06,
+        "heldout_max_abs_error": 6.8881524977193465e-06,
+        "heldout_samples": 194,
+        "rank": 4,
+        "train_samples": 1065
+      },
+      {
+        "bank_max_abs_error": 7.453445452942908e-06,
+        "heldout_max_abs_error": 5.09954078216357e-06,
+        "heldout_samples": 194,
+        "rank": 8,
+        "train_samples": 1065
+      },
+      {
+        "bank_max_abs_error": 6.471819563091952e-06,
+        "heldout_max_abs_error": 4.962578824319053e-06,
+        "heldout_samples": 194,
+        "rank": 16,
+        "train_samples": 1065
+      },
+      {
+        "bank_max_abs_error": 5.97682413558398e-06,
+        "heldout_max_abs_error": 5.224366678604868e-06,
+        "heldout_samples": 194,
+        "rank": 32,
+        "train_samples": 1065
+      }
+    ],
+    "tolerance": 1e-05
+  },
+  "physical_fourier": {
+    "bank_indices": [
+      0,
+      532,
+      1064
+    ],
+    "basis": "Independent rFFT of padded tapered waveform with source-start phase and direct rational SOS zero-phase gain; weighted physical products compared with compact FilteredProjection",
+    "category": "noise",
+    "detectors": [
+      "H1",
+      "L1"
+    ],
+    "episode": "H1_1258965492",
+    "maximum_data_product_absolute_error": 8.512046190123357e-07,
+    "maximum_injection_product_absolute_error": 2.0444146375808714e-10,
+    "maximum_norm_absolute_error": 3.0730973321624333e-13,
+    "methods": [
+      "original",
+      "pca4",
+      "pca8",
+      "pca16",
+      "pca32",
+      "vae4_s0",
+      "vae4_s1",
+      "vae4_s2",
+      "vae8_s0",
+      "vae8_s1",
+      "vae8_s2"
+    ],
+    "offgrid_shifts_seconds": [
+      -0.017413,
+      0.003173,
+      0.019217
+    ],
+    "passed": true,
+    "product_comparisons": 198,
+    "source_sha256": "5c746676d34fe3582d371fdc7f78f28b4787234b2170514e6cd80f326bf7e6e7"
+  },
+  "plan_sha256": "acf3c32fdeda28a5b93d89f1204b1d9e002bd64c4c21c8242ebc89846476cc45",
+  "post_run_hash_check": {
+    "all_case_grid_passed": false,
+    "all_hashes_passed": true,
+    "cases": 96,
+    "code_hash_checks": {
+      "studies/compressed_bank_20261010/PROTOCOL.md": true,
+      "studies/compressed_bank_20261010/bank_math.py": true,
+      "studies/compressed_bank_20261010/run.py": true,
+      "studies/faithful_pilot/likelihood.py": true,
+      "studies/faithful_pilot/train.py": true
+    },
+    "episodes": 16,
+    "methods": 11,
+    "model_records_hash_check": true,
+    "noise_model_adequacy": "FAILED for rectangular real-noise target; all source cases retained, no score-based exclusion. Thinned tapered full-covariance references diagnose the failure without establishing the bank search result.",
+    "noise_segments_power_ratio_gt10_posthoc_diagnostic": [
+      {
+        "detector": "L1",
+        "episode": "H1_1257280365",
+        "ratio": 140.0225137999377
+      },
+      {
+        "detector": "H1",
+        "episode": "L1_1260008183",
+        "ratio": 447.9022343364903
+      },
+      {
+        "detector": "L1",
+        "episode": "L1_1258109679",
+        "ratio": 791.9493843074423
+      },
+      {
+        "detector": "L1",
+        "episode": "L1_1258842153",
+        "ratio": 28.651276379988424
+      },
+      {
+        "detector": "L1",
+        "episode": "L1_1258202126",
+        "ratio": 977.4457766914969
+      },
+      {
+        "detector": "L1",
+        "episode": "L1_1258354373",
+        "ratio": 20.03411475120575
+      },
+      {
+        "detector": "H1",
+        "episode": "L1_1260889000",
+        "ratio": 59310.24151929829
+      }
+    ],
+    "numerical_passed_cases": 90,
+    "numerically_invalid_cases": [
+      "L1_1260889000_noise_0",
+      "L1_1260889000_signal_4",
+      "L1_1260889000_signal_6",
+      "L1_1260889000_signal_8",
+      "L1_1260889000_signal_12",
+      "L1_1260889000_glitch_0"
+    ],
+    "plan_hash_check": true,
+    "result_hash_checks": {
+      "audits.json": true,
+      "banks.npz": true,
+      "fidelity.csv": true,
+      "heldout_reconstructions.npz": true,
+      "scores.csv": true
+    },
+    "score_rows": 1056,
+    "source_hash_checks": {
+      "H1_1257280365": true,
+      "H1_1258965492": true,
+      "H1_1259088485": true,
+      "H1_1259389973": true,
+      "H1_1259504744": true,
+      "H1_1260182903": true,
+      "H1_1261485082": true,
+      "H1_1261782087": true,
+      "L1_1258109679": true,
+      "L1_1258202126": true,
+      "L1_1258354373": true,
+      "L1_1258842153": true,
+      "L1_1259594094": true,
+      "L1_1260008183": true,
+      "L1_1260520796": true,
+      "L1_1260889000": true
+    }
+  },
+  "remaining_edge_diagnosis": {
+    "interpretation": "Highpass50 rectangle is not an adequate real-noise likelihood for all selected episodes. The raw rectangular ranking comparison must remain scientifically qualified regardless of exact periodic-target numerical integration. Tapered full covariance diagnostics analyze thinned Fourier coordinates and do not validate the unchanged full-coordinate ranking target.",
+    "results": [
+      {
+        "detector": "L1",
+        "episode": "H1_1257280365",
+        "source_sha256": "d231958e57cb2d5abd86707eab97f49f1ad5896b3e85ff2b0a797bf7c56cd416",
+        "variants": {
+          "0.0": {
+            "alpha": 0.0,
+            "dd": 544967.6237093576,
+            "dd_to_gaussian_expectation": 140.0225137999377,
+            "median_whitened_power": 114.31464047433656,
+            "power_p99": 460.0087860079656,
+            "relative_band_energy": {
+              "center_halfsecond": 0.027563979518424684,
+              "first_halfsecond": 2.832939253888618,
+              "last_halfsecond": 4.9957467613298085
+            },
+            "retained_bins": 1946
+          },
+          "0.2": {
+            "alpha": 0.2,
+            "dd": 3789.549608506172,
+            "dd_to_gaussian_expectation": 0.9736766722780503,
+            "median_whitened_power": 0.6256130400836113,
+            "power_p99": 5.528286300074682,
+            "relative_band_energy": {
+              "center_halfsecond": 1.2015581507253317,
+              "first_halfsecond": 0.6194313085070091,
+              "last_halfsecond": 0.5749034663255356
+            },
+            "retained_bins": 1946,
+            "thinned_full_covariance_reference": {
+              "covariance_condition_number": 1.521428959561864,
+              "dd": 605.3676795408569,
+              "dd_to_gaussian_expectation": 1.245612509343327,
+              "jitter": 0.0,
+              "native_bins_count": 243,
+              "real_dimension": 486,
+              "relative_linear_solve_residual": 1.5971047674931582e-15,
+              "scope": "Deterministic thinned-coordinate likelihood preflight only, no bank ranking or waveform selection",
+              "selection": "Native Fourier bin modulo8 equals0, intersect unchanged300-800Hz line mask",
+              "source_psd": "Full saved PSD propagated through zero-phase highpass, every source frequency included"
+            }
+          }
+        }
+      },
+      {
+        "detector": "H1",
+        "episode": "L1_1260008183",
+        "source_sha256": "31c0282a2d14bc452dbc024ad55f782087370188886d5051d5dac7de2983091b",
+        "variants": {
+          "0.0": {
+            "alpha": 0.0,
+            "dd": 1724423.6021954878,
+            "dd_to_gaussian_expectation": 447.9022343364903,
+            "median_whitened_power": 387.6989671634018,
+            "power_p99": 1229.0932719300906,
+            "relative_band_energy": {
+              "center_halfsecond": 0.022866251772265703,
+              "first_halfsecond": 3.0314852461296127,
+              "last_halfsecond": 4.825437417911235
+            },
+            "retained_bins": 1925
+          },
+          "0.2": {
+            "alpha": 0.2,
+            "dd": 3710.6177105461875,
+            "dd_to_gaussian_expectation": 0.9637968079340746,
+            "median_whitened_power": 0.6041229090016229,
+            "power_p99": 4.623316725088084,
+            "relative_band_energy": {
+              "center_halfsecond": 1.1774640852903262,
+              "first_halfsecond": 0.5010865127096188,
+              "last_halfsecond": 0.5316927835153332
+            },
+            "retained_bins": 1925,
+            "thinned_full_covariance_reference": {
+              "covariance_condition_number": 2.980903000435833,
+              "dd": 522.5778620953663,
+              "dd_to_gaussian_expectation": 1.0841864358825026,
+              "jitter": 0.0,
+              "native_bins_count": 241,
+              "real_dimension": 482,
+              "relative_linear_solve_residual": 1.6035973968505842e-15,
+              "scope": "Deterministic thinned-coordinate likelihood preflight only, no bank ranking or waveform selection",
+              "selection": "Native Fourier bin modulo8 equals0, intersect unchanged300-800Hz line mask",
+              "source_psd": "Full saved PSD propagated through zero-phase highpass, every source frequency included"
+            }
+          }
+        }
+      },
+      {
+        "detector": "L1",
+        "episode": "L1_1258109679",
+        "source_sha256": "00e6d93172877b607383262653402f8df753f4e270c89c7288ae2baf89adcd24",
+        "variants": {
+          "0.0": {
+            "alpha": 0.0,
+            "dd": 3107609.3840224035,
+            "dd_to_gaussian_expectation": 791.9493843074423,
+            "median_whitened_power": 459.70732106891876,
+            "power_p99": 6675.503832000947,
+            "relative_band_energy": {
+              "center_halfsecond": 0.019238652950012584,
+              "first_halfsecond": 3.8494248302550123,
+              "last_halfsecond": 3.875892743290624
+            },
+            "retained_bins": 1962
+          },
+          "0.2": {
+            "alpha": 0.2,
+            "dd": 3879.514901578358,
+            "dd_to_gaussian_expectation": 0.9886633286387253,
+            "median_whitened_power": 0.6375147493699564,
+            "power_p99": 4.597865991903308,
+            "relative_band_energy": {
+              "center_halfsecond": 1.1012586626110918,
+              "first_halfsecond": 0.6057267189598365,
+              "last_halfsecond": 0.6068322389355821
+            },
+            "retained_bins": 1962,
+            "thinned_full_covariance_reference": {
+              "covariance_condition_number": 8.761963087050537,
+              "dd": 552.2032029137908,
+              "dd_to_gaussian_expectation": 1.126945312068961,
+              "jitter": 0.0,
+              "native_bins_count": 245,
+              "real_dimension": 490,
+              "relative_linear_solve_residual": 1.3554362562487217e-15,
+              "scope": "Deterministic thinned-coordinate likelihood preflight only, no bank ranking or waveform selection",
+              "selection": "Native Fourier bin modulo8 equals0, intersect unchanged300-800Hz line mask",
+              "source_psd": "Full saved PSD propagated through zero-phase highpass, every source frequency included"
+            }
+          }
+        }
+      }
+    ],
+    "scope": "Three specified high-power ordinary-noise pairs, selected after failed adequacy flags to diagnose conditioning; no waveform/model tuning"
+  },
+  "scope": "Independent amended historical-development audit; one real source episode for physical Fourier/filter checks, not full 96-case validation or exact physical real-noise covariance validation",
+  "storage": {
+    "records": [
+      {
+        "artifact_bytes": 1733948,
+        "method": "original",
+        "payload_bytes": 1733820
+      },
+      {
+        "artifact_bytes": 25940,
+        "method": "pca4",
+        "payload_bytes": 25180
+      },
+      {
+        "artifact_bytes": 49492,
+        "method": "pca8",
+        "payload_bytes": 48732
+      },
+      {
+        "artifact_bytes": 96596,
+        "method": "pca16",
+        "payload_bytes": 95836
+      },
+      {
+        "artifact_bytes": 190804,
+        "method": "pca32",
+        "payload_bytes": 190044
+      },
+      {
+        "artifact_bytes": 263476,
+        "method": "vae4_s0",
+        "payload_bytes": 261612
+      },
+      {
+        "artifact_bytes": 263476,
+        "method": "vae4_s1",
+        "payload_bytes": 261612
+      },
+      {
+        "artifact_bytes": 263476,
+        "method": "vae4_s2",
+        "payload_bytes": 261612
+      },
+      {
+        "artifact_bytes": 281540,
+        "method": "vae8_s0",
+        "payload_bytes": 279676
+      },
+      {
+        "artifact_bytes": 281540,
+        "method": "vae8_s1",
+        "payload_bytes": 279676
+      },
+      {
+        "artifact_bytes": 281540,
+        "method": "vae8_s2",
+        "payload_bytes": 279676
+      }
+    ],
+    "vae4_first_smaller_than_pca32_bank_count": 1705,
+    "vae8_first_smaller_than_pca32_bank_count": 1999
+  }
+}

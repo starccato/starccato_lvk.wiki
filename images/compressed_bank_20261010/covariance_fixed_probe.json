@@ -1,0 +1,454 @@
+{
+  "cfg": {
+    "amplitude_sigma": 1e-22,
+    "band": [
+      300.0,
+      800.0
+    ],
+    "data_tukey_alpha": 0.2,
+    "duration": 4,
+    "fs": 4096,
+    "template_tukey_alpha": 0.2
+  },
+  "episode": "H1_1257280365",
+  "hashes": {
+    "bank_math": "64c060bf559c4fc42734e119fa29bb6486bc76cc4fe3dd32ad517d3fb6582f7f",
+    "banks": "1693fbf48633e96808e7732ffd12391b441c4390980c75c06073b317e49597a3",
+    "covariance_source": "94361f8fa002d874f59f531b2b15ea5f848f500e7812f8dcedfc91994e228a8c",
+    "evidence_validation_waveforms": "1c1d5043fb32960ede5d4c5f465f3220f544d0aca4d060785d31f335076ddb04",
+    "implementation": "302a37b3ecfb492b065573268f5ea2b603b6f96cd619cca9fb778be85f6151a7",
+    "models_record": "958740efc92827e92819bd061fb94a94acf4194eb31ef13cf434fc225def8a1d",
+    "original_development_noise_archive": "d231958e57cb2d5abd86707eab97f49f1ad5896b3e85ff2b0a797bf7c56cd416",
+    "plan": "acf3c32fdeda28a5b93d89f1204b1d9e002bd64c4c21c8242ebc89846476cc45"
+  },
+  "input_role": "original-calibration noise archive and evidence-validation waveform; sealed final evaluation untouched",
+  "likelihood_assumption": "Stationary periodic Gaussian noise with the saved full-grid PSD; exact taper/mean covariance includes all source bins; no PSD uncertainty, scale marginalization, filtering, covariance regularization or search calibration",
+  "maximum_episodes": 1,
+  "plan_assignment": 4,
+  "priors": {
+    "amplitude": "Signed Normal(0,1) multiplying 1e-22-scaled normalized templates",
+    "arrival": "fixed at truth, not marginalized",
+    "polarization": "fixed at truth, not marginalized",
+    "template_index": "Uniform over the same 1065 identities"
+  },
+  "scope": "One historical development noise pair only; fixed truth arrival/polarization; amplitude analytic and finite template index exact; covariance/numerical preflight, not nuisance-integrated search comparison",
+  "sky": {
+    "arrival": 0.003173,
+    "dec": 0.7088990945188888,
+    "psi": 1.8844495555668657,
+    "ra": 2.7246089379127203
+  },
+  "template_mean_control": "Subtract amplitude_sigma/fs * (FFT(data_window)/N)[selected bins] * sum(local_taper * waveform), after applying fractional arrival+detector-delay phase; localized support lies in flat data-window region",
+  "variants": [
+    {
+      "detectors": {
+        "H1": {
+          "arrival_plus_detector_delay": -0.008686861252758252,
+          "cholesky_diagonal_range": [
+            0.9148338579642264,
+            2.733697288037921
+          ],
+          "compact_direct_product_max_error": 4.163336342344337e-16,
+          "covariance_and_cholesky_seconds": 0.03634104199591093,
+          "covariance_dd": 465.788679419005,
+          "covariance_dd_to_gaussian_expectation": 0.9544849988094365,
+          "covariance_diagonal_range": [
+            0.8370231992040054,
+            7.596388736295899
+          ],
+          "detector_total_seconds": 0.05909970799984876,
+          "diagonal_dd": 413.99184120841215,
+          "diagonal_dd_to_gaussian_expectation": 0.8483439369024839,
+          "independent_noise_simulation": {
+            "discrepancy_standard_errors": -0.4668198709222777,
+            "draws": 32,
+            "expected_dd": 488,
+            "independent_map": "full PSD Fourier draws -> real time series -> demean -> taper -> FFT -> selected bins",
+            "mean_dd": 485.42190299783334,
+            "mean_dd_to_expectation": 0.9947170143398224,
+            "mean_standard_error": 5.522680508593631,
+            "seed": 2026101018
+          },
+          "mean_correction_max_fourier_magnitude": 6.371420285752599e-35,
+          "native_bin_rule": "retained native line-masked band bins modulo 8 == 0",
+          "real_dimension": 488,
+          "relative_cholesky_solve_residual": 1.4415084714598223e-15,
+          "response_plus": -0.3545254149777251,
+          "selected_frequency_bins": 244,
+          "truth_data_inner_product": 0.17962053521541876,
+          "unit_amplitude_truth_snr2": 0.44525871143000706
+        },
+        "L1": {
+          "arrival_plus_detector_delay": 0.0006967141376519846,
+          "cholesky_diagonal_range": [
+            0.9177137043319787,
+            1.114470583437976
+          ],
+          "compact_direct_product_max_error": 5.204170427930421e-18,
+          "covariance_and_cholesky_seconds": 0.03480587499507237,
+          "covariance_dd": 605.3612664751013,
+          "covariance_dd_to_gaussian_expectation": 1.2455993137347763,
+          "covariance_diagonal_range": [
+            0.8422619997562988,
+            1.2439641782565538
+          ],
+          "detector_total_seconds": 0.052965749986469746,
+          "diagonal_dd": 540.4608642924903,
+          "diagonal_dd_to_gaussian_expectation": 1.112059391548334,
+          "independent_noise_simulation": {
+            "discrepancy_standard_errors": 0.4213168518227348,
+            "draws": 32,
+            "expected_dd": 486,
+            "independent_map": "full PSD Fourier draws -> real time series -> demean -> taper -> FFT -> selected bins",
+            "mean_dd": 488.32202544075335,
+            "mean_dd_to_expectation": 1.004777830125007,
+            "mean_standard_error": 5.5113519212621505,
+            "seed": 2026101019
+          },
+          "mean_correction_max_fourier_magnitude": 5.827762850169102e-35,
+          "native_bin_rule": "retained native line-masked band bins modulo 8 == 0",
+          "real_dimension": 486,
+          "relative_cholesky_solve_residual": 1.5644269399108619e-15,
+          "response_plus": 0.021159291948979142,
+          "selected_frequency_bins": 243,
+          "truth_data_inner_product": -0.006313252030471124,
+          "unit_amplitude_truth_snr2": 0.0020724578695295558
+        }
+      },
+      "numerical_passed": true,
+      "real_noise_adequacy": "Single-episode dd ratios are diagnostic only; numerical correctness does not prove the saved PSD is adequate",
+      "scenarios": [
+        {
+          "bank_log_bayes_factors": {
+            "original": -0.10101732060386581,
+            "pca16": -0.10204737293643618,
+            "pca32": -0.10302829132935987,
+            "pca4": -0.11768525257242146,
+            "pca8": -0.10627908645301343,
+            "vae4_s0": -0.10773263386481613,
+            "vae4_s1": -0.10817767112690291,
+            "vae4_s2": -0.1066213685132551,
+            "vae8_s0": -0.10632709795056972,
+            "vae8_s1": -0.1054237717290043,
+            "vae8_s2": -0.10652745870382763
+          },
+          "data_dd": {
+            "H1": 465.788679419005,
+            "L1": 605.3612664751013
+          },
+          "injected_dimensionless_amplitude": 0.0,
+          "log_bayes_factor_difference_from_original": {
+            "original": 0.0,
+            "pca16": -0.0010300523325703637,
+            "pca32": -0.0020109707254940545,
+            "pca4": -0.01666793196855565,
+            "pca8": -0.005261765849147615,
+            "vae4_s0": -0.0067153132609503174,
+            "vae4_s1": -0.007160350523037096,
+            "vae4_s2": -0.005604047909389287,
+            "vae8_s0": -0.005309777346703903,
+            "vae8_s1": -0.004406451125138489,
+            "vae8_s2": -0.005510138099961814
+          },
+          "retained_covariance_network_snr": 0,
+          "retained_detector_snr2": {
+            "H1": 0.0,
+            "L1": 0.0
+          },
+          "scenario": "noise"
+        },
+        {
+          "bank_log_bayes_factors": {
+            "original": 7.914140209188281,
+            "pca16": 8.274895874698469,
+            "pca32": 8.05421003530395,
+            "pca4": 8.500075594583727,
+            "pca8": 8.132311061461445,
+            "vae4_s0": 8.543881540289707,
+            "vae4_s1": 8.575119268908338,
+            "vae4_s2": 8.523896443481956,
+            "vae8_s0": 8.592760921435918,
+            "vae8_s1": 8.518941788185057,
+            "vae8_s2": 8.488834588009649
+          },
+          "data_dd": {
+            "H1": 533.7891321143866,
+            "L1": 605.5067461814825
+          },
+          "injected_dimensionless_amplitude": 11.961218032996612,
+          "log_bayes_factor_difference_from_original": {
+            "original": 0.0,
+            "pca16": 0.36075566551018845,
+            "pca32": 0.14006982611566876,
+            "pca4": 0.5859353853954463,
+            "pca8": 0.21817085227316468,
+            "vae4_s0": 0.6297413311014264,
+            "vae4_s1": 0.6609790597200575,
+            "vae4_s2": 0.6097562342936751,
+            "vae8_s0": 0.6786207122476373,
+            "vae8_s1": 0.604801578996776,
+            "vae8_s2": 0.5746943788213681
+          },
+          "retained_covariance_network_snr": 8,
+          "retained_detector_snr2": {
+            "H1": 63.70349192555128,
+            "L1": 0.29650807444870114
+          },
+          "scenario": "original_heldout_injection"
+        },
+        {
+          "bank_log_bayes_factors": {
+            "original": 20.11604350390511,
+            "pca16": 21.014699567262372,
+            "pca32": 20.33292570786717,
+            "pca4": 20.886049097645337,
+            "pca8": 20.284768756641167,
+            "vae4_s0": 21.441709336657176,
+            "vae4_s1": 21.451101666453802,
+            "vae4_s2": 21.417525328602864,
+            "vae8_s0": 21.640917670214897,
+            "vae8_s1": 21.335486403586906,
+            "vae8_s2": 21.295959777532147
+          },
+          "data_dd": {
+            "H1": 615.5669774062409,
+            "L1": 605.8018670905097
+          },
+          "injected_dimensionless_amplitude": 17.94182704949492,
+          "log_bayes_factor_difference_from_original": {
+            "original": 0.0,
+            "pca16": 0.8986560633572616,
+            "pca32": 0.21688220396205793,
+            "pca4": 0.7700055937402261,
+            "pca8": 0.16872525273605632,
+            "vae4_s0": 1.3256658327520654,
+            "vae4_s1": 1.335058162548691,
+            "vae4_s2": 1.3014818246977526,
+            "vae8_s0": 1.524874166309786,
+            "vae8_s1": 1.2194428996817948,
+            "vae8_s2": 1.179916273627036
+          },
+          "retained_covariance_network_snr": 12,
+          "retained_detector_snr2": {
+            "H1": 143.3328568324904,
+            "L1": 0.6671431675095776
+          },
+          "scenario": "original_heldout_injection"
+        }
+      ],
+      "seconds": 0.14687279200006742,
+      "stride": 8,
+      "unit_amplitude_truth_network_snr2": 0.44733116929953676
+    },
+    {
+      "detectors": {
+        "H1": {
+          "arrival_plus_detector_delay": -0.008686861252758252,
+          "cholesky_diagonal_range": [
+            0.36777128857136593,
+            1.8428719696222977
+          ],
+          "compact_direct_product_max_error": 1.5925039065223245e-12,
+          "covariance_and_cholesky_seconds": 1.472971041002893,
+          "covariance_dd": 8847.629452243767,
+          "covariance_dd_to_gaussian_expectation": 2.2605082913244168,
+          "covariance_diagonal_range": [
+            0.8245168306950345,
+            7.596388736295899
+          ],
+          "detector_total_seconds": 1.6518266670027515,
+          "diagonal_dd": 3712.0378798532483,
+          "diagonal_dd_to_gaussian_expectation": 0.9484000715005745,
+          "independent_noise_simulation": {
+            "discrepancy_standard_errors": 0.6209096104556129,
+            "draws": 32,
+            "expected_dd": 3914,
+            "independent_map": "full PSD Fourier draws -> real time series -> demean -> taper -> FFT -> selected bins",
+            "mean_dd": 3923.7113319935074,
+            "mean_dd_to_expectation": 1.0024811783325263,
+            "mean_standard_error": 15.640492319617053,
+            "seed": 2026101011
+          },
+          "mean_correction_max_fourier_magnitude": 6.825886913291522e-35,
+          "native_bin_rule": "retained native line-masked band bins modulo 1 == 0",
+          "real_dimension": 3914,
+          "relative_cholesky_solve_residual": 9.70261197782942e-12,
+          "response_plus": -0.3545254149777251,
+          "selected_frequency_bins": 1957,
+          "truth_data_inner_product": 1.532093016634235,
+          "unit_amplitude_truth_snr2": 3.221324876325277
+        },
+        "L1": {
+          "arrival_plus_detector_delay": 0.0006967141376519846,
+          "cholesky_diagonal_range": [
+            0.5610081612329599,
+            1.3054325426102917
+          ],
+          "compact_direct_product_max_error": 1.2127798765249054e-13,
+          "covariance_and_cholesky_seconds": 1.40819499999634,
+          "covariance_dd": 5786.01746663588,
+          "covariance_dd_to_gaussian_expectation": 1.4866437478509456,
+          "covariance_diagonal_range": [
+            0.8361410086763915,
+            3.4516655959857547
+          ],
+          "detector_total_seconds": 1.5953607080009533,
+          "diagonal_dd": 3789.5597777691382,
+          "diagonal_dd_to_gaussian_expectation": 0.9736792851410941,
+          "independent_noise_simulation": {
+            "discrepancy_standard_errors": -0.25228890614152205,
+            "draws": 32,
+            "expected_dd": 3892,
+            "independent_map": "full PSD Fourier draws -> real time series -> demean -> taper -> FFT -> selected bins",
+            "mean_dd": 3888.065182644845,
+            "mean_dd_to_expectation": 0.998988998624061,
+            "mean_standard_error": 15.596473960482221,
+            "seed": 2026101012
+          },
+          "mean_correction_max_fourier_magnitude": 6.825886913291522e-35,
+          "native_bin_rule": "retained native line-masked band bins modulo 1 == 0",
+          "real_dimension": 3892,
+          "relative_cholesky_solve_residual": 4.8347556984459415e-12,
+          "response_plus": 0.021159291948979142,
+          "selected_frequency_bins": 1946,
+          "truth_data_inner_product": -0.06705690886678894,
+          "unit_amplitude_truth_snr2": 0.014523129511135545
+        }
+      },
+      "numerical_passed": true,
+      "real_noise_adequacy": "Single-episode dd ratios are diagnostic only; numerical correctness does not prove the saved PSD is adequate",
+      "scenarios": [
+        {
+          "bank_log_bayes_factors": {
+            "original": -0.2899666886888088,
+            "pca16": -0.29222763898228,
+            "pca32": -0.3048487528171151,
+            "pca4": -0.3542881477565203,
+            "pca8": -0.29374527454632915,
+            "vae4_s0": -0.2904746457691445,
+            "vae4_s1": -0.2926409957973597,
+            "vae4_s2": -0.29140410812006934,
+            "vae8_s0": -0.2904875709223953,
+            "vae8_s1": -0.28694284828536176,
+            "vae8_s2": -0.287891165045453
+          },
+          "data_dd": {
+            "H1": 8847.629452243767,
+            "L1": 5786.01746663588
+          },
+          "injected_dimensionless_amplitude": 0.0,
+          "log_bayes_factor_difference_from_original": {
+            "original": 0.0,
+            "pca16": -0.0022609502934711756,
+            "pca32": -0.014882064128306283,
+            "pca4": -0.06432145906771147,
+            "pca8": -0.0037785858575203335,
+            "vae4_s0": -0.0005079570803356859,
+            "vae4_s1": -0.0026743071085508774,
+            "vae4_s2": -0.0014374194312605226,
+            "vae8_s0": -0.0005208822335864838,
+            "vae8_s1": 0.0030238404034470534,
+            "vae8_s2": 0.0020755236433558366
+          },
+          "retained_covariance_network_snr": 0,
+          "retained_detector_snr2": {
+            "H1": 0.0,
+            "L1": 0.0
+          },
+          "scenario": "noise"
+        },
+        {
+          "bank_log_bayes_factors": {
+            "original": 26.08949443159287,
+            "pca16": 25.49578544779737,
+            "pca32": 25.430993403457265,
+            "pca4": 26.366086030081977,
+            "pca8": 25.778742321062964,
+            "vae4_s0": 25.557934780715755,
+            "vae4_s1": 25.57263188043304,
+            "vae4_s2": 25.5433712869403,
+            "vae8_s0": 25.77459069671751,
+            "vae8_s1": 25.66149831592432,
+            "vae8_s2": 25.524615783927924
+          },
+          "data_dd": {
+            "H1": 8924.969546483588,
+            "L1": 5785.708267666581
+          },
+          "injected_dimensionless_amplitude": 4.447294916976646,
+          "log_bayes_factor_difference_from_original": {
+            "original": 0.0,
+            "pca16": -0.5937089837954979,
+            "pca32": -0.6585010281356034,
+            "pca4": 0.27659159848910875,
+            "pca8": -0.31075211052990426,
+            "vae4_s0": -0.5315596508771137,
+            "vae4_s1": -0.5168625511598286,
+            "vae4_s2": -0.5461231446525687,
+            "vae8_s0": -0.31490373487535805,
+            "vae8_s1": -0.4279961156685488,
+            "vae8_s2": -0.5648786476649441
+          },
+          "retained_covariance_network_snr": 8,
+          "retained_detector_snr2": {
+            "H1": 63.71275526939551,
+            "L1": 0.28724473060421635
+          },
+          "scenario": "original_heldout_injection"
+        },
+        {
+          "bank_log_bayes_factors": {
+            "original": 58.010851474772245,
+            "pca16": 57.00924817693444,
+            "pca32": 57.538827676419984,
+            "pca4": 58.243657038184324,
+            "pca8": 56.79045356323962,
+            "vae4_s0": 57.285290226105396,
+            "vae4_s1": 57.06186864866315,
+            "vae4_s2": 57.14261855358133,
+            "vae8_s0": 57.84036205271763,
+            "vae8_s1": 57.51608608338397,
+            "vae8_s2": 57.315678177054195
+          },
+          "data_dd": {
+            "H1": 9011.424160055545,
+            "L1": 5785.769101729886
+          },
+          "injected_dimensionless_amplitude": 6.670942375464969,
+          "log_bayes_factor_difference_from_original": {
+            "original": 0.0,
+            "pca16": -1.0016032978378036,
+            "pca32": -0.4720237983522608,
+            "pca4": 0.2328055634120787,
+            "pca8": -1.220397911532622,
+            "vae4_s0": -0.7255612486668497,
+            "vae4_s1": -0.9489828261090949,
+            "vae4_s2": -0.8682329211909163,
+            "vae8_s0": -0.17048942205461515,
+            "vae8_s1": -0.49476539138827746,
+            "vae8_s2": -0.6951732977180498
+          },
+          "retained_covariance_network_snr": 12,
+          "retained_detector_snr2": {
+            "H1": 143.3536993561399,
+            "L1": 0.6463006438594867
+          },
+          "scenario": "original_heldout_injection"
+        }
+      ],
+      "seconds": 3.273707791013294,
+      "stride": 1,
+      "unit_amplitude_truth_network_snr2": 3.235848005836426
+    }
+  ],
+  "wall_seconds": 3.501806874992326,
+  "waveform": {
+    "a_km": 1268.0,
+    "eos": "SFHx",
+    "name": "A1268w6.00_SFHx",
+    "omega": 6.0,
+    "role": "development",
+    "row": 85
+  },
+  "weak_partner": true
+}

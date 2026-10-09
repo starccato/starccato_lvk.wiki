@@ -1,0 +1,33 @@
+{
+  "checks": {
+    "audits.json": true,
+    "banks.npz": true,
+    "fidelity.csv": true,
+    "heldout_reconstructions.npz": true,
+    "scores.csv": true,
+    "models.json": true,
+    "plan.json": true,
+    "code:studies/compressed_bank_20261010/PROTOCOL.md": true,
+    "code:studies/compressed_bank_20261010/bank_math.py": true,
+    "code:studies/compressed_bank_20261010/run.py": true,
+    "code:studies/faithful_pilot/likelihood.py": true,
+    "code:studies/faithful_pilot/train.py": true,
+    "assignments_unchanged": true,
+    "source_intervals_nonoverlap": true,
+    "archive_hashes": true,
+    "paired_grid": true,
+    "finite_scores": true
+  },
+  "all_integrity_checks_passed": true,
+  "grid_pass_cases": 90,
+  "grid_failed_cases": [
+    "L1_1260889000_noise_0",
+    "L1_1260889000_signal_4",
+    "L1_1260889000_signal_6",
+    "L1_1260889000_signal_8",
+    "L1_1260889000_signal_12",
+    "L1_1260889000_glitch_0"
+  ],
+  "search_performance_validated": false,
+  "scope": "Integrity, source splitting and implementation checks; real-noise adequacy failed separately"
+}

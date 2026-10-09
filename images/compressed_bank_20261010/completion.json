@@ -1,0 +1,30 @@
+{
+  "all_grid_passed": false,
+  "cases": 96,
+  "episodes": 16,
+  "implementation_sha256": {
+    "studies/compressed_bank_20261010/PROTOCOL.md": "1ec7759beefe8cd5d9894dcbb31dcba7fec1ded8a6b15ff3c1e10e40f3494ebd",
+    "studies/compressed_bank_20261010/bank_math.py": "64c060bf559c4fc42734e119fa29bb6486bc76cc4fe3dd32ad517d3fb6582f7f",
+    "studies/compressed_bank_20261010/run.py": "b522a0e9ed68b182d0f88137e2ddf09c2a32b55d9ff8fb917e32b8a4fa39cc2a",
+    "studies/faithful_pilot/likelihood.py": "99ab663a592bbd0d6ee8247f468903a55d486bfc3d14034032f4b6df6ad3f640",
+    "studies/faithful_pilot/train.py": "3c8ba55f870b835f9b86fd13bccf1b50778c9044b9226d4ffbdb31c7de31d51e"
+  },
+  "model_records_sha256": "958740efc92827e92819bd061fb94a94acf4194eb31ef13cf434fc225def8a1d",
+  "plan_sha256": "acf3c32fdeda28a5b93d89f1204b1d9e002bd64c4c21c8242ebc89846476cc45",
+  "result_sha256": {
+    "audits.json": "0cc8b8f64a31d6cc19f445afb460a67c334e7d392b7f33d482d96ed0fce44234",
+    "banks.npz": "1693fbf48633e96808e7732ffd12391b441c4390980c75c06073b317e49597a3",
+    "fidelity.csv": "f88a61b7d0478247581b59019b625afbec093016185b4626299f67c52cce5a6f",
+    "heldout_reconstructions.npz": "81bc49f5eab649a66273f9248ce0be120d1c965fee19ec1ae90c7ade5c45c362",
+    "scores.csv": "e4e4789ae50e26333d4c316d3eec502b237a08ba86c0004a56b05f275f680a69"
+  },
+  "scope": "Historical targeted-candidate development; no search FAR or sealed final evaluation",
+  "score_rows": 1056,
+  "seconds": 427.18851995799923,
+  "versions": {
+    "jax": "0.11.0",
+    "jaxlib": "0.11.0",
+    "numpy": "2.5.1",
+    "scipy": "1.18.0"
+  }
+}
