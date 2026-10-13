@@ -1,0 +1,103 @@
+{
+  "budget_limited": true,
+  "calls_from_results": 251509,
+  "calls_from_sampler": 251509,
+  "evidence_meaning": "Noise-relative amplitude-marginal log B(model/noise), identical to main target; not absolute signal lnZ",
+  "identity": {
+    "bound": "multi",
+    "case": "H1_1258965492__signal8",
+    "dimension": 4,
+    "dlogz": 0.02,
+    "domain": "fourier",
+    "input_sha256": {
+      "cases.json": "a6b3441337e175477e11b5c14c631e98742da2f5760d90ec7b4ef34350fbf3d5",
+      "input_inventory.json": "8c03f8e8321e22be970df6847cdf67ded6e8ea9a22398a1a63f99025e4472d37",
+      "prepared.npz": "ee2651743989a19800c24f862baed968949d263a4b5fe29708e09b3ff2ce43cb"
+    },
+    "maxcall": 250000,
+    "model": "vae_d4_seed0",
+    "nlive": 1500,
+    "nuisance_amplitudes": "Same analytically integrated normalized signed physical Gaussian amplitudes as main target",
+    "prior": "Same exact normalized N(0,I) latent prior; only measure-zero unit endpoints receive nextafter guards",
+    "repeat": 1,
+    "role": "signal",
+    "sample": "rwalk",
+    "seed": 274814284,
+    "source_sha256": {
+      "PROTOCOL.md": "944a85e1e816af46bbdefea18c4259464bf4e683a080366e6be806630bb5fc94",
+      "geometry.py": "3ae9be80b74e0a2b85155b4402607ffa0929e9021dc5321b3f7d592c18b510e5",
+      "model_adapters.py": "ec8c1f7ecd0d0a6fe57a924d5ade4cfb9ec34341f7489999bd4e75b5f65ccc67",
+      "reference.py": "27a2b5965337f60531be08b55e6b2a87992512da4628e5c28c6a4dc4e7c0658b",
+      "run.py": "52becbcaaff50e2a1183628dc57fe9a7399261bbcd244ed7d93841a79546240e",
+      "targets.py": "088ed3d451bff90d5f35692525c74b28614325eaf4326dd8e7145abdfe19136f"
+    },
+    "stage": "base",
+    "target_fingerprint": "f5fcc74d5eb886f614a1df5b3c4f2106999798b517b4c0d3371024f506ba86ce",
+    "target_metadata": {
+      "amplitude_prior": "Independent signed Normal(0,sigma_h^2); jointly integrated for additive components",
+      "latent_dimension": 4,
+      "latent_prior": "Independent N(0,I) on each frozen model coordinates",
+      "models": [
+        "vae_d4_seed0"
+      ],
+      "name": "H1_1258965492__signal8",
+      "physical_amplitude_sigma": 3.1522251565362526e-23,
+      "physical_normalization": "Complete local-tapered, Nyquist-projected source h_rss, before detector response/conditioning",
+      "product_audit": {
+        "fourier": {
+          "data_norm": 4798.789135360628,
+          "raw_columns": 407,
+          "retained_signal_rank": 133,
+          "root_gram_max_error": 7.589415207398531e-19
+        },
+        "gaussian": {
+          "data_norm": 4798.789135360633,
+          "raw_columns": 407,
+          "retained_signal_rank": 133,
+          "root_gram_max_error": 7.047314121155779e-19
+        }
+      },
+      "role": "signal"
+    },
+    "versions": {
+      "dynesty": "3.1.0",
+      "jax": "0.11.0",
+      "jaxlib": "0.11.0",
+      "numpy": "2.5.1",
+      "scipy": "1.18.0"
+    },
+    "walks": 25
+  },
+  "independently_samples_latent_prior": true,
+  "information": 2.9092303957704013,
+  "iterations": 13160,
+  "limitations": "Nested-sampler internal errors are not proof of mode coverage; repeat stability, caps and IS disagreement are retained",
+  "logB": 5.725336218701345,
+  "logz_error": 0.05319652905810917,
+  "posterior_file": "base_r1_latents.npz",
+  "posterior_resample_count": 4096,
+  "posterior_resample_seed": 3814621624,
+  "posterior_sha256": "99954cb1c1d4e7d6f01e318ce6bfb394a0577afc98efa2338dae4c3f8936b203",
+  "posterior_weight_ess": 10517.602253996314,
+  "reference_precision_gate": false,
+  "same_target": true,
+  "scalar_main_target_parity": {
+    "draws": 64,
+    "maximum_loglike_error": 9.840854229281604e-07,
+    "note": "Scalar and batched Flax execution may round differently; same model/covariance/prior and target fingerprint are retained",
+    "required_tolerance": 0.01,
+    "requirement_passed": true,
+    "seed": 3794456016,
+    "target_tolerance": 1e-08,
+    "target_tolerance_achieved": false
+  },
+  "seconds": 27.39591074999771,
+  "status": "nested_reference_complete",
+  "warnings": [],
+  "weighted_latent_mean": [
+    -0.6069639494677572,
+    0.4955762681921991,
+    0.5945432184749758,
+    -0.358558420023446
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "arithmetic": "Original float32 model parameters, encoder/decoder tensors and intrinsic normalization; center padding and fixed sqrt8 multiplication float64",
+  "decoder_sources": {
+    "/Users/avi/Documents/projects/starccato_jax/starccato_jax/src/starccato_jax/vae/core/io.py": "ce1ffc2a63b4ec7c01b66b412bdf152299cece385d635c914bccd4d0b8ead918",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_jax/src/starccato_jax/vae/core/model.py": "07fafcdf84a563f1955047ce2bce0802f531139cff7d1efd4e8177a35135f7c9",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_jax/src/starccato_jax/vae/starccato_vae.py": "412067708f27cfd7683405c2661bcfe185f200dbcb8df402e82f13f5d5355c3c",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_jax/src/starccato_jax/waveforms.py": "20fdc36592843e0b5a3bf713927feac885ed502962baca7f09d496401f858999",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/glitch_regression_20261013/released_inputs.py": "ee777bda3694cc77620dc6921d1497541ee9f01bfd3917b9e427be846fae5a58"
+  },
+  "embedding": {
+    "after_decoder_normalization_added": false,
+    "fixed_scale": 2.8284271247461903,
+    "intrinsic_released_zero_mean_unitRMS_normalization_retained": true,
+    "output_samples": 2048,
+    "sample_rate": 4096,
+    "start": 768,
+    "stop": 1280,
+    "units": "Unit-hRSS teacher shape estimate (s^-1/2), external physical strain sqrt(s) amplitude"
+  },
+  "event_ids_sha256": "c7e0eaefa6be1e914c7d491b1c522f3e3c187d2de3f02eb3386ecf0f9a958b40",
+  "full_standardized_training_hash": "268472520dcc0fab872ea755b4ee2e5798c02ed5c60134e1a5d92bf988e73db9",
+  "full_standardized_training_shape": [
+    194,
+    512
+  ],
+  "models": [
+    {
+      "architecture": {
+        "decoder/fc1/bias": [
+          64
+        ],
+        "decoder/fc1/kernel": [
+          5,
+          64
+        ],
+        "decoder/fc2/bias": [
+          128
+        ],
+        "decoder/fc2/kernel": [
+          64,
+          128
+        ],
+        "decoder/fc3/bias": [
+          512
+        ],
+        "decoder/fc3/kernel": [
+          128,
+          512
+        ],
+        "encoder/fc1/bias": [
+          256
+        ],
+        "encoder/fc1/kernel": [
+          512,
+          256
+        ],
+        "encoder/fc2/bias": [
+          128
+        ],
+        "encoder/fc2/kernel": [
+          256,
+          128
+        ],
+        "encoder/fc3/bias": [
+          64
+        ],
+        "encoder/fc3/kernel": [
+          128,
+          64
+        ],
+        "encoder/fc3_logvar/bias": [
+          5
+        ],
+        "encoder/fc3_logvar/kernel": [
+          64,
+          5
+        ],
+        "encoder/fc3_mean/bias": [
+          5
+        ],
+        "encoder/fc3_mean/kernel": [
+          64,
+          5
+        ]
+      },
+      "artifact_metadata": {
+        "artifact_schema_version": 2,
+        "training": {
+          "best_epoch": 969,
+          "best_validation_reconstruction_loss": 0.034756746143102646,
+          "data_seed": 0,
+          "dataset": "blip",
+          "recorded_epochs": 1000,
+          "train_fraction": 0.8,
+          "training_seed": 2
+        },
+        "training_data": {
+          "train_sha256": "23d28df1c11bee74b5b5be117a12d0263ff9afd6880066567c1fd9ebe4f4820d",
+          "train_shape": [
+            1600,
+            512
+          ],
+          "validation_sha256": "f8454bf94e4fde4122ca0917dc0d0f645f5774d9a513bd663a61f56d4b96d191",
+          "validation_shape": [
+            400,
+            512
+          ]
+        }
+      },
+      "callable": "StarccatoVAE(explicit local model directory).encode_mean(float32 targets), then generate(float32 empirical codes)",
+      "config": {
+        "batch_size": 64,
+        "beta_capacity": 5.0,
+        "beta_end": 0.5,
+        "beta_ratio": 0.3,
+        "beta_start": 0.0,
+        "capacity_end": 12.0,
+        "capacity_start": 0.0,
+        "capacity_warmup_epochs": 500,
+        "cyclical_annealing_cycles": 0,
+        "data_dim": 512,
+        "data_seed": 0,
+        "dataset": "blip",
+        "early_stopping_min_delta": 0.0001,
+        "early_stopping_patience": 200,
+        "epochs": 1000,
+        "gradient_clip_value": 1.0,
+        "kl_free_bits": 0.05,
+        "latent_dim": 5,
+        "learning_rate": 0.0003,
+        "learning_rate_decay_steps": null,
+        "learning_rate_final_mult": 0.1,
+        "normalize_decoder_output": true,
+        "seed": 2,
+        "train_fraction": 0.8,
+        "use_capacity": true
+      },
+      "default_alias": "Current get_model(blip) aliases to blip_o3_pca8; explicit local paths prevent alias drift or downloads",
+      "model_id": "blip_o2_gengli",
+      "model_path": "/Users/avi/Documents/projects/starccato_jax/starccato_jax/src/starccato_jax/data/default_weights/blip_o2_gengli/model.h5",
+      "model_sha256": "4f7d590bfe5f23f07785fa6b16b68ed8115a8ad1e8333c87341b7731c27c9879",
+      "release": "v0.4.0",
+      "saved_library_version": "0.2.4.dev3+g6ac32343b",
+      "tag": "released_o2_gengli"
+    },
+    {
+      "architecture": {
+        "decoder/fc1/bias": [
+          64
+        ],
+        "decoder/fc1/kernel": [
+          5,
+          64
+        ],
+        "decoder/fc2/bias": [
+          128
+        ],
+        "decoder/fc2/kernel": [
+          64,
+          128
+        ],
+        "decoder/fc3/bias": [
+          512
+        ],
+        "decoder/fc3/kernel": [
+          128,
+          512
+        ],
+        "encoder/fc1/bias": [
+          256
+        ],
+        "encoder/fc1/kernel": [
+          512,
+          256
+        ],
+        "encoder/fc2/bias": [
+          128
+        ],
+        "encoder/fc2/kernel": [
+          256,
+          128
+        ],
+        "encoder/fc3/bias": [
+          64
+        ],
+        "encoder/fc3/kernel": [
+          128,
+          64
+        ],
+        "encoder/fc3_logvar/bias": [
+          5
+        ],
+        "encoder/fc3_logvar/kernel": [
+          64,
+          5
+        ],
+        "encoder/fc3_mean/bias": [
+          5
+        ],
+        "encoder/fc3_mean/kernel": [
+          64,
+          5
+        ]
+      },
+      "artifact_metadata": {
+        "artifact_schema_version": 2,
+        "training": {
+          "best_epoch": 962,
+          "best_validation_reconstruction_loss": 0.15656188130378723,
+          "data_seed": 0,
+          "dataset": "../blip_train_o3a/blip_o3a_real.npz",
+          "recorded_epochs": 1000,
+          "train_fraction": 0.8,
+          "training_seed": 2
+        },
+        "training_data": {
+          "train_sha256": "8beae528dd14b923bbd580186d5418361728ba3c7bbf2c475929f38009d0fcd0",
+          "train_shape": [
+            195,
+            512
+          ],
+          "validation_sha256": "24f1e20b04f4a82502f27bdd8bfcdf2b4462dd37b23e376ad14880bb8ad5757d",
+          "validation_shape": [
+            49,
+            512
+          ]
+        }
+      },
+      "callable": "StarccatoVAE(explicit local model directory).encode_mean(float32 targets), then generate(float32 empirical codes)",
+      "config": {
+        "batch_size": 64,
+        "beta_capacity": 5.0,
+        "beta_end": 0.5,
+        "beta_ratio": 0.3,
+        "beta_start": 0.0,
+        "capacity_end": 12.0,
+        "capacity_start": 0.0,
+        "capacity_warmup_epochs": 500,
+        "cyclical_annealing_cycles": 0,
+        "data_dim": 512,
+        "data_seed": 0,
+        "dataset": "../blip_train_o3a/blip_o3a_real.npz",
+        "early_stopping_min_delta": 0.0001,
+        "early_stopping_patience": 200,
+        "epochs": 1000,
+        "gradient_clip_value": 1.0,
+        "kl_free_bits": 0.05,
+        "latent_dim": 5,
+        "learning_rate": 0.0003,
+        "learning_rate_decay_steps": null,
+        "learning_rate_final_mult": 0.1,
+        "normalize_decoder_output": true,
+        "seed": 2,
+        "train_fraction": 0.8,
+        "use_capacity": true
+      },
+      "default_alias": "Current get_model(blip) aliases to blip_o3_pca8; explicit local paths prevent alias drift or downloads",
+      "model_id": "blip_o3_pca8",
+      "model_path": "/Users/avi/Documents/projects/starccato_jax/starccato_jax/src/starccato_jax/data/default_weights/blip_o3_pca8/model.h5",
+      "model_sha256": "b8b70912267e4853eea5dbda974bbdcb70b89474d6b87d651d8ecf872ddb75f5",
+      "release": "v0.5.0",
+      "saved_library_version": "0.4.1.dev1+g9d4652dcc",
+      "tag": "released_o3_pca8"
+    }
+  ],
+  "no_download": true,
+  "no_retraining": true,
+  "no_score_comparisons": true,
+  "prior": "Fixed97 encoder-mean code index only. This does not integrate or validate the released continuous Normal latent prior.",
+  "selected_training_hash": "61320ba8fb5d414211c8a1214e524df7a59150402d488ac597ead93594ab1611",
+  "selected_training_shape": [
+    97,
+    512
+  ],
+  "sign_copy_selection": "First stored row of each original pair; uniform97 indices, external signed amplitude",
+  "source_path": "/Users/avi/Documents/projects/starccato_jax/blip_train_grouped/blip_o3a_grouped.npz",
+  "source_role": "train only; no val/evaluation/final array read",
+  "source_sha256": "fd40872b8559a595ea38c1b9ba53f67ac5131f91cffc17e98e0671d14429c826",
+  "standardization": "NumPy float64 (row-row.mean)/row.std(ddof=0), then cast float32; select rows0,2,...192",
+  "status": "Released model identities and empirical TRAIN inputs frozen before outputs",
+  "training_index_count": 97,
+  "unique_event_count": 97
+}

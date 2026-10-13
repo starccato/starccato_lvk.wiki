@@ -1,0 +1,30 @@
+{
+  "bands": {
+    "primary": [
+      30,
+      1024
+    ],
+    "secondary": [
+      300,
+      800
+    ]
+  },
+  "df": 2.0,
+  "event_id": "H1:1242469890",
+  "fs": 4096,
+  "n": 2048,
+  "operator_definition": "sqrt(4df/PSD)/FS times cos and negative sin; untapered stationary interior real/imag Fourier observations",
+  "optional_primary_operator_float32_bytes": 8159232,
+  "optional_primary_operator_float64_bytes": 16318464,
+  "optional_secondary_operator_float32_bytes": 4112384,
+  "optional_secondary_operator_float64_bytes": 8224768,
+  "physical_psd_sha256": "8bf44e0dc4691008af36fec2a48392ce74d3785478005614e594106a65538c24",
+  "real_noise_adequacy_validated": false,
+  "reference_archive_bytes": 24558708,
+  "reference_archive_sha256": "084616bc871bec242959ffd52f61a8499a57916482a5b7bff1f83202113045bd",
+  "score_context_scope": "Fixed synthetic conditional decoder arithmetic; no real-noise evidence/ranking claim",
+  "source_role": "train",
+  "stationary_periodic_noise_assumption": true,
+  "synthetic_noise_seed": 2026101342,
+  "synthetic_observation": "standardNormal white coordinates plus first original physical bank template at amplitude1"
+}

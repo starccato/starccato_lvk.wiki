@@ -1,0 +1,67 @@
+{
+  "base": {
+    "aggregation": "Arithmetic mean of the two evidence estimates, logsumexp(logB)-log2; neither repeat is selected",
+    "individual_precision_gate": false,
+    "logB": 257.5729299631586,
+    "maximum_individual_error": 2.0494421069966795,
+    "no_run_hit_call_cap": false,
+    "reference_gate_passed": false,
+    "refinement_required": true,
+    "repeat_gate": false,
+    "repeat_logB_difference": 0.3828016361397317,
+    "status": "reference_pair_complete"
+  },
+  "case": "H1_1258965492__blip",
+  "is_comparison": {
+    "absolute_logB_disagreement": 3.167738095072963,
+    "agreement_gate_passed": false,
+    "is_engine_sha256": "70a56833063aa9b37ec8994bcce479a8e1744ce706608c848d133cee2902c035",
+    "is_importance_gates_passed": false,
+    "is_logB": 254.2045420174501,
+    "is_result_sha256": "a3aff590f7695835268b304c095a2e9842c771317d62293eca37216f09ba930e",
+    "is_status": "inconclusive_at_fixed_draw_cap",
+    "reference_gate_passed": false,
+    "reference_logB": 257.3722801125231,
+    "required_agreement": 0.1,
+    "status": "comparison_available"
+  },
+  "model": "grouped_o3a_pca8__H1",
+  "protocol_sha256": "944a85e1e816af46bbdefea18c4259464bf4e683a080366e6be806630bb5fc94",
+  "reference_code_sha256": "27a2b5965337f60531be08b55e6b2a87992512da4628e5c28c6a4dc4e7c0658b",
+  "refinement": {
+    "aggregation": "Arithmetic mean of the two evidence estimates, logsumexp(logB)-log2; neither repeat is selected",
+    "individual_precision_gate": false,
+    "logB": 257.3722801125231,
+    "maximum_individual_error": 1.8476115165314053,
+    "no_run_hit_call_cap": false,
+    "reference_gate_passed": false,
+    "refinement_required": true,
+    "repeat_gate": false,
+    "repeat_logB_difference": 0.11688234416442356,
+    "status": "reference_pair_complete"
+  },
+  "scalar_main_target_parity": {
+    "draws": 64,
+    "maximum_loglike_error": 5.115907697472721e-13,
+    "note": "Scalar and batched Flax execution may round differently; same model/covariance/prior and target fingerprint are retained",
+    "required_tolerance": 0.01,
+    "requirement_passed": true,
+    "seed": 3844854890,
+    "target_tolerance": 1e-08,
+    "target_tolerance_achieved": true
+  },
+  "selected_reference": {
+    "aggregation": "Arithmetic mean of the two evidence estimates, logsumexp(logB)-log2; neither repeat is selected",
+    "individual_precision_gate": false,
+    "logB": 257.3722801125231,
+    "maximum_individual_error": 1.8476115165314053,
+    "no_run_hit_call_cap": false,
+    "reference_gate_passed": false,
+    "refinement_required": true,
+    "repeat_gate": false,
+    "repeat_logB_difference": 0.11688234416442356,
+    "status": "reference_pair_complete"
+  },
+  "selected_stage": "refinement",
+  "target_fingerprint": "57d388941f406f24eb97604d6399513d8132d094d1060fdc953f3854839a4dca"
+}

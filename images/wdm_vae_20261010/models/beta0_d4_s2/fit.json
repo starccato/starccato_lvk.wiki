@@ -1,0 +1,25 @@
+{
+  "beta": 0,
+  "checkpoint_replay_sse": 140.99993896484375,
+  "checkpoint_validation_latent": {
+    "mean_encoder_variance": 0.0006292456528171897,
+    "mean_kl_total": 36.900115966796875,
+    "mean_logvar": -9.463464736938477,
+    "mean_mu_squared": 9.985962867736816
+  },
+  "checkpoint_validation_sse": 140.99993896484375,
+  "dimension": 4,
+  "features_sha256": "0c87dcadf09c9823dda6194af60b673d799b2be31786b587f392ccc36f22c017",
+  "history_sha256": "b43a7253361cd9147c1a8d8ed4a495fdc673c7aae4fe9b9183658e07173a979c",
+  "initial_tree_sha256": "314e3f068bf8ce1d74daa0f92cc189b5b2dd3b273e4c7d4c0475b08b7bb920bf",
+  "last_params_sha256": "58a8f5d95ec8043127e3999e2c95ebe4e7d73fb182ce4ffd885b49615570e492",
+  "model": "beta0_d4_s2",
+  "params_sha256": "8fadd8260663d5d605feac5fc15c5f534acb0e3d1bf99bfa0bbb5ed5ddf84126",
+  "protocol_sha256": "7a1b6e898ae88baadf506dc253bd20ff5dbc63ec5c51cd0f31479aee84ad2e8b",
+  "random_stream_seed": 2026102002,
+  "script_sha256": "495ecca412fdd419c1a8de76f60fc7003916d03482a2bb13e004439c5ed6ce4f",
+  "seed": 2,
+  "selected_update": 3000,
+  "training_seconds": 3.1169921250111656,
+  "updates": 8000
+}

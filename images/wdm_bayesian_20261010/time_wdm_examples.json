@@ -1,0 +1,161 @@
+{
+  "status": "Illustrative development examples; no classification or search validation",
+  "selection": "First already-frozen calibration assignment and its paired waveform; no visual/outcome selection",
+  "source": {
+    "kind": "Intrinsic simulated CCSN source shape",
+    "name": "A467w3.00_HSIUF",
+    "row": 133,
+    "role": "evidence_validation / historical development",
+    "eos": "HSIUF",
+    "noise_added": false
+  },
+  "injected_source": {
+    "source_name": "A467w3.00_HSIUF",
+    "noise_detector": "H1",
+    "noise_gps": 1258965364.84619,
+    "noise_split": "calibration",
+    "declared_reference_norm": 20.0,
+    "replayed_time_reference_norm": 20.000000000000004,
+    "replayed_fourier_reference_norm": 20.000000000000004,
+    "reference_norm_definition": "rho\u00b2 = 4/(N*fs) sum_band |rFFT((h-mean(h))*Tukey)|\u00b2 / PSD; fixed-periodic Fourier quadratic form, not validated real-noise covariance",
+    "injection_factor": 8.468295429963441e-22,
+    "noise_reference_norm": 62.08777483547246
+  },
+  "glitch": {
+    "kind": "Actual archived detector strain, including noise",
+    "detector": "H1",
+    "gps": 1258965492.84619,
+    "catalog_snr": 23.1912593841553,
+    "split": "calibration",
+    "event_id": "H1_1258965492",
+    "gravityspy_id": "29LwzjXch3",
+    "rounding_center_offset_s": 1.430511474609375e-06
+  },
+  "reference_psd": {
+    "archive_key": "noise_H1_psd",
+    "detector": "H1",
+    "gps": 1258965364.84619,
+    "same_reference_as_direct_wdm_vae": true
+  },
+  "processing": {
+    "n": 16384,
+    "fs": 4096,
+    "nt": 256,
+    "nf": 64,
+    "band_hz": [
+      300.0,
+      800.0
+    ],
+    "full_window": "Tukey alpha0.2 after mean removal",
+    "source_boundary_window": "Existing 407-sample source Tukey alpha0.2 before fractional-grid embedding",
+    "reference_gain": "sqrt(median_band_PSD/PSD) in Fourier band; zero outside",
+    "normalization": "Separate complete 4 s L2 band-weighted norms; unit energy for each display; this is not equal measured signal SNR",
+    "normalization_factors": [
+      7.189385291139051,
+      1.9903476063252067e-20,
+      1.9977549811848156e-20
+    ],
+    "frequency_view_hz": [
+      192,
+      928
+    ],
+    "time_view_s": [
+      -0.25,
+      0.25
+    ],
+    "displayed_time_energy_fraction": [
+      0.9792434740326617,
+      0.2361267527129307,
+      0.2314450295674089
+    ],
+    "energy_color_floor": 1.163512261968638e-06,
+    "signed_color_limit": 0.34110295542088725
+  },
+  "validation": {
+    "time_unit_norms": [
+      1.0,
+      1.0,
+      0.9999999999999999
+    ],
+    "packed_unit_norms": [
+      1.0000000000000007,
+      1.0000000000000004,
+      1.0000000000000004
+    ],
+    "wdm_roundtrip_relative_error": 5.215524279752123e-16,
+    "packed_energy_absolute_error": 6.661338147750939e-16
+  },
+  "limitations": [
+    "One selected waveform and one catalogued blip do not establish class separation or population performance.",
+    "The left signal is intrinsic and noise-free; the middle adds real ordinary calibration strain; the right blip is observed detector strain and includes noise.",
+    "Equal weighted norm is a display normalization, not a claim of equal astrophysical/detector signal SNR. The middle source uses a declared nominal reference-PSD norm20; the blip catalogue SNR23.19 has a different definition.",
+    "Signed WDM is an invertible change of coordinates. Power images lose sign, and displaying a time/frequency subset omits coordinates.",
+    "Reference weighting uses one archived calibration PSD and a periodic four-second Fourier analysis; real-noise covariance/likelihood adequacy is not validated by this plot.",
+    "Current WDM-VAE and earlier time-domain VAE trials differ in metric/support/architecture/objective; this figure is not a controlled domain-performance comparison."
+  ],
+  "no_sealed_evaluation": true,
+  "no_new_data_fetch": true,
+  "no_model_training": true,
+  "packages": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "jax": "0.10.1",
+    "matplotlib": "3.11.0",
+    "wdm-transform": "0.5.0"
+  },
+  "wdm_package_source_sha256": {
+    "windows.py": "a512d531d5436966928a98533244f32465180a792bcc769e67e9e48d9142e653",
+    "signal_processing.py": "6b1ba540d08e020aad80d1177f93d4e073d0f07faa06b7a05795eeb15385ac8b",
+    "datatypes/series.py": "f7d2ae3265fd5d7e489b4e1f97129c57ad05fc90294d12ee9396db90a9670da5",
+    "datatypes/wdm.py": "70a71e08d125d3c6c7c0e0fa9e241bb0c3b2eb0a2f9d2ad34dc5893ec6f45ed0",
+    "backends/jax_backend.py": "0d0bd1da5c4f6806f1cf7533a885bbb092bd8e8a454cd140517e43c422758974",
+    "transforms/__init__.py": "8e62bb65117e71bd9be57f57025a2ae41495217b5152c4b94e27b9515369bb34",
+    "transforms/xp_backend.py": "527c3639b53fcee0441603a17af781606a90cb27f7559dd6351c21dfc5e37489",
+    "transforms/jax_backend.py": "7b135fbdf7f8c91fe2a0a904ce58baea3266b1cd69e3022edd692d8e6489c5b5"
+  },
+  "input_hashes": {
+    "plan": {
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_compressed_bank_20261010/plan.json",
+      "sha256": "acf3c32fdeda28a5b93d89f1204b1d9e002bd64c4c21c8242ebc89846476cc45"
+    },
+    "source_evidence_validation": {
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/waveforms_evidence_validation.npz",
+      "sha256": "1c1d5043fb32960ede5d4c5f465f3220f544d0aca4d060785d31f335076ddb04"
+    },
+    "calibration_archive": {
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_o3_gravityspy_prior_test/data/H1_1258965492.npz",
+      "sha256": "5c746676d34fe3582d371fdc7f78f28b4787234b2170514e6cd80f326bf7e6e7"
+    },
+    "packing_helper": {
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wdm_bank_20261010/parity_probe.py",
+      "sha256": "8aedd96d30426bfa78ad7b180d70e70e3971607f0057f8f67cc29a6d8f0c6ffb"
+    },
+    "plot_script": {
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wdm_bayesian_20261010/plot_time_wdm_examples.py",
+      "sha256": "d8522d96676a056abefeb87d5b98f95854f16542d8106150644929a86af8e43d"
+    }
+  },
+  "historical_artifacts": {
+    "build_wdm_comparison.py": {
+      "path": "/Users/avi/.codex/visualizations/2026/07/18/019f72ad-ec01-7b72-898f-d1531d144a78/build_wdm_comparison.py",
+      "sha256": "dd98d4c31746a5eea3fa39715590b8b02f5b2f966827dbd48461b1ad654619b3"
+    },
+    "wdm-comparison-preview.png": {
+      "path": "/Users/avi/.codex/visualizations/2026/07/18/019f72ad-ec01-7b72-898f-d1531d144a78/wdm-comparison-preview.png",
+      "sha256": "f258d9343670f078797af7e38260dfab6d0f3454af58023c935ce7edb4bd0b4c"
+    },
+    "wdm-ccsne-vs-glitch.html": {
+      "path": "/Users/avi/.codex/visualizations/2026/07/18/019f72ad-ec01-7b72-898f-d1531d144a78/wdm-ccsne-vs-glitch.html",
+      "sha256": "2d2db6e3294da664944777c1acbd791fee817f85ac8cea43502444eff5d3516b"
+    },
+    "wdm_ccsne_glitch_data/e0/manifest.json": {
+      "path": "/Users/avi/.codex/visualizations/2026/07/18/019f72ad-ec01-7b72-898f-d1531d144a78/wdm_ccsne_glitch_data/e0/manifest.json",
+      "sha256": "804aa37dea07806a275edfc373fd561b1f89f5dac530cdcfb04166cc20e936ac"
+    }
+  },
+  "output_hashes": {
+    "time_wdm_examples.png": "6f06a8ee6eff58cb6ce543ce716e8b583139f80c9cedf88d48912581566bc086",
+    "time_wdm_examples.pdf": "3d2b06fab02932353a25a785083b5278383214fd97f0ecc0c5c57b4d80c532ca",
+    "time_wdm_examples_local.npz": "782ce9e22c092f3875a8ec88b651fd3fe25deb382fc2b58c08d0a6e50e998ac0"
+  }
+}

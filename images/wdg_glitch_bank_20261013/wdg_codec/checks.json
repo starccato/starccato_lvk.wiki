@@ -1,0 +1,1232 @@
+{
+  "checks": [
+    {
+      "bank": "globalPCA8",
+      "comparison": "WDG bank synthesis vs frozen original physical bank",
+      "event_count": 97,
+      "max_normal_probe_score_discrepancy_nats": {
+        "primary": 3.33622463626262e-07,
+        "secondary": 3.2489242647250394e-07
+      },
+      "method": "original",
+      "physical_max_absolute": 2.5005792915437774e-31,
+      "physical_relative_sse_max": 1.7681979491377913e-23,
+      "precision": "f64",
+      "score_gate_nats": 0.01,
+      "score_gate_passed": true
+    },
+    {
+      "bank": "globalPCA8",
+      "comparison": "WDG bank synthesis vs frozen original physical bank",
+      "event_count": 97,
+      "max_normal_probe_score_discrepancy_nats": {
+        "primary": 0.0018085805955213854,
+        "secondary": 0.0018137815708244777
+      },
+      "method": "original",
+      "physical_max_absolute": 1.7097319972244522e-27,
+      "physical_relative_sse_max": 9.714361230612708e-16,
+      "precision": "f32",
+      "score_gate_nats": 0.01,
+      "score_gate_passed": true
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 8.387010881965892e-09,
+          "secondary": 4.338027322033666e-09
+        },
+        "physical_max_absolute": 1.80129688942543e-10,
+        "physical_relative_sse_max": 1.1341861527016303e-23,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "globalPCA8",
+      "cached_score_gate_passed": true,
+      "cached_score_vs_direct_max_discrepancy_nats": 1.3642420526593924e-12,
+      "coefficient_affine_relative_sse_max": 2.257763060123033e-31,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.00010008814672775181,
+          "secondary": 4.481914293998089e-05
+        },
+        "physical_max_absolute": 1.8680622702049732e-06,
+        "physical_relative_sse_max": 1.6131281642057068e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "pca4",
+      "precision": "f64",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 6.764215751829288e-05,
+          "secondary": 1.581715270871127e-05
+        },
+        "physical_max_absolute": 4.387894136925752e-07,
+        "physical_relative_sse_max": 7.492471991695939e-16,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "globalPCA8",
+      "coefficient_affine_relative_sse_max": 7.492616826689486e-16,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.0001584252959764848,
+          "secondary": 5.829733367439401e-05
+        },
+        "physical_max_absolute": 1.886822289520751e-06,
+        "physical_relative_sse_max": 2.1112775349794225e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "pca4",
+      "precision": "f32",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 8.393123352239509e-09,
+          "secondary": 4.332429776817801e-09
+        },
+        "physical_max_absolute": 1.7995205325860297e-10,
+        "physical_relative_sse_max": 1.4800192107701572e-23,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "globalPCA8",
+      "cached_score_gate_passed": true,
+      "cached_score_vs_direct_max_discrepancy_nats": 2.9558577807620168e-12,
+      "coefficient_affine_relative_sse_max": 3.3426847318393938e-31,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.00011940899015294101,
+          "secondary": 4.956996153517898e-05
+        },
+        "physical_max_absolute": 1.7952427242562408e-06,
+        "physical_relative_sse_max": 1.3134079238475274e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "pca8",
+      "precision": "f64",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 7.140862400924699e-05,
+          "secondary": 1.67740129699579e-05
+        },
+        "physical_max_absolute": 4.5492593869767006e-07,
+        "physical_relative_sse_max": 7.813592392411991e-16,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "globalPCA8",
+      "coefficient_affine_relative_sse_max": 7.813731286238779e-16,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.0001831074766284323,
+          "secondary": 6.32402919015879e-05
+        },
+        "physical_max_absolute": 2.1561480423315516e-06,
+        "physical_relative_sse_max": 2.3347232549838288e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "pca8",
+      "precision": "f32",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 1.0929427812191419e-08,
+          "secondary": 5.623179115543326e-09
+        },
+        "physical_max_absolute": 1.9376500404177932e-10,
+        "physical_relative_sse_max": 1.6787885434591232e-23,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "globalPCA8",
+      "cached_score_gate_passed": true,
+      "cached_score_vs_direct_max_discrepancy_nats": 3.183231456205249e-12,
+      "coefficient_affine_relative_sse_max": 3.4503085255211206e-31,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.00015481763098211494,
+          "secondary": 7.469866878286892e-05
+        },
+        "physical_max_absolute": 1.8922488891348621e-06,
+        "physical_relative_sse_max": 1.4116700911821415e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "pca16",
+      "precision": "f64",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 7.376544894361654e-05,
+          "secondary": 2.1149628605715376e-05
+        },
+        "physical_max_absolute": 5.228673316537424e-07,
+        "physical_relative_sse_max": 7.815865263095697e-16,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "globalPCA8",
+      "coefficient_affine_relative_sse_max": 7.816012980080917e-16,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.0002256691428251148,
+          "secondary": 9.42013885814816e-05
+        },
+        "physical_max_absolute": 2.283298918825949e-06,
+        "physical_relative_sse_max": 2.2259127099731296e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "pca16",
+      "precision": "f32",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 1.0995681695751098e-08,
+          "secondary": 5.732962392458941e-09
+        },
+        "physical_max_absolute": 1.9348078694747528e-10,
+        "physical_relative_sse_max": 1.7506306304779232e-23,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "globalPCA8",
+      "cached_score_gate_passed": true,
+      "cached_score_vs_direct_max_discrepancy_nats": 3.979039320256561e-12,
+      "coefficient_affine_relative_sse_max": 3.800101726299006e-31,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.0001302846374973516,
+          "secondary": 5.3005592754898325e-05
+        },
+        "physical_max_absolute": 1.7197225758991408e-06,
+        "physical_relative_sse_max": 1.3809591167676983e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "pca32",
+      "precision": "f64",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 7.508590569625651e-05,
+          "secondary": 2.2822388469753333e-05
+        },
+        "physical_max_absolute": 5.13154255088466e-07,
+        "physical_relative_sse_max": 8.006434169298453e-16,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "globalPCA8",
+      "coefficient_affine_relative_sse_max": 8.006377477806741e-16,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.0001238702552139116,
+          "secondary": 4.2926819869254934e-05
+        },
+        "physical_max_absolute": 2.0706279286741847e-06,
+        "physical_relative_sse_max": 2.0197928442078514e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "pca32",
+      "precision": "f32",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 8.583859357739496e-09,
+          "secondary": 4.469898351490147e-09
+        },
+        "physical_max_absolute": 1.7495693782620947e-10,
+        "physical_relative_sse_max": 1.6009933128576862e-23,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "globalPCA8",
+      "cached_score_gate_passed": true,
+      "cached_score_vs_direct_max_discrepancy_nats": 1.7053025658242404e-12,
+      "coefficient_affine_relative_sse_max": 3.124238372349437e-31,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.00012941239664916788,
+          "secondary": 6.024125300750348e-05
+        },
+        "physical_max_absolute": 1.8422396195205692e-06,
+        "physical_relative_sse_max": 1.2206075838761942e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "time_beta1_d8_s0",
+      "precision": "f64",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 9.463731933643833e-06,
+          "secondary": 4.366655923036517e-06
+        },
+        "physical_max_absolute": 1.5313497425673006e-07,
+        "physical_relative_sse_max": 6.310243910062071e-16,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "globalPCA8",
+      "coefficient_affine_relative_sse_max": 6.310231662259979e-16,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.00013200406363178085,
+          "secondary": 6.155645318828398e-05
+        },
+        "physical_max_absolute": 1.7903174196476357e-06,
+        "physical_relative_sse_max": 1.7796350684699774e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "time_beta1_d8_s0",
+      "precision": "f32",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 7.538716233467562e-09,
+          "secondary": 3.930862676141429e-09
+        },
+        "physical_max_absolute": 1.6972023786365753e-10,
+        "physical_relative_sse_max": 1.4966098108606232e-23,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "globalPCA8",
+      "cached_score_gate_passed": true,
+      "cached_score_vs_direct_max_discrepancy_nats": 1.8189894035458565e-12,
+      "coefficient_affine_relative_sse_max": 3.0787037547219068e-31,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.00011730877415939186,
+          "secondary": 4.740355634802461e-05
+        },
+        "physical_max_absolute": 1.8279518272379391e-06,
+        "physical_relative_sse_max": 1.4424310002588397e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "time_beta1_d8_s1",
+      "precision": "f64",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 1.8793995368630165e-05,
+          "secondary": 5.320040729877091e-06
+        },
+        "physical_max_absolute": 1.7394921236757455e-07,
+        "physical_relative_sse_max": 5.626552007279275e-16,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "globalPCA8",
+      "coefficient_affine_relative_sse_max": 5.626596434184209e-16,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.00011482524360790021,
+          "secondary": 4.84414969196659e-05
+        },
+        "physical_max_absolute": 1.885750180008472e-06,
+        "physical_relative_sse_max": 2.0428205406504224e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "time_beta1_d8_s1",
+      "precision": "f32",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 1.0165879695115817e-08,
+          "secondary": 5.093934677302803e-09
+        },
+        "physical_max_absolute": 1.9022650121769402e-10,
+        "physical_relative_sse_max": 1.507507004900024e-23,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "globalPCA8",
+      "cached_score_gate_passed": true,
+      "cached_score_vs_direct_max_discrepancy_nats": 2.0463630789890885e-12,
+      "coefficient_affine_relative_sse_max": 2.857607824434927e-31,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.0001422688933774061,
+          "secondary": 6.458845309678976e-05
+        },
+        "physical_max_absolute": 1.8942452868486725e-06,
+        "physical_relative_sse_max": 1.7096690576357902e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "meyer_beta1_d8_s0",
+      "precision": "f64",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 1.59433482823492e-05,
+          "secondary": 1.239704188922558e-05
+        },
+        "physical_max_absolute": 1.90089642748692e-07,
+        "physical_relative_sse_max": 4.708086137281244e-16,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "globalPCA8",
+      "coefficient_affine_relative_sse_max": 4.708135647605392e-16,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.00012671765305215517,
+          "secondary": 5.396622155323547e-05
+        },
+        "physical_max_absolute": 1.927733009665644e-06,
+        "physical_relative_sse_max": 1.879086197738818e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "meyer_beta1_d8_s0",
+      "precision": "f32",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 1.0748552742432761e-08,
+          "secondary": 5.422697307658142e-09
+        },
+        "physical_max_absolute": 1.9379342575120972e-10,
+        "physical_relative_sse_max": 1.5272462662786968e-23,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "globalPCA8",
+      "cached_score_gate_passed": true,
+      "cached_score_vs_direct_max_discrepancy_nats": 1.9326762412674725e-12,
+      "coefficient_affine_relative_sse_max": 4.297076061796744e-31,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.00015835896743722459,
+          "secondary": 6.206210295386077e-05
+        },
+        "physical_max_absolute": 1.8123808587233725e-06,
+        "physical_relative_sse_max": 1.4188296727417686e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "meyer_beta1_d8_s1",
+      "precision": "f64",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 1.5002421373998072e-05,
+          "secondary": 5.518988311080658e-06
+        },
+        "physical_max_absolute": 2.76066596249791e-07,
+        "physical_relative_sse_max": 6.228546657185959e-16,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "globalPCA8",
+      "coefficient_affine_relative_sse_max": 6.22844667673361e-16,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.00016747202797091058,
+          "secondary": 5.790135537945688e-05
+        },
+        "physical_max_absolute": 1.7407367138844165e-06,
+        "physical_relative_sse_max": 1.6661429282308043e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "meyer_beta1_d8_s1",
+      "precision": "f32",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 1.0723978603659628e-08,
+          "secondary": 5.527562714523371e-09
+        },
+        "physical_max_absolute": 1.9336710010975366e-10,
+        "physical_relative_sse_max": 1.599213166137546e-23,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "globalPCA8",
+      "cached_score_gate_passed": true,
+      "cached_score_vs_direct_max_discrepancy_nats": 2.9558577807620168e-12,
+      "coefficient_affine_relative_sse_max": 3.4919731285066173e-31,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.00016489272376047403,
+          "secondary": 7.62775624999087e-05
+        },
+        "physical_max_absolute": 1.877222757684649e-06,
+        "physical_relative_sse_max": 1.3108087436173551e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "gaussian_beta1_d8_s0",
+      "precision": "f64",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 1.2040384607436009e-05,
+          "secondary": 9.488816595519361e-06
+        },
+        "physical_max_absolute": 2.734462338782606e-07,
+        "physical_relative_sse_max": 5.782458676947926e-16,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "globalPCA8",
+      "coefficient_affine_relative_sse_max": 5.782456394043724e-16,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.00016326704407951625,
+          "secondary": 7.10816621739007e-05
+        },
+        "physical_max_absolute": 1.8820679343889424e-06,
+        "physical_relative_sse_max": 1.7834292162966708e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "gaussian_beta1_d8_s0",
+      "precision": "f32",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 9.632624682733419e-09,
+          "secondary": 4.9698277768035905e-09
+        },
+        "physical_max_absolute": 1.8820145442077774e-10,
+        "physical_relative_sse_max": 1.5685151955847057e-23,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "globalPCA8",
+      "cached_score_gate_passed": true,
+      "cached_score_vs_direct_max_discrepancy_nats": 1.8189894035458565e-12,
+      "coefficient_affine_relative_sse_max": 2.6550570165504947e-31,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.00011924288531596395,
+          "secondary": 5.363714687711335e-05
+        },
+        "physical_max_absolute": 1.8558606882379536e-06,
+        "physical_relative_sse_max": 1.0480458216117196e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "gaussian_beta1_d8_s1",
+      "precision": "f64",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 2.6810639409713564e-05,
+          "secondary": 6.64325043751103e-06
+        },
+        "physical_max_absolute": 2.1072008504763318e-07,
+        "physical_relative_sse_max": 5.025465588517197e-16,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "globalPCA8",
+      "coefficient_affine_relative_sse_max": 5.02549909199618e-16,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.00012264709937894776,
+          "secondary": 5.370177484849105e-05
+        },
+        "physical_max_absolute": 1.8753932238269044e-06,
+        "physical_relative_sse_max": 1.3669071451311575e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "gaussian_beta1_d8_s1",
+      "precision": "f32",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "bank": "localWDGPCA8",
+      "comparison": "WDG bank synthesis vs frozen original physical bank",
+      "event_count": 97,
+      "max_normal_probe_score_discrepancy_nats": {
+        "primary": 2.834864396982439e-07,
+        "secondary": 2.896806370217242e-07
+      },
+      "method": "original",
+      "physical_max_absolute": 1.9172632596374933e-31,
+      "physical_relative_sse_max": 1.385472205730366e-23,
+      "precision": "f64",
+      "score_gate_nats": 0.01,
+      "score_gate_passed": true
+    },
+    {
+      "bank": "localWDGPCA8",
+      "comparison": "WDG bank synthesis vs frozen original physical bank",
+      "event_count": 97,
+      "max_normal_probe_score_discrepancy_nats": {
+        "primary": 0.0018019900941524632,
+        "secondary": 0.0010019119878608498
+      },
+      "method": "original",
+      "physical_max_absolute": 1.6282472945673724e-27,
+      "physical_relative_sse_max": 1.363664508032825e-15,
+      "precision": "f32",
+      "score_gate_nats": 0.01,
+      "score_gate_passed": true
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 7.04370093135986e-09,
+          "secondary": 3.70345283995521e-09
+        },
+        "physical_max_absolute": 1.6856205320436857e-10,
+        "physical_relative_sse_max": 1.1326371526974356e-23,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "localWDGPCA8",
+      "cached_score_gate_passed": true,
+      "cached_score_vs_direct_max_discrepancy_nats": 1.9895196601282805e-12,
+      "coefficient_affine_relative_sse_max": 4.107947439290402e-31,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.00013955354592643424,
+          "secondary": 6.113304634889751e-05
+        },
+        "physical_max_absolute": 1.8877345411283386e-06,
+        "physical_relative_sse_max": 1.5525733588085249e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "pca4",
+      "precision": "f64",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 6.0887044667950696e-05,
+          "secondary": 1.2873460549139968e-05
+        },
+        "physical_max_absolute": 5.186637928034088e-07,
+        "physical_relative_sse_max": 8.869850248393581e-16,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "localWDGPCA8",
+      "coefficient_affine_relative_sse_max": 8.87013043240208e-16,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.00019947445271508037,
+          "secondary": 5.776576074308628e-05
+        },
+        "physical_max_absolute": 2.1462078052536526e-06,
+        "physical_relative_sse_max": 2.4737032217384003e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "pca4",
+      "precision": "f32",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 7.34690181676276e-09,
+          "secondary": 3.8872256666560305e-09
+        },
+        "physical_max_absolute": 1.738342803037085e-10,
+        "physical_relative_sse_max": 1.1412393198637993e-23,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "localWDGPCA8",
+      "cached_score_gate_passed": true,
+      "cached_score_vs_direct_max_discrepancy_nats": 2.2737367544323206e-12,
+      "coefficient_affine_relative_sse_max": 2.6859097474497132e-31,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.00012651396609626218,
+          "secondary": 5.0298920127658526e-05
+        },
+        "physical_max_absolute": 1.8901495622003495e-06,
+        "physical_relative_sse_max": 1.4362120596031751e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "pca8",
+      "precision": "f64",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 6.241508257031425e-05,
+          "secondary": 1.4276567115307345e-05
+        },
+        "physical_max_absolute": 5.207013424879392e-07,
+        "physical_relative_sse_max": 8.676391831899007e-16,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "localWDGPCA8",
+      "coefficient_affine_relative_sse_max": 8.676644424461364e-16,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.0001860467585862586,
+          "secondary": 5.411183015847167e-05
+        },
+        "physical_max_absolute": 2.0234529287677105e-06,
+        "physical_relative_sse_max": 2.224425397654104e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "pca8",
+      "precision": "f32",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 1.026567415828129e-08,
+          "secondary": 5.309760350632878e-09
+        },
+        "physical_max_absolute": 1.8899015685747145e-10,
+        "physical_relative_sse_max": 1.2055652744792137e-23,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "localWDGPCA8",
+      "cached_score_gate_passed": true,
+      "cached_score_vs_direct_max_discrepancy_nats": 2.5011104298755527e-12,
+      "coefficient_affine_relative_sse_max": 3.899987777748732e-31,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.00019173319528474842,
+          "secondary": 8.148676818313253e-05
+        },
+        "physical_max_absolute": 1.9022591999373617e-06,
+        "physical_relative_sse_max": 1.8119762528214275e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "pca16",
+      "precision": "f64",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 6.461464221706256e-05,
+          "secondary": 1.7905534228241616e-05
+        },
+        "physical_max_absolute": 5.609857498534154e-07,
+        "physical_relative_sse_max": 8.749159085342809e-16,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "localWDGPCA8",
+      "coefficient_affine_relative_sse_max": 8.749435400603821e-16,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.00024525081233753727,
+          "secondary": 6.995920927157007e-05
+        },
+        "physical_max_absolute": 2.0875537956044354e-06,
+        "physical_relative_sse_max": 3.0332187374112806e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "pca16",
+      "precision": "f32",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 1.0339925660113792e-08,
+          "secondary": 5.336045338875932e-09
+        },
+        "physical_max_absolute": 1.892743739517755e-10,
+        "physical_relative_sse_max": 1.355048754714226e-23,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "localWDGPCA8",
+      "cached_score_gate_passed": true,
+      "cached_score_vs_direct_max_discrepancy_nats": 3.183231456205249e-12,
+      "coefficient_affine_relative_sse_max": 4.939907787277084e-31,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.00012115217590776198,
+          "secondary": 5.6633693199571486e-05
+        },
+        "physical_max_absolute": 1.8945369362199926e-06,
+        "physical_relative_sse_max": 1.7765018926536887e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "pca32",
+      "precision": "f64",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 6.666881260954002e-05,
+          "secondary": 1.794373175657998e-05
+        },
+        "physical_max_absolute": 5.671400309381625e-07,
+        "physical_relative_sse_max": 8.91460470139674e-16,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "localWDGPCA8",
+      "coefficient_affine_relative_sse_max": 8.914854769810404e-16,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.0001447076769195022,
+          "secondary": 7.218178170783165e-05
+        },
+        "physical_max_absolute": 2.139630780106927e-06,
+        "physical_relative_sse_max": 2.558089310780169e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "pca32",
+      "precision": "f32",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 6.673169873838895e-09,
+          "secondary": 3.6545143425291423e-09
+        },
+        "physical_max_absolute": 1.610800381968147e-10,
+        "physical_relative_sse_max": 1.2125782572342553e-23,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "localWDGPCA8",
+      "cached_score_gate_passed": true,
+      "cached_score_vs_direct_max_discrepancy_nats": 1.5916157281026244e-12,
+      "coefficient_affine_relative_sse_max": 3.63825719559722e-31,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.00012710693614317487,
+          "secondary": 5.636791188735862e-05
+        },
+        "physical_max_absolute": 1.8934896814926105e-06,
+        "physical_relative_sse_max": 1.3527986823850924e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "time_beta1_d8_s0",
+      "precision": "f64",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 8.626372850684057e-06,
+          "secondary": 8.157002138175294e-06
+        },
+        "physical_max_absolute": 1.3441812996006774e-07,
+        "physical_relative_sse_max": 6.619840771300746e-16,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "localWDGPCA8",
+      "coefficient_affine_relative_sse_max": 6.619859376173778e-16,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.00012286352529910748,
+          "secondary": 5.983321788682423e-05
+        },
+        "physical_max_absolute": 1.8593406707623217e-06,
+        "physical_relative_sse_max": 1.8956729985549896e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "time_beta1_d8_s0",
+      "precision": "f32",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 7.451356103685847e-09,
+          "secondary": 3.904170984204783e-09
+        },
+        "physical_max_absolute": 1.6684253978382912e-10,
+        "physical_relative_sse_max": 1.3170564371700653e-23,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "localWDGPCA8",
+      "cached_score_gate_passed": true,
+      "cached_score_vs_direct_max_discrepancy_nats": 1.9326762412674725e-12,
+      "coefficient_affine_relative_sse_max": 3.342878053085481e-31,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.0001516210787721864,
+          "secondary": 6.709273738005125e-05
+        },
+        "physical_max_absolute": 1.8810210775654923e-06,
+        "physical_relative_sse_max": 1.5206026091639646e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "time_beta1_d8_s1",
+      "precision": "f64",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 1.8638780236689378e-05,
+          "secondary": 8.470819984433245e-06
+        },
+        "physical_max_absolute": 1.8307579274789987e-07,
+        "physical_relative_sse_max": 6.437295693779695e-16,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "localWDGPCA8",
+      "coefficient_affine_relative_sse_max": 6.437245896265158e-16,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.000166268851870876,
+          "secondary": 7.438543108908507e-05
+        },
+        "physical_max_absolute": 1.8227291036509996e-06,
+        "physical_relative_sse_max": 2.0406550919816577e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "time_beta1_d8_s1",
+      "precision": "f32",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 9.133557099293795e-09,
+          "secondary": 4.700879551155016e-09
+        },
+        "physical_max_absolute": 1.8783907762554009e-10,
+        "physical_relative_sse_max": 1.1552079388701443e-23,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "localWDGPCA8",
+      "cached_score_gate_passed": true,
+      "cached_score_vs_direct_max_discrepancy_nats": 2.7284841053187847e-12,
+      "coefficient_affine_relative_sse_max": 2.998429399383993e-31,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 9.441007116618453e-05,
+          "secondary": 4.746148073238609e-05
+        },
+        "physical_max_absolute": 1.6972125109759872e-06,
+        "physical_relative_sse_max": 9.535738430017447e-16,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "meyer_beta1_d8_s0",
+      "precision": "f64",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 2.0753034000786686e-05,
+          "secondary": 1.4250229896473255e-05
+        },
+        "physical_max_absolute": 2.0932045785571063e-07,
+        "physical_relative_sse_max": 5.037041126775556e-16,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "localWDGPCA8",
+      "coefficient_affine_relative_sse_max": 5.037099717967127e-16,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.00011219912334389003,
+          "secondary": 6.113244344211999e-05
+        },
+        "physical_max_absolute": 1.8374623635963871e-06,
+        "physical_relative_sse_max": 1.348546435441635e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "meyer_beta1_d8_s0",
+      "precision": "f32",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 9.547296711661987e-09,
+          "secondary": 4.949534951154183e-09
+        },
+        "physical_max_absolute": 1.872848542916472e-10,
+        "physical_relative_sse_max": 1.1639038999553407e-23,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "localWDGPCA8",
+      "cached_score_gate_passed": true,
+      "cached_score_vs_direct_max_discrepancy_nats": 2.7284841053187847e-12,
+      "coefficient_affine_relative_sse_max": 3.36251973505018e-31,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.00012772280532070217,
+          "secondary": 5.480841196126606e-05
+        },
+        "physical_max_absolute": 1.8502099550232742e-06,
+        "physical_relative_sse_max": 1.802038916622233e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "meyer_beta1_d8_s1",
+      "precision": "f64",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 6.837491087401709e-06,
+          "secondary": 6.331607346295542e-06
+        },
+        "physical_max_absolute": 2.1099206781727275e-07,
+        "physical_relative_sse_max": 5.720651128623304e-16,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "localWDGPCA8",
+      "coefficient_affine_relative_sse_max": 5.720610300180282e-16,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.00012662845071565034,
+          "secondary": 5.797182333804379e-05
+        },
+        "physical_max_absolute": 1.8240105532640882e-06,
+        "physical_relative_sse_max": 2.061834764220757e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "meyer_beta1_d8_s1",
+      "precision": "f32",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 8.967526117664742e-09,
+          "secondary": 4.649247286705849e-09
+        },
+        "physical_max_absolute": 1.844071562118188e-10,
+        "physical_relative_sse_max": 1.1900327579554558e-23,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "localWDGPCA8",
+      "cached_score_gate_passed": true,
+      "cached_score_vs_direct_max_discrepancy_nats": 2.7284841053187847e-12,
+      "coefficient_affine_relative_sse_max": 3.7828755637512035e-31,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.00013619376468172582,
+          "secondary": 5.749764869917044e-05
+        },
+        "physical_max_absolute": 1.8801105099441884e-06,
+        "physical_relative_sse_max": 1.6541190351679776e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "gaussian_beta1_d8_s0",
+      "precision": "f64",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 9.406538664994274e-06,
+          "secondary": 4.349455617888288e-06
+        },
+        "physical_max_absolute": 1.6013853909591091e-07,
+        "physical_relative_sse_max": 5.614783153405327e-16,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "localWDGPCA8",
+      "coefficient_affine_relative_sse_max": 5.614786105333708e-16,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.00013440688985111464,
+          "secondary": 5.80628607348974e-05
+        },
+        "physical_max_absolute": 1.9299112139492536e-06,
+        "physical_relative_sse_max": 2.0801039088023262e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "gaussian_beta1_d8_s0",
+      "precision": "f32",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 8.759547868400397e-09,
+          "secondary": 4.475827279221104e-09
+        },
+        "physical_max_absolute": 1.7836043753050035e-10,
+        "physical_relative_sse_max": 1.1682640388619881e-23,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "localWDGPCA8",
+      "cached_score_gate_passed": true,
+      "cached_score_vs_direct_max_discrepancy_nats": 2.1600499167107046e-12,
+      "coefficient_affine_relative_sse_max": 2.9217924598243363e-31,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.0001705232809663887,
+          "secondary": 7.278992843148958e-05
+        },
+        "physical_max_absolute": 1.7224967621132237e-06,
+        "physical_relative_sse_max": 1.3950628280736767e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "gaussian_beta1_d8_s1",
+      "precision": "f64",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    },
+    {
+      "arithmetic_replay_vs_float64_physical_deployment": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 9.586347156710174e-06,
+          "secondary": 1.0025541716372673e-05
+        },
+        "physical_max_absolute": 1.4956600835613898e-07,
+        "physical_relative_sse_max": 4.697083493983486e-16,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "bank": "localWDGPCA8",
+      "coefficient_affine_relative_sse_max": 4.697049176258385e-16,
+      "event_count": 97,
+      "fidelity_to_exact_published_float32_finite_templates": {
+        "max_normal_probe_score_discrepancy_nats": {
+          "primary": 0.00016092957970940803,
+          "secondary": 6.335933011079527e-05
+        },
+        "physical_max_absolute": 1.691636470013691e-06,
+        "physical_relative_sse_max": 1.5553793455427477e-15,
+        "score_gate_nats": 0.01,
+        "score_gate_passed": true
+      },
+      "method": "gaussian_beta1_d8_s1",
+      "precision": "f32",
+      "published_template_reference": "Exact stored float32 waveform promoted to float64, external fixed sigma_H, no normalization"
+    }
+  ],
+  "failures_preserved": [],
+  "fixed_probe_hRSS": 3.152225156536252e-22,
+  "observations": 4,
+  "original_compression_artifacts_immutable": true,
+  "prior_archive_train_only": true,
+  "reference_noise_calibration_validated": false,
+  "score_gate_nats": 0.01,
+  "status": "Recommendedfloat64codec passed"
+}

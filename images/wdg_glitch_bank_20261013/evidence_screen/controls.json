@@ -1,0 +1,67 @@
+{
+  "discrete_weights_normalized": true,
+  "gaussian_supported_map": {
+    "coordinate_count": 2048,
+    "covariance": "B B.T supported covariance; exact B+ metric, no diagonal pixel likelihood",
+    "dependent_directions": 1546,
+    "left_inverse_max_error": 4.218847493575595e-15,
+    "operator_sha256": "e590ed161eb4491ce0e9868e79152fc6aea28131ac23b41f53999d9e2eb43204",
+    "raw_gram_identity_max_error": 2.3860301445329628e-12,
+    "reduction_sha256": "4fd058533a02b57fd5d4c6e9485222acb94a3f8369c207fe76cee203f67930e2",
+    "supported_rank": 502
+  },
+  "joint_direct_cholesky_reference_max_error": 2.220446049250313e-16,
+  "native_crop_covariance_dense_control": {
+    "covariance_asymmetry_max": 8.266214440815465e-10,
+    "covariance_replay_relative": 9.790380188349546e-16,
+    "covariance_sha256": "00bfaab1f2de2369670f9b729cbb08a7d741001c7cf2525e2e7bc9a756185850",
+    "dense_toeplitz_max_error": 1.467092447526852e-09,
+    "model": "Crop of stationary periodic 4 s native-PSD process; exact crop/mean/Tukey/all-source leakage",
+    "native_psd_sha256": "7696f69828012e3d16957ad4fef07c24841867118af00eb58bdd5b70915abe59",
+    "rank": 502,
+    "real_noise_adequacy_validated": false,
+    "setup_seconds": 0.03615124999487307,
+    "weighting_psd_sha256": "a9d6b1f517beae40c036c80785c49306bfdab3b0006ca1b7a699d0399b24f716"
+  },
+  "observation_operator_max_error": 3.0444397003392965e-15,
+  "passed": true,
+  "scalar_amplitude_quadrature": [
+    {
+      "absolute_difference": 2.2204460492503128e-16,
+      "analytical_logB": 0.0,
+      "b": 0.0,
+      "direct_quadrature_logB": 2.2204460492503128e-16,
+      "g": 0.0,
+      "posterior_tail_bound": "12-sigma integration, omitted mass below1e-32",
+      "quadrature_error": 9.101910286131212e-13
+    },
+    {
+      "absolute_difference": 5.551115123125783e-17,
+      "analytical_logB": -0.23884353729579108,
+      "b": 0.3,
+      "direct_quadrature_logB": -0.23884353729579114,
+      "g": 0.7,
+      "posterior_tail_bound": "12-sigma integration, omitted mass below1e-32",
+      "quadrature_error": 6.982039196656975e-13
+    },
+    {
+      "absolute_difference": 4.440892098500626e-16,
+      "analytical_logB": 1.1790637828076933,
+      "b": 8.0,
+      "direct_quadrature_logB": 1.1790637828076937,
+      "g": 12.0,
+      "posterior_tail_bound": "12-sigma integration, omitted mass below1e-32",
+      "quadrature_error": 2.524462640307289e-13
+    },
+    {
+      "absolute_difference": 4.440892098500626e-16,
+      "analytical_logB": -2.655176590456811,
+      "b": 40.0,
+      "direct_quadrature_logB": -2.6551765904568105,
+      "g": 1000.0,
+      "posterior_tail_bound": "12-sigma integration, omitted mass below1e-32",
+      "quadrature_error": 2.8774558950266176e-14
+    }
+  ],
+  "sign_duplication_max_error": 4.440892098500626e-16
+}

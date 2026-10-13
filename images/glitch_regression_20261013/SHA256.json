@@ -1,0 +1,219 @@
+{
+  "excluded": "Detector strain, model/bank/shape arrays and full per-case score/statistic tables remain local",
+  "files": {
+    "README.md": {
+      "bytes": 4445,
+      "sha256": "f87ac453c90bad864189d1e89f7cd054fae754593b31f8f373331341899c98c4"
+    },
+    "acceptance.csv": {
+      "bytes": 13678,
+      "sha256": "b173282dcf5ea583f7bade704f1a489956fb5519a8deb5b57dba2cb05e70cc8d"
+    },
+    "comparison_plan.json": {
+      "bytes": 1763,
+      "sha256": "919a5c90086297ac36c2725dfd383a7d159d607cf82b768da4d7a9b996ef9d1c"
+    },
+    "comparison_summary.json": {
+      "bytes": 25161,
+      "sha256": "8ec52942295c096e19ba28272d996924d1c9905b5494d634e860d861df6bdad6"
+    },
+    "coverage.csv": {
+      "bytes": 7254,
+      "sha256": "7dd175ce99cbf06b7e54f497ffdad42631bea16a734882ea8af55abdfbcf97bc"
+    },
+    "display_provenance.json": {
+      "bytes": 284,
+      "sha256": "a820837eb53593d58e1cc3ac07ecebfa7d1748ad729a9b3bde54e5bf431a8af7"
+    },
+    "extraction_diagnosis.json": {
+      "bytes": 21861,
+      "sha256": "552391b89182af0697e75c819954c2becc7a76abdde35bd3eb85aa74246f595f"
+    },
+    "independent_comparison_audit.json": {
+      "bytes": 69670,
+      "sha256": "59536e1c2add85b3f45c53afa6550f3aaa755ce0bc0872a648c0b74fc8716472"
+    },
+    "lineclean_diagnostics.json": {
+      "bytes": 11650,
+      "sha256": "6830e84b8a486d5af4cacf2a2806b2ad31cf79f824746d6f496917924ff6a9a3"
+    },
+    "lineclean_plan.json": {
+      "bytes": 3364,
+      "sha256": "d52346fad9c781a6709840774079f762da887e2a8563e431d6c6145968bf1634"
+    },
+    "physical_ringing.pdf": {
+      "bytes": 59462,
+      "sha256": "46e4784c4e46b8efd8f435f8c39ac9514715e96889fc6aba504d66e4f11e3186"
+    },
+    "physical_ringing.png": {
+      "bytes": 167771,
+      "sha256": "c205f7c02f29a78589c627ac64ac9a5f61038794ecd5efd083153c255ac998ea"
+    },
+    "real_blip_comparison.pdf": {
+      "bytes": 19774,
+      "sha256": "2d1019b826840f7b0aeae3fc116a158b78942c22ce60a24633c2b56f7022cc53"
+    },
+    "real_blip_comparison.png": {
+      "bytes": 68820,
+      "sha256": "e0e1349649fcf4a80c0517c5ae3d4d2a50dff978a8c90b4bedcc0772462d8484"
+    },
+    "released/amplitude_width_acceptance.csv": {
+      "bytes": 72222,
+      "sha256": "6747075df59c97d8d0caafa98692b63d83f1010d09b4b72349c125532628f5d3"
+    },
+    "released/amplitude_width_display.json": {
+      "bytes": 880,
+      "sha256": "5acb4750fc6fc20299cf000cf813189ed889b7710da821a23a0dc8c8245d3e67"
+    },
+    "released/amplitude_width_plan.json": {
+      "bytes": 1927,
+      "sha256": "17703574a1e08302689232a95b221637fc4f181f12d89e326c01a01919ec7c23"
+    },
+    "released/amplitude_width_profile_summary.csv": {
+      "bytes": 1214,
+      "sha256": "b5a8efe008f235bb969132a3f094fbf04a99c16a6232f033043056155b62bc0b"
+    },
+    "released/amplitude_width_summary.json": {
+      "bytes": 23958,
+      "sha256": "db730db37dbd18de4fe5d689ffd9ad8d894e670d66207f4687f516b49556b892"
+    },
+    "released/amplitude_widths.pdf": {
+      "bytes": 29499,
+      "sha256": "d7156eab4c9c5f2173f20ae8e75ca24ad09083ceb09bc312b445058d39e0484b"
+    },
+    "released/amplitude_widths.png": {
+      "bytes": 178110,
+      "sha256": "2cc34906355724032bc423385bad450ec5251926b235a8af4b604986755d1b52"
+    },
+    "released/continuous_fit_plan.json": {
+      "bytes": 5499,
+      "sha256": "fa0806c8f27cf9c0c06a4acf47c7050b2e4501dd0984bc25ca9b9d2d658739b7"
+    },
+    "released/continuous_fit_readout.json": {
+      "bytes": 7816,
+      "sha256": "eb43edf34cbb2a5edd2c0bdc1352b5899ce9f9c12182354ab486fa1792c1e775"
+    },
+    "released/continuous_fit_summary.json": {
+      "bytes": 28932,
+      "sha256": "2f2ddfe7a837370f96aa7b8b0c005f806e53f4f5853aa84fe9eafc4f10d0a0ab"
+    },
+    "released/continuous_fits.csv": {
+      "bytes": 20494,
+      "sha256": "4459405faff1d29a580ac92c3d3120083e0585420c1873aa3e051e800bdefa23"
+    },
+    "released/independent_released_audit.json": {
+      "bytes": 21638,
+      "sha256": "b8347086d177b3124206a24df1ddddba77893fd526b31692cab7cd518170ddd0"
+    },
+    "released/independent_width_audit.json": {
+      "bytes": 78548,
+      "sha256": "acf679788f6d6f7801b7b65ef98d7f12ce1f665908f1d06cc16fc699ea404858"
+    },
+    "released/released_acceptance.csv": {
+      "bytes": 5638,
+      "sha256": "fac5ecee7a4d19695a19251fb2c882f7d37079ed99df0b0c8d68c5c192df0bdc"
+    },
+    "released/released_coverage.csv": {
+      "bytes": 2474,
+      "sha256": "de1017620ebf0a2a3b4e9d40d87248dc7526a28dd7f18e4a3659f31253d77cef"
+    },
+    "released/released_encoded_prior_diagnostic.csv": {
+      "bytes": 500,
+      "sha256": "9c179bfdd444851df07e15d74ff704e3e10d53361e0ef8cb02e89d49f093d9d1"
+    },
+    "released/released_input_freeze.json": {
+      "bytes": 9292,
+      "sha256": "833336313c23c354c289e5781fd049a6821b31a82a8b655924f01fd04e421aab"
+    },
+    "released/released_input_provenance.json": {
+      "bytes": 3907,
+      "sha256": "ff69a50cb56cab4ddef22b9dc16b2ee76678eef19add0025f0c8fce9005d0aae"
+    },
+    "released/released_score_plan.json": {
+      "bytes": 1200,
+      "sha256": "9dd254e87b91e6aa925c87927e75e4d0db1e0775ccd9686224947f1537213cef"
+    },
+    "released/released_score_summary.json": {
+      "bytes": 24075,
+      "sha256": "6b6d75841ee3d3404be7db90cd1c24e28607f4277f1516961790ce0c869519fb"
+    },
+    "released/released_spectral_control.json": {
+      "bytes": 705,
+      "sha256": "d98ee0755ba80a5884a2ff9c637e605de106fd9104c94744f4a328a2ce953afe"
+    },
+    "released/released_spectral_diagnosis.csv": {
+      "bytes": 59723,
+      "sha256": "cfb278432f64c58547d3d641b0c205e617e9ed38b507a27d7e888571243a41c9"
+    },
+    "released/released_spectral_diagnosis.json": {
+      "bytes": 24192,
+      "sha256": "e823463ffa5de8a3cfb486cce49f452ecbae54a91033925d0262a0b4dbc89b8e"
+    },
+    "source/README.md": {
+      "bytes": 18773,
+      "sha256": "55abd039fa28df0b074ef58ead08c6325e55669cc79f31a416b909ee21886c84"
+    },
+    "source/audit_comparison.py": {
+      "bytes": 15145,
+      "sha256": "727904f67b3f98d6ecd8e414fd5e9a18e389e0be53e50496bbf17b26ec409e0f"
+    },
+    "source/audit_released.py": {
+      "bytes": 18429,
+      "sha256": "19a71c732a7d9726762f4825cdd59198d3e7d25508dec1d1c83eb1f6435d6ea4"
+    },
+    "source/audit_widths.py": {
+      "bytes": 11071,
+      "sha256": "b5ac34fd69dcee61751abdb785c20f95e1df4b499f9c5bade97bf2a76a576ad0"
+    },
+    "source/compare.py": {
+      "bytes": 12424,
+      "sha256": "30e24c1c92e1ae69802659c71eb069b610a5dcb6f4a498063bbc7af088277137"
+    },
+    "source/export_wiki.py": {
+      "bytes": 2183,
+      "sha256": "4c7292e31eeaa63c8297b8e74b87cd11385d311a47b8d6e843def21b1d3798e5"
+    },
+    "source/extraction_diagnosis.py": {
+      "bytes": 10832,
+      "sha256": "08ad868346f911ff25540ea0b5a560a21892d96406b4eee77cf1cf964fa9d8a8"
+    },
+    "source/lineclean_counterfactual.py": {
+      "bytes": 9020,
+      "sha256": "cf94beb0ab6d64c4b248e5083537a2434fe138d17d10b6c61d53d2eb69faff47"
+    },
+    "source/plot.py": {
+      "bytes": 3750,
+      "sha256": "0bf7211af8124f981c636dd82380810fe100c70230d15a9fa89538ef3ca86f10"
+    },
+    "source/released_compare.py": {
+      "bytes": 8124,
+      "sha256": "208f222e30a3c42ccde46066e4b8dc2e197eeec4566ee8960da8eb1a5891fe18"
+    },
+    "source/released_fits.py": {
+      "bytes": 17947,
+      "sha256": "276bd37d6fb31a7892d520cf2ffac68b41a5df9d3e5efdc125f4a01041955cc6"
+    },
+    "source/released_inputs.py": {
+      "bytes": 8904,
+      "sha256": "ee777bda3694cc77620dc6921d1497541ee9f01bfd3917b9e427be846fae5a58"
+    },
+    "source/released_plot.py": {
+      "bytes": 3147,
+      "sha256": "02e618cdca3690fbf51ad3ee3e3d52eefe6cb3b24cede4b59d5a0701846819ee"
+    },
+    "source/released_spectral_diagnosis.py": {
+      "bytes": 10209,
+      "sha256": "c708f1b6296b42d90dc8811d9bf562f4ef7f51b98cdabbc2078deb082be130a3"
+    },
+    "source/released_widths.py": {
+      "bytes": 9622,
+      "sha256": "f53b535d57d33e266c5c8591a86bbeb042f5eff434fceb59eb6bb9877a711671"
+    },
+    "span_bounds.csv": {
+      "bytes": 14098,
+      "sha256": "a05dbe6b989fcba4329dc8ad961fc5b550d75456819a265db11a5047fb752a88"
+    }
+  },
+  "local_output": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013",
+  "status": "verified source/scalar/figure snapshot"
+}

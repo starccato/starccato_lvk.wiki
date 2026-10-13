@@ -1,0 +1,22 @@
+{
+  "absolute_logB_errors": {
+    "fourier": 0.00042301136380729076,
+    "gaussian": 0.0004230113638019617
+  },
+  "engine_sha256": "f32b1b4803d9add032702d5b7069694897271461e9cb096129808e9c8a41ba43",
+  "exact_logB": 4.992988596744835,
+  "exact_posterior_mean": [
+    0.4716568027631859,
+    -0.4616204180250091,
+    0.449687406490159,
+    0.8919564571126182
+  ],
+  "importance_status": "importance_gates_passed",
+  "result_sha256": "bb028974dcc868bea00a1d08f2c301d3dcf3d095e296b3ed8f2dd5f814b414e5",
+  "status": "passed",
+  "target": "Normalized N(0,I) latents and N(0,1) nuisance amplitude; amplitude integrated analytically, all latents integrated by IS; exact full Gaussian integral independent of proposal",
+  "weighted_posterior_mean_errors": {
+    "fourier": 0.0006673912183079445,
+    "gaussian": 0.0006673912183078334
+  }
+}

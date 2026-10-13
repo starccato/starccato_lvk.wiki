@@ -1,0 +1,121 @@
+{
+  "archive_bytes": 967465,
+  "archive_path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/released/released_training_shapes.npz",
+  "archive_sha256": "aaef0479f9941651f2adc4e20871e38971cea5b8d11208358663287e4b9be923",
+  "array_schema": {
+    "event_ids": {
+      "dtype": "<U13",
+      "payload_bytes": 5044,
+      "sha256": "c7e0eaefa6be1e914c7d491b1c522f3e3c187d2de3f02eb3386ecf0f9a958b40",
+      "shape": [
+        97
+      ]
+    },
+    "old_standardized_training_cores": {
+      "dtype": "float32",
+      "payload_bytes": 198656,
+      "sha256": "61320ba8fb5d414211c8a1214e524df7a59150402d488ac597ead93594ab1611",
+      "shape": [
+        97,
+        512
+      ]
+    },
+    "released_o2_gengli": {
+      "dtype": "float64",
+      "payload_bytes": 1589248,
+      "sha256": "650ad983ed7a41358b9dbd80b997a5351ca2bba5aec888e51dd6e90ea9fdfe7c",
+      "shape": [
+        97,
+        2048
+      ]
+    },
+    "released_o2_gengli__latents": {
+      "dtype": "float32",
+      "payload_bytes": 1940,
+      "sha256": "647ce4c00afbf4d8258fb2b22dfa629eb48f7dd7e79b85f74dafb4af56e544e8",
+      "shape": [
+        97,
+        5
+      ]
+    },
+    "released_o3_pca8": {
+      "dtype": "float64",
+      "payload_bytes": 1589248,
+      "sha256": "e64410f211b4db938f11bec3d58954699274e184bc22c4d347ff758268c1a83b",
+      "shape": [
+        97,
+        2048
+      ]
+    },
+    "released_o3_pca8__latents": {
+      "dtype": "float32",
+      "payload_bytes": 1940,
+      "sha256": "6b3a9f9163d1c9e8f480fe56eceaafc4eccd37f57dd627f4965828ddb3cff06d",
+      "shape": [
+        97,
+        5
+      ]
+    },
+    "uniform_weights": {
+      "dtype": "float64",
+      "payload_bytes": 776,
+      "sha256": "d4014be6074348788ee012bd698cdc6b9913a7f30ad284e79561c468c1c581a7",
+      "shape": [
+        97
+      ]
+    }
+  },
+  "elapsed_seconds": 0.6949226670039934,
+  "freeze_sha256": "833336313c23c354c289e5781fd049a6821b31a82a8b655924f01fd04e421aab",
+  "models": [
+    {
+      "codes_sha256": "647ce4c00afbf4d8258fb2b22dfa629eb48f7dd7e79b85f74dafb4af56e544e8",
+      "generated_float32_sha256": "476cea9415302e19d9f9ce06f8414f2de5c3c462b609a03a0114ca3446f2f124",
+      "hRSS_max": 1.0000000900954034,
+      "hRSS_min": 0.9999999267203518,
+      "latent_shape": [
+        97,
+        5
+      ],
+      "model_id": "blip_o2_gengli",
+      "model_sha256": "4f7d590bfe5f23f07785fa6b16b68ed8115a8ad1e8333c87341b7731c27c9879",
+      "output_shape": [
+        97,
+        2048
+      ],
+      "post_decoder_normalization_added": false,
+      "raw_generated_zero_mean_max": 3.725290298461914e-08,
+      "release": "v0.4.0",
+      "shape_sha256": "650ad983ed7a41358b9dbd80b997a5351ca2bba5aec888e51dd6e90ea9fdfe7c",
+      "tag": "released_o2_gengli"
+    },
+    {
+      "codes_sha256": "6b3a9f9163d1c9e8f480fe56eceaafc4eccd37f57dd627f4965828ddb3cff06d",
+      "generated_float32_sha256": "bb032491b47a075bfe47bdf9dbbaba63a91f768b8cd4d6fc28d83014cbe5eade",
+      "hRSS_max": 1.0000000887659273,
+      "hRSS_min": 0.999999900830236,
+      "latent_shape": [
+        97,
+        5
+      ],
+      "model_id": "blip_o3_pca8",
+      "model_sha256": "b8b70912267e4853eea5dbda974bbdcb70b89474d6b87d651d8ecf872ddb75f5",
+      "output_shape": [
+        97,
+        2048
+      ],
+      "post_decoder_normalization_added": false,
+      "raw_generated_zero_mean_max": 1.6763806343078613e-08,
+      "release": "v0.5.0",
+      "shape_sha256": "e64410f211b4db938f11bec3d58954699274e184bc22c4d347ff758268c1a83b",
+      "tag": "released_o3_pca8"
+    }
+  ],
+  "no_retraining_or_existing_artifact_changes": true,
+  "no_score_comparisons": true,
+  "payload_bytes": 3386852,
+  "prior_scope": "Matched97 empirical encoder-code diagnostic for exact released decoders; no continuous-prior evidence claim",
+  "status": "released_training_inputs_complete",
+  "training_index_count": 97,
+  "validation_templates_in_prior": false
+}

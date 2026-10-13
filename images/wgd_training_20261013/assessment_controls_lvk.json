@@ -1,0 +1,16 @@
+{
+  "scope": "Synthetic assessment metric/fold controls only; no development waveform values read",
+  "metric_max_error": 0.0,
+  "folded_hybrid_relative_difference_max": 4.782966635830849e-14,
+  "metric_gate": 1e-10,
+  "folded_gate": 1e-06,
+  "passed": true,
+  "assessment_source_sha256": "4a4bd649d62d26cffd1b8ef72531da7d2760475b944a6ebe93bdf62917c7819b",
+  "runtime": {
+    "python": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/.venv/bin/python3",
+    "jax": "0.11.0",
+    "numpy": "2.5.1",
+    "wdm_source": "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/__init__.py",
+    "environment": "Existing nested starccato_lvk uv --no-sync plus read-only WDM source PYTHONPATH"
+  }
+}

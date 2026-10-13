@@ -1,0 +1,2483 @@
+{
+  "audit_source_sha256": "727904f67b3f98d6ecd8e414fd5e9a18e389e0be53e50496bbf17b26ec409e0f",
+  "comparison_plan_sha256": "919a5c90086297ac36c2725dfd383a7d159d607cf82b768da4d7a9b996ef9d1c",
+  "elapsed_seconds": 3.9330862080023508,
+  "existing_artifacts_unchanged": true,
+  "geometry_replay": {
+    "covariance": "Independent dense native Toeplitz and direct sinusoid/mean/Tukey observation matrix",
+    "coverage": [
+      {
+        "best_absolute_overlap": 0.42363884764604015,
+        "model": "new_global_original",
+        "psd_group": 0,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.45215345363009557,
+        "model": "new_local_original",
+        "psd_group": 0,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.5020803140433461,
+        "model": "old_narrow_training_cores",
+        "psd_group": 0,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.5033448919137417,
+        "model": "old_grouped_pca8_reconstruction",
+        "psd_group": 0,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.43990950624302455,
+        "model": "old_grouped_vae5_reconstruction",
+        "psd_group": 0,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.44656228944628323,
+        "model": "new_global_lineclean",
+        "psd_group": 0,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.4851274852180441,
+        "model": "new_local_lineclean",
+        "psd_group": 0,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.4898096775662272,
+        "model": "signal__original",
+        "psd_group": 0,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.20362065449917896,
+        "model": "new_global_original",
+        "psd_group": 0,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.23718218343544367,
+        "model": "new_local_original",
+        "psd_group": 0,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.18245442140833767,
+        "model": "old_narrow_training_cores",
+        "psd_group": 0,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.15015941518273612,
+        "model": "old_grouped_pca8_reconstruction",
+        "psd_group": 0,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.1390296797125002,
+        "model": "old_grouped_vae5_reconstruction",
+        "psd_group": 0,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.1736478410385049,
+        "model": "new_global_lineclean",
+        "psd_group": 0,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.18480541795346606,
+        "model": "new_local_lineclean",
+        "psd_group": 0,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.6310432000159119,
+        "model": "signal__original",
+        "psd_group": 0,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.42551960924663235,
+        "model": "new_global_original",
+        "psd_group": 1,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.45054166068365203,
+        "model": "new_local_original",
+        "psd_group": 1,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.4991965470559925,
+        "model": "old_narrow_training_cores",
+        "psd_group": 1,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.4996697069061675,
+        "model": "old_grouped_pca8_reconstruction",
+        "psd_group": 1,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.4350347524845232,
+        "model": "old_grouped_vae5_reconstruction",
+        "psd_group": 1,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.441718246818059,
+        "model": "new_global_lineclean",
+        "psd_group": 1,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.4788415881908817,
+        "model": "new_local_lineclean",
+        "psd_group": 1,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.4829876981433614,
+        "model": "signal__original",
+        "psd_group": 1,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.20826547579138005,
+        "model": "new_global_original",
+        "psd_group": 1,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.23632718964878113,
+        "model": "new_local_original",
+        "psd_group": 1,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.17373698510783753,
+        "model": "old_narrow_training_cores",
+        "psd_group": 1,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.14170490614515469,
+        "model": "old_grouped_pca8_reconstruction",
+        "psd_group": 1,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.13287237583242179,
+        "model": "old_grouped_vae5_reconstruction",
+        "psd_group": 1,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.16633718406834427,
+        "model": "new_global_lineclean",
+        "psd_group": 1,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.17345220364588848,
+        "model": "new_local_lineclean",
+        "psd_group": 1,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.630509227524706,
+        "model": "signal__original",
+        "psd_group": 1,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.429298532287798,
+        "model": "new_global_original",
+        "psd_group": 2,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.4542004833656342,
+        "model": "new_local_original",
+        "psd_group": 2,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.5027906441477843,
+        "model": "old_narrow_training_cores",
+        "psd_group": 2,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.5034795460221831,
+        "model": "old_grouped_pca8_reconstruction",
+        "psd_group": 2,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.43956276652668086,
+        "model": "old_grouped_vae5_reconstruction",
+        "psd_group": 2,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.4455839091581006,
+        "model": "new_global_lineclean",
+        "psd_group": 2,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.482670916573656,
+        "model": "new_local_lineclean",
+        "psd_group": 2,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.48810275285396215,
+        "model": "signal__original",
+        "psd_group": 2,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.20472892058276368,
+        "model": "new_global_original",
+        "psd_group": 2,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.23935702040822013,
+        "model": "new_local_original",
+        "psd_group": 2,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.18547035186727706,
+        "model": "old_narrow_training_cores",
+        "psd_group": 2,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.14390887687044945,
+        "model": "old_grouped_pca8_reconstruction",
+        "psd_group": 2,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.12859270280564294,
+        "model": "old_grouped_vae5_reconstruction",
+        "psd_group": 2,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.17043652369596057,
+        "model": "new_global_lineclean",
+        "psd_group": 2,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.18758039930890735,
+        "model": "new_local_lineclean",
+        "psd_group": 2,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.636810523288816,
+        "model": "signal__original",
+        "psd_group": 2,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.4202915091048383,
+        "model": "new_global_original",
+        "psd_group": 3,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.44447692171347325,
+        "model": "new_local_original",
+        "psd_group": 3,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.49568143046815366,
+        "model": "old_narrow_training_cores",
+        "psd_group": 3,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.49481747279828636,
+        "model": "old_grouped_pca8_reconstruction",
+        "psd_group": 3,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.43068210105544535,
+        "model": "old_grouped_vae5_reconstruction",
+        "psd_group": 3,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.43786645219945125,
+        "model": "new_global_lineclean",
+        "psd_group": 3,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.47227450403175036,
+        "model": "new_local_lineclean",
+        "psd_group": 3,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.4794778255201692,
+        "model": "signal__original",
+        "psd_group": 3,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.2001409245189432,
+        "model": "new_global_original",
+        "psd_group": 3,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.23225121360052098,
+        "model": "new_local_original",
+        "psd_group": 3,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.1841325562911267,
+        "model": "old_narrow_training_cores",
+        "psd_group": 3,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.14086200548042624,
+        "model": "old_grouped_pca8_reconstruction",
+        "psd_group": 3,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.13058671991629803,
+        "model": "old_grouped_vae5_reconstruction",
+        "psd_group": 3,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.170703606082061,
+        "model": "new_global_lineclean",
+        "psd_group": 3,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.1870489163003531,
+        "model": "new_local_lineclean",
+        "psd_group": 3,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.6321310189963989,
+        "model": "signal__original",
+        "psd_group": 3,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.4461086693892539,
+        "model": "new_global_original",
+        "psd_group": 4,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.4793394145549136,
+        "model": "new_local_original",
+        "psd_group": 4,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.5110971911783221,
+        "model": "old_narrow_training_cores",
+        "psd_group": 4,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.5094805990192421,
+        "model": "old_grouped_pca8_reconstruction",
+        "psd_group": 4,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.4447859080229457,
+        "model": "old_grouped_vae5_reconstruction",
+        "psd_group": 4,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.4500882683545733,
+        "model": "new_global_lineclean",
+        "psd_group": 4,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.48369132342347704,
+        "model": "new_local_lineclean",
+        "psd_group": 4,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.4937224919781284,
+        "model": "signal__original",
+        "psd_group": 4,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.11652775642428014,
+        "model": "new_global_original",
+        "psd_group": 4,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.14662415105433266,
+        "model": "new_local_original",
+        "psd_group": 4,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.13137165217226054,
+        "model": "old_narrow_training_cores",
+        "psd_group": 4,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.12295637966200022,
+        "model": "old_grouped_pca8_reconstruction",
+        "psd_group": 4,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.09993418533158223,
+        "model": "old_grouped_vae5_reconstruction",
+        "psd_group": 4,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.13525596383011743,
+        "model": "new_global_lineclean",
+        "psd_group": 4,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.1377411223517781,
+        "model": "new_local_lineclean",
+        "psd_group": 4,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.6217769795399529,
+        "model": "signal__original",
+        "psd_group": 4,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.4505762261003339,
+        "model": "new_global_original",
+        "psd_group": 5,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.48544329641481565,
+        "model": "new_local_original",
+        "psd_group": 5,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.5102270127510776,
+        "model": "old_narrow_training_cores",
+        "psd_group": 5,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.5089321055208189,
+        "model": "old_grouped_pca8_reconstruction",
+        "psd_group": 5,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.44735177941536014,
+        "model": "old_grouped_vae5_reconstruction",
+        "psd_group": 5,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.4539068852712275,
+        "model": "new_global_lineclean",
+        "psd_group": 5,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.4885966456935814,
+        "model": "new_local_lineclean",
+        "psd_group": 5,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.49766098943264886,
+        "model": "signal__original",
+        "psd_group": 5,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.1306922782203817,
+        "model": "new_global_original",
+        "psd_group": 5,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.15809904813148326,
+        "model": "new_local_original",
+        "psd_group": 5,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.14279397268928118,
+        "model": "old_narrow_training_cores",
+        "psd_group": 5,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.11902892274974787,
+        "model": "old_grouped_pca8_reconstruction",
+        "psd_group": 5,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.11390793273578138,
+        "model": "old_grouped_vae5_reconstruction",
+        "psd_group": 5,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.13885499542046567,
+        "model": "new_global_lineclean",
+        "psd_group": 5,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.14178870277375097,
+        "model": "new_local_lineclean",
+        "psd_group": 5,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.6195316230903513,
+        "model": "signal__original",
+        "psd_group": 5,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.4516362964500461,
+        "model": "new_global_original",
+        "psd_group": 6,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.4859054522646402,
+        "model": "new_local_original",
+        "psd_group": 6,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.5154498308017609,
+        "model": "old_narrow_training_cores",
+        "psd_group": 6,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.5145350968614959,
+        "model": "old_grouped_pca8_reconstruction",
+        "psd_group": 6,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.4528421898552418,
+        "model": "old_grouped_vae5_reconstruction",
+        "psd_group": 6,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.458158448822844,
+        "model": "new_global_lineclean",
+        "psd_group": 6,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.4929649565101444,
+        "model": "new_local_lineclean",
+        "psd_group": 6,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.5025015700766365,
+        "model": "signal__original",
+        "psd_group": 6,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.13364137687738176,
+        "model": "new_global_original",
+        "psd_group": 6,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.1586636562447716,
+        "model": "new_local_original",
+        "psd_group": 6,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.14688100064226292,
+        "model": "old_narrow_training_cores",
+        "psd_group": 6,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.12135070253017062,
+        "model": "old_grouped_pca8_reconstruction",
+        "psd_group": 6,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.11927063049468165,
+        "model": "old_grouped_vae5_reconstruction",
+        "psd_group": 6,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.13835101699434182,
+        "model": "new_global_lineclean",
+        "psd_group": 6,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.13696854757259844,
+        "model": "new_local_lineclean",
+        "psd_group": 6,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.6198694671041602,
+        "model": "signal__original",
+        "psd_group": 6,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.4460152328701224,
+        "model": "new_global_original",
+        "psd_group": 7,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.47970495969303445,
+        "model": "new_local_original",
+        "psd_group": 7,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.5130356319229372,
+        "model": "old_narrow_training_cores",
+        "psd_group": 7,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.5114355893052388,
+        "model": "old_grouped_pca8_reconstruction",
+        "psd_group": 7,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.4467409710084181,
+        "model": "old_grouped_vae5_reconstruction",
+        "psd_group": 7,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.4507328829399096,
+        "model": "new_global_lineclean",
+        "psd_group": 7,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.4847556916749291,
+        "model": "new_local_lineclean",
+        "psd_group": 7,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.49514453603641817,
+        "model": "signal__original",
+        "psd_group": 7,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.1390857961077774,
+        "model": "new_global_original",
+        "psd_group": 7,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.17148302215914704,
+        "model": "new_local_original",
+        "psd_group": 7,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.12556293722215917,
+        "model": "old_narrow_training_cores",
+        "psd_group": 7,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.1068728291758174,
+        "model": "old_grouped_pca8_reconstruction",
+        "psd_group": 7,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.10124367385062731,
+        "model": "old_grouped_vae5_reconstruction",
+        "psd_group": 7,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.12232817540424502,
+        "model": "new_global_lineclean",
+        "psd_group": 7,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.1304087004848616,
+        "model": "new_local_lineclean",
+        "psd_group": 7,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.6229266099049799,
+        "model": "signal__original",
+        "psd_group": 7,
+        "truth": "CCSN"
+      }
+    ],
+    "coverage_max_absolute_error": 1.4786301627545129e-09,
+    "coverage_rows": 128,
+    "detector_strain_read": false,
+    "final_or_evaluation_inputs_read": false,
+    "span_bounds": [
+      {
+        "best_span_overlap": 0.6744728713423379,
+        "model": "old_grouped_pca8",
+        "psd_group": 0,
+        "rank": 8,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.4307970007869842,
+        "model": "new_globalPCA8_shape_pca8",
+        "psd_group": 0,
+        "rank": 8,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.5043443707752125,
+        "model": "new_globalPCA8_shape_pca16",
+        "psd_group": 0,
+        "rank": 16,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.5294854072362684,
+        "model": "new_globalPCA8_shape_pca32",
+        "psd_group": 0,
+        "rank": 32,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.48051936459757744,
+        "model": "new_localWDGPCA8_shape_pca8",
+        "psd_group": 0,
+        "rank": 8,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.5788749544431053,
+        "model": "new_localWDGPCA8_shape_pca16",
+        "psd_group": 0,
+        "rank": 16,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.6710651782717636,
+        "model": "new_localWDGPCA8_shape_pca32",
+        "psd_group": 0,
+        "rank": 32,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.2183717422738141,
+        "model": "old_grouped_pca8",
+        "psd_group": 0,
+        "rank": 8,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.23293662118088845,
+        "model": "new_globalPCA8_shape_pca8",
+        "psd_group": 0,
+        "rank": 8,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.3064952389754997,
+        "model": "new_globalPCA8_shape_pca16",
+        "psd_group": 0,
+        "rank": 16,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.35132492346350885,
+        "model": "new_globalPCA8_shape_pca32",
+        "psd_group": 0,
+        "rank": 32,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.22938071448873026,
+        "model": "new_localWDGPCA8_shape_pca8",
+        "psd_group": 0,
+        "rank": 8,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.2901586273685319,
+        "model": "new_localWDGPCA8_shape_pca16",
+        "psd_group": 0,
+        "rank": 16,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.3772465299143698,
+        "model": "new_localWDGPCA8_shape_pca32",
+        "psd_group": 0,
+        "rank": 32,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.6717772689632104,
+        "model": "old_grouped_pca8",
+        "psd_group": 1,
+        "rank": 8,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.42749020371199636,
+        "model": "new_globalPCA8_shape_pca8",
+        "psd_group": 1,
+        "rank": 8,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.5104585347786761,
+        "model": "new_globalPCA8_shape_pca16",
+        "psd_group": 1,
+        "rank": 16,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.5338383680297132,
+        "model": "new_globalPCA8_shape_pca32",
+        "psd_group": 1,
+        "rank": 32,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.4981293904826477,
+        "model": "new_localWDGPCA8_shape_pca8",
+        "psd_group": 1,
+        "rank": 8,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.578431357427501,
+        "model": "new_localWDGPCA8_shape_pca16",
+        "psd_group": 1,
+        "rank": 16,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.6812246779221323,
+        "model": "new_localWDGPCA8_shape_pca32",
+        "psd_group": 1,
+        "rank": 32,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.22334556965183724,
+        "model": "old_grouped_pca8",
+        "psd_group": 1,
+        "rank": 8,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.24224304494889726,
+        "model": "new_globalPCA8_shape_pca8",
+        "psd_group": 1,
+        "rank": 8,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.31354770267099,
+        "model": "new_globalPCA8_shape_pca16",
+        "psd_group": 1,
+        "rank": 16,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.36850290317318696,
+        "model": "new_globalPCA8_shape_pca32",
+        "psd_group": 1,
+        "rank": 32,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.24336938887369178,
+        "model": "new_localWDGPCA8_shape_pca8",
+        "psd_group": 1,
+        "rank": 8,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.296478112470082,
+        "model": "new_localWDGPCA8_shape_pca16",
+        "psd_group": 1,
+        "rank": 16,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.37791147974085704,
+        "model": "new_localWDGPCA8_shape_pca32",
+        "psd_group": 1,
+        "rank": 32,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.6754811552195338,
+        "model": "old_grouped_pca8",
+        "psd_group": 2,
+        "rank": 8,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.4408414988853405,
+        "model": "new_globalPCA8_shape_pca8",
+        "psd_group": 2,
+        "rank": 8,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.5153475297416211,
+        "model": "new_globalPCA8_shape_pca16",
+        "psd_group": 2,
+        "rank": 16,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.5397214001524466,
+        "model": "new_globalPCA8_shape_pca32",
+        "psd_group": 2,
+        "rank": 32,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.4970120013488792,
+        "model": "new_localWDGPCA8_shape_pca8",
+        "psd_group": 2,
+        "rank": 8,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.5819313630492299,
+        "model": "new_localWDGPCA8_shape_pca16",
+        "psd_group": 2,
+        "rank": 16,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.6825290139324857,
+        "model": "new_localWDGPCA8_shape_pca32",
+        "psd_group": 2,
+        "rank": 32,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.23804805064239992,
+        "model": "old_grouped_pca8",
+        "psd_group": 2,
+        "rank": 8,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.23565560830522264,
+        "model": "new_globalPCA8_shape_pca8",
+        "psd_group": 2,
+        "rank": 8,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.3179755607959688,
+        "model": "new_globalPCA8_shape_pca16",
+        "psd_group": 2,
+        "rank": 16,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.3554329618992206,
+        "model": "new_globalPCA8_shape_pca32",
+        "psd_group": 2,
+        "rank": 32,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.23795546846116367,
+        "model": "new_localWDGPCA8_shape_pca8",
+        "psd_group": 2,
+        "rank": 8,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.3025686913565501,
+        "model": "new_localWDGPCA8_shape_pca16",
+        "psd_group": 2,
+        "rank": 16,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.38405063517707694,
+        "model": "new_localWDGPCA8_shape_pca32",
+        "psd_group": 2,
+        "rank": 32,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.669286106434323,
+        "model": "old_grouped_pca8",
+        "psd_group": 3,
+        "rank": 8,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.4278801021381947,
+        "model": "new_globalPCA8_shape_pca8",
+        "psd_group": 3,
+        "rank": 8,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.5037970422162305,
+        "model": "new_globalPCA8_shape_pca16",
+        "psd_group": 3,
+        "rank": 16,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.531101548983678,
+        "model": "new_globalPCA8_shape_pca32",
+        "psd_group": 3,
+        "rank": 32,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.4824497325278085,
+        "model": "new_localWDGPCA8_shape_pca8",
+        "psd_group": 3,
+        "rank": 8,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.5718643019322922,
+        "model": "new_localWDGPCA8_shape_pca16",
+        "psd_group": 3,
+        "rank": 16,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.6760255639323282,
+        "model": "new_localWDGPCA8_shape_pca32",
+        "psd_group": 3,
+        "rank": 32,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.2312064515086175,
+        "model": "old_grouped_pca8",
+        "psd_group": 3,
+        "rank": 8,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.24165690359673817,
+        "model": "new_globalPCA8_shape_pca8",
+        "psd_group": 3,
+        "rank": 8,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.3211255164053201,
+        "model": "new_globalPCA8_shape_pca16",
+        "psd_group": 3,
+        "rank": 16,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.36880496385891515,
+        "model": "new_globalPCA8_shape_pca32",
+        "psd_group": 3,
+        "rank": 32,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.23484244764191306,
+        "model": "new_localWDGPCA8_shape_pca8",
+        "psd_group": 3,
+        "rank": 8,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.3024644341851894,
+        "model": "new_localWDGPCA8_shape_pca16",
+        "psd_group": 3,
+        "rank": 16,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.3830554108105103,
+        "model": "new_localWDGPCA8_shape_pca32",
+        "psd_group": 3,
+        "rank": 32,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.6744547164170525,
+        "model": "old_grouped_pca8",
+        "psd_group": 4,
+        "rank": 8,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.4763554137474762,
+        "model": "new_globalPCA8_shape_pca8",
+        "psd_group": 4,
+        "rank": 8,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.5288036400078389,
+        "model": "new_globalPCA8_shape_pca16",
+        "psd_group": 4,
+        "rank": 16,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.5450360414687931,
+        "model": "new_globalPCA8_shape_pca32",
+        "psd_group": 4,
+        "rank": 32,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.5075179691857683,
+        "model": "new_localWDGPCA8_shape_pca8",
+        "psd_group": 4,
+        "rank": 8,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.5677928676211605,
+        "model": "new_localWDGPCA8_shape_pca16",
+        "psd_group": 4,
+        "rank": 16,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.671018908038355,
+        "model": "new_localWDGPCA8_shape_pca32",
+        "psd_group": 4,
+        "rank": 32,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.19152350088389605,
+        "model": "old_grouped_pca8",
+        "psd_group": 4,
+        "rank": 8,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.15176923737855272,
+        "model": "new_globalPCA8_shape_pca8",
+        "psd_group": 4,
+        "rank": 8,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.26007796455211835,
+        "model": "new_globalPCA8_shape_pca16",
+        "psd_group": 4,
+        "rank": 16,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.36287827258385996,
+        "model": "new_globalPCA8_shape_pca32",
+        "psd_group": 4,
+        "rank": 32,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.14794871740095908,
+        "model": "new_localWDGPCA8_shape_pca8",
+        "psd_group": 4,
+        "rank": 8,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.26150310545138566,
+        "model": "new_localWDGPCA8_shape_pca16",
+        "psd_group": 4,
+        "rank": 16,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.3161838473241026,
+        "model": "new_localWDGPCA8_shape_pca32",
+        "psd_group": 4,
+        "rank": 32,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.6760902298222266,
+        "model": "old_grouped_pca8",
+        "psd_group": 5,
+        "rank": 8,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.481820993662448,
+        "model": "new_globalPCA8_shape_pca8",
+        "psd_group": 5,
+        "rank": 8,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.5353699900101124,
+        "model": "new_globalPCA8_shape_pca16",
+        "psd_group": 5,
+        "rank": 16,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.5513559925412865,
+        "model": "new_globalPCA8_shape_pca32",
+        "psd_group": 5,
+        "rank": 32,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.5191685845856955,
+        "model": "new_localWDGPCA8_shape_pca8",
+        "psd_group": 5,
+        "rank": 8,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.5875229710316985,
+        "model": "new_localWDGPCA8_shape_pca16",
+        "psd_group": 5,
+        "rank": 16,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.6804272371383396,
+        "model": "new_localWDGPCA8_shape_pca32",
+        "psd_group": 5,
+        "rank": 32,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.1937287764714648,
+        "model": "old_grouped_pca8",
+        "psd_group": 5,
+        "rank": 8,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.1805439657446335,
+        "model": "new_globalPCA8_shape_pca8",
+        "psd_group": 5,
+        "rank": 8,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.28326066728360927,
+        "model": "new_globalPCA8_shape_pca16",
+        "psd_group": 5,
+        "rank": 16,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.37654070124486316,
+        "model": "new_globalPCA8_shape_pca32",
+        "psd_group": 5,
+        "rank": 32,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.18441207121622658,
+        "model": "new_localWDGPCA8_shape_pca8",
+        "psd_group": 5,
+        "rank": 8,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.2778121139049515,
+        "model": "new_localWDGPCA8_shape_pca16",
+        "psd_group": 5,
+        "rank": 16,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.3329724622110272,
+        "model": "new_localWDGPCA8_shape_pca32",
+        "psd_group": 5,
+        "rank": 32,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.681786213367587,
+        "model": "old_grouped_pca8",
+        "psd_group": 6,
+        "rank": 8,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.4819697520076379,
+        "model": "new_globalPCA8_shape_pca8",
+        "psd_group": 6,
+        "rank": 8,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.5337565030424929,
+        "model": "new_globalPCA8_shape_pca16",
+        "psd_group": 6,
+        "rank": 16,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.5496891873143721,
+        "model": "new_globalPCA8_shape_pca32",
+        "psd_group": 6,
+        "rank": 32,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.5136969598079612,
+        "model": "new_localWDGPCA8_shape_pca8",
+        "psd_group": 6,
+        "rank": 8,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.5796533093275893,
+        "model": "new_localWDGPCA8_shape_pca16",
+        "psd_group": 6,
+        "rank": 16,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.6750484881524936,
+        "model": "new_localWDGPCA8_shape_pca32",
+        "psd_group": 6,
+        "rank": 32,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.19033698726450754,
+        "model": "old_grouped_pca8",
+        "psd_group": 6,
+        "rank": 8,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.15801041922070622,
+        "model": "new_globalPCA8_shape_pca8",
+        "psd_group": 6,
+        "rank": 8,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.2648427728832573,
+        "model": "new_globalPCA8_shape_pca16",
+        "psd_group": 6,
+        "rank": 16,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.3761937392106954,
+        "model": "new_globalPCA8_shape_pca32",
+        "psd_group": 6,
+        "rank": 32,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.16545437769328425,
+        "model": "new_localWDGPCA8_shape_pca8",
+        "psd_group": 6,
+        "rank": 8,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.2630879721619247,
+        "model": "new_localWDGPCA8_shape_pca16",
+        "psd_group": 6,
+        "rank": 16,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.3169258134760259,
+        "model": "new_localWDGPCA8_shape_pca32",
+        "psd_group": 6,
+        "rank": 32,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.676087199960001,
+        "model": "old_grouped_pca8",
+        "psd_group": 7,
+        "rank": 8,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.47311772986149664,
+        "model": "new_globalPCA8_shape_pca8",
+        "psd_group": 7,
+        "rank": 8,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.5247627019964362,
+        "model": "new_globalPCA8_shape_pca16",
+        "psd_group": 7,
+        "rank": 16,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.5483674531999563,
+        "model": "new_globalPCA8_shape_pca32",
+        "psd_group": 7,
+        "rank": 32,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.5036367665797119,
+        "model": "new_localWDGPCA8_shape_pca8",
+        "psd_group": 7,
+        "rank": 8,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.5689503365349808,
+        "model": "new_localWDGPCA8_shape_pca16",
+        "psd_group": 7,
+        "rank": 16,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.6676288116275048,
+        "model": "new_localWDGPCA8_shape_pca32",
+        "psd_group": 7,
+        "rank": 32,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_span_overlap": 0.18177789866768657,
+        "model": "old_grouped_pca8",
+        "psd_group": 7,
+        "rank": 8,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.16886022388418642,
+        "model": "new_globalPCA8_shape_pca8",
+        "psd_group": 7,
+        "rank": 8,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.27643770274389423,
+        "model": "new_globalPCA8_shape_pca16",
+        "psd_group": 7,
+        "rank": 16,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.3884718326708246,
+        "model": "new_globalPCA8_shape_pca32",
+        "psd_group": 7,
+        "rank": 32,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.16378608299343447,
+        "model": "new_localWDGPCA8_shape_pca8",
+        "psd_group": 7,
+        "rank": 8,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.27221730437628666,
+        "model": "new_localWDGPCA8_shape_pca16",
+        "psd_group": 7,
+        "rank": 16,
+        "truth": "CCSN"
+      },
+      {
+        "best_span_overlap": 0.32939913633815,
+        "model": "new_localWDGPCA8_shape_pca32",
+        "psd_group": 7,
+        "rank": 32,
+        "truth": "CCSN"
+      }
+    ],
+    "span_max_absolute_error": 2.9446464988591714e-09,
+    "span_rows": 112,
+    "waveform_roles_read": [
+      "train",
+      "first_checkpoint_validation_control"
+    ]
+  },
+  "limitations": [
+    "All real observations are reused development data; scalar-score replay does not rerun every evidence integration",
+    "Old-model finite empirical prior is not continuous VAE evidence",
+    "Prior-free span overlap is an unbounded representation upper bound",
+    "Line removal does not by itself establish morphology coverage or calibrated real-noise inference"
+  ],
+  "old_inputs": {
+    "PCA_projection": "Independent QR of singular-scaled saved basis; matches comparison pseudoinverse",
+    "decoder_intrinsic_normalization_retained": true,
+    "empirical_encoder_codes_exact": true,
+    "exact_embedded_input_hash_matches": true,
+    "fixed_unitRMS_to_hRSS_scale": 2.8284271247461903,
+    "model_sha256": "8ccd85d7cea6d6b6125c47e6e5e6b4a4cd1fa5024ead291e370793b784870468",
+    "no_extra_output_normalization": true,
+    "norms": {
+      "old_grouped_pca8_reconstruction": {
+        "max": 0.9986539597741253,
+        "min": 0.908170662329037
+      },
+      "old_grouped_vae5_reconstruction": {
+        "max": 1.0000001182365643,
+        "min": 0.9999999207234237
+      },
+      "old_narrow_training_cores": {
+        "max": 1.0000000221028484,
+        "min": 0.9999999788391222
+      }
+    },
+    "padding": [
+      768,
+      1280
+    ],
+    "sign_pairs_and_order_exact": true,
+    "standardized_float32_training_hash": "268472520dcc0fab872ea755b4ee2e5798c02ed5c60134e1a5d92bf988e73db9",
+    "template_replay_max_errors": {
+      "old_grouped_pca8_reconstruction": 1.1013412404281553e-13,
+      "old_grouped_vae5_reconstruction": 0.0,
+      "old_narrow_training_cores": 0.0
+    },
+    "training_shape": [
+      194,
+      512
+    ],
+    "unique_training_events": 97
+  },
+  "preserved_inputs": {
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/acceptance.csv": "b173282dcf5ea583f7bade704f1a489956fb5519a8deb5b57dba2cb05e70cc8d",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/comparison_plan.json": "919a5c90086297ac36c2725dfd383a7d159d607cf82b768da4d7a9b996ef9d1c",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/comparison_summary.json": "8ec52942295c096e19ba28272d996924d1c9905b5494d634e860d861df6bdad6",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/comparison_training_shapes.npz": "40dd0966bd99e7fad33c55e53629c4043eb2d79d8d4cfa968f0c076d59e82a24",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/coverage.csv": "7dd175ce99cbf06b7e54f497ffdad42631bea16a734882ea8af55abdfbcf97bc",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/scores.csv": "07fda8b21b6954688c50c4813fcb94e1c6efde110d0ebb511d0659633f1eda75",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/span_bounds.csv": "a05dbe6b989fcba4329dc8ad961fc5b550d75456819a265db11a5047fb752a88",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/statistics.csv": "4f5c06f593597537064d5a7b68a93abdf124201952bd635b5ea3f1b198b8b07f",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/glitch_regression_20261013/compare.py": "30e24c1c92e1ae69802659c71eb069b610a5dcb6f4a498063bbc7af088277137"
+  },
+  "scalar_replay": {
+    "acceptance": [
+      {
+        "accepted": 6,
+        "calibration_accepts": 12,
+        "kind": "noise",
+        "model": "new_global_original",
+        "nominal_snr": 0.0,
+        "role": "confirmation",
+        "threshold": -1.4397892547132187,
+        "trials": 128
+      },
+      {
+        "accepted": 121,
+        "calibration_accepts": 12,
+        "kind": "signal",
+        "model": "new_global_original",
+        "nominal_snr": 6.0,
+        "role": "confirmation",
+        "threshold": -1.4397892547132187,
+        "trials": 128
+      },
+      {
+        "accepted": 128,
+        "calibration_accepts": 12,
+        "kind": "signal",
+        "model": "new_global_original",
+        "nominal_snr": 10.0,
+        "role": "confirmation",
+        "threshold": -1.4397892547132187,
+        "trials": 128
+      },
+      {
+        "accepted": 128,
+        "calibration_accepts": 12,
+        "kind": "signal",
+        "model": "new_global_original",
+        "nominal_snr": 20.0,
+        "role": "confirmation",
+        "threshold": -1.4397892547132187,
+        "trials": 128
+      },
+      {
+        "accepted": 88,
+        "calibration_accepts": 12,
+        "kind": "glitch",
+        "model": "new_global_original",
+        "nominal_snr": 6.0,
+        "role": "confirmation",
+        "threshold": -1.4397892547132187,
+        "trials": 128
+      },
+      {
+        "accepted": 123,
+        "calibration_accepts": 12,
+        "kind": "glitch",
+        "model": "new_global_original",
+        "nominal_snr": 10.0,
+        "role": "confirmation",
+        "threshold": -1.4397892547132187,
+        "trials": 128
+      },
+      {
+        "accepted": 128,
+        "calibration_accepts": 12,
+        "kind": "glitch",
+        "model": "new_global_original",
+        "nominal_snr": 20.0,
+        "role": "confirmation",
+        "threshold": -1.4397892547132187,
+        "trials": 128
+      },
+      {
+        "accepted": 125,
+        "calibration_accepts": 12,
+        "kind": "overlap",
+        "model": "new_global_original",
+        "nominal_snr": 6.0,
+        "role": "confirmation",
+        "threshold": -1.4397892547132187,
+        "trials": 128
+      },
+      {
+        "accepted": 128,
+        "calibration_accepts": 12,
+        "kind": "overlap",
+        "model": "new_global_original",
+        "nominal_snr": 10.0,
+        "role": "confirmation",
+        "threshold": -1.4397892547132187,
+        "trials": 128
+      },
+      {
+        "accepted": 128,
+        "calibration_accepts": 12,
+        "kind": "overlap",
+        "model": "new_global_original",
+        "nominal_snr": 20.0,
+        "role": "confirmation",
+        "threshold": -1.4397892547132187,
+        "trials": 128
+      },
+      {
+        "accepted": 5,
+        "calibration_accepts": 12,
+        "kind": "observed_blip",
+        "model": "new_global_original",
+        "nominal_snr": -1.0,
+        "role": "validation",
+        "threshold": -1.4397892547132187,
+        "trials": 25
+      },
+      {
+        "accepted": 2,
+        "calibration_accepts": 12,
+        "kind": "real_noise",
+        "model": "new_global_original",
+        "nominal_snr": -1.0,
+        "role": "original_calibration_development",
+        "threshold": -1.4397892547132187,
+        "trials": 8
+      },
+      {
+        "accepted": 6,
+        "calibration_accepts": 12,
+        "kind": "noise",
+        "model": "new_local_original",
+        "nominal_snr": 0.0,
+        "role": "confirmation",
+        "threshold": -1.4132172363207722,
+        "trials": 128
+      },
+      {
+        "accepted": 121,
+        "calibration_accepts": 12,
+        "kind": "signal",
+        "model": "new_local_original",
+        "nominal_snr": 6.0,
+        "role": "confirmation",
+        "threshold": -1.4132172363207722,
+        "trials": 128
+      },
+      {
+        "accepted": 128,
+        "calibration_accepts": 12,
+        "kind": "signal",
+        "model": "new_local_original",
+        "nominal_snr": 10.0,
+        "role": "confirmation",
+        "threshold": -1.4132172363207722,
+        "trials": 128
+      },
+      {
+        "accepted": 128,
+        "calibration_accepts": 12,
+        "kind": "signal",
+        "model": "new_local_original",
+        "nominal_snr": 20.0,
+        "role": "confirmation",
+        "threshold": -1.4132172363207722,
+        "trials": 128
+      },
+      {
+        "accepted": 81,
+        "calibration_accepts": 12,
+        "kind": "glitch",
+        "model": "new_local_original",
+        "nominal_snr": 6.0,
+        "role": "confirmation",
+        "threshold": -1.4132172363207722,
+        "trials": 128
+      },
+      {
+        "accepted": 114,
+        "calibration_accepts": 12,
+        "kind": "glitch",
+        "model": "new_local_original",
+        "nominal_snr": 10.0,
+        "role": "confirmation",
+        "threshold": -1.4132172363207722,
+        "trials": 128
+      },
+      {
+        "accepted": 118,
+        "calibration_accepts": 12,
+        "kind": "glitch",
+        "model": "new_local_original",
+        "nominal_snr": 20.0,
+        "role": "confirmation",
+        "threshold": -1.4132172363207722,
+        "trials": 128
+      },
+      {
+        "accepted": 124,
+        "calibration_accepts": 12,
+        "kind": "overlap",
+        "model": "new_local_original",
+        "nominal_snr": 6.0,
+        "role": "confirmation",
+        "threshold": -1.4132172363207722,
+        "trials": 128
+      },
+      {
+        "accepted": 126,
+        "calibration_accepts": 12,
+        "kind": "overlap",
+        "model": "new_local_original",
+        "nominal_snr": 10.0,
+        "role": "confirmation",
+        "threshold": -1.4132172363207722,
+        "trials": 128
+      },
+      {
+        "accepted": 128,
+        "calibration_accepts": 12,
+        "kind": "overlap",
+        "model": "new_local_original",
+        "nominal_snr": 20.0,
+        "role": "confirmation",
+        "threshold": -1.4132172363207722,
+        "trials": 128
+      },
+      {
+        "accepted": 8,
+        "calibration_accepts": 12,
+        "kind": "observed_blip",
+        "model": "new_local_original",
+        "nominal_snr": -1.0,
+        "role": "validation",
+        "threshold": -1.4132172363207722,
+        "trials": 25
+      },
+      {
+        "accepted": 3,
+        "calibration_accepts": 12,
+        "kind": "real_noise",
+        "model": "new_local_original",
+        "nominal_snr": -1.0,
+        "role": "original_calibration_development",
+        "threshold": -1.4132172363207722,
+        "trials": 8
+      },
+      {
+        "accepted": 7,
+        "calibration_accepts": 12,
+        "kind": "noise",
+        "model": "old_narrow_training_cores",
+        "nominal_snr": 0.0,
+        "role": "confirmation",
+        "threshold": -1.1110245740034066,
+        "trials": 128
+      },
+      {
+        "accepted": 120,
+        "calibration_accepts": 12,
+        "kind": "signal",
+        "model": "old_narrow_training_cores",
+        "nominal_snr": 6.0,
+        "role": "confirmation",
+        "threshold": -1.1110245740034066,
+        "trials": 128
+      },
+      {
+        "accepted": 128,
+        "calibration_accepts": 12,
+        "kind": "signal",
+        "model": "old_narrow_training_cores",
+        "nominal_snr": 10.0,
+        "role": "confirmation",
+        "threshold": -1.1110245740034066,
+        "trials": 128
+      },
+      {
+        "accepted": 128,
+        "calibration_accepts": 12,
+        "kind": "signal",
+        "model": "old_narrow_training_cores",
+        "nominal_snr": 20.0,
+        "role": "confirmation",
+        "threshold": -1.1110245740034066,
+        "trials": 128
+      },
+      {
+        "accepted": 108,
+        "calibration_accepts": 12,
+        "kind": "glitch",
+        "model": "old_narrow_training_cores",
+        "nominal_snr": 6.0,
+        "role": "confirmation",
+        "threshold": -1.1110245740034066,
+        "trials": 128
+      },
+      {
+        "accepted": 106,
+        "calibration_accepts": 12,
+        "kind": "glitch",
+        "model": "old_narrow_training_cores",
+        "nominal_snr": 10.0,
+        "role": "confirmation",
+        "threshold": -1.1110245740034066,
+        "trials": 128
+      },
+      {
+        "accepted": 66,
+        "calibration_accepts": 12,
+        "kind": "glitch",
+        "model": "old_narrow_training_cores",
+        "nominal_snr": 20.0,
+        "role": "confirmation",
+        "threshold": -1.1110245740034066,
+        "trials": 128
+      },
+      {
+        "accepted": 126,
+        "calibration_accepts": 12,
+        "kind": "overlap",
+        "model": "old_narrow_training_cores",
+        "nominal_snr": 6.0,
+        "role": "confirmation",
+        "threshold": -1.1110245740034066,
+        "trials": 128
+      },
+      {
+        "accepted": 119,
+        "calibration_accepts": 12,
+        "kind": "overlap",
+        "model": "old_narrow_training_cores",
+        "nominal_snr": 10.0,
+        "role": "confirmation",
+        "threshold": -1.1110245740034066,
+        "trials": 128
+      },
+      {
+        "accepted": 124,
+        "calibration_accepts": 12,
+        "kind": "overlap",
+        "model": "old_narrow_training_cores",
+        "nominal_snr": 20.0,
+        "role": "confirmation",
+        "threshold": -1.1110245740034066,
+        "trials": 128
+      },
+      {
+        "accepted": 3,
+        "calibration_accepts": 12,
+        "kind": "observed_blip",
+        "model": "old_narrow_training_cores",
+        "nominal_snr": -1.0,
+        "role": "validation",
+        "threshold": -1.1110245740034066,
+        "trials": 25
+      },
+      {
+        "accepted": 2,
+        "calibration_accepts": 12,
+        "kind": "real_noise",
+        "model": "old_narrow_training_cores",
+        "nominal_snr": -1.0,
+        "role": "original_calibration_development",
+        "threshold": -1.1110245740034066,
+        "trials": 8
+      },
+      {
+        "accepted": 7,
+        "calibration_accepts": 12,
+        "kind": "noise",
+        "model": "old_grouped_pca8_reconstruction",
+        "nominal_snr": 0.0,
+        "role": "confirmation",
+        "threshold": -1.1108817171565977,
+        "trials": 128
+      },
+      {
+        "accepted": 120,
+        "calibration_accepts": 12,
+        "kind": "signal",
+        "model": "old_grouped_pca8_reconstruction",
+        "nominal_snr": 6.0,
+        "role": "confirmation",
+        "threshold": -1.1108817171565977,
+        "trials": 128
+      },
+      {
+        "accepted": 128,
+        "calibration_accepts": 12,
+        "kind": "signal",
+        "model": "old_grouped_pca8_reconstruction",
+        "nominal_snr": 10.0,
+        "role": "confirmation",
+        "threshold": -1.1108817171565977,
+        "trials": 128
+      },
+      {
+        "accepted": 128,
+        "calibration_accepts": 12,
+        "kind": "signal",
+        "model": "old_grouped_pca8_reconstruction",
+        "nominal_snr": 20.0,
+        "role": "confirmation",
+        "threshold": -1.1108817171565977,
+        "trials": 128
+      },
+      {
+        "accepted": 109,
+        "calibration_accepts": 12,
+        "kind": "glitch",
+        "model": "old_grouped_pca8_reconstruction",
+        "nominal_snr": 6.0,
+        "role": "confirmation",
+        "threshold": -1.1108817171565977,
+        "trials": 128
+      },
+      {
+        "accepted": 110,
+        "calibration_accepts": 12,
+        "kind": "glitch",
+        "model": "old_grouped_pca8_reconstruction",
+        "nominal_snr": 10.0,
+        "role": "confirmation",
+        "threshold": -1.1108817171565977,
+        "trials": 128
+      },
+      {
+        "accepted": 73,
+        "calibration_accepts": 12,
+        "kind": "glitch",
+        "model": "old_grouped_pca8_reconstruction",
+        "nominal_snr": 20.0,
+        "role": "confirmation",
+        "threshold": -1.1108817171565977,
+        "trials": 128
+      },
+      {
+        "accepted": 125,
+        "calibration_accepts": 12,
+        "kind": "overlap",
+        "model": "old_grouped_pca8_reconstruction",
+        "nominal_snr": 6.0,
+        "role": "confirmation",
+        "threshold": -1.1108817171565977,
+        "trials": 128
+      },
+      {
+        "accepted": 120,
+        "calibration_accepts": 12,
+        "kind": "overlap",
+        "model": "old_grouped_pca8_reconstruction",
+        "nominal_snr": 10.0,
+        "role": "confirmation",
+        "threshold": -1.1108817171565977,
+        "trials": 128
+      },
+      {
+        "accepted": 124,
+        "calibration_accepts": 12,
+        "kind": "overlap",
+        "model": "old_grouped_pca8_reconstruction",
+        "nominal_snr": 20.0,
+        "role": "confirmation",
+        "threshold": -1.1108817171565977,
+        "trials": 128
+      },
+      {
+        "accepted": 2,
+        "calibration_accepts": 12,
+        "kind": "observed_blip",
+        "model": "old_grouped_pca8_reconstruction",
+        "nominal_snr": -1.0,
+        "role": "validation",
+        "threshold": -1.1108817171565977,
+        "trials": 25
+      },
+      {
+        "accepted": 2,
+        "calibration_accepts": 12,
+        "kind": "real_noise",
+        "model": "old_grouped_pca8_reconstruction",
+        "nominal_snr": -1.0,
+        "role": "original_calibration_development",
+        "threshold": -1.1108817171565977,
+        "trials": 8
+      },
+      {
+        "accepted": 7,
+        "calibration_accepts": 12,
+        "kind": "noise",
+        "model": "old_grouped_vae5_reconstruction",
+        "nominal_snr": 0.0,
+        "role": "confirmation",
+        "threshold": -1.110252803988311,
+        "trials": 128
+      },
+      {
+        "accepted": 120,
+        "calibration_accepts": 12,
+        "kind": "signal",
+        "model": "old_grouped_vae5_reconstruction",
+        "nominal_snr": 6.0,
+        "role": "confirmation",
+        "threshold": -1.110252803988311,
+        "trials": 128
+      },
+      {
+        "accepted": 128,
+        "calibration_accepts": 12,
+        "kind": "signal",
+        "model": "old_grouped_vae5_reconstruction",
+        "nominal_snr": 10.0,
+        "role": "confirmation",
+        "threshold": -1.110252803988311,
+        "trials": 128
+      },
+      {
+        "accepted": 128,
+        "calibration_accepts": 12,
+        "kind": "signal",
+        "model": "old_grouped_vae5_reconstruction",
+        "nominal_snr": 20.0,
+        "role": "confirmation",
+        "threshold": -1.110252803988311,
+        "trials": 128
+      },
+      {
+        "accepted": 110,
+        "calibration_accepts": 12,
+        "kind": "glitch",
+        "model": "old_grouped_vae5_reconstruction",
+        "nominal_snr": 6.0,
+        "role": "confirmation",
+        "threshold": -1.110252803988311,
+        "trials": 128
+      },
+      {
+        "accepted": 128,
+        "calibration_accepts": 12,
+        "kind": "glitch",
+        "model": "old_grouped_vae5_reconstruction",
+        "nominal_snr": 10.0,
+        "role": "confirmation",
+        "threshold": -1.110252803988311,
+        "trials": 128
+      },
+      {
+        "accepted": 128,
+        "calibration_accepts": 12,
+        "kind": "glitch",
+        "model": "old_grouped_vae5_reconstruction",
+        "nominal_snr": 20.0,
+        "role": "confirmation",
+        "threshold": -1.110252803988311,
+        "trials": 128
+      },
+      {
+        "accepted": 128,
+        "calibration_accepts": 12,
+        "kind": "overlap",
+        "model": "old_grouped_vae5_reconstruction",
+        "nominal_snr": 6.0,
+        "role": "confirmation",
+        "threshold": -1.110252803988311,
+        "trials": 128
+      },
+      {
+        "accepted": 127,
+        "calibration_accepts": 12,
+        "kind": "overlap",
+        "model": "old_grouped_vae5_reconstruction",
+        "nominal_snr": 10.0,
+        "role": "confirmation",
+        "threshold": -1.110252803988311,
+        "trials": 128
+      },
+      {
+        "accepted": 128,
+        "calibration_accepts": 12,
+        "kind": "overlap",
+        "model": "old_grouped_vae5_reconstruction",
+        "nominal_snr": 20.0,
+        "role": "confirmation",
+        "threshold": -1.110252803988311,
+        "trials": 128
+      },
+      {
+        "accepted": 2,
+        "calibration_accepts": 12,
+        "kind": "observed_blip",
+        "model": "old_grouped_vae5_reconstruction",
+        "nominal_snr": -1.0,
+        "role": "validation",
+        "threshold": -1.110252803988311,
+        "trials": 25
+      },
+      {
+        "accepted": 2,
+        "calibration_accepts": 12,
+        "kind": "real_noise",
+        "model": "old_grouped_vae5_reconstruction",
+        "nominal_snr": -1.0,
+        "role": "original_calibration_development",
+        "threshold": -1.110252803988311,
+        "trials": 8
+      },
+      {
+        "accepted": 7,
+        "calibration_accepts": 12,
+        "kind": "noise",
+        "model": "new_global_lineclean",
+        "nominal_snr": 0.0,
+        "role": "confirmation",
+        "threshold": -1.1510555279289405,
+        "trials": 128
+      },
+      {
+        "accepted": 120,
+        "calibration_accepts": 12,
+        "kind": "signal",
+        "model": "new_global_lineclean",
+        "nominal_snr": 6.0,
+        "role": "confirmation",
+        "threshold": -1.1510555279289405,
+        "trials": 128
+      },
+      {
+        "accepted": 128,
+        "calibration_accepts": 12,
+        "kind": "signal",
+        "model": "new_global_lineclean",
+        "nominal_snr": 10.0,
+        "role": "confirmation",
+        "threshold": -1.1510555279289405,
+        "trials": 128
+      },
+      {
+        "accepted": 128,
+        "calibration_accepts": 12,
+        "kind": "signal",
+        "model": "new_global_lineclean",
+        "nominal_snr": 20.0,
+        "role": "confirmation",
+        "threshold": -1.1510555279289405,
+        "trials": 128
+      },
+      {
+        "accepted": 103,
+        "calibration_accepts": 12,
+        "kind": "glitch",
+        "model": "new_global_lineclean",
+        "nominal_snr": 6.0,
+        "role": "confirmation",
+        "threshold": -1.1510555279289405,
+        "trials": 128
+      },
+      {
+        "accepted": 126,
+        "calibration_accepts": 12,
+        "kind": "glitch",
+        "model": "new_global_lineclean",
+        "nominal_snr": 10.0,
+        "role": "confirmation",
+        "threshold": -1.1510555279289405,
+        "trials": 128
+      },
+      {
+        "accepted": 128,
+        "calibration_accepts": 12,
+        "kind": "glitch",
+        "model": "new_global_lineclean",
+        "nominal_snr": 20.0,
+        "role": "confirmation",
+        "threshold": -1.1510555279289405,
+        "trials": 128
+      },
+      {
+        "accepted": 127,
+        "calibration_accepts": 12,
+        "kind": "overlap",
+        "model": "new_global_lineclean",
+        "nominal_snr": 6.0,
+        "role": "confirmation",
+        "threshold": -1.1510555279289405,
+        "trials": 128
+      },
+      {
+        "accepted": 128,
+        "calibration_accepts": 12,
+        "kind": "overlap",
+        "model": "new_global_lineclean",
+        "nominal_snr": 10.0,
+        "role": "confirmation",
+        "threshold": -1.1510555279289405,
+        "trials": 128
+      },
+      {
+        "accepted": 128,
+        "calibration_accepts": 12,
+        "kind": "overlap",
+        "model": "new_global_lineclean",
+        "nominal_snr": 20.0,
+        "role": "confirmation",
+        "threshold": -1.1510555279289405,
+        "trials": 128
+      },
+      {
+        "accepted": 4,
+        "calibration_accepts": 12,
+        "kind": "observed_blip",
+        "model": "new_global_lineclean",
+        "nominal_snr": -1.0,
+        "role": "validation",
+        "threshold": -1.1510555279289405,
+        "trials": 25
+      },
+      {
+        "accepted": 1,
+        "calibration_accepts": 12,
+        "kind": "real_noise",
+        "model": "new_global_lineclean",
+        "nominal_snr": -1.0,
+        "role": "original_calibration_development",
+        "threshold": -1.1510555279289405,
+        "trials": 8
+      },
+      {
+        "accepted": 7,
+        "calibration_accepts": 12,
+        "kind": "noise",
+        "model": "new_local_lineclean",
+        "nominal_snr": 0.0,
+        "role": "confirmation",
+        "threshold": -1.171378977319931,
+        "trials": 128
+      },
+      {
+        "accepted": 120,
+        "calibration_accepts": 12,
+        "kind": "signal",
+        "model": "new_local_lineclean",
+        "nominal_snr": 6.0,
+        "role": "confirmation",
+        "threshold": -1.171378977319931,
+        "trials": 128
+      },
+      {
+        "accepted": 128,
+        "calibration_accepts": 12,
+        "kind": "signal",
+        "model": "new_local_lineclean",
+        "nominal_snr": 10.0,
+        "role": "confirmation",
+        "threshold": -1.171378977319931,
+        "trials": 128
+      },
+      {
+        "accepted": 128,
+        "calibration_accepts": 12,
+        "kind": "signal",
+        "model": "new_local_lineclean",
+        "nominal_snr": 20.0,
+        "role": "confirmation",
+        "threshold": -1.171378977319931,
+        "trials": 128
+      },
+      {
+        "accepted": 98,
+        "calibration_accepts": 12,
+        "kind": "glitch",
+        "model": "new_local_lineclean",
+        "nominal_snr": 6.0,
+        "role": "confirmation",
+        "threshold": -1.171378977319931,
+        "trials": 128
+      },
+      {
+        "accepted": 113,
+        "calibration_accepts": 12,
+        "kind": "glitch",
+        "model": "new_local_lineclean",
+        "nominal_snr": 10.0,
+        "role": "confirmation",
+        "threshold": -1.171378977319931,
+        "trials": 128
+      },
+      {
+        "accepted": 107,
+        "calibration_accepts": 12,
+        "kind": "glitch",
+        "model": "new_local_lineclean",
+        "nominal_snr": 20.0,
+        "role": "confirmation",
+        "threshold": -1.171378977319931,
+        "trials": 128
+      },
+      {
+        "accepted": 127,
+        "calibration_accepts": 12,
+        "kind": "overlap",
+        "model": "new_local_lineclean",
+        "nominal_snr": 6.0,
+        "role": "confirmation",
+        "threshold": -1.171378977319931,
+        "trials": 128
+      },
+      {
+        "accepted": 125,
+        "calibration_accepts": 12,
+        "kind": "overlap",
+        "model": "new_local_lineclean",
+        "nominal_snr": 10.0,
+        "role": "confirmation",
+        "threshold": -1.171378977319931,
+        "trials": 128
+      },
+      {
+        "accepted": 128,
+        "calibration_accepts": 12,
+        "kind": "overlap",
+        "model": "new_local_lineclean",
+        "nominal_snr": 20.0,
+        "role": "confirmation",
+        "threshold": -1.171378977319931,
+        "trials": 128
+      },
+      {
+        "accepted": 4,
+        "calibration_accepts": 12,
+        "kind": "observed_blip",
+        "model": "new_local_lineclean",
+        "nominal_snr": -1.0,
+        "role": "validation",
+        "threshold": -1.171378977319931,
+        "trials": 25
+      },
+      {
+        "accepted": 1,
+        "calibration_accepts": 12,
+        "kind": "real_noise",
+        "model": "new_local_lineclean",
+        "nominal_snr": -1.0,
+        "role": "original_calibration_development",
+        "threshold": -1.171378977319931,
+        "trials": 8
+      }
+    ],
+    "acceptance_rows": 84,
+    "baseline_score_replay_max_error": 0.0,
+    "score_rows": 20744,
+    "statistic_max_absolute_error": 1.7053025658242404e-13,
+    "statistic_rows": 18151,
+    "strict_calibration_accepts_max": 12,
+    "threshold_max_absolute_error": 4.440892098500626e-16
+  },
+  "status": "PASS"
+}

@@ -8,7 +8,119 @@
 
  ​​[https://colab.research.google.com/drive/1EvaOD2VjHdi6x1J2QflEj0rsjVztPtpL](https://colab.research.google.com/drive/1EvaOD2VjHdi6x1J2QflEj0rsjVztPtpL)
 
-## 
+## 13 October 2026 — consolidated project summary
+
+- **Goal:** useful compressed CCSN and glitch models for Bayesian searches, with VAE and PCA evaluated as a possible SMEE alternative.
+- **Current conclusion:** VAE has small-dimension reconstruction gains; stronger PCA usually wins fidelity/storage/scoring. A VAE search advantage or superiority to SMEE remains unproven.
+- **Scope:** recorded studies, largely reused development data. No new experiment is selected here.
+
+### Findings to keep
+
+| Question | Consolidated finding | Evidence |
+|---|---|---|
+| Does Bayesian model comparison help? | PCA network odds improved signal/blip AUC **0.305→0.957**, but reduced signal/background AUC **0.948→0.869** versus recovered SNR. Known sky/selected blips; no search FAR. | [September confirmation](#14-september-2026--main-progress) |
+| Can VAE represent nonlinear families efficiently? | Matched-dimension gains occur in shift/chirp toys and short Richers bounce shapes. Larger PCA ranks remain strong; accurate reconstruction does not validate prior draws. | [Nonlinear studies](#18-september-2026--nonlinear-waveforms-and-the-joint-vae-lnz-test) |
+| Does training in wavelets help? | Direct Meyer/Gaussian VAEs can beat PCA8 reconstruction. Dense domains are similar; the tested local decoder is worse. **PCA16 is more accurate, smaller and faster here; PCA32 adds fidelity at higher storage cost.** | [WDM training](WDM_VAE_investigation.md), [Gaussian training](Direct_Gaussian_training.md) |
+| Is compression practically useful? | Gaussian VAE8: mismatch **0.0265**, **172 kB**, **9.38 ms** per 65,536 cached scores; PCA16: **0.0120**, **116 kB**, **1.16 ms**. Fixed-PSD warm costs exclude setup/convergence. | [Cost benchmark](Direct_Gaussian_training.md), [finite-bank study](Compressed_bank_investigation.md) |
+| Is regularisation the explanation? | `beta` is ignored with `use_capacity=True`. Beta effects depend on reconstruction-loss scaling; beta=0 does not ensure a valid Gaussian latent prior. Timing/polarization can produce genuine posterior modes. | [Objective and posterior checks](VAE_regularisation_investigation.md) |
+| Does Gaussian-window inference improve LnZ? | Matched Fourier/WDM/Gaussian evidence agrees with correct covariance. Independent-cell approximations distort Bayes factors; tighter localization alone establishes no sensitivity gain. | [Covariance controls](WDM_Bayesian_modelling.md), [Gaussian inference](Gaussian_window_inference.md) |
+| Are there useful inference components? | Time-marginalized VAE evidence passed four conditional cases. Joint PCA reduced overlap bias in six selected injections, with modest gain over using the clean detector. | [VAE pilot](#15-september-2026--time-marginalization-rescues-the-small-vae-importance-pilot), [joint recovery](#15-september-2026--coherent-signal-overlapping-a-real-glitch-pca-pilot) |
+| Does WDG glitch denoising work? | Signed banks and PCA/VAE generators were built from **97/25 O3a events**. Local denoising helps some loud whitened cases, but loses at low SNR/physical metrics. Unwhitening amplifies PSD lines; PCA remains the stronger compressor. | [Glitch-bank pilot](WDG_glitch_bank.md) |
+| Did the earlier released blip VAE regress? | Not established. Released O2/gengli, cached O3/PCA8 and grouped O3 are distinct. The new **97-shape prior** differs from continuous inference; amplitude widening alone does not rescue finite O2. | [Released-model diagnosis](Glitch_regression_diagnosis.md) |
+
+### What remains unresolved
+
+- **Search:** invalid real-noise cases and **120/188 inconclusive inference targets** block recent performance claims. September O3b found no convincing low-SNR gain; neural calibration integrals also failed. [September synthesis](#23-september-2026--what-the-september-explorations-have-established).
+- **Glitch coverage:** global/local banks call **128/128 or 118/128** artificial SNR20 pulses signal, versus **5/25 or 8/25** real development blips. Line masking does not solve coverage; these are not population rates. [Diagnosis](Glitch_regression_diagnosis.md).
+- **Priors/posteriors:** full-network evidence and posterior coverage remain open. Encoding PCA-posterior waveforms does not produce the VAE detector posterior. Low reconstruction error has not guaranteed evidence fidelity. [Posterior checks](VAE_regularisation_investigation.md), [bank-score changes](WDG_glitch_bank.md).
+- **Publication:** the faithful PCA/VAE campaign is prepared but unscored. A published SMEE baseline, broader source/glitch families and independent background livetime remain needed. [Campaign status](#faithful-pcavae-comparison-prepared-not-scored), [SMEE scope](Gaussian_window_SMEE_investigation.md).
+
+### Intended waveform/noise separation
+
+- Learn **signed physical signal/glitch morphology** with PCA/VAE. Current WDG glitch banks are point estimates; extraction uncertainty is not propagated.
+- Estimate **S(t,f)** separately and propagate it through the actual window into the likelihood covariance. PSD changes should not require waveform retraining. Within-candidate evolution and PSD uncertainty remain untested. [Design](Evolving_noise_WGD_likelihood.md).
+
+### Re-evaluate before more experiments
+
+- Choose one primary claim: **compression/cost**, **continuous VAE priors**, or **WDG glitches/evolving noise**.
+- Keep exact training-only PCA at matched and stronger ranks; restore the released continuous baseline when comparing earlier performance.
+- Agree on data, conditioning, priors, hypotheses and background acceptance before another run; preserve negative results and reserved evaluation data.
+
+<details>
+<summary>Dated experiment log and older meeting notes (preserved)</summary>
+
+Earlier entries describe the status at their recording date. Use the consolidated summary above for the current interpretation; detailed protocols and results remain linked below.
+
+
+## 13 October 2026 — released blip VAE clarification
+
+- **Identity:** the earlier successful campaign used released O2/gengli VAE5. The previous 2/25 comparison used a separate grouped O3 candidate. Exact cached O2/O3 weights have now been checked without retraining.
+- **Finding:** continuous decoder fits improve O2 median overlap from 0.56 to 0.65; broadening the shared Gaussian amplitude prior by 10/100/1000 does not rescue its finite 97-template bank. Historical continuous latent priors, log-amplitude and noise-scale marginalization remain different. [Results, limits and independent checks](Glitch_regression_diagnosis.md).
+
+## 13 October 2026 — glitch regression diagnosis
+
+- **Corrected interpretation:** the near-total failure concerns one artificial pulse in a finite single-detector bank; it is not a regression test of the earlier continuous VAE or network statistic.
+- **Found:** new wide-band unwhitening puts about 94–96% of full physical energy in PSD-line bins. Earlier narrow-band training targets differ strongly; timing and ordinary WDG/time PCA parity are not demonstrated failures.
+- **Matched check:** 2,593 cases, no retraining, exact original-baseline replay. Earlier grouped PCA/VAE misclassify 2/25 real blips, versus 5/25 or 8/25 for new banks. A synthesis-only line mask gives 4/25 for both but does not solve the pulse test. Restore earlier preprocessing controls before further architecture tuning. [Results and audit](Glitch_regression_diagnosis.md).
+
+## 13 October 2026 — WDG glitch-bank pilot completed
+
+- **User clarification:** time–frequency localization is intended to extract glitch waveforms and build a glitch bank from Gravity Spy O3a/O3b strain. An evolving PSD models the residual background.
+- **Completed:** raw O3a 97/25 development split, signed physical WDG bank, analytic recovery/overlap/noise controls, 72 VAE fits and exact PCA4/8/16/32. Local denoising has greater capacity; PCA64/96 controls preserve negative comparisons.
+- **Compression:** teacher-amplitude factoring helps VAE8, but PCA32 is more faithful and uses roughly half its physical deployment storage. Time/Meyer/Gaussian dense models offer no demonstrated practical advantage.
+- **Evidence:** 2,690 original-observation cases; native-crop covariance and Fourier/WDG parity pass. At the fixed calibration thresholds, the original global/local bank misclassifies 128/128 or 118/128 analytic SNR20 glitches as signal. Broader glitch coverage is the next gate; no SMEE/search superiority follows. [Results, figures and reproducible bundle](WDG_glitch_bank.md).
+
+## 13 October 2026 — evolving noise with WGD models
+
+- **Clarified aim:** train signed unwhitened signal/glitch representations; estimate evolving detector noise separately and use it in inference. Existing reference-PSD controls do not require a run-wide fixed PSD.
+- **Next gate:** map local spectra through the Gaussian window, validate coefficient correlations and evidence against full covariance; retain exact PCA4/8/16/32 controls. No new run here. [Design and references](Evolving_noise_WGD_likelihood.md).
+
+## 13 October 2026 — WGD signal and blip views
+
+- **Added:** three simulated CCSN sources and three real calibration blips; full time/signed/power views, plus source-in-noise/reference-PSD comparison. Same Gaussian tiling as training; unit display norms and shared colours.
+- **Finding:** raw detector background can obscure the transient; after conditioning both classes make compact patches. Signed structure and coherent modelling still matter. Reconstruction/energy and independent display replay checks pass. [Figures and provenance](WGD_signal_glitch_views.md).
+
+## 13 October 2026 — direct Gaussian-window training
+
+- **Hypothesis:** local/sparse coefficient generation could improve compression or scoring; a dense coordinate change alone adds no waveform information or VAE expressivity.
+- **Controls:** matched time/Meyer/Gaussian training and exact PCA4/8/16/32; current inference already avoids per-draw transforms through caching.
+- **Completed:** 60 matched VAE fits and 12 exact PCA controls; independent reconstruction, deployment and scoring audits pass. Gaussian VAE8 median PSD mismatch 0.0265 is similar to time/Meyer; PCA16/32 reach 0.0120/0.00123.
+- **Cost/result:** Gaussian VAE8 bank 172 kB and 9.38 ms per 65,536 cached scores; PCA16 uses 116 kB and 1.16 ms. The local decoder is less faithful and much slower, including the tested inverse-kernel alternative.
+- **Scope:** 194 development CCSN waveforms, common hybrid loss and fixed synthetic scoring; final pool reserved. Search/noise/prior validation remains open. [Results, figures and reproducible bundle](Direct_Gaussian_training.md).
+
+## 12 October 2026 — existing-model Gaussian-window inference
+
+- **Completed:** twelve noise/signal/blip/overlap cases and 188 targets; all VAE seeds, PCA4/8/16/32 and grouped glitch models. Gaussian/Fourier evidence and posterior weights agree at numerical precision.
+- **Limits:** 68 importance gates pass; 120 targets and 6/8 independent references remain inconclusive. Noise power is 3.1–10.6× expectation; several injections stress the amplitude prior. Normalized glitch PCA has a redundant latent radius.
+- **Cost/next:** reduced same-target PCA scores faster in this cached test. Validate noise, amplitude-prior coverage and directional sampling before a sensitivity/SMEE claim. [Results, figures and reproducible bundle](Gaussian_window_inference.md).
+
+## 12 October 2026 — Gaussian window and SMEE comparison
+
+- **Updated source checked:** Gaussian Wilson API; one matched packet has time RMS 3.153 ms versus Meyer's 6.663 ms, with wider frequency spreading.
+- **Numerical control passed:** full-covariance likelihood/Bayes factors match Fourier within 1.2 × 10⁻¹³. An independent-cell approximation spuriously raises one toy bank log Bayes factor by 1.226 nats.
+- **Paper direction:** cached PCA products/direct signed coefficients, followed by matched VAE/PCA candidate-background acceptance and total cost. SMEE2019 already used spectrogram PCA; broader claims need longer 3D source classes and an explicit published-method baseline.
+- **Details and next study:** [Gaussian-window/SMEE investigation](Gaussian_window_SMEE_investigation.md).
+
+## 10 October 2026 — time/WDM and Bayesian signal–glitch models
+
+- **Visual comparison:** same intrinsic CCSN, noisy injection and real calibration blip in time, signed WDM and energy; shared processing and display normalization.
+- **Bayesian control:** four colored-Gaussian synthetic cases reproduce normalized Fourier likelihoods/evidence in WDM within 4.6 × 10⁻¹³. A diagonal approximation changes one toy model's log odds by 12.21 nats.
+- **Feature catch:** the WDM-VAE's 576 band-limited cells have rank 502; treating every cell as independent detector noise is incorrect.
+- **Next:** actual-window covariance checks, then matched noise/signal/glitch/overlap tests and time/WDM training ablations. [Figures, equations and protocol](WDM_Bayesian_modelling.md).
+
+## 10 October 2026 — direct WDM-VAE
+
+- **Completed:** 12 small tanh VAEs trained directly on signed WDM coefficients; beta0/beta1, latent4/8, three paired seeds. Independent replay passes.
+- **Matched dimension:** beta1 VAE8 median mismatch 0.0217–0.0220 versus exact training-only PCA8 0.0364; beta1 improves aggregate median/tail fidelity over beta0 in every pair.
+- **Stronger PCA:** PCA16 is more accurate at 96 kB, versus VAE8 at 201 kB. PCA32 reaches 0.000540 median mismatch at 190 kB.
+- **Scope/next:** one reference PSD, canonical time and development waveforms; fixed-budget training. Validate bank scores/delays and shared-background search sensitivity before claiming a practical gain. [Plots, protocol and audit](WDM_VAE_investigation.md).
+
+## 10 October 2026 — WDM template-bank preflight
+
+- **Implementation reused:** `wdm_transform` JAX forward/inverse; white-noise Fourier/WDM evidence and gradient checks pass.
+- **First comparison:** signed sparse coefficients, exact reference-PSD-weighted PCA4/8/16/32 and six existing time-trained VAE baselines; 194 development-heldout waveforms.
+- **Result:** WDM K32 uses 204 kB at median mismatch 0.071; weighted PCA32 uses 190 kB at 0.00054. Both tilings and all fixed sparsity levels are retained.
+- **Scope/next:** representation preflight only; test band-aware sparsity, scoring/delay cost and colored noise before interpreting search performance. [Details](WDM_template_bank_investigation.md).
 
 ## 10 October 2026 — VAE as a compressed search bank
 
@@ -1342,6 +1454,8 @@ Evidence calculation?
 - [ ] Tarin and Matt to discuss about VAE for generating CCSN signals  
 - [ ] Avi – to compute SNR using 100 randomly sampled Starcatto signal, compare against sine gaussian   
 - [ ] Patricio \+ Mehdi – talk about CNN code – available in python?
+
+</details>
 
 [image1]: images/image1.png
 [image2]: images/image2.png

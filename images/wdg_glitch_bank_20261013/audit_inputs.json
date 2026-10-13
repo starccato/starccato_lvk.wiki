@@ -1,0 +1,20 @@
+{
+  "independent_reference": "NumPy Wilson transforms and explicit linear projections/long-grid FFT synthesis. Parent helpers used only for isolation test.",
+  "input_hashes": {
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdg_glitch_bank_20261013/bank_arrays.npz": "6e4527de989affa56902fb379363d31c6ec11f293d478f67a789b79e17e3e810",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdg_glitch_bank_20261013/calibration_noise.npz": "f35e06ffa06b288df421c8ac71aa05e946794faee9e24adc773f94dbf8b2e293",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdg_glitch_bank_20261013/data_manifest.json": "c0fac00602afa7b2b3ac8c8d95218fb9919f0b437699513fe5c847b4f1b96833",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdg_glitch_bank_20261013/denoiser.npz": "105360f02d9a88094c6c7f8c838365a7f16a990a97a91bc562b323362b0d1af6",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdg_glitch_bank_20261013/denoising.json": "29b4ab577ad2315fa2031692396bd8bd600bd73f21d099909c62f04d24a213e2",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdg_glitch_bank_20261013/prepared.npz": "3e6ccc2727f3c04592cb41bdfcb837584d34340b4cb8b9a85d9cbe1e050d4ef9",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wdg_glitch_bank_20261013/PROTOCOL.md": "916143f45e6ac1a3eac63543a58fb69297c08b8b7fb70f3b5151527388174807",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wdg_glitch_bank_20261013/audit.py": "a2de6535cda71534d78246f6e89c93b95436e61796f269b7380be1497e5ea0ab",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wdg_glitch_bank_20261013/data.py": "c7b4ba387ac61aadc7d1178909d4d027c46fa9681391a2191d5c986b15b5d2a9",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wdg_glitch_bank_20261013/denoising.py": "fa3ec6f246d8773b696cc3226b4caf7a000dd9695d6c508bf318c67c368d41c8",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wdg_glitch_bank_20261013/recovery.py": "ae2d1e5dbcb700d3dbe7fa65ab3af8f495707ca56999939ce1537ce61a2aafdf"
+  },
+  "numerical_gate": 1e-08,
+  "preserved_initial_audit": "audit_initial_schema_failure: audit treated a shared band mask as batched and used an overly strict bitwise refit gate; original code/report/log retained",
+  "source_scope": "Prepared O3a development and original-calibration noise only; no raw bundle or sealed/final evaluation reads",
+  "status": "audit started"
+}

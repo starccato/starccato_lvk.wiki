@@ -1,0 +1,3 @@
+model,latent_count,normal_prior_dimension,norm_median,norm_max,fraction_above_Normal5_radial99percent,standard_Normal_logdensity_median,scope
+released_o2_gengli,97,5,0.49200938330848887,0.6461214754005816,0.0,-4.715729282655163,EncodedO3atraining coordinates; finiteuniformweights differ from releasedNormal latent prior
+released_o3_pca8,97,5,1.9897339614653864,3.5073015040261795,0.0,-6.574213284727733,EncodedO3atraining coordinates; finiteuniformweights differ from releasedNormal latent prior

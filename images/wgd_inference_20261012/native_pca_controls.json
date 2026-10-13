@@ -1,0 +1,1013 @@
+{
+  "records": [
+    {
+      "case": "H1_1258965492__noise",
+      "model": "pca_gaussian_d4",
+      "domain": "fourier",
+      "log_bayes_factor": -0.3331202873795439,
+      "independent_reference_error": 5.88418203051333e-15,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__noise",
+      "model": "pca_gaussian_d4",
+      "domain": "gaussian",
+      "log_bayes_factor": -0.333120287379544,
+      "independent_reference_error": 6.106226635438361e-15,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__noise",
+      "model": "pca_gaussian_d4",
+      "domain_parity_error": 1.1102230246251565e-16
+    },
+    {
+      "case": "H1_1258965492__noise",
+      "model": "pca_gaussian_d8",
+      "domain": "fourier",
+      "log_bayes_factor": -0.3335326627620445,
+      "independent_reference_error": 5.495603971894525e-15,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__noise",
+      "model": "pca_gaussian_d8",
+      "domain": "gaussian",
+      "log_bayes_factor": -0.33353266276204546,
+      "independent_reference_error": 6.38378239159465e-15,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__noise",
+      "model": "pca_gaussian_d8",
+      "domain_parity_error": 9.43689570931383e-16
+    },
+    {
+      "case": "H1_1258965492__noise",
+      "model": "pca_gaussian_d16",
+      "domain": "fourier",
+      "log_bayes_factor": -0.33722546143572046,
+      "independent_reference_error": 5.440092820663267e-15,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__noise",
+      "model": "pca_gaussian_d16",
+      "domain": "gaussian",
+      "log_bayes_factor": -0.33722546143572146,
+      "independent_reference_error": 6.439293542825908e-15,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__noise",
+      "model": "pca_gaussian_d16",
+      "domain_parity_error": 9.992007221626409e-16
+    },
+    {
+      "case": "H1_1258965492__noise",
+      "model": "pca_gaussian_d32",
+      "domain": "fourier",
+      "log_bayes_factor": -0.3402495178476521,
+      "independent_reference_error": 5.440092820663267e-15,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__noise",
+      "model": "pca_gaussian_d32",
+      "domain": "gaussian",
+      "log_bayes_factor": -0.3402495178476531,
+      "independent_reference_error": 6.38378239159465e-15,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__noise",
+      "model": "pca_gaussian_d32",
+      "domain_parity_error": 9.992007221626409e-16
+    },
+    {
+      "case": "H1_1258965492__signal4",
+      "model": "pca_gaussian_d4",
+      "domain": "fourier",
+      "log_bayes_factor": 0.3489241616818418,
+      "independent_reference_error": 2.3936408410918375e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__signal4",
+      "model": "pca_gaussian_d4",
+      "domain": "gaussian",
+      "log_bayes_factor": 0.34892416168184304,
+      "independent_reference_error": 2.3803181647963356e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__signal4",
+      "model": "pca_gaussian_d4",
+      "domain_parity_error": 1.2212453270876722e-15
+    },
+    {
+      "case": "H1_1258965492__signal4",
+      "model": "pca_gaussian_d8",
+      "domain": "fourier",
+      "log_bayes_factor": 0.3529621499213036,
+      "independent_reference_error": 2.3897550605056495e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__signal4",
+      "model": "pca_gaussian_d8",
+      "domain": "gaussian",
+      "log_bayes_factor": 0.3529621499213047,
+      "independent_reference_error": 2.3780977187470853e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__signal4",
+      "model": "pca_gaussian_d8",
+      "domain_parity_error": 1.1102230246251565e-15
+    },
+    {
+      "case": "H1_1258965492__signal4",
+      "model": "pca_gaussian_d16",
+      "domain": "fourier",
+      "log_bayes_factor": 0.36354660760465146,
+      "independent_reference_error": 2.3897550605056495e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__signal4",
+      "model": "pca_gaussian_d16",
+      "domain": "gaussian",
+      "log_bayes_factor": 0.3635466076046525,
+      "independent_reference_error": 2.3780977187470853e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__signal4",
+      "model": "pca_gaussian_d16",
+      "domain_parity_error": 1.0547118733938987e-15
+    },
+    {
+      "case": "H1_1258965492__signal4",
+      "model": "pca_gaussian_d32",
+      "domain": "fourier",
+      "log_bayes_factor": 0.37113623873007784,
+      "independent_reference_error": 2.3897550605056495e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__signal4",
+      "model": "pca_gaussian_d32",
+      "domain": "gaussian",
+      "log_bayes_factor": 0.3711362387300789,
+      "independent_reference_error": 2.3780977187470853e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__signal4",
+      "model": "pca_gaussian_d32",
+      "domain_parity_error": 1.0547118733938987e-15
+    },
+    {
+      "case": "H1_1258965492__signal8",
+      "model": "pca_gaussian_d4",
+      "domain": "fourier",
+      "log_bayes_factor": 1.1364459735481003,
+      "independent_reference_error": 7.212008767965017e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__signal8",
+      "model": "pca_gaussian_d4",
+      "domain": "gaussian",
+      "log_bayes_factor": 1.1364459735481025,
+      "independent_reference_error": 2.644551244657123e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__signal8",
+      "model": "pca_gaussian_d4",
+      "domain_parity_error": 2.220446049250313e-15
+    },
+    {
+      "case": "H1_1258965492__signal8",
+      "model": "pca_gaussian_d8",
+      "domain": "fourier",
+      "log_bayes_factor": 1.1546420094768453,
+      "independent_reference_error": 7.214229214014267e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__signal8",
+      "model": "pca_gaussian_d8",
+      "domain": "gaussian",
+      "log_bayes_factor": 1.1546420094768484,
+      "independent_reference_error": 2.6401103525586223e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__signal8",
+      "model": "pca_gaussian_d8",
+      "domain_parity_error": 3.1086244689504383e-15
+    },
+    {
+      "case": "H1_1258965492__signal8",
+      "model": "pca_gaussian_d16",
+      "domain": "fourier",
+      "log_bayes_factor": 1.209979553313901,
+      "independent_reference_error": 7.214229214014267e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__signal8",
+      "model": "pca_gaussian_d16",
+      "domain": "gaussian",
+      "log_bayes_factor": 1.2099795533139042,
+      "independent_reference_error": 2.6401103525586223e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__signal8",
+      "model": "pca_gaussian_d16",
+      "domain_parity_error": 3.1086244689504383e-15
+    },
+    {
+      "case": "H1_1258965492__signal8",
+      "model": "pca_gaussian_d32",
+      "domain": "fourier",
+      "log_bayes_factor": 1.2471715856121004,
+      "independent_reference_error": 7.212008767965017e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__signal8",
+      "model": "pca_gaussian_d32",
+      "domain": "gaussian",
+      "log_bayes_factor": 1.2471715856121035,
+      "independent_reference_error": 2.6401103525586223e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__signal8",
+      "model": "pca_gaussian_d32",
+      "domain_parity_error": 3.1086244689504383e-15
+    },
+    {
+      "case": "H1_1258965492__signal16",
+      "model": "pca_gaussian_d4",
+      "domain": "fourier",
+      "log_bayes_factor": 4.656859669705397,
+      "independent_reference_error": 3.375077994860476e-14,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__signal16",
+      "model": "pca_gaussian_d4",
+      "domain": "gaussian",
+      "log_bayes_factor": 4.656859669705406,
+      "independent_reference_error": 2.842170943040401e-14,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__signal16",
+      "model": "pca_gaussian_d4",
+      "domain_parity_error": 8.881784197001252e-15
+    },
+    {
+      "case": "H1_1258965492__signal16",
+      "model": "pca_gaussian_d8",
+      "domain": "fourier",
+      "log_bayes_factor": 4.770212546660189,
+      "independent_reference_error": 3.019806626980426e-14,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__signal16",
+      "model": "pca_gaussian_d8",
+      "domain": "gaussian",
+      "log_bayes_factor": 4.770212546660198,
+      "independent_reference_error": 2.5757174171303632e-14,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__signal16",
+      "model": "pca_gaussian_d8",
+      "domain_parity_error": 8.881784197001252e-15
+    },
+    {
+      "case": "H1_1258965492__signal16",
+      "model": "pca_gaussian_d16",
+      "domain": "fourier",
+      "log_bayes_factor": 5.059492470969261,
+      "independent_reference_error": 3.019806626980426e-14,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__signal16",
+      "model": "pca_gaussian_d16",
+      "domain": "gaussian",
+      "log_bayes_factor": 5.059492470969271,
+      "independent_reference_error": 2.4868995751603507e-14,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__signal16",
+      "model": "pca_gaussian_d16",
+      "domain_parity_error": 1.0658141036401503e-14
+    },
+    {
+      "case": "H1_1258965492__signal16",
+      "model": "pca_gaussian_d32",
+      "domain": "fourier",
+      "log_bayes_factor": 5.238305505539513,
+      "independent_reference_error": 2.930988785010413e-14,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__signal16",
+      "model": "pca_gaussian_d32",
+      "domain": "gaussian",
+      "log_bayes_factor": 5.238305505539524,
+      "independent_reference_error": 2.4868995751603507e-14,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__signal16",
+      "model": "pca_gaussian_d32",
+      "domain_parity_error": 1.0658141036401503e-14
+    },
+    {
+      "case": "H1_1258965492__blip",
+      "model": "pca_gaussian_d4",
+      "domain": "fourier",
+      "log_bayes_factor": -0.3909376177857965,
+      "independent_reference_error": 2.773337115513641e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__blip",
+      "model": "pca_gaussian_d4",
+      "domain": "gaussian",
+      "log_bayes_factor": -0.3909376177858007,
+      "independent_reference_error": 2.7211566333562587e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__blip",
+      "model": "pca_gaussian_d4",
+      "domain_parity_error": 4.218847493575595e-15
+    },
+    {
+      "case": "H1_1258965492__blip",
+      "model": "pca_gaussian_d8",
+      "domain": "fourier",
+      "log_bayes_factor": -0.37849115780959924,
+      "independent_reference_error": 2.7727820040013285e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__blip",
+      "model": "pca_gaussian_d8",
+      "domain": "gaussian",
+      "log_bayes_factor": -0.37849115780960363,
+      "independent_reference_error": 2.719491298819321e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__blip",
+      "model": "pca_gaussian_d8",
+      "domain_parity_error": 4.385380947269368e-15
+    },
+    {
+      "case": "H1_1258965492__blip",
+      "model": "pca_gaussian_d16",
+      "domain": "fourier",
+      "log_bayes_factor": -0.2309659382993522,
+      "independent_reference_error": 2.7727820040013285e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__blip",
+      "model": "pca_gaussian_d16",
+      "domain": "gaussian",
+      "log_bayes_factor": -0.23096593829935602,
+      "independent_reference_error": 2.719491298819321e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__blip",
+      "model": "pca_gaussian_d16",
+      "domain_parity_error": 3.83026943495679e-15
+    },
+    {
+      "case": "H1_1258965492__blip",
+      "model": "pca_gaussian_d32",
+      "domain": "fourier",
+      "log_bayes_factor": -0.026479666519889214,
+      "independent_reference_error": 2.773337115513641e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__blip",
+      "model": "pca_gaussian_d32",
+      "domain": "gaussian",
+      "log_bayes_factor": -0.02647966651989221,
+      "independent_reference_error": 2.719491298819321e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__blip",
+      "model": "pca_gaussian_d32",
+      "domain_parity_error": 2.9976021664879227e-15
+    },
+    {
+      "case": "H1_1258965492__signal8_blip",
+      "model": "pca_gaussian_d4",
+      "domain": "fourier",
+      "log_bayes_factor": 1.0226151522588853,
+      "independent_reference_error": 3.483879851273741e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__signal8_blip",
+      "model": "pca_gaussian_d4",
+      "domain": "gaussian",
+      "log_bayes_factor": 1.02261515225888,
+      "independent_reference_error": 5.657696533489798e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__signal8_blip",
+      "model": "pca_gaussian_d4",
+      "domain_parity_error": 5.329070518200751e-15
+    },
+    {
+      "case": "H1_1258965492__signal8_blip",
+      "model": "pca_gaussian_d8",
+      "domain": "fourier",
+      "log_bayes_factor": 1.0535062929621222,
+      "independent_reference_error": 3.4794389591752406e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__signal8_blip",
+      "model": "pca_gaussian_d8",
+      "domain": "gaussian",
+      "log_bayes_factor": 1.0535062929621164,
+      "independent_reference_error": 5.666578317686799e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__signal8_blip",
+      "model": "pca_gaussian_d8",
+      "domain_parity_error": 5.773159728050814e-15
+    },
+    {
+      "case": "H1_1258965492__signal8_blip",
+      "model": "pca_gaussian_d16",
+      "domain": "fourier",
+      "log_bayes_factor": 1.3654174114130122,
+      "independent_reference_error": 3.4772185131259903e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__signal8_blip",
+      "model": "pca_gaussian_d16",
+      "domain": "gaussian",
+      "log_bayes_factor": 1.3654174114130075,
+      "independent_reference_error": 5.666578317686799e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__signal8_blip",
+      "model": "pca_gaussian_d16",
+      "domain_parity_error": 4.6629367034256575e-15
+    },
+    {
+      "case": "H1_1258965492__signal8_blip",
+      "model": "pca_gaussian_d32",
+      "domain": "fourier",
+      "log_bayes_factor": 1.6534350708441343,
+      "independent_reference_error": 3.4794389591752406e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__signal8_blip",
+      "model": "pca_gaussian_d32",
+      "domain": "gaussian",
+      "log_bayes_factor": 1.6534350708441305,
+      "independent_reference_error": 5.668798763736049e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "H1_1258965492__signal8_blip",
+      "model": "pca_gaussian_d32",
+      "domain_parity_error": 3.774758283725532e-15
+    },
+    {
+      "case": "L1_1260008183__noise",
+      "model": "pca_gaussian_d4",
+      "domain": "fourier",
+      "log_bayes_factor": 0.4400860603478927,
+      "independent_reference_error": 1.8951507030351422e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__noise",
+      "model": "pca_gaussian_d4",
+      "domain": "gaussian",
+      "log_bayes_factor": 0.44008606034789943,
+      "independent_reference_error": 1.8274270985330077e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__noise",
+      "model": "pca_gaussian_d4",
+      "domain_parity_error": 6.716849298982197e-15
+    },
+    {
+      "case": "L1_1260008183__noise",
+      "model": "pca_gaussian_d8",
+      "domain": "fourier",
+      "log_bayes_factor": 0.41637159071130675,
+      "independent_reference_error": 1.908473379330644e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__noise",
+      "model": "pca_gaussian_d8",
+      "domain": "gaussian",
+      "log_bayes_factor": 0.4163715907113146,
+      "independent_reference_error": 1.8252066524837574e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__noise",
+      "model": "pca_gaussian_d8",
+      "domain_parity_error": 7.827072323607354e-15
+    },
+    {
+      "case": "L1_1260008183__noise",
+      "model": "pca_gaussian_d16",
+      "domain": "fourier",
+      "log_bayes_factor": 0.43212933071705306,
+      "independent_reference_error": 1.9095836023552692e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__noise",
+      "model": "pca_gaussian_d16",
+      "domain": "gaussian",
+      "log_bayes_factor": 0.43212933071706017,
+      "independent_reference_error": 1.8240964294591322e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__noise",
+      "model": "pca_gaussian_d16",
+      "domain_parity_error": 7.105427357601002e-15
+    },
+    {
+      "case": "L1_1260008183__noise",
+      "model": "pca_gaussian_d32",
+      "domain": "fourier",
+      "log_bayes_factor": 0.47253681780577267,
+      "independent_reference_error": 1.9106938253798944e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__noise",
+      "model": "pca_gaussian_d32",
+      "domain": "gaussian",
+      "log_bayes_factor": 0.47253681780577944,
+      "independent_reference_error": 1.822986206434507e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__noise",
+      "model": "pca_gaussian_d32",
+      "domain_parity_error": 6.772360450213455e-15
+    },
+    {
+      "case": "L1_1260008183__signal4",
+      "model": "pca_gaussian_d4",
+      "domain": "fourier",
+      "log_bayes_factor": 5.811986974962197,
+      "independent_reference_error": 5.222489107836736e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__signal4",
+      "model": "pca_gaussian_d4",
+      "domain": "gaussian",
+      "log_bayes_factor": 5.8119869749622115,
+      "independent_reference_error": 3.943512183468556e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__signal4",
+      "model": "pca_gaussian_d4",
+      "domain_parity_error": 1.4210854715202004e-14
+    },
+    {
+      "case": "L1_1260008183__signal4",
+      "model": "pca_gaussian_d8",
+      "domain": "fourier",
+      "log_bayes_factor": 5.828158256868893,
+      "independent_reference_error": 5.24913446042774e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__signal4",
+      "model": "pca_gaussian_d8",
+      "domain": "gaussian",
+      "log_bayes_factor": 5.828158256868913,
+      "independent_reference_error": 3.9523939676655573e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__signal4",
+      "model": "pca_gaussian_d8",
+      "domain_parity_error": 1.9539925233402755e-14
+    },
+    {
+      "case": "L1_1260008183__signal4",
+      "model": "pca_gaussian_d16",
+      "domain": "fourier",
+      "log_bayes_factor": 5.846988620174695,
+      "independent_reference_error": 5.24913446042774e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__signal4",
+      "model": "pca_gaussian_d16",
+      "domain": "gaussian",
+      "log_bayes_factor": 5.846988620174715,
+      "independent_reference_error": 3.9523939676655573e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__signal4",
+      "model": "pca_gaussian_d16",
+      "domain_parity_error": 1.9539925233402755e-14
+    },
+    {
+      "case": "L1_1260008183__signal4",
+      "model": "pca_gaussian_d32",
+      "domain": "fourier",
+      "log_bayes_factor": 5.890225982182852,
+      "independent_reference_error": 5.24913446042774e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__signal4",
+      "model": "pca_gaussian_d32",
+      "domain": "gaussian",
+      "log_bayes_factor": 5.890225982182871,
+      "independent_reference_error": 3.9523939676655573e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__signal4",
+      "model": "pca_gaussian_d32",
+      "domain_parity_error": 1.865174681370263e-14
+    },
+    {
+      "case": "L1_1260008183__signal8",
+      "model": "pca_gaussian_d4",
+      "domain": "fourier",
+      "log_bayes_factor": 14.730524841750368,
+      "independent_reference_error": 4.121147867408581e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__signal8",
+      "model": "pca_gaussian_d4",
+      "domain": "gaussian",
+      "log_bayes_factor": 14.730524841750409,
+      "independent_reference_error": 6.750155989720952e-14,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__signal8",
+      "model": "pca_gaussian_d4",
+      "domain_parity_error": 4.085620730620576e-14
+    },
+    {
+      "case": "L1_1260008183__signal8",
+      "model": "pca_gaussian_d8",
+      "domain": "fourier",
+      "log_bayes_factor": 14.870224462057704,
+      "independent_reference_error": 3.979039320256561e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__signal8",
+      "model": "pca_gaussian_d8",
+      "domain": "gaussian",
+      "log_bayes_factor": 14.870224462057747,
+      "independent_reference_error": 7.460698725481052e-14,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__signal8",
+      "model": "pca_gaussian_d8",
+      "domain_parity_error": 4.263256414560601e-14
+    },
+    {
+      "case": "L1_1260008183__signal8",
+      "model": "pca_gaussian_d16",
+      "domain": "fourier",
+      "log_bayes_factor": 14.957846086770829,
+      "independent_reference_error": 3.943512183468556e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__signal8",
+      "model": "pca_gaussian_d16",
+      "domain": "gaussian",
+      "log_bayes_factor": 14.95784608677087,
+      "independent_reference_error": 7.460698725481052e-14,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__signal8",
+      "model": "pca_gaussian_d16",
+      "domain_parity_error": 4.085620730620576e-14
+    },
+    {
+      "case": "L1_1260008183__signal8",
+      "model": "pca_gaussian_d32",
+      "domain": "fourier",
+      "log_bayes_factor": 15.025561891155505,
+      "independent_reference_error": 3.9612757518625585e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__signal8",
+      "model": "pca_gaussian_d32",
+      "domain": "gaussian",
+      "log_bayes_factor": 15.025561891155546,
+      "independent_reference_error": 7.460698725481052e-14,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__signal8",
+      "model": "pca_gaussian_d32",
+      "domain_parity_error": 4.085620730620576e-14
+    },
+    {
+      "case": "L1_1260008183__signal16",
+      "model": "pca_gaussian_d4",
+      "domain": "fourier",
+      "log_bayes_factor": 12.374503843565893,
+      "independent_reference_error": 2.007283228522283e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__signal16",
+      "model": "pca_gaussian_d4",
+      "domain": "gaussian",
+      "log_bayes_factor": 12.374503843565932,
+      "independent_reference_error": 1.8829382497642655e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__signal16",
+      "model": "pca_gaussian_d4",
+      "domain_parity_error": 3.907985046680551e-14
+    },
+    {
+      "case": "L1_1260008183__signal16",
+      "model": "pca_gaussian_d8",
+      "domain": "fourier",
+      "log_bayes_factor": 12.536947207034821,
+      "independent_reference_error": 2.007283228522283e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__signal16",
+      "model": "pca_gaussian_d8",
+      "domain": "gaussian",
+      "log_bayes_factor": 12.536947207034851,
+      "independent_reference_error": 1.9539925233402755e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__signal16",
+      "model": "pca_gaussian_d8",
+      "domain_parity_error": 3.019806626980426e-14
+    },
+    {
+      "case": "L1_1260008183__signal16",
+      "model": "pca_gaussian_d16",
+      "domain": "fourier",
+      "log_bayes_factor": 12.672520142821984,
+      "independent_reference_error": 2.0250467969162855e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__signal16",
+      "model": "pca_gaussian_d16",
+      "domain": "gaussian",
+      "log_bayes_factor": 12.672520142822016,
+      "independent_reference_error": 1.9539925233402755e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__signal16",
+      "model": "pca_gaussian_d16",
+      "domain_parity_error": 3.197442310920451e-14
+    },
+    {
+      "case": "L1_1260008183__signal16",
+      "model": "pca_gaussian_d32",
+      "domain": "fourier",
+      "log_bayes_factor": 12.704865957059404,
+      "independent_reference_error": 2.007283228522283e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__signal16",
+      "model": "pca_gaussian_d32",
+      "domain": "gaussian",
+      "log_bayes_factor": 12.704865957059436,
+      "independent_reference_error": 1.936228954946273e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__signal16",
+      "model": "pca_gaussian_d32",
+      "domain_parity_error": 3.197442310920451e-14
+    },
+    {
+      "case": "L1_1260008183__blip",
+      "model": "pca_gaussian_d4",
+      "domain": "fourier",
+      "log_bayes_factor": 0.14419125792604667,
+      "independent_reference_error": 3.3173463975799677e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__blip",
+      "model": "pca_gaussian_d4",
+      "domain": "gaussian",
+      "log_bayes_factor": 0.14419125792603807,
+      "independent_reference_error": 1.1246559239452836e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__blip",
+      "model": "pca_gaussian_d4",
+      "domain_parity_error": 8.604228440844963e-15
+    },
+    {
+      "case": "L1_1260008183__blip",
+      "model": "pca_gaussian_d8",
+      "domain": "fourier",
+      "log_bayes_factor": 0.15469412419651635,
+      "independent_reference_error": 3.331779296900095e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__blip",
+      "model": "pca_gaussian_d8",
+      "domain": "gaussian",
+      "log_bayes_factor": 0.15469412419650852,
+      "independent_reference_error": 1.1218803663837207e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__blip",
+      "model": "pca_gaussian_d8",
+      "domain_parity_error": 7.827072323607354e-15
+    },
+    {
+      "case": "L1_1260008183__blip",
+      "model": "pca_gaussian_d16",
+      "domain": "fourier",
+      "log_bayes_factor": 0.37598589471602367,
+      "independent_reference_error": 3.331779296900095e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__blip",
+      "model": "pca_gaussian_d16",
+      "domain": "gaussian",
+      "log_bayes_factor": 0.37598589471601684,
+      "independent_reference_error": 1.1224354778960333e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__blip",
+      "model": "pca_gaussian_d16",
+      "domain_parity_error": 6.827871601444713e-15
+    },
+    {
+      "case": "L1_1260008183__blip",
+      "model": "pca_gaussian_d32",
+      "domain": "fourier",
+      "log_bayes_factor": 0.6037165705654476,
+      "independent_reference_error": 3.3306690738754696e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__blip",
+      "model": "pca_gaussian_d32",
+      "domain": "gaussian",
+      "log_bayes_factor": 0.6037165705654423,
+      "independent_reference_error": 1.1213252548714081e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__blip",
+      "model": "pca_gaussian_d32",
+      "domain_parity_error": 5.329070518200751e-15
+    },
+    {
+      "case": "L1_1260008183__signal8_blip",
+      "model": "pca_gaussian_d4",
+      "domain": "fourier",
+      "log_bayes_factor": 12.448828697308688,
+      "independent_reference_error": 1.4566126083082054e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__signal8_blip",
+      "model": "pca_gaussian_d4",
+      "domain": "gaussian",
+      "log_bayes_factor": 12.448828697308693,
+      "independent_reference_error": 3.1796787425264483e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__signal8_blip",
+      "model": "pca_gaussian_d4",
+      "domain_parity_error": 5.329070518200751e-15
+    },
+    {
+      "case": "L1_1260008183__signal8_blip",
+      "model": "pca_gaussian_d8",
+      "domain": "fourier",
+      "log_bayes_factor": 12.6572666328287,
+      "independent_reference_error": 1.2967404927621828e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__signal8_blip",
+      "model": "pca_gaussian_d8",
+      "domain": "gaussian",
+      "log_bayes_factor": 12.657266632828708,
+      "independent_reference_error": 3.1796787425264483e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__signal8_blip",
+      "model": "pca_gaussian_d8",
+      "domain_parity_error": 8.881784197001252e-15
+    },
+    {
+      "case": "L1_1260008183__signal8_blip",
+      "model": "pca_gaussian_d16",
+      "domain": "fourier",
+      "log_bayes_factor": 13.127607409679715,
+      "independent_reference_error": 1.2967404927621828e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__signal8_blip",
+      "model": "pca_gaussian_d16",
+      "domain": "gaussian",
+      "log_bayes_factor": 13.127607409679724,
+      "independent_reference_error": 3.1796787425264483e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__signal8_blip",
+      "model": "pca_gaussian_d16",
+      "domain_parity_error": 8.881784197001252e-15
+    },
+    {
+      "case": "L1_1260008183__signal8_blip",
+      "model": "pca_gaussian_d32",
+      "domain": "fourier",
+      "log_bayes_factor": 13.395709739310092,
+      "independent_reference_error": 1.3145040611561853e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__signal8_blip",
+      "model": "pca_gaussian_d32",
+      "domain": "gaussian",
+      "log_bayes_factor": 13.395709739310103,
+      "independent_reference_error": 3.1796787425264483e-13,
+      "target": "Separate native-linear Gaussian coefficient integral at fixed amplitude, no per-draw normalization; not the main inference target"
+    },
+    {
+      "case": "L1_1260008183__signal8_blip",
+      "model": "pca_gaussian_d32",
+      "domain_parity_error": 1.0658141036401503e-14
+    }
+  ],
+  "passed": true
+}

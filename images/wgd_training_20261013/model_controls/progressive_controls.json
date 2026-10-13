@@ -1,0 +1,295 @@
+{
+  "passed": true,
+  "models_sha256": "8c85f4799321a33c7aff86ac834bb52bd23893f1641aef6374835a4d8ab7c9d1",
+  "control_script_sha256": "411c90c700421390b0545e490f5199be6a2c2a59c1c85ba4972faf1d3079487b",
+  "scope": "Synthetic shape, finite gradient, linear final, loss callback, packing and float32 reload; no source data/training",
+  "shared_encoder_initialization_verified": true,
+  "beta_independent_initialization_verified": true,
+  "packed_active_cells": 2048,
+  "records": [
+    {
+      "architecture": "dense",
+      "latent_dimension": 4,
+      "feature_dim": 2048,
+      "decoder_parameters": 135392,
+      "decoder_float32_payload_bytes": 541568,
+      "encoder_parameters_excluded_from_decoder_deployment": 133480,
+      "encoder_float32_payload_bytes_excluded": 533920,
+      "full_model_float32_payload_bytes": 1075488,
+      "decoder_tensor_count": 6,
+      "dtype": "float32",
+      "serialized_file_bytes_included": false,
+      "local_grid_shape": null,
+      "local_seed_shape": null,
+      "local_progressive_grids": null,
+      "fixed_position_channels": [],
+      "fixed_position_channels_storage": "Reconstructed from declared grid; no learned pixelwise array",
+      "intermediate_position_phase_convention": null,
+      "local_padding": null,
+      "final_activation": "linear",
+      "logvar_clip": [
+        -12.0,
+        8.0
+      ],
+      "initialization_seed_offset": 2026101300,
+      "full_npz_bytes": 1079026,
+      "decoder_npz_bytes": 543114,
+      "reload_max_absolute": 0.0,
+      "decoder_reload_max_absolute": 0.0,
+      "loss": 1037.22509765625,
+      "linear_final_shift_max_error": 1.1920928955078125e-07,
+      "operator_projection_max_error": 1.9371509552001953e-07,
+      "operator_projection_gradient_max_error": 1.4901161193847656e-07,
+      "decoder_last_hidden_shape": [
+        4,
+        64
+      ]
+    },
+    {
+      "architecture": "dense",
+      "latent_dimension": 8,
+      "feature_dim": 2048,
+      "decoder_parameters": 135520,
+      "decoder_float32_payload_bytes": 542080,
+      "encoder_parameters_excluded_from_decoder_deployment": 133744,
+      "encoder_float32_payload_bytes_excluded": 534976,
+      "full_model_float32_payload_bytes": 1077056,
+      "decoder_tensor_count": 6,
+      "dtype": "float32",
+      "serialized_file_bytes_included": false,
+      "local_grid_shape": null,
+      "local_seed_shape": null,
+      "local_progressive_grids": null,
+      "fixed_position_channels": [],
+      "fixed_position_channels_storage": "Reconstructed from declared grid; no learned pixelwise array",
+      "intermediate_position_phase_convention": null,
+      "local_padding": null,
+      "final_activation": "linear",
+      "logvar_clip": [
+        -12.0,
+        8.0
+      ],
+      "initialization_seed_offset": 2026101300,
+      "full_npz_bytes": 1080594,
+      "decoder_npz_bytes": 543626,
+      "reload_max_absolute": 0.0,
+      "decoder_reload_max_absolute": 0.0,
+      "loss": 1046.23193359375,
+      "linear_final_shift_max_error": 1.1920928955078125e-07,
+      "operator_projection_max_error": 1.3783574104309082e-07,
+      "operator_projection_gradient_max_error": 1.7881393432617188e-07,
+      "decoder_last_hidden_shape": [
+        4,
+        64
+      ]
+    },
+    {
+      "architecture": "gaussian_local",
+      "latent_dimension": 4,
+      "feature_dim": 2048,
+      "decoder_parameters": 3182,
+      "decoder_float32_payload_bytes": 12728,
+      "encoder_parameters_excluded_from_decoder_deployment": 133480,
+      "encoder_float32_payload_bytes_excluded": 533920,
+      "full_model_float32_payload_bytes": 546648,
+      "decoder_tensor_count": 8,
+      "dtype": "float32",
+      "serialized_file_bytes_included": false,
+      "local_grid_shape": [
+        64,
+        33
+      ],
+      "local_seed_shape": [
+        8,
+        4,
+        8
+      ],
+      "local_progressive_grids": [
+        [
+          16,
+          9
+        ],
+        [
+          32,
+          17
+        ],
+        [
+          64,
+          33
+        ]
+      ],
+      "fixed_position_channels": [
+        "time",
+        "frequency",
+        "Wilson_phase_parity",
+        "Wilson_modulation_sign",
+        "active_site"
+      ],
+      "fixed_position_channels_storage": "Reconstructed from declared grid; no learned pixelwise array",
+      "intermediate_position_phase_convention": "Nearest final-grid site",
+      "local_padding": "SAME zero padding",
+      "final_activation": "linear",
+      "logvar_clip": [
+        -12.0,
+        8.0
+      ],
+      "initialization_seed_offset": 2026101300,
+      "full_npz_bytes": 550754,
+      "decoder_npz_bytes": 14842,
+      "reload_max_absolute": 3.5762786865234375e-07,
+      "decoder_reload_max_absolute": 3.5762786865234375e-07,
+      "loss": 1995.9063720703125,
+      "linear_final_shift_max_error": 1.1920928955078125e-07,
+      "operator_projection_max_error": 5.960464477539062e-07,
+      "operator_projection_gradient_max_error": 0.0,
+      "decoder_last_hidden_shape": [
+        4,
+        64,
+        33,
+        13
+      ]
+    },
+    {
+      "architecture": "gaussian_local",
+      "latent_dimension": 8,
+      "feature_dim": 2048,
+      "decoder_parameters": 4206,
+      "decoder_float32_payload_bytes": 16824,
+      "encoder_parameters_excluded_from_decoder_deployment": 133744,
+      "encoder_float32_payload_bytes_excluded": 534976,
+      "full_model_float32_payload_bytes": 551800,
+      "decoder_tensor_count": 8,
+      "dtype": "float32",
+      "serialized_file_bytes_included": false,
+      "local_grid_shape": [
+        64,
+        33
+      ],
+      "local_seed_shape": [
+        8,
+        4,
+        8
+      ],
+      "local_progressive_grids": [
+        [
+          16,
+          9
+        ],
+        [
+          32,
+          17
+        ],
+        [
+          64,
+          33
+        ]
+      ],
+      "fixed_position_channels": [
+        "time",
+        "frequency",
+        "Wilson_phase_parity",
+        "Wilson_modulation_sign",
+        "active_site"
+      ],
+      "fixed_position_channels_storage": "Reconstructed from declared grid; no learned pixelwise array",
+      "intermediate_position_phase_convention": "Nearest final-grid site",
+      "local_padding": "SAME zero padding",
+      "final_activation": "linear",
+      "logvar_clip": [
+        -12.0,
+        8.0
+      ],
+      "initialization_seed_offset": 2026101300,
+      "full_npz_bytes": 555906,
+      "decoder_npz_bytes": 18938,
+      "reload_max_absolute": 4.76837158203125e-07,
+      "decoder_reload_max_absolute": 4.76837158203125e-07,
+      "loss": 2018.2635498046875,
+      "linear_final_shift_max_error": 1.1920928955078125e-07,
+      "operator_projection_max_error": 5.960464477539062e-07,
+      "operator_projection_gradient_max_error": 0.0,
+      "decoder_last_hidden_shape": [
+        4,
+        64,
+        33,
+        13
+      ]
+    },
+    {
+      "architecture": "dense",
+      "latent_dimension": 4,
+      "feature_dim": 407,
+      "decoder_parameters": 28727,
+      "decoder_float32_payload_bytes": 114908,
+      "encoder_parameters_excluded_from_decoder_deployment": 28456,
+      "encoder_float32_payload_bytes_excluded": 113824,
+      "full_model_float32_payload_bytes": 228732,
+      "decoder_tensor_count": 6,
+      "dtype": "float32",
+      "serialized_file_bytes_included": false,
+      "local_grid_shape": null,
+      "local_seed_shape": null,
+      "local_progressive_grids": null,
+      "fixed_position_channels": [],
+      "fixed_position_channels_storage": "Reconstructed from declared grid; no learned pixelwise array",
+      "intermediate_position_phase_convention": null,
+      "local_padding": null,
+      "final_activation": "linear",
+      "logvar_clip": [
+        -12.0,
+        8.0
+      ],
+      "initialization_seed_offset": 2026101300,
+      "full_npz_bytes": 232270,
+      "decoder_npz_bytes": 116454,
+      "reload_max_absolute": 0.0,
+      "decoder_reload_max_absolute": 0.0,
+      "loss": 212.53260803222656,
+      "linear_final_shift_max_error": 1.1920928955078125e-07,
+      "operator_projection_max_error": 1.7881393432617188e-07,
+      "operator_projection_gradient_max_error": 4.023313522338867e-07,
+      "decoder_last_hidden_shape": [
+        4,
+        64
+      ]
+    },
+    {
+      "architecture": "dense",
+      "latent_dimension": 8,
+      "feature_dim": 407,
+      "decoder_parameters": 28855,
+      "decoder_float32_payload_bytes": 115420,
+      "encoder_parameters_excluded_from_decoder_deployment": 28720,
+      "encoder_float32_payload_bytes_excluded": 114880,
+      "full_model_float32_payload_bytes": 230300,
+      "decoder_tensor_count": 6,
+      "dtype": "float32",
+      "serialized_file_bytes_included": false,
+      "local_grid_shape": null,
+      "local_seed_shape": null,
+      "local_progressive_grids": null,
+      "fixed_position_channels": [],
+      "fixed_position_channels_storage": "Reconstructed from declared grid; no learned pixelwise array",
+      "intermediate_position_phase_convention": null,
+      "local_padding": null,
+      "final_activation": "linear",
+      "logvar_clip": [
+        -12.0,
+        8.0
+      ],
+      "initialization_seed_offset": 2026101300,
+      "full_npz_bytes": 233838,
+      "decoder_npz_bytes": 116966,
+      "reload_max_absolute": 0.0,
+      "decoder_reload_max_absolute": 0.0,
+      "loss": 215.55946350097656,
+      "linear_final_shift_max_error": 1.1920928955078125e-07,
+      "operator_projection_max_error": 2.980232238769531e-07,
+      "operator_projection_gradient_max_error": 3.0547380447387695e-07,
+      "decoder_last_hidden_shape": [
+        4,
+        64
+      ]
+    }
+  ]
+}

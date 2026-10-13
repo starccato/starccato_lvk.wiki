@@ -1,0 +1,152 @@
+{
+  "fits": [
+    {
+      "beta": 0,
+      "dimension": 8,
+      "domain": "time",
+      "fit_sha256": "8d114bb31f41eb7297557ed9e75840130fefe6e4a89d99b6ccb25dcc93925a7a",
+      "method": "time_beta0_d8_s0",
+      "params_sha256": "279af4df19fc5cb2436b8d51a4c8ce12f12ca59a3ec8fd036aab99e84b665c8b",
+      "seed": 0
+    },
+    {
+      "beta": 1,
+      "dimension": 8,
+      "domain": "time",
+      "fit_sha256": "bc141e0a4ce60a75746b22761854756aacb72e57bc500e6dc6dc7b3ced4be2fb",
+      "method": "time_beta1_d8_s0",
+      "params_sha256": "826623368d0a12d04edc10299975a0eada3fe17e1c457ee57836585934b50fd2",
+      "seed": 0
+    },
+    {
+      "beta": 0,
+      "dimension": 8,
+      "domain": "time",
+      "fit_sha256": "9ae6f66c03aae470507ee3a670c2cbe8e33ee9db6c757c112d50f277abc57fd4",
+      "method": "time_beta0_d8_s1",
+      "params_sha256": "c302d1dee5b5254b3ece03d9be661e7b57eede6c90e9fa34d8ed48edbf418f0b",
+      "seed": 1
+    },
+    {
+      "beta": 1,
+      "dimension": 8,
+      "domain": "time",
+      "fit_sha256": "f56ec2411d04cb4be6b2e4c4ca014e12ed54124c9abeedb580ffb2b66f57fe67",
+      "method": "time_beta1_d8_s1",
+      "params_sha256": "bd0b2604b8093fa6be03a281944390fff1c42814673da1a00b6f158ee1cfdf87",
+      "seed": 1
+    },
+    {
+      "beta": 0,
+      "dimension": 8,
+      "domain": "meyer",
+      "fit_sha256": "0900f1c4f68ac86e90f77764af00b5a913c541b9c62762da95114ff3e2a21b32",
+      "method": "meyer_beta0_d8_s0",
+      "params_sha256": "622b7670b8535e9d982b3560ced6a60a00616e262cb9add238d1f6721a6db87c",
+      "seed": 0
+    },
+    {
+      "beta": 1,
+      "dimension": 8,
+      "domain": "meyer",
+      "fit_sha256": "929d0ded61f5335e6a68b6affd098e5a860550febedcb556c7eb36a7c26bad1b",
+      "method": "meyer_beta1_d8_s0",
+      "params_sha256": "ac21c2512cb2aef7216354700e0bafe08783d9d81d09b8f0e9ed696e4fc6fcb7",
+      "seed": 0
+    },
+    {
+      "beta": 0,
+      "dimension": 8,
+      "domain": "meyer",
+      "fit_sha256": "44d370dcc45883281e7438efdeb41cbc62a36d2805e78bba5a188d662d87881f",
+      "method": "meyer_beta0_d8_s1",
+      "params_sha256": "da5d3ac832cbb033ef00a9823936035a1eb6a08160e6acf944e2775805b4c402",
+      "seed": 1
+    },
+    {
+      "beta": 1,
+      "dimension": 8,
+      "domain": "meyer",
+      "fit_sha256": "955b988c2882ff32c058a5b02fefdfd1337d93db7a5ab826fb08a40e1bdd73dc",
+      "method": "meyer_beta1_d8_s1",
+      "params_sha256": "50c5227809cab2256ea0790d2e6d59e68d1db78945cc03c4a900f7451efafbd9",
+      "seed": 1
+    },
+    {
+      "beta": 0,
+      "dimension": 8,
+      "domain": "gaussian",
+      "fit_sha256": "36f0ab205aafcb9d1444f55bb34635979b707f2cc63a0dd1e6b67e218629a4d7",
+      "method": "gaussian_beta0_d8_s0",
+      "params_sha256": "8e5ddceb9d55dfacdc913a369926c9fd391084eccebd02f38a2d36bd357d76d9",
+      "seed": 0
+    },
+    {
+      "beta": 1,
+      "dimension": 8,
+      "domain": "gaussian",
+      "fit_sha256": "4bc5c40df91f69bd7a119bcef7b5918a402c09ccac4ef3db6827bbe418c0da83",
+      "method": "gaussian_beta1_d8_s0",
+      "params_sha256": "5fd2f5b714300466c0f1e045671bdd92ea7cf00005686ed0013caa089c20834a",
+      "seed": 0
+    },
+    {
+      "beta": 0,
+      "dimension": 8,
+      "domain": "gaussian",
+      "fit_sha256": "82c466d9c9702ecad4ecea1e7164b6da47fc3ee5f5c9dfb17ddb4572e5be4f8e",
+      "method": "gaussian_beta0_d8_s1",
+      "params_sha256": "f84bced7017db1e7669bb138b9f12b086d31e56e8696d3b4326c3e68a2ad7d40",
+      "seed": 1
+    },
+    {
+      "beta": 1,
+      "dimension": 8,
+      "domain": "gaussian",
+      "fit_sha256": "c6b19131f7aefe1c23fdda3f8163cc456007517fac4b15388abdfef40f0dd356",
+      "method": "gaussian_beta1_d8_s1",
+      "params_sha256": "08facbb8edf96ce330c04dee814a30d61583b70b3d3aa265bd1a01bb27af44a0",
+      "seed": 1
+    }
+  ],
+  "pca": [
+    {
+      "bank_training_rank": 97,
+      "effective_rank": 4,
+      "method": "pca4",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdg_glitch_bank_20261013/compression_localWDGPCA8_shape/compression_pca4.npz",
+      "rank": 4,
+      "sha256": "16f67619b6682a327596f85e2cadee1020144b9f06b88927bb167c995aff4223",
+      "training_only": true
+    },
+    {
+      "bank_training_rank": 97,
+      "effective_rank": 8,
+      "method": "pca8",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdg_glitch_bank_20261013/compression_localWDGPCA8_shape/compression_pca8.npz",
+      "rank": 8,
+      "sha256": "7a51f765dafb13014f8f86f2b931e3d82d8c6b82a80b348b46af2b6b4eb7e805",
+      "training_only": true
+    },
+    {
+      "bank_training_rank": 97,
+      "effective_rank": 16,
+      "method": "pca16",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdg_glitch_bank_20261013/compression_localWDGPCA8_shape/compression_pca16.npz",
+      "rank": 16,
+      "sha256": "92179fdcfea1517502758f4ba42bb6b8804148f892e868722ed82f8efc362515",
+      "training_only": true
+    },
+    {
+      "bank_training_rank": 97,
+      "effective_rank": 32,
+      "method": "pca32",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdg_glitch_bank_20261013/compression_localWDGPCA8_shape/compression_pca32.npz",
+      "rank": 32,
+      "sha256": "197254e6bbf5ba38507e7bc0d8b1428d64e6e8ac6eaca173f9d8a9aa4ae75bed",
+      "training_only": true
+    }
+  ],
+  "prepare_sha256": "b1a9c09122b91e794bb1ecf4ac9909c15022391af4c6997f147f8b4ae097857f",
+  "status": "all compression fits/PCA frozen before new target assessment"
+}

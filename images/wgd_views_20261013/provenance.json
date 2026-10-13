@@ -1,0 +1,238 @@
+{
+  "scope": "Ordinal illustrative development sources and calibration detector records; no classifier or population inference",
+  "selection": "First three H1 calibration assignments in existing frozen plan, retained without visual/outcome selection",
+  "examples": [
+    {
+      "source": {
+        "a_km": 467.0,
+        "eos": "HSIUF",
+        "name": "A467w3.00_HSIUF",
+        "omega": 3.0,
+        "role": "development",
+        "row": 133
+      },
+      "glitch": {
+        "block": 1258962944,
+        "catalog_snr": 23.1912593841553,
+        "duration": 0.15625,
+        "gps": 1258965492.84619,
+        "gravityspy_id": "29LwzjXch3",
+        "host": "H1",
+        "id": "H1_1258965492",
+        "peak_frequency": 333.030212402344,
+        "sources": {
+          "glitch": {
+            "H1": 1258965492.84619,
+            "L1": 1258965620.84619
+          },
+          "noise": {
+            "H1": 1258965364.84619,
+            "L1": 1258965748.84619
+          }
+        },
+        "split": "calibration"
+      },
+      "archive_path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_o3_gravityspy_prior_test/data/H1_1258965492.npz",
+      "archive_sha256": "5c746676d34fe3582d371fdc7f78f28b4787234b2170514e6cd80f326bf7e6e7",
+      "gps": 1258965492.84619,
+      "center_rounding_offset_seconds": 1.430511474609375e-06
+    },
+    {
+      "source": {
+        "a_km": 634.0,
+        "eos": "HSIUF",
+        "name": "A634w6.50_HSIUF",
+        "omega": 6.5,
+        "role": "development",
+        "row": 164
+      },
+      "glitch": {
+        "block": 1260179456,
+        "catalog_snr": 15.667670249939,
+        "duration": 0.0625,
+        "gps": 1260182903.86572,
+        "gravityspy_id": "7UlSSPo0VQ",
+        "host": "H1",
+        "id": "H1_1260182903",
+        "peak_frequency": 333.030212402344,
+        "sources": {
+          "glitch": {
+            "H1": 1260182903.86572,
+            "L1": 1260183031.86572
+          },
+          "noise": {
+            "H1": 1260182775.86572,
+            "L1": 1260183159.86572
+          }
+        },
+        "split": "calibration"
+      },
+      "archive_path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_o3_gravityspy_prior_test/data/H1_1260182903.npz",
+      "archive_sha256": "9d57eb5681bf21b42ea1a9e868370f58d0078bd288bcd040a89d73f50a4656f2",
+      "gps": 1260182903.86572,
+      "center_rounding_offset_seconds": 2.6226043701171875e-06
+    },
+    {
+      "source": {
+        "a_km": 300.0,
+        "eos": "HSIUF",
+        "name": "A300w13.00_HSIUF",
+        "omega": 13.0,
+        "role": "development",
+        "row": 122
+      },
+      "glitch": {
+        "block": 1259388928,
+        "catalog_snr": 20.5975494384766,
+        "duration": 0.09375,
+        "gps": 1259389973.6438,
+        "gravityspy_id": "A65mMIlrvn",
+        "host": "H1",
+        "id": "H1_1259389973",
+        "peak_frequency": 411.865447998047,
+        "sources": {
+          "glitch": {
+            "H1": 1259389973.6438,
+            "L1": 1259390101.6438
+          },
+          "noise": {
+            "H1": 1259389845.6438,
+            "L1": 1259390229.6438
+          }
+        },
+        "split": "calibration"
+      },
+      "archive_path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_o3_gravityspy_prior_test/data/H1_1259389973.npz",
+      "archive_sha256": "11993c3c94177995d796f53a0c85c53223f8583086f71b811d27d80e2fa2158d",
+      "gps": 1259389973.6438,
+      "center_rounding_offset_seconds": -1.1920928955078125e-06
+    }
+  ],
+  "configuration": {
+    "fs": 4096,
+    "n": 2048,
+    "nt": 64,
+    "nf": 32,
+    "window": "gaussian",
+    "nu": 0.5,
+    "support": 16,
+    "dt_seconds": 0.000244140625,
+    "cell_time_spacing_seconds": 0.0078125,
+    "cell_frequency_spacing_hz": 64.0,
+    "time_crop_seconds": [
+      -0.12,
+      0.12
+    ]
+  },
+  "unweighted": {
+    "description": "Conditioned physical source before training mean/scale; observed frame has mean subtraction and Tukey alpha.2. No PSD weighting or band selection.",
+    "shape_display_norm": "Separate complete 0.5s L2 norms; removes amplitude, does not equalize noise or astrophysical SNR",
+    "common_signed_limit": 0.5881515031712783,
+    "common_energy_floor": 3.459221906826342e-07,
+    "frequency_view_max": 2048,
+    "examples_complete_norms": [
+      20.174241001832012,
+      4.450334534622626e-18,
+      20.17424100183201,
+      4.136822755709678e-18,
+      20.17424100183202,
+      3.1271488501517685e-18
+    ],
+    "examples_time_crop_energy_fraction": [
+      0.9999999999929753,
+      0.4497736892522443,
+      0.9999999841740411,
+      0.2581025782518986,
+      0.9999996258353114,
+      0.43444898336940907
+    ]
+  },
+  "reference_weighted": {
+    "description": "Fixed archived H1 noise PSD weighting and300\u2013800Hz Fourier cut; not actual VAE input features or calibrated real-noise likelihood",
+    "noise_gps": 1258965364.84619,
+    "reference_psd_sha256": "3886937a201190240411fcc2d7609f072d137a1d8bce343df53e67fa58ad4130",
+    "nominal_injected_source_Fourier_PSD_norm": 20.0,
+    "injection_factor": 8.48848330936124e-22,
+    "normalization_factors": [
+      7.3862672512158865,
+      1.3687623709868535e-20,
+      1.4048213155099625e-20
+    ],
+    "time_crop_energy_fraction": [
+      0.979436990843927,
+      0.4460341197061268,
+      0.3789927521107135
+    ],
+    "common_signed_limit": 0.39483551746098894,
+    "common_energy_floor": 1.5589508584868688e-07,
+    "frequency_view_max": 1024
+  },
+  "validations": {
+    "unweighted": {
+      "roundtrip_relative_error": 3.3056051129929254e-12,
+      "independent_energy_max_error": 1.5785150964120476e-12
+    },
+    "weighted": {
+      "roundtrip_relative_error": 3.304094391514977e-12,
+      "independent_energy_max_error": 4.11448652926083e-13
+    }
+  },
+  "gallery_display": {
+    "common_energy_maximum": 0.3459221906826342,
+    "common_energy_floor": 3.459221906826342e-07
+  },
+  "input_hashes": {
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_compressed_bank_20261010/plan.json": "acf3c32fdeda28a5b93d89f1204b1d9e002bd64c4c21c8242ebc89846476cc45",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/waveforms_evidence_validation.npz": "1c1d5043fb32960ede5d4c5f465f3220f544d0aca4d060785d31f335076ddb04",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/geometry.npz": "01c332c6242ea8514c4d0c60bcb016c9e17fe3533e4ae2e0877b1ed8065bd980",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wgd_views_20261013/plot_examples.py": "4cfbd28c2187d4574b6496fba0cb5f5af16e03bbc4c8d1d803acaa5f668c960a",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wgd_training_20261013/geometry.py": "5c0bf4adb1e1fe8db036286dc9646ef6fb36bcf644a0902d3501b524040ee856"
+  },
+  "package_sources": {
+    "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/windows_gaussian.py": "5e85c47d6f1777ca56daa7d4ae5cc2faf93fdaf9c837580dccfaa9ec29a7c4b5",
+    "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/plotting.py": "235df428ff564bdd2278565723681c429d13b416060968c2b00d13f2b1450bae",
+    "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/__init__.py": "f119c07ef2853a4e31f10bcc5f0821f91ab50755c521ab0c10b1aeea28eff456",
+    "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/windows.py": "5bf0e2ef3694328bdd7491fb5787377cc949b8a21a19b376ccf930269c3c2b4f",
+    "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/benchmarking_gaussian.py": "412534bd6fe8e7c8afc4e92d638c0bd545b2e24fd679035fa1469f037ee6af4a",
+    "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/signal_processing.py": "9d49e054aec359003bd6b2ffb1a95a06fa785f99ae8169df1cfa5c6d7dbe2312",
+    "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/benchmarking.py": "1de2df3f65041929ab61c709a2c4ab34a27b155a3adcbee84e5e6c11b579c407",
+    "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/_window_spec.py": "c753b1d988ed22cd1420ad0d93ca8b581b814be75ff1c52cf974f5140649b488",
+    "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/datatypes/series.py": "97f24d5ab785e6ae8373b23d20ed9c2c137cb1439343fec32b1cf6b817bb59ac",
+    "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/datatypes/__init__.py": "08d32c6d19625f56f5b24e0e3ad90841513366c61270ead621406751c8e8820a",
+    "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/datatypes/wdm.py": "eaad071b23fda02e8902f2d0035f3c142e101cbdf01f475bdb651935ff7252af",
+    "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/backends/cupy_backend.py": "e1a24722cd07ced293f9d94dab5a48835eef28fe740680e380488605c5dc1fcc",
+    "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/backends/numpy_backend.py": "2b3be13fab2f45784680289645aa7e01e755c1cb1b8b03c5b0f404c5d01bfacb",
+    "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/backends/__init__.py": "e5145b98a0e79fb210f1e1b6f3e1a73fef1d6862d94421d1d4b238a166f49101",
+    "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/backends/jax_backend.py": "0d0bd1da5c4f6806f1cf7533a885bbb092bd8e8a454cd140517e43c422758974",
+    "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/backends/base.py": "247e01dca01bc26ed717316a2ae4d3139c485c7e4074527bba505bfa82c3d8c7",
+    "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/transforms/xp_backend.py": "527c3639b53fcee0441603a17af781606a90cb27f7559dd6351c21dfc5e37489",
+    "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/transforms/xp_subband.py": "3f30cf7bdc78a72856103e8ae11560561068ecdb56ccafc072e7b9b7177a92e9",
+    "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/transforms/__init__.py": "b4d3ae8f192e2f2e91b114f6f5722fb317696cc4cbe3362a92078abb6a0fa23e",
+    "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/transforms/jax_gaussian_subband.py": "2afa8b15ccdaf5493d4ada75d76e7d0c94b55cab73b116b532b2a5f71f750421",
+    "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/transforms/_subband.py": "d25a3ec87087262c30b57a1052337b739e7a6e15cee74fbefd0e9882711c9b8c",
+    "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/transforms/jax_subband.py": "dbca6de9853f2f3d7df9d9a78a1369585443f407ea2c3aaae5e1769f68bc2c61",
+    "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/transforms/jax_backend.py": "7b135fbdf7f8c91fe2a0a904ce58baea3266b1cd69e3022edd692d8e6489c5b5",
+    "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/transforms/_gaussian.py": "485dd658bed4cf800121fd7c338a36c0b9fa3fe22981928d2efea5fb5b871072",
+    "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/transforms/gaussian_subband.py": "5c00b8aba1047e9230cfff7db1d44b40b491d964e814e9482048a867dd837cb4",
+    "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/transforms/jax_gaussian.py": "94eaf5d822e2133a22d88fed918b4e7a7e9e0dec4e05e45b9da00292d9bca96b"
+  },
+  "versions": {
+    "numpy": "2.5.1",
+    "scipy": "1.18.0",
+    "jax": "0.11.0",
+    "matplotlib": "3.11.1"
+  },
+  "no_sealed_final_waveform_or_strain_reads": true,
+  "no_data_fetch": true,
+  "no_model_training": true,
+  "preserved_initial_attempt": "initial_double_data_taper: weighted glitch was accidentally data-tapered twice; corrected current output applies one common data window",
+  "output_hashes": {
+    "gallery.png": "2852f5c935a207185dcd07732852d416c29b4db700ebe7d6b17df1ea9e3d3acf",
+    "display_arrays_local.npz": "d6f7c39c34171f704461d9be88478325b1d955b3758316d98d3f58d452fba924",
+    "gallery.pdf": "3a2d01ddcf6274def9c33a0bc4bc623b920121db3c3261f85a5d732cc1799303",
+    "reference_weighted.png": "97ca8ad3e10b446a89c6676fe66a0d90a59dd224199a8bc70970542106ee6a81",
+    "reference_weighted.pdf": "70598075f55de6195515c10bb5ad9d88853a8434d4783543417fc0196f515fca",
+    "time_signed_energy.png": "6158c7fc8079c11a2f72084be2aa23b20b655583d3d63f6090aa5fde373dc988",
+    "time_signed_energy.pdf": "dda3ef5ac9af55ec885be6815e169a209d32eadc87dc063cb72119ce295977c9"
+  }
+}

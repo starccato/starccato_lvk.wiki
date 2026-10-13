@@ -1,0 +1,206 @@
+{
+  "control_summary": {
+    "gradient_checks": [
+      {
+        "checks": [
+          {
+            "maximum_absolute_error": 0.0013332889952846622,
+            "relative_norm_error": 0.049573644732003305,
+            "step": 0.001
+          },
+          {
+            "maximum_absolute_error": 0.00039685226819980574,
+            "relative_norm_error": 0.02130982103897481,
+            "step": 0.002
+          }
+        ],
+        "model": "released_o2_gengli"
+      },
+      {
+        "checks": [
+          {
+            "maximum_absolute_error": 4.6979659974466514e-06,
+            "relative_norm_error": 5.641182149541449e-05,
+            "step": 0.001
+          },
+          {
+            "maximum_absolute_error": 2.231403559871392e-06,
+            "relative_norm_error": 3.395117858971138e-05,
+            "step": 0.002
+          }
+        ],
+        "model": "released_o3_pca8"
+      }
+    ],
+    "maximum_direct_cached_relative": 1.1016724801604118e-10,
+    "maximum_direct_profile_loglikelihood_error": 7.418839231831953e-08
+  },
+  "fits_csv_sha256": "4459405faff1d29a580ac92c3d3120083e0585420c1873aa3e051e800bdefa23",
+  "models": {
+    "released_o2_gengli": {
+      "absolute_amplitude_mle_sigma": {
+        "max": 755.2705993669209,
+        "median": 100.7685562095459,
+        "min": 21.34841314517011,
+        "p90": 447.97927029066983
+      },
+      "best_found_absolute_overlap": {
+        "max": 0.8112417278736883,
+        "median": 0.6485287431492622,
+        "min": 0.3656421403084177,
+        "p90": 0.7610037546576157
+      },
+      "conditional_amplitude_marginal_logBF": {
+        "max": 112.74423076431627,
+        "median": 13.870790862572925,
+        "min": 0.4102648147754861,
+        "p90": 58.543309631384915
+      },
+      "latent_norm": {
+        "max": 1322.5642220902116,
+        "median": 1.150839846874706,
+        "min": 0.303656950836509,
+        "p90": 9.3857914567532
+      },
+      "noisy_observations": 25,
+      "paired_overlap_gain": {
+        "max": 0.2131287868195585,
+        "median": 0.12689219941773272,
+        "min": 0.052000059660913034,
+        "p90": 0.19191328780218045
+      },
+      "profile_loglikelihood_ratio": {
+        "max": 3590.483248832682,
+        "median": 256.83262873214807,
+        "min": 46.09818079477552,
+        "p90": 1355.3437453246672
+      },
+      "published_finite97_best_absolute_overlap": {
+        "max": 0.6620963274513979,
+        "median": 0.5562261239789598,
+        "min": 0.23873031694480845,
+        "p90": 0.6148227401187915
+      }
+    },
+    "released_o3_pca8": {
+      "absolute_amplitude_mle_sigma": {
+        "max": 1.58924270387521,
+        "median": 0.3348695661000082,
+        "min": 0.16718248260654475,
+        "p90": 0.873313786125248
+      },
+      "best_found_absolute_overlap": {
+        "max": 0.9727935428657131,
+        "median": 0.7504849852184398,
+        "min": 0.41875025989610437,
+        "p90": 0.9388941540462762
+      },
+      "conditional_amplitude_marginal_logBF": {
+        "max": 5873.696991733025,
+        "median": 322.61939430381693,
+        "min": 56.261520298980294,
+        "p90": 1963.7348147998696
+      },
+      "latent_norm": {
+        "max": 1061.2861785955931,
+        "median": 1.8944669376761427,
+        "min": 0.05322966097806885,
+        "p90": 179.97449471058104
+      },
+      "noisy_observations": 25,
+      "paired_overlap_gain": {
+        "max": 0.02622688997657885,
+        "median": 0.0034764099295852002,
+        "min": 0.0004088697002488928,
+        "p90": 0.009204073683903717
+      },
+      "profile_loglikelihood_ratio": {
+        "max": 5878.969052125216,
+        "median": 326.95140222419474,
+        "min": 60.46185691029204,
+        "p90": 1968.4129938892063
+      },
+      "published_finite97_best_absolute_overlap": {
+        "max": 0.9694026824968269,
+        "median": 0.7453650292798315,
+        "min": 0.4083431577481535,
+        "p90": 0.9366271017684937
+      }
+    }
+  },
+  "native512_intrinsic_output_rms": {
+    "max": 1.0000002334505524,
+    "median": 1.0000000037103773,
+    "min": 0.9999998819786063,
+    "p90": 1.0000000981340642
+  },
+  "pulse_rows": [
+    {
+      "best_found_absolute_overlap": 0.4921857385885093,
+      "best_initial_absolute_overlap": 0.21344354091243065,
+      "case": "clean_450Hz_pulse",
+      "compile_or_first_warm_seconds": 0.15249945799587294,
+      "conditional_amplitude_marginal_logBF": 143.99418573745257,
+      "converged_starts": 8.0,
+      "data_norm": 5472.769874066523,
+      "data_template_product_b": 19.191329240900387,
+      "direct_control_passed": "True",
+      "elapsed_seconds": 4.007136833002733,
+      "latent_norm": 0.8342812594075729,
+      "latent_standard_normal_radius_survival": 0.983186108067076,
+      "model": "released_o2_gengli",
+      "objective_function_calls": 749.0,
+      "profile_loglikelihood_ratio": 662.8804980394891,
+      "published_finite97_best_absolute_overlap": 0.21344225748519088,
+      "role": "analytic_clean_truth",
+      "selected_optimizer_success": "True",
+      "selected_phase": "optimized",
+      "selected_shift_samples": 10.0,
+      "selected_start": 1.0,
+      "signed_amplitude_mle_hrss": 2.177596512954538e-20,
+      "signed_amplitude_mle_sigma": 69.08124911189208,
+      "starts": 8.0,
+      "template_norm_q": 0.2778080808848124
+    },
+    {
+      "best_found_absolute_overlap": 0.49154960983263635,
+      "best_initial_absolute_overlap": 0.45743058685431615,
+      "case": "clean_450Hz_pulse",
+      "compile_or_first_warm_seconds": 0.11886862500250572,
+      "conditional_amplitude_marginal_logBF": 656.7796152717169,
+      "converged_starts": 8.0,
+      "data_norm": 5472.769874066523,
+      "data_template_product_b": 2562.9233290421535,
+      "direct_control_passed": "True",
+      "elapsed_seconds": 2.5341977499992936,
+      "latent_norm": 188.16724057876496,
+      "latent_standard_normal_radius_survival": 0.0,
+      "model": "released_o3_pca8",
+      "objective_function_calls": 506.0,
+      "profile_loglikelihood_ratio": 661.1681166614234,
+      "published_finite97_best_absolute_overlap": 0.45466708535904904,
+      "role": "analytic_clean_truth",
+      "selected_optimizer_success": "True",
+      "selected_phase": "optimized",
+      "selected_shift_samples": -5.0,
+      "selected_start": 4.0,
+      "signed_amplitude_mle_hrss": 1.6263855780802838e-22,
+      "signed_amplitude_mle_sigma": 0.5159484165361459,
+      "starts": 8.0,
+      "template_norm_q": 4967.4022574747105
+    }
+  ],
+  "scope": "Post-fit descriptive scalar readout only; no new optimization, selections, evidence or model changes",
+  "starts_csv_sha256": "8322ba4f4a6286a4e22a1b255007e5a743c97a2d90bb7720ce87c021527256db",
+  "status": "complete",
+  "summary_sha256": "2f2ddfe7a837370f96aa7b8b0c005f806e53f4f5853aa84fe9eafc4f10d0a0ab",
+  "warnings": [
+    "O2 fixed-arrival float32 finite-difference gradient mismatch is4.96percent atstep.001 and2.13percent at.002; this is a measured precision/derivative limitation, not a gradient accuracy pass.",
+    "Optimizer success flags indicate stopping criteria only; bestfound overlap does not certify a global optimum.",
+    "Complete native-crop direct-product/profile controls pass; they do not certify the derivative or a continuous Bayesian integral.",
+    "O2 pulse requires amplitude69.08sigma_H; O3 bestpulse latentnorm188.17. Profile improvements are not marginalized evidence.",
+    "The O3 fixed-start run also finds overlap.49011 atlatentnorm1.819; the highest-overlap extremelatent point should not alone be used to claim all goodpulse shapes lie in rareprior tails.",
+    "The25 noisy development observations may overlap releasedO3 training. No cleantruth or heldout generalization claim.",
+    "All416 fixedmultistarts and all52 cases are retained; no outcome-driven starts or scientific recipe changes."
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "figure_sha256": {
+    "cost_fidelity.png": "f47add2d1bcc191af762ad627ed5b1337fef3d815bca1654bf58cc8a73064697",
+    "learning.png": "a1f26f663a9f7db5d4484b302ff13c5b321da1dc382f80f21ced92e06e9ffea9",
+    "reconstruction.png": "21b9f6bd00e14c33c3dc9139f02ad7165420001ef14179a72e4a2599fafbbc08"
+  },
+  "freeze_sha256": "54fc92338a46d4bd8719500d9faefd45c220c90641d80ff8a2bb63c772d9b2d5",
+  "scalar_sha256": {
+    "costs.csv": "d66bce30816338c651b4e3115c9046e6d46f85465a7cebd910d0d791399262a3",
+    "group_reconstruction.csv": "c480d04ad7618f13bde9f9eabd4af7c401acb0b5178e47fd13a23166b43754fa",
+    "metrics.csv": "5b4a5266c13ad6dd9c13bfdb4e5c2693dfb1925829e006b8b8b81e006d269dd6",
+    "reconstruction_summary.json": "99d75d328e84e4a9d4588ec97661c5a6d24206961d7842f3b422ce3705a63614",
+    "summary.json": "0d146fa69ac0de75b62060dcd2b05f5af0232ff561563d102efd8618d7471297"
+  },
+  "scoring_completion_sha256": "2836824fd62cbc5babdbadefe746e0e06a79025b5cf3fb931631f958d58a39ab",
+  "source_sha256": {
+    "PROTOCOL.md": "372dbd480a24c4a2afb08eb6de89084045e2f8d01d39b2e3bdd68fabd42359be",
+    "README.md": "364b95ddf9e759267f4c381ec110db77f591c25a72c523b19520d67a91f226e1",
+    "assess.py": "4a4bd649d62d26cffd1b8ef72531da7d2760475b944a6ebe93bdf62917c7819b",
+    "audit.py": "65fbc0f3c7d32113854bece0018639da199a123a852447130762a85d2375843e",
+    "controls.py": "bb501bc222a5e38882a429b7fdad4a2cce02e570dd76bd6f3777a9f6a54648dd",
+    "export.py": "8a26ab0037d0794131a70b42bce56efe6477442afe06abfdbf7eb201decc5f73",
+    "geometry.py": "5c0bf4adb1e1fe8db036286dc9646ef6fb36bcf644a0902d3501b524040ee856",
+    "model_controls.py": "411c90c700421390b0545e490f5199be6a2c2a59c1c85ba4972faf1d3079487b",
+    "models.py": "8c85f4799321a33c7aff86ac834bb52bd23893f1641aef6374835a4d8ab7c9d1",
+    "run.py": "84f38206090120a5ea28a43a18eebedd2fae4af85e72d4bf83059f9875f137ee",
+    "scoring.py": "cb43bcd100a7fb80641e4f4b9766af8798b1964160ebc3f2a6be2e145bc389fa",
+    "summarize.py": "47088a381de6e0055c07325ed684c856807535d4e9913c0f345a356b94d8834b"
+  }
+}

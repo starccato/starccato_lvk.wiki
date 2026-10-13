@@ -1,0 +1,1812 @@
+{
+  "approximation": "Diagonal WDM covariance discards transformed correlations; channel-center variances additionally approximate window-averaged variance. Both define different normalized Gaussian targets, even for stationary colored noise.",
+  "cases": [
+    {
+      "basis_covariance_audit": {
+        "basis_and_covariance_setup_seconds": 0.44345608400180936,
+        "covariance_condition_number": 5.235972525510974,
+        "covariance_diagonal_variance_range": [
+          0.3255896968564505,
+          1.6383459077180575
+        ],
+        "diagonal_logdet_channel_centres": -197.57943309942237,
+        "diagonal_logdet_exact_marginals": -197.21203124934067,
+        "gram_eigenvalue_range": [
+          0.9999999999999454,
+          1.0000000000000584
+        ],
+        "independent_dimension": 256,
+        "logdet_exact_max_difference": 1.7053025658242404e-13,
+        "logdet_frequency": -197.68070225103995,
+        "logdet_time": -197.68070225103992,
+        "logdet_wdm": -197.68070225103978,
+        "maximum_absolute_offdiagonal_correlation": 0.11048704455623137,
+        "mean_squared_offdiagonal_correlation": 1.4364744434819671e-05,
+        "orthogonality_max_error": 2.7786022229143397e-14,
+        "rank": 256,
+        "stored_redundant_coordinates": 272,
+        "transform_log_abs_determinant": 3.996802888650281e-14,
+        "transform_log_abs_determinant_method": "0.5*sum(log(eigenvalues(Q Q.T))); all eigenvalues positively audited"
+      },
+      "case": {
+        "injected_amplitude": 1.7,
+        "injection_bank": "chirplet",
+        "injection_index": 2,
+        "injection_shift_samples": 0.371,
+        "label": "n256_nt16_smooth",
+        "model_shift_fixed_samples": 0.371,
+        "n": 256,
+        "nt": 16,
+        "seed": 2026101307,
+        "spectrum": "smooth"
+      },
+      "exact_data_gradient_max_error": 2.1760371282653068e-14,
+      "exact_parameter_gradient_max_error": 7.275957614183426e-12,
+      "finite_bank_evidence": {
+        "blip_like": {
+          "diagonal_channel_centres": {
+            "absolute_log_evidence": -320.8907258321498,
+            "absolute_log_evidence_difference_from_fourier": -1.7391139831592,
+            "amplitude_posterior_mean_per_template": [
+              -0.2997610283787625,
+              -0.7757395949688506,
+              -0.4401361054815515,
+              0.5510276021388147,
+              -0.1167075683351082,
+              -0.23450564705428847
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.06168645096566507,
+              0.0592379930100079,
+              0.058981660157797176,
+              0.06027089263892596,
+              0.05764027816222836,
+              0.05831593368333706
+            ],
+            "b_max_error_vs_fourier": 0.8631293057251437,
+            "log_bayes_factor_difference_from_fourier": 0.5901862244435279,
+            "log_bayes_factor_vs_noise": 2.0054456887008136,
+            "q_max_error_vs_fourier": 0.7889847065994449
+          },
+          "diagonal_exact_marginals": {
+            "absolute_log_evidence": -320.69946550159466,
+            "absolute_log_evidence_difference_from_fourier": -1.547853652604033,
+            "amplitude_posterior_mean_per_template": [
+              -0.3007502263381706,
+              -0.7769855304547281,
+              -0.4401589457968374,
+              0.5508979537728196,
+              -0.11638891320383295,
+              -0.23452801999578335
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.062286865438838115,
+              0.05966582561889547,
+              0.0593279694101103,
+              0.060589501520634186,
+              0.05783895873633533,
+              0.05849255423618616
+            ],
+            "b_max_error_vs_fourier": 0.7901115768050015,
+            "log_bayes_factor_difference_from_fourier": 0.5746681686281851,
+            "log_bayes_factor_vs_noise": 1.989927632885471,
+            "q_max_error_vs_fourier": 0.9452508493634397
+          },
+          "exact_wdm": {
+            "absolute_log_evidence": -319.15161184899074,
+            "absolute_log_evidence_difference_from_fourier": -1.1368683772161603e-13,
+            "amplitude_posterior_mean_per_template": [
+              -0.2845653327610552,
+              -0.7195397555746053,
+              -0.42746690786215696,
+              0.5301259431060688,
+              -0.12983882741389466,
+              -0.2316632334940631
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.058823529411764705,
+              0.058823529411764705,
+              0.05882352941176469,
+              0.05882352941176469,
+              0.05882352941176473,
+              0.05882352941176473
+            ],
+            "b_max_error_vs_fourier": 6.217248937900877e-15,
+            "log_bayes_factor_difference_from_fourier": -1.9984014443252818e-15,
+            "log_bayes_factor_vs_noise": 1.4152594642572838,
+            "q_max_error_vs_fourier": 1.0658141036401503e-14
+          },
+          "fourier": {
+            "absolute_log_evidence": -319.1516118489906,
+            "absolute_log_evidence_difference_from_fourier": 0.0,
+            "amplitude_posterior_mean_per_template": [
+              -0.28456533276105545,
+              -0.7195397555746055,
+              -0.42746690786215696,
+              0.5301259431060688,
+              -0.12983882741389424,
+              -0.23166323349406323
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.058823529411764705,
+              0.058823529411764705,
+              0.05882352941176469,
+              0.058823529411764705,
+              0.058823529411764705,
+              0.05882352941176469
+            ],
+            "b_max_error_vs_fourier": 0.0,
+            "log_bayes_factor_difference_from_fourier": 0.0,
+            "log_bayes_factor_vs_noise": 1.4152594642572858,
+            "q_max_error_vs_fourier": 0.0
+          },
+          "time": {
+            "absolute_log_evidence": -319.1516118489906,
+            "absolute_log_evidence_difference_from_fourier": 0.0,
+            "amplitude_posterior_mean_per_template": [
+              -0.28456533276105606,
+              -0.7195397555746053,
+              -0.4274669078621567,
+              0.5301259431060688,
+              -0.12983882741389396,
+              -0.23166323349406448
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.058823529411764705,
+              0.05882352941176469,
+              0.058823529411764705,
+              0.058823529411764705,
+              0.05882352941176473,
+              0.058823529411764705
+            ],
+            "b_max_error_vs_fourier": 2.042810365310288e-14,
+            "log_bayes_factor_difference_from_fourier": 2.220446049250313e-16,
+            "log_bayes_factor_vs_noise": 1.415259464257286,
+            "q_max_error_vs_fourier": 7.105427357601002e-15
+          },
+          "whiten_first_wdm": {
+            "absolute_log_evidence": -319.15161184899085,
+            "absolute_log_evidence_difference_from_fourier": -2.2737367544323206e-13,
+            "amplitude_posterior_mean_per_template": [
+              -0.2845653327610552,
+              -0.7195397555746055,
+              -0.42746690786215724,
+              0.5301259431060683,
+              -0.12983882741389444,
+              -0.2316632334940633
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.058823529411764684,
+              0.058823529411764656,
+              0.05882352941176467,
+              0.058823529411764684,
+              0.05882352941176469,
+              0.058823529411764684
+            ],
+            "b_max_error_vs_fourier": 1.0658141036401503e-14,
+            "log_bayes_factor_difference_from_fourier": 2.220446049250313e-15,
+            "log_bayes_factor_vs_noise": 1.415259464257288,
+            "q_max_error_vs_fourier": 1.4210854715202004e-14
+          }
+        },
+        "chirplet": {
+          "diagonal_channel_centres": {
+            "absolute_log_evidence": -305.92206225111886,
+            "absolute_log_evidence_difference_from_fourier": -2.1123023038927045,
+            "amplitude_posterior_mean_per_template": [
+              -0.29873748836205616,
+              0.24930871490762332,
+              1.5245790029645017,
+              0.9097977194874183,
+              0.027518286243599036,
+              0.08955905116766395
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.05934923134216031,
+              0.059074675989064455,
+              0.05755200048403995,
+              0.0590982472605043,
+              0.05925276400689157,
+              0.059276744728216244
+            ],
+            "b_max_error_vs_fourier": 0.7058114149094559,
+            "log_bayes_factor_difference_from_fourier": 0.21699790371002337,
+            "log_bayes_factor_vs_noise": 16.974109269731777,
+            "q_max_error_vs_fourier": 0.37559062394912246
+          },
+          "diagonal_exact_marginals": {
+            "absolute_log_evidence": -305.8560408222672,
+            "absolute_log_evidence_difference_from_fourier": -2.0462808750410204,
+            "amplitude_posterior_mean_per_template": [
+              -0.29850438567063153,
+              0.2490494549634052,
+              1.5240375633980285,
+              0.9100145850253604,
+              0.027297062909851937,
+              0.08991767743232118
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.06002815655622353,
+              0.059614331661729254,
+              0.05792413107350665,
+              0.059422903760809775,
+              0.05951459016696286,
+              0.059489741719967563
+            ],
+            "b_max_error_vs_fourier": 0.7483637825669405,
+            "log_bayes_factor_difference_from_fourier": 0.07624094619121635,
+            "log_bayes_factor_vs_noise": 16.83335231221297,
+            "q_max_error_vs_fourier": 0.34115093034082733
+          },
+          "exact_wdm": {
+            "absolute_log_evidence": -303.80975994722627,
+            "absolute_log_evidence_difference_from_fourier": -1.1368683772161603e-13,
+            "amplitude_posterior_mean_per_template": [
+              -0.27894268834648234,
+              0.2897671371328002,
+              1.5326054753054803,
+              0.8725618732093599,
+              0.04223125893093593,
+              0.09116027311332463
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.05882352941176467,
+              0.05882352941176467,
+              0.058823529411764684,
+              0.058823529411764684,
+              0.05882352941176474,
+              0.058823529411764705
+            ],
+            "b_max_error_vs_fourier": 2.1316282072803006e-14,
+            "log_bayes_factor_difference_from_fourier": 2.4868995751603507e-14,
+            "log_bayes_factor_vs_noise": 16.75711136602178,
+            "q_max_error_vs_fourier": 8.881784197001252e-15
+          },
+          "fourier": {
+            "absolute_log_evidence": -303.80975994722615,
+            "absolute_log_evidence_difference_from_fourier": 0.0,
+            "amplitude_posterior_mean_per_template": [
+              -0.2789426883464824,
+              0.2897671371328,
+              1.5326054753054796,
+              0.8725618732093591,
+              0.04223125893093548,
+              0.0911602731133249
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.058823529411764684,
+              0.058823529411764684,
+              0.058823529411764705,
+              0.058823529411764684,
+              0.058823529411764705,
+              0.05882352941176469
+            ],
+            "b_max_error_vs_fourier": 0.0,
+            "log_bayes_factor_difference_from_fourier": 0.0,
+            "log_bayes_factor_vs_noise": 16.757111366021753,
+            "q_max_error_vs_fourier": 0.0
+          },
+          "time": {
+            "absolute_log_evidence": -303.8097599472262,
+            "absolute_log_evidence_difference_from_fourier": -5.684341886080802e-14,
+            "amplitude_posterior_mean_per_template": [
+              -0.2789426883464821,
+              0.28976713713280006,
+              1.5326054753054783,
+              0.8725618732093587,
+              0.04223125893093518,
+              0.09116027311332547
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.05882352941176467,
+              0.058823529411764684,
+              0.058823529411764705,
+              0.058823529411764684,
+              0.05882352941176473,
+              0.058823529411764705
+            ],
+            "b_max_error_vs_fourier": 2.4868995751603507e-14,
+            "log_bayes_factor_difference_from_fourier": -3.197442310920451e-14,
+            "log_bayes_factor_vs_noise": 16.75711136602172,
+            "q_max_error_vs_fourier": 5.329070518200751e-15
+          },
+          "whiten_first_wdm": {
+            "absolute_log_evidence": -303.8097599472264,
+            "absolute_log_evidence_difference_from_fourier": -2.2737367544323206e-13,
+            "amplitude_posterior_mean_per_template": [
+              -0.2789426883464821,
+              0.28976713713280045,
+              1.5326054753054794,
+              0.8725618732093591,
+              0.04223125893093548,
+              0.09116027311332471
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.058823529411764656,
+              0.058823529411764656,
+              0.058823529411764684,
+              0.058823529411764656,
+              0.05882352941176469,
+              0.058823529411764684
+            ],
+            "b_max_error_vs_fourier": 8.881784197001252e-15,
+            "log_bayes_factor_difference_from_fourier": 0.0,
+            "log_bayes_factor_vs_noise": 16.757111366021753,
+            "q_max_error_vs_fourier": 7.105427357601002e-15
+          }
+        }
+      },
+      "gradients": {
+        "diagonal_exact_marginals": {
+          "amplitude_time_gradient": [
+            9.675612857466604,
+            -29244.903673223896
+          ],
+          "amplitude_time_gradient_max_absolute_error_from_fourier": 866.2301322451058,
+          "data_gradient_max_absolute_error_from_fourier": 0.19876799756065522,
+          "data_gradient_relative_error_from_fourier": 0.04687832950382265
+        },
+        "exact_wdm": {
+          "amplitude_time_gradient": [
+            9.769702836130925,
+            -28378.673540978798
+          ],
+          "amplitude_time_gradient_max_absolute_error_from_fourier": 7.275957614183426e-12,
+          "data_gradient_max_absolute_error_from_fourier": 6.217248937900877e-15,
+          "data_gradient_relative_error_from_fourier": 1.0703363703823378e-15
+        },
+        "reference_amplitude_time_gradient": [
+          9.769702836130925,
+          -28378.67354097879
+        ],
+        "whiten_first_wdm": {
+          "amplitude_time_gradient": [
+            9.769702836130929,
+            -28378.673540978787
+          ],
+          "amplitude_time_gradient_max_absolute_error_from_fourier": 3.637978807091713e-12,
+          "data_gradient_max_absolute_error_from_fourier": 2.1760371282653068e-14,
+          "data_gradient_relative_error_from_fourier": 5.002103503460108e-15
+        }
+      },
+      "maximum_exact_absolute_evidence_error": 2.2737367544323206e-13,
+      "maximum_exact_likelihood_error": 2.2737367544323206e-13,
+      "normalized_likelihood": {
+        "noise_only": {
+          "diagonal_channel_centres": {
+            "dd": 330.1331379036534,
+            "log_likelihood": -301.52511690251174,
+            "log_likelihood_difference_from_fourier": -2.130543825592156
+          },
+          "diagonal_exact_marginals": {
+            "dd": 329.63998823227763,
+            "log_likelihood": -301.4622429918647,
+            "log_likelihood_difference_from_fourier": -2.0676699149450997
+          },
+          "exact_wdm": {
+            "dd": 325.9733194040866,
+            "log_likelihood": -299.39457307691964,
+            "log_likelihood_difference_from_fourier": -5.684341886080802e-14
+          },
+          "fourier": {
+            "dd": 325.97331940408674,
+            "log_likelihood": -299.3945730769196,
+            "log_likelihood_difference_from_fourier": 0.0
+          },
+          "time": {
+            "dd": 325.97331940408674,
+            "log_likelihood": -299.39457307691964,
+            "log_likelihood_difference_from_fourier": -5.684341886080802e-14
+          },
+          "whiten_first_wdm": {
+            "dd": 325.9733194040871,
+            "log_likelihood": -299.39457307691976,
+            "log_likelihood_difference_from_fourier": -1.7053025658242404e-13,
+            "whitening_log_jacobian": 98.84035112551997
+          }
+        },
+        "signal_plus_noise": {
+          "diagonal_channel_centres": {
+            "dd": 372.87524714033134,
+            "log_likelihood": -322.89617152085066,
+            "log_likelihood_difference_from_fourier": -2.329300207602728
+          },
+          "diagonal_exact_marginals": {
+            "dd": 372.09428851750863,
+            "log_likelihood": -322.68939313448016,
+            "log_likelihood_difference_from_fourier": -2.122521821232226
+          },
+          "exact_wdm": {
+            "dd": 368.31791587674337,
+            "log_likelihood": -320.56687131324804,
+            "log_likelihood_difference_from_fourier": -1.1368683772161603e-13
+          },
+          "fourier": {
+            "dd": 368.3179158767434,
+            "log_likelihood": -320.56687131324793,
+            "log_likelihood_difference_from_fourier": 0.0
+          },
+          "time": {
+            "dd": 368.3179158767434,
+            "log_likelihood": -320.56687131324793,
+            "log_likelihood_difference_from_fourier": 0.0
+          },
+          "whiten_first_wdm": {
+            "dd": 368.3179158767439,
+            "log_likelihood": -320.56687131324816,
+            "log_likelihood_difference_from_fourier": -2.2737367544323206e-13,
+            "whitening_log_jacobian": 98.84035112551997
+          }
+        }
+      },
+      "numerical_passed": true,
+      "seconds": 1.6540603750036098,
+      "toy_chirplet_vs_blip_like_log_odds_equal_model_priors": {
+        "diagonal_channel_centres": 14.968663581030967,
+        "diagonal_exact_marginals": 14.843424679327484,
+        "exact_wdm": 15.341851901764471,
+        "fourier": 15.341851901764471,
+        "time": 15.341851901764414,
+        "whiten_first_wdm": 15.341851901764471
+      },
+      "toy_model_warning": "These declared synthetic banks illustrate evidence parity only; they do not define astrophysical CCSN/glitch populations or demonstrate classification performance"
+    },
+    {
+      "basis_covariance_audit": {
+        "basis_and_covariance_setup_seconds": 0.002729416999500245,
+        "covariance_condition_number": 56.684507911557,
+        "covariance_diagonal_variance_range": [
+          0.3255896968564503,
+          6.378651248094537
+        ],
+        "diagonal_logdet_channel_centres": -159.83415773902112,
+        "diagonal_logdet_exact_marginals": -143.70399499556729,
+        "gram_eigenvalue_range": [
+          0.9999999999999454,
+          1.0000000000000584
+        ],
+        "independent_dimension": 256,
+        "logdet_exact_max_difference": 1.7053025658242404e-13,
+        "logdet_frequency": -163.46325547011625,
+        "logdet_time": -163.46325547011625,
+        "logdet_wdm": -163.46325547011608,
+        "maximum_absolute_offdiagonal_correlation": 0.5859500874189626,
+        "mean_squared_offdiagonal_correlation": 0.0006044644029211215,
+        "orthogonality_max_error": 2.7786022229143397e-14,
+        "rank": 256,
+        "stored_redundant_coordinates": 272,
+        "transform_log_abs_determinant": 3.996802888650281e-14,
+        "transform_log_abs_determinant_method": "0.5*sum(log(eigenvalues(Q Q.T))); all eigenvalues positively audited"
+      },
+      "case": {
+        "injected_amplitude": 1.7,
+        "injection_bank": "chirplet",
+        "injection_index": 2,
+        "injection_shift_samples": 0.371,
+        "label": "n256_nt16_sharp_feature",
+        "model_shift_fixed_samples": 0.371,
+        "n": 256,
+        "nt": 16,
+        "seed": 2026101308,
+        "spectrum": "sharp_feature"
+      },
+      "exact_data_gradient_max_error": 2.142730437526552e-14,
+      "exact_parameter_gradient_max_error": 5.4569682106375694e-11,
+      "finite_bank_evidence": {
+        "blip_like": {
+          "diagonal_channel_centres": {
+            "absolute_log_evidence": -311.08864590933837,
+            "absolute_log_evidence_difference_from_fourier": -8.581760363259548,
+            "amplitude_posterior_mean_per_template": [
+              0.18278805985492574,
+              -0.17497201842646845,
+              0.01449195686031209,
+              -0.05198565645870032,
+              -0.5144001552802869,
+              0.3246724004140719
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.0423857339559955,
+              0.024864511103274724,
+              0.04070759060172206,
+              0.2631008122178914,
+              0.06668488920524569,
+              0.058525672414607814
+            ],
+            "b_max_error_vs_fourier": 11.78443897418321,
+            "log_bayes_factor_difference_from_fourier": -2.0495176301270877,
+            "log_bayes_factor_vs_noise": -0.4598537642902357,
+            "q_max_error_vs_fourier": 23.217963500126782
+          },
+          "diagonal_exact_marginals": {
+            "absolute_log_evidence": -303.7600610976328,
+            "absolute_log_evidence_difference_from_fourier": -1.2531755515539658,
+            "amplitude_posterior_mean_per_template": [
+              0.17081978289464633,
+              -0.17066275652412397,
+              0.01077547290761028,
+              -0.22166673636908305,
+              -0.5055264269088784,
+              0.3247345330053883
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.07148317951568643,
+              0.042033806515003644,
+              0.06567005812557705,
+              0.32075208888096446,
+              0.06733767924727489,
+              0.058710991733802405
+            ],
+            "b_max_error_vs_fourier": 12.27793493111608,
+            "log_bayes_factor_difference_from_fourier": -2.043450429160891,
+            "log_bayes_factor_vs_noise": -0.45378656332403877,
+            "q_max_error_vs_fourier": 13.882327396561042
+          },
+          "exact_wdm": {
+            "absolute_log_evidence": -302.50688554607876,
+            "absolute_log_evidence_difference_from_fourier": 5.684341886080802e-14,
+            "amplitude_posterior_mean_per_template": [
+              0.27706753104166,
+              -0.4305373854759656,
+              0.358092123162529,
+              0.681579448237908,
+              -0.6901256179980144,
+              0.3190108597355042
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.05882352941176462,
+              0.058823529411764705,
+              0.05882352941176488,
+              0.05882352941176512,
+              0.05882352941176477,
+              0.05882352941176463
+            ],
+            "b_max_error_vs_fourier": 1.1191048088221578e-13,
+            "log_bayes_factor_difference_from_fourier": -3.019806626980426e-14,
+            "log_bayes_factor_vs_noise": 1.5896638658368216,
+            "q_max_error_vs_fourier": 1.1901590823981678e-13
+          },
+          "fourier": {
+            "absolute_log_evidence": -302.5068855460788,
+            "absolute_log_evidence_difference_from_fourier": 0.0,
+            "amplitude_posterior_mean_per_template": [
+              0.27706753104166204,
+              -0.43053738547596543,
+              0.35809212316253136,
+              0.6815794482379096,
+              -0.6901256179980158,
+              0.31901085973550325
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.058823529411764705,
+              0.05882352941176469,
+              0.05882352941176473,
+              0.058823529411764705,
+              0.058823529411764705,
+              0.058823529411764705
+            ],
+            "b_max_error_vs_fourier": 0.0,
+            "log_bayes_factor_difference_from_fourier": 0.0,
+            "log_bayes_factor_vs_noise": 1.5896638658368518,
+            "q_max_error_vs_fourier": 0.0
+          },
+          "time": {
+            "absolute_log_evidence": -302.5068855460788,
+            "absolute_log_evidence_difference_from_fourier": 0.0,
+            "amplitude_posterior_mean_per_template": [
+              0.27706753104166276,
+              -0.43053738547596443,
+              0.35809212316253075,
+              0.6815794482379083,
+              -0.6901256179980145,
+              0.3190108597355022
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.058823529411764684,
+              0.058823529411764656,
+              0.05882352941176473,
+              0.05882352941176469,
+              0.058823529411764705,
+              0.058823529411764594
+            ],
+            "b_max_error_vs_fourier": 2.1316282072803006e-14,
+            "log_bayes_factor_difference_from_fourier": -1.3766765505351941e-14,
+            "log_bayes_factor_vs_noise": 1.589663865836838,
+            "q_max_error_vs_fourier": 3.197442310920451e-14
+          },
+          "whiten_first_wdm": {
+            "absolute_log_evidence": -302.50688554607893,
+            "absolute_log_evidence_difference_from_fourier": -1.1368683772161603e-13,
+            "amplitude_posterior_mean_per_template": [
+              0.2770675310416622,
+              -0.430537385475966,
+              0.3580921231625311,
+              0.6815794482379095,
+              -0.6901256179980153,
+              0.3190108597355034
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.058823529411764684,
+              0.05882352941176467,
+              0.058823529411764684,
+              0.058823529411764705,
+              0.05882352941176464,
+              0.058823529411764684
+            ],
+            "b_max_error_vs_fourier": 1.2434497875801753e-14,
+            "log_bayes_factor_difference_from_fourier": -1.3322676295501878e-15,
+            "log_bayes_factor_vs_noise": 1.5896638658368505,
+            "q_max_error_vs_fourier": 1.7763568394002505e-14
+          }
+        },
+        "chirplet": {
+          "diagonal_channel_centres": {
+            "absolute_log_evidence": -291.33222765875445,
+            "absolute_log_evidence_difference_from_fourier": -6.533732931898101,
+            "amplitude_posterior_mean_per_template": [
+              -4.0308271783301344e-05,
+              0.8971068471486207,
+              1.6066410318069209,
+              -0.49880058575694497,
+              0.42971197024401314,
+              0.31192948696915046
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.05889694012174472,
+              0.054752606360588575,
+              0.057316503722053415,
+              0.0891063872842643,
+              0.08702075150057802,
+              0.07140256118355773
+            ],
+            "b_max_error_vs_fourier": 3.5099451944542093,
+            "log_bayes_factor_difference_from_fourier": -0.0014901987656337212,
+            "log_bayes_factor_vs_noise": 19.296564486293686,
+            "q_max_error_vs_fourier": 5.77745995009502
+          },
+          "diagonal_exact_marginals": {
+            "absolute_log_evidence": -293.5250101448708,
+            "absolute_log_evidence_difference_from_fourier": -8.726515418014458,
+            "amplitude_posterior_mean_per_template": [
+              -0.17828058048869438,
+              0.8663864246256988,
+              1.541649136046607,
+              -0.5320067960930805,
+              0.40892762601575205,
+              0.3427085518452671
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.08647548700624974,
+              0.09164831786454551,
+              0.09313242462480227,
+              0.11079945748247286,
+              0.09169447999323184,
+              0.07302177967926715
+            ],
+            "b_max_error_vs_fourier": 11.10927770692728,
+            "log_bayes_factor_difference_from_fourier": -9.516790295621393,
+            "log_bayes_factor_vs_noise": 9.781264389437927,
+            "q_max_error_vs_fourier": 7.974685050617797
+          },
+          "exact_wdm": {
+            "absolute_log_evidence": -284.79849472685635,
+            "absolute_log_evidence_difference_from_fourier": 0.0,
+            "amplitude_posterior_mean_per_template": [
+              -0.0817423171642454,
+              0.7573404708346917,
+              1.6272105616731447,
+              -0.4485687159701526,
+              0.16229448958234127,
+              0.4280406271082714
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.05882352941176467,
+              0.05882352941176463,
+              0.05882352941176485,
+              0.05882352941176504,
+              0.0588235294117649,
+              0.058823529411764816
+            ],
+            "b_max_error_vs_fourier": 7.815970093361102e-14,
+            "log_bayes_factor_difference_from_fourier": -7.105427357601002e-14,
+            "log_bayes_factor_vs_noise": 19.29805468505925,
+            "q_max_error_vs_fourier": 9.592326932761353e-14
+          },
+          "fourier": {
+            "absolute_log_evidence": -284.79849472685635,
+            "absolute_log_evidence_difference_from_fourier": 0.0,
+            "amplitude_posterior_mean_per_template": [
+              -0.08174231716424649,
+              0.7573404708346919,
+              1.6272105616731452,
+              -0.44856871597015424,
+              0.16229448958233655,
+              0.4280406271082698
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.05882352941176469,
+              0.058823529411764705,
+              0.058823529411764705,
+              0.058823529411764705,
+              0.058823529411764705,
+              0.058823529411764705
+            ],
+            "b_max_error_vs_fourier": 0.0,
+            "log_bayes_factor_difference_from_fourier": 0.0,
+            "log_bayes_factor_vs_noise": 19.29805468505932,
+            "q_max_error_vs_fourier": 0.0
+          },
+          "time": {
+            "absolute_log_evidence": -284.79849472685635,
+            "absolute_log_evidence_difference_from_fourier": 0.0,
+            "amplitude_posterior_mean_per_template": [
+              -0.0817423171642459,
+              0.7573404708346924,
+              1.6272105616731454,
+              -0.4485687159701535,
+              0.16229448958233567,
+              0.4280406271082692
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.05882352941176467,
+              0.058823529411764684,
+              0.05882352941176473,
+              0.058823529411764705,
+              0.05882352941176463,
+              0.058823529411764656
+            ],
+            "b_max_error_vs_fourier": 1.4210854715202004e-14,
+            "log_bayes_factor_difference_from_fourier": -7.105427357601002e-15,
+            "log_bayes_factor_vs_noise": 19.298054685059313,
+            "q_max_error_vs_fourier": 2.1316282072803006e-14
+          },
+          "whiten_first_wdm": {
+            "absolute_log_evidence": -284.79849472685646,
+            "absolute_log_evidence_difference_from_fourier": -1.1368683772161603e-13,
+            "amplitude_posterior_mean_per_template": [
+              -0.08174231716424639,
+              0.7573404708346917,
+              1.627210561673145,
+              -0.4485687159701543,
+              0.1622944895823369,
+              0.42804062710826973
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.05882352941176467,
+              0.05882352941176467,
+              0.058823529411764684,
+              0.058823529411764684,
+              0.058823529411764684,
+              0.058823529411764705
+            ],
+            "b_max_error_vs_fourier": 7.105427357601002e-15,
+            "log_bayes_factor_difference_from_fourier": 0.0,
+            "log_bayes_factor_vs_noise": 19.29805468505932,
+            "q_max_error_vs_fourier": 1.0658141036401503e-14
+          }
+        }
+      },
+      "gradients": {
+        "diagonal_exact_marginals": {
+          "amplitude_time_gradient": [
+            8.091118167738268,
+            -3893.7276180717317
+          ],
+          "amplitude_time_gradient_max_absolute_error_from_fourier": 6923.309898443052,
+          "data_gradient_max_absolute_error_from_fourier": 0.989653534421179,
+          "data_gradient_relative_error_from_fourier": 0.27465210540674384
+        },
+        "exact_wdm": {
+          "amplitude_time_gradient": [
+            13.029054141346395,
+            -10817.037516514838
+          ],
+          "amplitude_time_gradient_max_absolute_error_from_fourier": 5.4569682106375694e-11,
+          "data_gradient_max_absolute_error_from_fourier": 1.7541523789077473e-14,
+          "data_gradient_relative_error_from_fourier": 3.873597580507517e-15
+        },
+        "reference_amplitude_time_gradient": [
+          13.02905414134645,
+          -10817.037516514783
+        ],
+        "whiten_first_wdm": {
+          "amplitude_time_gradient": [
+            13.029054141346446,
+            -10817.037516514778
+          ],
+          "amplitude_time_gradient_max_absolute_error_from_fourier": 5.4569682106375694e-12,
+          "data_gradient_max_absolute_error_from_fourier": 2.142730437526552e-14,
+          "data_gradient_relative_error_from_fourier": 6.38537910844e-15
+        }
+      },
+      "maximum_exact_absolute_evidence_error": 1.1368683772161603e-13,
+      "maximum_exact_likelihood_error": 1.1368683772161603e-13,
+      "normalized_likelihood": {
+        "noise_only": {
+          "diagonal_channel_centres": {
+            "dd": 262.82146504853154,
+            "log_likelihood": -286.74191815515144,
+            "log_likelihood_difference_from_fourier": -6.5517539755896905
+          },
+          "diagonal_exact_marginals": {
+            "dd": 251.67987181809124,
+            "log_likelihood": -289.23620291165815,
+            "log_likelihood_difference_from_fourier": -9.046038732096406
+          },
+          "exact_wdm": {
+            "dd": 253.34705482844728,
+            "log_likelihood": -280.1901641795618,
+            "log_likelihood_difference_from_fourier": -5.684341886080802e-14
+          },
+          "fourier": {
+            "dd": 253.34705482844728,
+            "log_likelihood": -280.19016417956175,
+            "log_likelihood_difference_from_fourier": 0.0
+          },
+          "time": {
+            "dd": 253.34705482844734,
+            "log_likelihood": -280.19016417956175,
+            "log_likelihood_difference_from_fourier": 0.0
+          },
+          "whiten_first_wdm": {
+            "dd": 253.3470548284476,
+            "log_likelihood": -280.19016417956186,
+            "log_likelihood_difference_from_fourier": -1.1368683772161603e-13,
+            "whitening_log_jacobian": 81.73162773505813
+          }
+        },
+        "signal_plus_noise": {
+          "diagonal_channel_centres": {
+            "dd": 310.5952130283249,
+            "log_likelihood": -310.6287921450481,
+            "log_likelihood_difference_from_fourier": -6.5322427331324775
+          },
+          "diagonal_exact_marginals": {
+            "dd": 279.8200150633924,
+            "log_likelihood": -303.3062745343087,
+            "log_likelihood_difference_from_fourier": 0.7902748776069188
+          },
+          "exact_wdm": {
+            "dd": 301.1598252931549,
+            "log_likelihood": -304.0965494119156,
+            "log_likelihood_difference_from_fourier": 5.684341886080802e-14
+          },
+          "fourier": {
+            "dd": 301.1598252931551,
+            "log_likelihood": -304.09654941191565,
+            "log_likelihood_difference_from_fourier": 0.0
+          },
+          "time": {
+            "dd": 301.1598252931551,
+            "log_likelihood": -304.09654941191565,
+            "log_likelihood_difference_from_fourier": 0.0
+          },
+          "whiten_first_wdm": {
+            "dd": 301.15982529315534,
+            "log_likelihood": -304.09654941191576,
+            "log_likelihood_difference_from_fourier": -1.1368683772161603e-13,
+            "whitening_log_jacobian": 81.73162773505813
+          }
+        }
+      },
+      "numerical_passed": true,
+      "seconds": 0.04423604201292619,
+      "toy_chirplet_vs_blip_like_log_odds_equal_model_priors": {
+        "diagonal_channel_centres": 19.75641825058392,
+        "diagonal_exact_marginals": 10.23505095276198,
+        "exact_wdm": 17.708390819222416,
+        "fourier": 17.708390819222473,
+        "time": 17.708390819222473,
+        "whiten_first_wdm": 17.708390819222473
+      },
+      "toy_model_warning": "These declared synthetic banks illustrate evidence parity only; they do not define astrophysical CCSN/glitch populations or demonstrate classification performance"
+    },
+    {
+      "basis_covariance_audit": {
+        "basis_and_covariance_setup_seconds": 0.33581120797316544,
+        "covariance_condition_number": 5.236208826088619,
+        "covariance_diagonal_variance_range": [
+          0.3255912333491159,
+          1.6381488617908515
+        ],
+        "diagonal_logdet_channel_centres": -395.15886619884475,
+        "diagonal_logdet_exact_marginals": -394.4230373378204,
+        "gram_eigenvalue_range": [
+          0.9999999999998773,
+          1.000000000000147
+        ],
+        "independent_dimension": 512,
+        "logdet_exact_max_difference": 2.8421709430404007e-13,
+        "logdet_frequency": -395.36376001963816,
+        "logdet_time": -395.36376001963805,
+        "logdet_wdm": -395.3637600196379,
+        "maximum_absolute_offdiagonal_correlation": 0.11063664754689306,
+        "mean_squared_offdiagonal_correlation": 7.194290488595008e-06,
+        "orthogonality_max_error": 6.632432687661811e-14,
+        "rank": 512,
+        "stored_redundant_coordinates": 544,
+        "transform_log_abs_determinant": 1.6098233856818393e-15,
+        "transform_log_abs_determinant_method": "0.5*sum(log(eigenvalues(Q Q.T))); all eigenvalues positively audited"
+      },
+      "case": {
+        "injected_amplitude": 1.7,
+        "injection_bank": "chirplet",
+        "injection_index": 2,
+        "injection_shift_samples": 0.371,
+        "label": "n512_nt32_smooth",
+        "model_shift_fixed_samples": 0.371,
+        "n": 512,
+        "nt": 32,
+        "seed": 2026101563,
+        "spectrum": "smooth"
+      },
+      "exact_data_gradient_max_error": 6.927791673660977e-14,
+      "exact_parameter_gradient_max_error": 2.000888343900442e-11,
+      "finite_bank_evidence": {
+        "blip_like": {
+          "diagonal_channel_centres": {
+            "absolute_log_evidence": -551.2992943175666,
+            "absolute_log_evidence_difference_from_fourier": 0.7163768339279386,
+            "amplitude_posterior_mean_per_template": [
+              0.05072469398422137,
+              -0.4560007273531544,
+              0.010403138828375439,
+              0.33635955115662686,
+              -0.2819667605709112,
+              -0.21703875041623266
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.061660496847954584,
+              0.05929027617427645,
+              0.0589915622315691,
+              0.060263797911694277,
+              0.057621642206556765,
+              0.05832429073725533
+            ],
+            "b_max_error_vs_fourier": 0.19865693151348562,
+            "log_bayes_factor_difference_from_fourier": 0.019825557801080862,
+            "log_bayes_factor_vs_noise": -0.5766485626907478,
+            "q_max_error_vs_fourier": 0.7821611709382132
+          },
+          "diagonal_exact_marginals": {
+            "absolute_log_evidence": -551.0886223408964,
+            "absolute_log_evidence_difference_from_fourier": 0.9270488105980803,
+            "amplitude_posterior_mean_per_template": [
+              0.05014465616159695,
+              -0.4554614877606599,
+              0.010240347773428849,
+              0.3360807999919842,
+              -0.2818968452451874,
+              -0.21694148541249061
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.062262244588459664,
+              0.059721239114167414,
+              0.059339446272444606,
+              0.06058342151560599,
+              0.05782062658415163,
+              0.05850177497525154
+            ],
+            "b_max_error_vs_fourier": 0.18060750778170576,
+            "log_bayes_factor_difference_from_fourier": 0.01402074557995836,
+            "log_bayes_factor_vs_noise": -0.5824533749118703,
+            "q_max_error_vs_fourier": 0.9389021932988548
+          },
+          "exact_wdm": {
+            "absolute_log_evidence": -552.0156711514946,
+            "absolute_log_evidence_difference_from_fourier": -1.1368683772161603e-13,
+            "amplitude_posterior_mean_per_template": [
+              0.052937643684222394,
+              -0.451110202693832,
+              0.020317619609820956,
+              0.3303042652012355,
+              -0.27616239477159327,
+              -0.2215778045586536
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.05882352941176463,
+              0.05882352941176469,
+              0.058823529411764684,
+              0.058823529411764705,
+              0.05882352941176473,
+              0.05882352941176474
+            ],
+            "b_max_error_vs_fourier": 1.892930256985892e-14,
+            "log_bayes_factor_difference_from_fourier": 1.1102230246251565e-15,
+            "log_bayes_factor_vs_noise": -0.5964741204918276,
+            "q_max_error_vs_fourier": 1.7763568394002505e-14
+          },
+          "fourier": {
+            "absolute_log_evidence": -552.0156711514945,
+            "absolute_log_evidence_difference_from_fourier": 0.0,
+            "amplitude_posterior_mean_per_template": [
+              0.0529376436842227,
+              -0.4511102026938319,
+              0.020317619609819846,
+              0.33030426520123474,
+              -0.27616239477159316,
+              -0.22157780455865397
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.05882352941176469,
+              0.05882352941176469,
+              0.05882352941176469,
+              0.05882352941176467,
+              0.05882352941176469,
+              0.058823529411764705
+            ],
+            "b_max_error_vs_fourier": 0.0,
+            "log_bayes_factor_difference_from_fourier": 0.0,
+            "log_bayes_factor_vs_noise": -0.5964741204918287,
+            "q_max_error_vs_fourier": 0.0
+          },
+          "time": {
+            "absolute_log_evidence": -552.0156711514946,
+            "absolute_log_evidence_difference_from_fourier": -1.1368683772161603e-13,
+            "amplitude_posterior_mean_per_template": [
+              0.05293764368422295,
+              -0.45111020269383184,
+              0.020317619609820294,
+              0.3303042652012357,
+              -0.27616239477159377,
+              -0.22157780455865425
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.058823529411764684,
+              0.058823529411764705,
+              0.058823529411764705,
+              0.058823529411764684,
+              0.05882352941176472,
+              0.058823529411764705
+            ],
+            "b_max_error_vs_fourier": 1.4210854715202004e-14,
+            "log_bayes_factor_difference_from_fourier": 1.2212453270876722e-15,
+            "log_bayes_factor_vs_noise": -0.5964741204918275,
+            "q_max_error_vs_fourier": 7.105427357601002e-15
+          },
+          "whiten_first_wdm": {
+            "absolute_log_evidence": -552.0156711514945,
+            "absolute_log_evidence_difference_from_fourier": 0.0,
+            "amplitude_posterior_mean_per_template": [
+              0.05293764368422264,
+              -0.4511102026938318,
+              0.020317619609819492,
+              0.3303042652012346,
+              -0.2761623947715928,
+              -0.22157780455865403
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.058823529411764684,
+              0.058823529411764684,
+              0.058823529411764684,
+              0.058823529411764656,
+              0.058823529411764684,
+              0.058823529411764705
+            ],
+            "b_max_error_vs_fourier": 5.9396931817445875e-15,
+            "log_bayes_factor_difference_from_fourier": -8.881784197001252e-16,
+            "log_bayes_factor_vs_noise": -0.5964741204918296,
+            "q_max_error_vs_fourier": 3.552713678800501e-15
+          }
+        },
+        "chirplet": {
+          "diagonal_channel_centres": {
+            "absolute_log_evidence": -532.0937143327465,
+            "absolute_log_evidence_difference_from_fourier": 1.2243962902390422,
+            "amplitude_posterior_mean_per_template": [
+              0.20022929339839768,
+              0.6295635412279311,
+              1.5863201970328544,
+              0.14698623290050994,
+              -0.02247983582766712,
+              -0.07284306054042897
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.059325066141064586,
+              0.059078960210785014,
+              0.057589328527171184,
+              0.0590942465853559,
+              0.059242419811022434,
+              0.05926877133682676
+            ],
+            "b_max_error_vs_fourier": 0.8654731523407821,
+            "log_bayes_factor_difference_from_fourier": 0.5278450141121986,
+            "log_bayes_factor_vs_noise": 18.628931422129376,
+            "q_max_error_vs_fourier": 0.36432817632507053
+          },
+          "diagonal_exact_marginals": {
+            "absolute_log_evidence": -532.0380912003342,
+            "absolute_log_evidence_difference_from_fourier": 1.2800194226513213,
+            "amplitude_posterior_mean_per_template": [
+              0.19989285921626698,
+              0.6305769610766344,
+              1.5854826570407863,
+              0.14739386754815018,
+              -0.022435123707845422,
+              -0.07231012700626592
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.06000588535674282,
+              0.05962078329864572,
+              0.05796388786554114,
+              0.05942004387073934,
+              0.059504948350439006,
+              0.05948235014795958
+            ],
+            "b_max_error_vs_fourier": 0.858695522230416,
+            "log_bayes_factor_difference_from_fourier": 0.3669913576331503,
+            "log_bayes_factor_vs_noise": 18.468077765650328,
+            "q_max_error_vs_fourier": 0.3349679943080712
+          },
+          "exact_wdm": {
+            "absolute_log_evidence": -533.3181106229856,
+            "absolute_log_evidence_difference_from_fourier": -1.1368683772161603e-13,
+            "amplitude_posterior_mean_per_template": [
+              0.2211962588815294,
+              0.6190635057088023,
+              1.5833491136053004,
+              0.09540268754236124,
+              -0.025423717775925916,
+              -0.08865409554824949
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.05882352941176469,
+              0.058823529411764656,
+              0.058823529411764705,
+              0.058823529411764684,
+              0.05882352941176472,
+              0.05882352941176473
+            ],
+            "b_max_error_vs_fourier": 1.9761969838327786e-14,
+            "log_bayes_factor_difference_from_fourier": 2.1316282072803006e-14,
+            "log_bayes_factor_vs_noise": 18.1010864080172,
+            "q_max_error_vs_fourier": 1.0658141036401503e-14
+          },
+          "fourier": {
+            "absolute_log_evidence": -533.3181106229855,
+            "absolute_log_evidence_difference_from_fourier": 0.0,
+            "amplitude_posterior_mean_per_template": [
+              0.22119625888152977,
+              0.6190635057088024,
+              1.5833491136052993,
+              0.0954026875423624,
+              -0.025423717775925034,
+              -0.08865409554824921
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.05882352941176469,
+              0.05882352941176469,
+              0.05882352941176469,
+              0.058823529411764684,
+              0.05882352941176469,
+              0.058823529411764705
+            ],
+            "b_max_error_vs_fourier": 0.0,
+            "log_bayes_factor_difference_from_fourier": 0.0,
+            "log_bayes_factor_vs_noise": 18.101086408017178,
+            "q_max_error_vs_fourier": 0.0
+          },
+          "time": {
+            "absolute_log_evidence": -533.3181106229856,
+            "absolute_log_evidence_difference_from_fourier": -1.1368683772161603e-13,
+            "amplitude_posterior_mean_per_template": [
+              0.2211962588815298,
+              0.6190635057088028,
+              1.5833491136052986,
+              0.09540268754236234,
+              -0.025423717775924014,
+              -0.08865409554824868
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.058823529411764705,
+              0.05882352941176469,
+              0.058823529411764684,
+              0.058823529411764705,
+              0.05882352941176469,
+              0.058823529411764705
+            ],
+            "b_max_error_vs_fourier": 1.7319479184152442e-14,
+            "log_bayes_factor_difference_from_fourier": -2.1316282072803006e-14,
+            "log_bayes_factor_vs_noise": 18.101086408017157,
+            "q_max_error_vs_fourier": 7.105427357601002e-15
+          },
+          "whiten_first_wdm": {
+            "absolute_log_evidence": -533.3181106229855,
+            "absolute_log_evidence_difference_from_fourier": 0.0,
+            "amplitude_posterior_mean_per_template": [
+              0.2211962588815298,
+              0.6190635057088022,
+              1.5833491136052993,
+              0.09540268754236232,
+              -0.02542371777592474,
+              -0.08865409554824902
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.058823529411764684,
+              0.058823529411764684,
+              0.058823529411764684,
+              0.05882352941176467,
+              0.058823529411764684,
+              0.058823529411764705
+            ],
+            "b_max_error_vs_fourier": 7.105427357601002e-15,
+            "log_bayes_factor_difference_from_fourier": 0.0,
+            "log_bayes_factor_vs_noise": 18.101086408017178,
+            "q_max_error_vs_fourier": 3.552713678800501e-15
+          }
+        }
+      },
+      "gradients": {
+        "diagonal_exact_marginals": {
+          "amplitude_time_gradient": [
+            13.3967420836404,
+            -1212.694562549402
+          ],
+          "amplitude_time_gradient_max_absolute_error_from_fourier": 299.71604770718045,
+          "data_gradient_max_absolute_error_from_fourier": 0.2277881683490096,
+          "data_gradient_relative_error_from_fourier": 0.04984637704435532
+        },
+        "exact_wdm": {
+          "amplitude_time_gradient": [
+            13.187248244401255,
+            -1512.4106102566025
+          ],
+          "amplitude_time_gradient_max_absolute_error_from_fourier": 2.000888343900442e-11,
+          "data_gradient_max_absolute_error_from_fourier": 8.215650382226158e-15,
+          "data_gradient_relative_error_from_fourier": 1.5133951243548727e-15
+        },
+        "reference_amplitude_time_gradient": [
+          13.187248244401257,
+          -1512.4106102565825
+        ],
+        "whiten_first_wdm": {
+          "amplitude_time_gradient": [
+            13.187248244401259,
+            -1512.410610256588
+          ],
+          "amplitude_time_gradient_max_absolute_error_from_fourier": 5.4569682106375694e-12,
+          "data_gradient_max_absolute_error_from_fourier": 6.927791673660977e-14,
+          "data_gradient_relative_error_from_fourier": 1.6399218604494387e-14
+        }
+      },
+      "maximum_exact_absolute_evidence_error": 1.1368683772161603e-13,
+      "maximum_exact_likelihood_error": 1.1368683772161603e-13,
+      "normalized_likelihood": {
+        "noise_only": {
+          "diagonal_channel_centres": {
+            "dd": 509.2497008569534,
+            "log_likelihood": -527.5419463298467,
+            "log_likelihood_difference_from_fourier": 1.2384613179627877
+          },
+          "diagonal_exact_marginals": {
+            "dd": 508.4109558788616,
+            "log_likelihood": -527.490488271313,
+            "log_likelihood_difference_from_fourier": 1.2899193764965275
+          },
+          "exact_wdm": {
+            "dd": 511.9315173136722,
+            "log_likelihood": -528.7804076478096,
+            "log_likelihood_difference_from_fourier": -1.1368683772161603e-13
+          },
+          "fourier": {
+            "dd": 511.93151731367243,
+            "log_likelihood": -528.7804076478095,
+            "log_likelihood_difference_from_fourier": 0.0
+          },
+          "time": {
+            "dd": 511.93151731367243,
+            "log_likelihood": -528.7804076478096,
+            "log_likelihood_difference_from_fourier": -1.1368683772161603e-13
+          },
+          "whiten_first_wdm": {
+            "dd": 511.93151731367254,
+            "log_likelihood": -528.7804076478096,
+            "log_likelihood_difference_from_fourier": -1.1368683772161603e-13,
+            "whitening_log_jacobian": 197.68188000981908
+          }
+        },
+        "signal_plus_noise": {
+          "diagonal_channel_centres": {
+            "dd": 555.6110997070118,
+            "log_likelihood": -550.7226457548759,
+            "log_likelihood_difference_from_fourier": 0.6965512761267973
+          },
+          "diagonal_exact_marginals": {
+            "dd": 554.4423172682048,
+            "log_likelihood": -550.5061689659846,
+            "log_likelihood_difference_from_fourier": 0.9130280650181248
+          },
+          "exact_wdm": {
+            "dd": 557.2090960800588,
+            "log_likelihood": -551.4191970310028,
+            "log_likelihood_difference_from_fourier": -1.1368683772161603e-13
+          },
+          "fourier": {
+            "dd": 557.2090960800588,
+            "log_likelihood": -551.4191970310027,
+            "log_likelihood_difference_from_fourier": 0.0
+          },
+          "time": {
+            "dd": 557.2090960800587,
+            "log_likelihood": -551.4191970310028,
+            "log_likelihood_difference_from_fourier": -1.1368683772161603e-13
+          },
+          "whiten_first_wdm": {
+            "dd": 557.2090960800588,
+            "log_likelihood": -551.4191970310027,
+            "log_likelihood_difference_from_fourier": 0.0,
+            "whitening_log_jacobian": 197.68188000981908
+          }
+        }
+      },
+      "numerical_passed": true,
+      "seconds": 1.341922791005345,
+      "toy_chirplet_vs_blip_like_log_odds_equal_model_priors": {
+        "diagonal_channel_centres": 19.205579984820133,
+        "diagonal_exact_marginals": 19.05053114056227,
+        "exact_wdm": 18.69756052850903,
+        "fourier": 18.69756052850903,
+        "time": 18.69756052850903,
+        "whiten_first_wdm": 18.69756052850903
+      },
+      "toy_model_warning": "These declared synthetic banks illustrate evidence parity only; they do not define astrophysical CCSN/glitch populations or demonstrate classification performance"
+    },
+    {
+      "basis_covariance_audit": {
+        "basis_and_covariance_setup_seconds": 0.01149833298404701,
+        "covariance_condition_number": 56.68706609571434,
+        "covariance_diagonal_variance_range": [
+          0.3255912333491158,
+          6.370195575973499
+        ],
+        "diagonal_logdet_channel_centres": -319.6683154780422,
+        "diagonal_logdet_exact_marginals": -287.13101689849134,
+        "gram_eigenvalue_range": [
+          0.9999999999998773,
+          1.000000000000147
+        ],
+        "independent_dimension": 512,
+        "logdet_exact_max_difference": 2.8421709430404007e-13,
+        "logdet_frequency": -326.9324921907898,
+        "logdet_time": -326.9324921907897,
+        "logdet_wdm": -326.9324921907895,
+        "maximum_absolute_offdiagonal_correlation": 0.5853857970858666,
+        "mean_squared_offdiagonal_correlation": 0.0003031363011183089,
+        "orthogonality_max_error": 6.632432687661811e-14,
+        "rank": 512,
+        "stored_redundant_coordinates": 544,
+        "transform_log_abs_determinant": 1.6098233856818393e-15,
+        "transform_log_abs_determinant_method": "0.5*sum(log(eigenvalues(Q Q.T))); all eigenvalues positively audited"
+      },
+      "case": {
+        "injected_amplitude": 1.7,
+        "injection_bank": "chirplet",
+        "injection_index": 2,
+        "injection_shift_samples": 0.371,
+        "label": "n512_nt32_sharp_feature",
+        "model_shift_fixed_samples": 0.371,
+        "n": 512,
+        "nt": 32,
+        "seed": 2026101564,
+        "spectrum": "sharp_feature"
+      },
+      "exact_data_gradient_max_error": 5.240252676230739e-14,
+      "exact_parameter_gradient_max_error": 1.2369127944111824e-10,
+      "finite_bank_evidence": {
+        "blip_like": {
+          "diagonal_channel_centres": {
+            "absolute_log_evidence": -610.4535786187745,
+            "absolute_log_evidence_difference_from_fourier": -21.55501960918275,
+            "amplitude_posterior_mean_per_template": [
+              -0.20879476826624163,
+              -0.3118947230672314,
+              0.48000515169326785,
+              0.33260516322363404,
+              0.1275164760095559,
+              -0.5062870252151346
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.04254242592501578,
+              0.024617557978434675,
+              0.04052516497234396,
+              0.2618591285532057,
+              0.06644955475837848,
+              0.05859596632984355
+            ],
+            "b_max_error_vs_fourier": 12.911232687248841,
+            "log_bayes_factor_difference_from_fourier": -2.8209977107643076,
+            "log_bayes_factor_vs_noise": 0.28908880369125267,
+            "q_max_error_vs_fourier": 23.621413418667032
+          },
+          "diagonal_exact_marginals": {
+            "absolute_log_evidence": -598.2358566681496,
+            "absolute_log_evidence_difference_from_fourier": -9.337297658557873,
+            "amplitude_posterior_mean_per_template": [
+              -0.20591146067095634,
+              -0.2931738779905904,
+              0.462927912420238,
+              0.26923089153927166,
+              0.13888197009282016,
+              -0.5049757692821537
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.07237771468984129,
+              0.041971344330807445,
+              0.06567895227027575,
+              0.3185965051897334,
+              0.0670912087807749,
+              0.05878430181893629
+            ],
+            "b_max_error_vs_fourier": 13.336348112262742,
+            "log_bayes_factor_difference_from_fourier": -3.2353416721339325,
+            "log_bayes_factor_vs_noise": -0.12525515767837203,
+            "q_max_error_vs_fourier": 13.861233617724489
+          },
+          "exact_wdm": {
+            "absolute_log_evidence": -588.898559009592,
+            "absolute_log_evidence_difference_from_fourier": -2.2737367544323206e-13,
+            "amplitude_posterior_mean_per_template": [
+              -0.1454080917402288,
+              -0.49010541146886993,
+              0.7738676289016595,
+              0.8342000578644881,
+              -0.06626932942005045,
+              -0.5383173399206259
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.0588235294117648,
+              0.058823529411764754,
+              0.05882352941176462,
+              0.05882352941176478,
+              0.05882352941176467,
+              0.058823529411764705
+            ],
+            "b_max_error_vs_fourier": 5.5067062021407764e-14,
+            "log_bayes_factor_difference_from_fourier": 2.042810365310288e-14,
+            "log_bayes_factor_vs_noise": 3.1100865144555807,
+            "q_max_error_vs_fourier": 2.842170943040401e-14
+          },
+          "fourier": {
+            "absolute_log_evidence": -588.8985590095917,
+            "absolute_log_evidence_difference_from_fourier": 0.0,
+            "amplitude_posterior_mean_per_template": [
+              -0.14540809174022956,
+              -0.4901054114688709,
+              0.7738676289016575,
+              0.8342000578644866,
+              -0.06626932942004854,
+              -0.5383173399206259
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.058823529411764705,
+              0.058823529411764705,
+              0.05882352941176472,
+              0.058823529411764705,
+              0.058823529411764705,
+              0.058823529411764684
+            ],
+            "b_max_error_vs_fourier": 0.0,
+            "log_bayes_factor_difference_from_fourier": 0.0,
+            "log_bayes_factor_vs_noise": 3.1100865144555603,
+            "q_max_error_vs_fourier": 0.0
+          },
+          "time": {
+            "absolute_log_evidence": -588.898559009592,
+            "absolute_log_evidence_difference_from_fourier": -2.2737367544323206e-13,
+            "amplitude_posterior_mean_per_template": [
+              -0.14540809174022795,
+              -0.4901054114688711,
+              0.7738676289016557,
+              0.8342000578644861,
+              -0.06626932942004954,
+              -0.538317339920625
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.058823529411764656,
+              0.058823529411764684,
+              0.058823529411764684,
+              0.05882352941176469,
+              0.058823529411764656,
+              0.05882352941176463
+            ],
+            "b_max_error_vs_fourier": 2.531308496145357e-14,
+            "log_bayes_factor_difference_from_fourier": -9.325873406851315e-15,
+            "log_bayes_factor_vs_noise": 3.110086514455551,
+            "q_max_error_vs_fourier": 1.5987211554602254e-14
+          },
+          "whiten_first_wdm": {
+            "absolute_log_evidence": -588.8985590095922,
+            "absolute_log_evidence_difference_from_fourier": -4.547473508864641e-13,
+            "amplitude_posterior_mean_per_template": [
+              -0.1454080917402292,
+              -0.49010541146887143,
+              0.7738676289016574,
+              0.8342000578644866,
+              -0.06626932942004823,
+              -0.5383173399206262
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.058823529411764705,
+              0.05882352941176472,
+              0.05882352941176469,
+              0.058823529411764705,
+              0.05882352941176467,
+              0.05882352941176467
+            ],
+            "b_max_error_vs_fourier": 7.105427357601002e-15,
+            "log_bayes_factor_difference_from_fourier": 0.0,
+            "log_bayes_factor_vs_noise": 3.1100865144555603,
+            "q_max_error_vs_fourier": 1.0658141036401503e-14
+          }
+        },
+        "chirplet": {
+          "diagonal_channel_centres": {
+            "absolute_log_evidence": -586.568233570462,
+            "absolute_log_evidence_difference_from_fourier": -22.23882202606785,
+            "amplitude_posterior_mean_per_template": [
+              0.21170536167649667,
+              0.8940893226237882,
+              1.7663925171010602,
+              -0.2582413155465109,
+              0.02087195333332367,
+              -0.22816162644684815
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.058876648311706276,
+              0.05478325454721018,
+              0.056938814354353,
+              0.08934850493973176,
+              0.08665612908686104,
+              0.07129201375720919
+            ],
+            "b_max_error_vs_fourier": 5.318648251276407,
+            "log_bayes_factor_difference_from_fourier": -3.5048001276494,
+            "log_bayes_factor_vs_noise": 24.174433852003748,
+            "q_max_error_vs_fourier": 5.807870924370484
+          },
+          "diagonal_exact_marginals": {
+            "absolute_log_evidence": -585.8768240383267,
+            "absolute_log_evidence_difference_from_fourier": -21.547412493932597,
+            "amplitude_posterior_mean_per_template": [
+              0.15277918428742307,
+              0.8762945448047271,
+              1.6835234343451626,
+              -0.1609816451768218,
+              -0.06379482866376465,
+              -0.1766586671039682
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.08703602291327875,
+              0.09250152910245696,
+              0.09315683447743603,
+              0.1112853586283458,
+              0.09131480853502907,
+              0.0729141088991664
+            ],
+            "b_max_error_vs_fourier": 14.334530046331349,
+            "log_bayes_factor_difference_from_fourier": -15.445456507508643,
+            "log_bayes_factor_vs_noise": 12.233777472144505,
+            "q_max_error_vs_fourier": 8.01409194951108
+          },
+          "exact_wdm": {
+            "absolute_log_evidence": -564.3294115443944,
+            "absolute_log_evidence_difference_from_fourier": -2.2737367544323206e-13,
+            "amplitude_posterior_mean_per_template": [
+              0.20043422057839086,
+              0.8758656632046753,
+              1.906262130017579,
+              -0.44396166069689763,
+              -0.29869345500062644,
+              -0.13923848186640336
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.05882352941176473,
+              0.058823529411764754,
+              0.058823529411764844,
+              0.05882352941176478,
+              0.05882352941176483,
+              0.05882352941176478
+            ],
+            "b_max_error_vs_fourier": 4.75175454539567e-14,
+            "log_bayes_factor_difference_from_fourier": 7.105427357601002e-15,
+            "log_bayes_factor_vs_noise": 27.679233979653155,
+            "q_max_error_vs_fourier": 4.618527782440651e-14
+          },
+          "fourier": {
+            "absolute_log_evidence": -564.3294115443941,
+            "absolute_log_evidence_difference_from_fourier": 0.0,
+            "amplitude_posterior_mean_per_template": [
+              0.2004342205783916,
+              0.8758656632046768,
+              1.9062621300175764,
+              -0.44396166069689913,
+              -0.298693455000627,
+              -0.13923848186640597
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.058823529411764705,
+              0.058823529411764705,
+              0.058823529411764684,
+              0.058823529411764684,
+              0.05882352941176472,
+              0.058823529411764705
+            ],
+            "b_max_error_vs_fourier": 0.0,
+            "log_bayes_factor_difference_from_fourier": 0.0,
+            "log_bayes_factor_vs_noise": 27.679233979653148,
+            "q_max_error_vs_fourier": 0.0
+          },
+          "time": {
+            "absolute_log_evidence": -564.3294115443945,
+            "absolute_log_evidence_difference_from_fourier": -3.410605131648481e-13,
+            "amplitude_posterior_mean_per_template": [
+              0.20043422057839116,
+              0.8758656632046748,
+              1.906262130017574,
+              -0.44396166069689796,
+              -0.29869345500062894,
+              -0.1392384818664059
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.058823529411764684,
+              0.058823529411764705,
+              0.05882352941176469,
+              0.058823529411764656,
+              0.05882352941176472,
+              0.058823529411764705
+            ],
+            "b_max_error_vs_fourier": 4.973799150320701e-14,
+            "log_bayes_factor_difference_from_fourier": -7.815970093361102e-14,
+            "log_bayes_factor_vs_noise": 27.67923397965307,
+            "q_max_error_vs_fourier": 7.105427357601002e-15
+          },
+          "whiten_first_wdm": {
+            "absolute_log_evidence": -564.3294115443946,
+            "absolute_log_evidence_difference_from_fourier": -4.547473508864641e-13,
+            "amplitude_posterior_mean_per_template": [
+              0.20043422057839141,
+              0.8758656632046767,
+              1.9062621300175768,
+              -0.4439616606968994,
+              -0.29869345500062683,
+              -0.13923848186640617
+            ],
+            "amplitude_posterior_variance_per_template": [
+              0.058823529411764684,
+              0.05882352941176469,
+              0.05882352941176467,
+              0.058823529411764684,
+              0.058823529411764705,
+              0.05882352941176469
+            ],
+            "b_max_error_vs_fourier": 1.4210854715202004e-14,
+            "log_bayes_factor_difference_from_fourier": 2.842170943040401e-14,
+            "log_bayes_factor_vs_noise": 27.679233979653176,
+            "q_max_error_vs_fourier": 7.105427357601002e-15
+          }
+        }
+      },
+      "gradients": {
+        "diagonal_exact_marginals": {
+          "amplitude_time_gradient": [
+            8.862761430730007,
+            -12095.208355944067
+          ],
+          "amplitude_time_gradient_max_absolute_error_from_fourier": 12418.674565412492,
+          "data_gradient_max_absolute_error_from_fourier": 1.4391605457042587,
+          "data_gradient_relative_error_from_fourier": 0.27425391684689493
+        },
+        "exact_wdm": {
+          "amplitude_time_gradient": [
+            16.612332013080074,
+            -24513.882921356435
+          ],
+          "amplitude_time_gradient_max_absolute_error_from_fourier": 1.2369127944111824e-10,
+          "data_gradient_max_absolute_error_from_fourier": 1.942890293094024e-14,
+          "data_gradient_relative_error_from_fourier": 3.716357648858603e-15
+        },
+        "reference_amplitude_time_gradient": [
+          16.612332013080103,
+          -24513.88292135656
+        ],
+        "whiten_first_wdm": {
+          "amplitude_time_gradient": [
+            16.612332013080096,
+            -24513.882921356566
+          ],
+          "amplitude_time_gradient_max_absolute_error_from_fourier": 7.275957614183426e-12,
+          "data_gradient_max_absolute_error_from_fourier": 5.240252676230739e-14,
+          "data_gradient_relative_error_from_fourier": 1.194260321257399e-14
+        }
+      },
+      "maximum_exact_absolute_evidence_error": 4.547473508864641e-13,
+      "maximum_exact_likelihood_error": 4.547473508864641e-13,
+      "normalized_likelihood": {
+        "noise_only": {
+          "diagonal_channel_centres": {
+            "dd": 542.5498435057716,
+            "log_likelihood": -581.9372930146571,
+            "log_likelihood_difference_from_fourier": -21.899623048117746
+          },
+          "diagonal_exact_marginals": {
+            "dd": 509.0475649124251,
+            "log_likelihood": -581.4548030077593,
+            "log_likelihood_difference_from_fourier": -21.417133041219927
+          },
+          "exact_wdm": {
+            "dd": 506.01477412228377,
+            "log_likelihood": -560.0376699665395,
+            "log_likelihood_difference_from_fourier": -1.1368683772161603e-13
+          },
+          "fourier": {
+            "dd": 506.0147741222839,
+            "log_likelihood": -560.0376699665394,
+            "log_likelihood_difference_from_fourier": 0.0
+          },
+          "time": {
+            "dd": 506.01477412228394,
+            "log_likelihood": -560.0376699665396,
+            "log_likelihood_difference_from_fourier": -2.2737367544323206e-13
+          },
+          "whiten_first_wdm": {
+            "dd": 506.01477412228456,
+            "log_likelihood": -560.0376699665397,
+            "log_likelihood_difference_from_fourier": -3.410605131648481e-13,
+            "whitening_log_jacobian": 163.4662460953949
+          }
+        },
+        "signal_plus_noise": {
+          "diagonal_channel_centres": {
+            "dd": 600.1605923213887,
+            "log_likelihood": -610.7426674224657,
+            "log_likelihood_difference_from_fourier": -18.734021898418405
+          },
+          "diagonal_exact_marginals": {
+            "dd": 542.3591619178492,
+            "log_likelihood": -598.1106015104713,
+            "log_likelihood_difference_from_fourier": -6.101955986423945
+          },
+          "exact_wdm": {
+            "dd": 569.9567252372997,
+            "log_likelihood": -592.0086455240476,
+            "log_likelihood_difference_from_fourier": -2.2737367544323206e-13
+          },
+          "fourier": {
+            "dd": 569.9567252372998,
+            "log_likelihood": -592.0086455240473,
+            "log_likelihood_difference_from_fourier": 0.0
+          },
+          "time": {
+            "dd": 569.9567252372998,
+            "log_likelihood": -592.0086455240476,
+            "log_likelihood_difference_from_fourier": -2.2737367544323206e-13
+          },
+          "whiten_first_wdm": {
+            "dd": 569.9567252373006,
+            "log_likelihood": -592.0086455240478,
+            "log_likelihood_difference_from_fourier": -4.547473508864641e-13,
+            "whitening_log_jacobian": 163.4662460953949
+          }
+        }
+      },
+      "numerical_passed": true,
+      "seconds": 0.05806991699500941,
+      "toy_chirplet_vs_blip_like_log_odds_equal_model_priors": {
+        "diagonal_channel_centres": 23.8853450483125,
+        "diagonal_exact_marginals": 12.359032629822877,
+        "exact_wdm": 24.569147465197602,
+        "fourier": 24.569147465197602,
+        "time": 24.56914746519749,
+        "whiten_first_wdm": 24.569147465197602
+      },
+      "toy_model_warning": "These declared synthetic banks illustrate evidence parity only; they do not define astrophysical CCSN/glitch populations or demonstrate classification performance"
+    }
+  ],
+  "exactness": "With allN independent normalized coordinates, fullCw=Q Ct Q.T has the same normalized Gaussian density, evidence and gradient as time/Fourier; fixed-covariance whitening beforeQ also has identical density when its log-Jacobian is included.",
+  "input_manifest_sha256": "ff5c162963a16bf2979ed1962fa027c89844beda2ab2200e133474592c6ea121",
+  "next_gate": "Validate retained covariance/normalization and local dependence for actual tapered/banded detector segments and declared PSD estimation; then matched finite signal/glitch banks with normalized nuisance priors and disjoint calibration/evaluation. No search gain follows from synthetic coordinate parity.",
+  "numerical_passed": true,
+  "scope": "Synthetic full-rank stationary-periodic Gaussian correctness only; no taper/band/rank reduction, real data, training or search claim",
+  "status": "completed",
+  "wall_seconds": 3.127996333001647
+}

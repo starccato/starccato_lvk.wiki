@@ -1,0 +1,17 @@
+{
+  "likelihood_probe.json": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_bayesian_20261010/likelihood_probe.json",
+  "input_manifest.json": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_bayesian_20261010/input_manifest.json",
+  "band_rank_probe.json": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_bayesian_20261010/band_rank_probe.json",
+  "band_rank_input_manifest.json": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_bayesian_20261010/band_rank_input_manifest.json",
+  "time_wdm_examples.json": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_bayesian_20261010/time_wdm_examples.json",
+  "time_wdm_examples.png": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_bayesian_20261010/time_wdm_examples.png",
+  "time_wdm_examples.pdf": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_bayesian_20261010/time_wdm_examples.pdf",
+  "README_examples.md": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_bayesian_20261010/README_examples.md",
+  "likelihood_probe.py": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wdm_bayesian_20261010/likelihood_probe.py",
+  "band_rank_probe.py": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wdm_bayesian_20261010/band_rank_probe.py",
+  "plot_time_wdm_examples.py": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wdm_bayesian_20261010/plot_time_wdm_examples.py",
+  "run_README.md": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wdm_bayesian_20261010/README.md",
+  "independent_audit.json": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_bayesian_20261010/independent_audit.json",
+  "likelihood_summary.json": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_bayesian_20261010/likelihood_summary.json",
+  "summarize_likelihood_probe.py": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wdm_bayesian_20261010/summarize_likelihood_probe.py"
+}

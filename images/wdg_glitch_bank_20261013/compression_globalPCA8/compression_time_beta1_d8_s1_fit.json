@@ -1,0 +1,43 @@
+{
+  "beta": 1,
+  "checkpoint_sse": 1833.476318359375,
+  "dimension": 8,
+  "domain": "time",
+  "history_sha256": "c88288ae55e6aeeb78deda8edf2c8603aff4e5af1d0e25a7a78ef85a73ff5c76",
+  "initial_sha256": "27d2ef25a49b1a8dddc38d9f1a97827481af61bb3b5c317da7692a56da8a3873",
+  "method": "time_beta1_d8_s1",
+  "parameters": {
+    "architecture": "dense",
+    "decoder_float32_payload_bytes": 542080,
+    "decoder_parameters": 135520,
+    "decoder_tensor_count": 6,
+    "dtype": "float32",
+    "encoder_float32_payload_bytes_excluded": 534976,
+    "encoder_parameters_excluded_from_decoder_deployment": 133744,
+    "feature_dim": 2048,
+    "final_activation": "linear",
+    "fixed_position_channels": [],
+    "fixed_position_channels_storage": "Reconstructed from declared grid; no learned pixelwise array",
+    "full_model_float32_payload_bytes": 1077056,
+    "initialization_seed_offset": 2026101300,
+    "intermediate_position_phase_convention": null,
+    "latent_dimension": 8,
+    "local_grid_shape": null,
+    "local_padding": null,
+    "local_progressive_grids": null,
+    "local_seed_shape": null,
+    "logvar_clip": [
+      -12.0,
+      8.0
+    ],
+    "serialized_file_bytes_included": false
+  },
+  "params_sha256": "ac0f6a459f921679c87a7e79ff2147af5773f14f3f5f89afef2f72578c0c88d0",
+  "prepare_sha256": "fb7ce9cdfe23fd9deeece31eab832f7d7554bd66c621c501453a70fc90507385",
+  "random_stream_seed": 2026101311,
+  "replay_sse": 1833.476318359375,
+  "seed": 1,
+  "selected_update": 1200,
+  "training_seconds": 5.228527999999642,
+  "updates": 8000
+}

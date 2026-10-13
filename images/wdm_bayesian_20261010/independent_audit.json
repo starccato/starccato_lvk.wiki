@@ -1,0 +1,761 @@
+{
+  "analytic_amplitude_integrals_independently_checked": 48,
+  "audit_script_sha256": "4e6f503262327fd786b25b6feb9314f00a946e8c439b1126120e3b56dd0f69e7",
+  "band_rank": {
+    "covariance_nullity": 74,
+    "covariance_pseudologdet": 1.1812772981972407e-13,
+    "diagonal_expected_dd": 576,
+    "frequency_bin_range_hz": [
+      300.0,
+      800.0
+    ],
+    "mask_metadata_exact_match": true,
+    "maximum_offdiagonal_correlation": 0.988589250939022,
+    "n": 2048,
+    "native_and_range_quadratic_form_max_difference": 7.958078640513122e-13,
+    "nf": 32,
+    "nonzero_singular_value_range": [
+      0.9999999999999157,
+      1.0000000000000782
+    ],
+    "nt": 64,
+    "numerical_passed": true,
+    "operator_rank": 502,
+    "operator_shape": [
+      502,
+      576
+    ],
+    "orthonormal_native_basis_max_error": 4.240042625213757e-14,
+    "positive_bins": 251,
+    "report_numeric_max_error": 1.3642420526593924e-12,
+    "selected_coordinates": 576,
+    "simulation_count": 128,
+    "simulation_diagonal_mean_dd": 570.7161418863277,
+    "simulation_native_mean_dd": 500.68592423046,
+    "support_omitted_basis_energy_maximum": 7.391747729461574e-27,
+    "true_expected_dd": 502,
+    "unique_real_band_dimensions": 502,
+    "weighted_operator_rank": 502
+  },
+  "finite_bank_count": 8,
+  "hash_checks": [
+    {
+      "actual": "77eee146ab1ebc34ef63688cbc13b4a6d1624ddcb0e3d331022f0d2acddf824f",
+      "expected": "77eee146ab1ebc34ef63688cbc13b4a6d1624ddcb0e3d331022f0d2acddf824f",
+      "label": "likelihood code",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wdm_bayesian_20261010/likelihood_probe.py"
+    },
+    {
+      "actual": "5782b1f23307d6fade85f43b961d11a876d2c93e03ef735ecfe5ff8c932dffb9",
+      "expected": "5782b1f23307d6fade85f43b961d11a876d2c93e03ef735ecfe5ff8c932dffb9",
+      "label": "likelihood arrays",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_bayesian_20261010/inputs.npz"
+    },
+    {
+      "actual": "ff5c162963a16bf2979ed1962fa027c89844beda2ab2200e133474592c6ea121",
+      "expected": "ff5c162963a16bf2979ed1962fa027c89844beda2ab2200e133474592c6ea121",
+      "label": "likelihood manifest",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_bayesian_20261010/input_manifest.json"
+    },
+    {
+      "actual": "8aedd96d30426bfa78ad7b180d70e70e3971607f0057f8f67cc29a6d8f0c6ffb",
+      "expected": "8aedd96d30426bfa78ad7b180d70e70e3971607f0057f8f67cc29a6d8f0c6ffb",
+      "label": "packing helper",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wdm_bank_20261010/parity_probe.py"
+    },
+    {
+      "actual": "64c060bf559c4fc42734e119fa29bb6486bc76cc4fe3dd32ad517d3fb6582f7f",
+      "expected": "64c060bf559c4fc42734e119fa29bb6486bc76cc4fe3dd32ad517d3fb6582f7f",
+      "label": "amplitude helper",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/compressed_bank_20261010/bank_math.py"
+    },
+    {
+      "actual": "0d0bd1da5c4f6806f1cf7533a885bbb092bd8e8a454cd140517e43c422758974",
+      "expected": "0d0bd1da5c4f6806f1cf7533a885bbb092bd8e8a454cd140517e43c422758974",
+      "label": "package backends/jax_backend.py",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/wdm_psd/wdm_psd/.venv/lib/python3.12/site-packages/wdm_transform/backends/jax_backend.py"
+    },
+    {
+      "actual": "f7d2ae3265fd5d7e489b4e1f97129c57ad05fc90294d12ee9396db90a9670da5",
+      "expected": "f7d2ae3265fd5d7e489b4e1f97129c57ad05fc90294d12ee9396db90a9670da5",
+      "label": "package datatypes/series.py",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/wdm_psd/wdm_psd/.venv/lib/python3.12/site-packages/wdm_transform/datatypes/series.py"
+    },
+    {
+      "actual": "70a71e08d125d3c6c7c0e0fa9e241bb0c3b2eb0a2f9d2ad34dc5893ec6f45ed0",
+      "expected": "70a71e08d125d3c6c7c0e0fa9e241bb0c3b2eb0a2f9d2ad34dc5893ec6f45ed0",
+      "label": "package datatypes/wdm.py",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/wdm_psd/wdm_psd/.venv/lib/python3.12/site-packages/wdm_transform/datatypes/wdm.py"
+    },
+    {
+      "actual": "8e62bb65117e71bd9be57f57025a2ae41495217b5152c4b94e27b9515369bb34",
+      "expected": "8e62bb65117e71bd9be57f57025a2ae41495217b5152c4b94e27b9515369bb34",
+      "label": "package transforms/__init__.py",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/wdm_psd/wdm_psd/.venv/lib/python3.12/site-packages/wdm_transform/transforms/__init__.py"
+    },
+    {
+      "actual": "7b135fbdf7f8c91fe2a0a904ce58baea3266b1cd69e3022edd692d8e6489c5b5",
+      "expected": "7b135fbdf7f8c91fe2a0a904ce58baea3266b1cd69e3022edd692d8e6489c5b5",
+      "label": "package transforms/jax_backend.py",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/wdm_psd/wdm_psd/.venv/lib/python3.12/site-packages/wdm_transform/transforms/jax_backend.py"
+    },
+    {
+      "actual": "527c3639b53fcee0441603a17af781606a90cb27f7559dd6351c21dfc5e37489",
+      "expected": "527c3639b53fcee0441603a17af781606a90cb27f7559dd6351c21dfc5e37489",
+      "label": "package transforms/xp_backend.py",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/wdm_psd/wdm_psd/.venv/lib/python3.12/site-packages/wdm_transform/transforms/xp_backend.py"
+    },
+    {
+      "actual": "a512d531d5436966928a98533244f32465180a792bcc769e67e9e48d9142e653",
+      "expected": "a512d531d5436966928a98533244f32465180a792bcc769e67e9e48d9142e653",
+      "label": "package windows.py",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/wdm_psd/wdm_psd/.venv/lib/python3.12/site-packages/wdm_transform/windows.py"
+    },
+    {
+      "actual": "cbe05db0bcc61b82315c6caa38cbfb036fb0913642e0c631eacf9218f956e224",
+      "expected": "cbe05db0bcc61b82315c6caa38cbfb036fb0913642e0c631eacf9218f956e224",
+      "label": "band code",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wdm_bayesian_20261010/band_rank_probe.py"
+    },
+    {
+      "actual": "791530e86b5535e7cdba3d9f9d2969d415775b4d78cb371f2ffc8f01db29d8ad",
+      "expected": "791530e86b5535e7cdba3d9f9d2969d415775b4d78cb371f2ffc8f01db29d8ad",
+      "label": "band arrays",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_bayesian_20261010/band_rank_inputs.npz"
+    },
+    {
+      "actual": "5e0a932c248dca17764fb01745196a3465fe1582fff559503f79b84e6e815948",
+      "expected": "5e0a932c248dca17764fb01745196a3465fe1582fff559503f79b84e6e815948",
+      "label": "band manifest",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_bayesian_20261010/band_rank_input_manifest.json"
+    },
+    {
+      "actual": "0c87dcadf09c9823dda6194af60b673d799b2be31786b587f392ccc36f22c017",
+      "expected": "0c87dcadf09c9823dda6194af60b673d799b2be31786b587f392ccc36f22c017",
+      "label": "actual feature metadata source",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/features.npz"
+    },
+    {
+      "actual": "00bd139ea5502d8c4cd1c975d76de658f3ed0c0d5cbe983d4413f2cb09841eab",
+      "expected": "00bd139ea5502d8c4cd1c975d76de658f3ed0c0d5cbe983d4413f2cb09841eab",
+      "label": "actual preparation",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/prepare.json"
+    },
+    {
+      "actual": "8aedd96d30426bfa78ad7b180d70e70e3971607f0057f8f67cc29a6d8f0c6ffb",
+      "expected": "8aedd96d30426bfa78ad7b180d70e70e3971607f0057f8f67cc29a6d8f0c6ffb",
+      "label": "band packing helper",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wdm_bank_20261010/parity_probe.py"
+    },
+    {
+      "actual": "6dc5b241110fd9f8b09ca363e3a91a39ae1c747c7d607e70495612b935e0025e",
+      "label": "audited output/document freeze",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_bayesian_20261010/likelihood_probe.json"
+    },
+    {
+      "actual": "da9f857c10dbc5f6348d65f6bfa0aa6107e8f826c97885037ed7025a50083358",
+      "label": "audited output/document freeze",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_bayesian_20261010/band_rank_probe.json"
+    },
+    {
+      "actual": "078f5388557d845029f785f750b71fe3100cb7e1c534f8e50ae557ea7d9f9e58",
+      "label": "audited output/document freeze",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wdm_bayesian_20261010/README.md"
+    }
+  ],
+  "hash_checks_passed": true,
+  "independent_code_basis": "Fresh NumPy forward identity/band bases and unique-edge packing; no probe, packing-helper or amplitude-helper imports. Ct obtained by spectral multiplier on identity instead of circulant indexing. Full FFT includes explicit DC/Nyquist. Independent direct numerical amplitude-prior quadrature, SVD transform volume and interleaved band cosine/sine construction.",
+  "likelihood_case_count": 4,
+  "likelihood_cases": [
+    {
+      "amplitude_quadrature_max_error": 3.330669073875464e-15,
+      "bank_BF_evidence_conditional_posterior_report_max_error": 1.1368683772161603e-13,
+      "case": "n256_nt16_smooth",
+      "chirplet_target_norm_squared_range": [
+        15.999999999999996,
+        16.000000000000007
+      ],
+      "diagonal_noise_log_likelihood_error": {
+        "diagonal_channel_centres": -2.130543825592099,
+        "diagonal_exact_marginals": -2.067669914945043
+      },
+      "diagonal_signal_plus_noise_log_likelihood_error": {
+        "diagonal_channel_centres": -2.329300207602614,
+        "diagonal_exact_marginals": -2.1225218212321124
+      },
+      "full_WDM_data_gradient_error": 6.217248937900877e-15,
+      "full_covariance_rank": 256,
+      "independent_backend": "NumPy",
+      "maximum_offdiagonal_correlation": 0.11048704455623135,
+      "n": 256,
+      "noise_rng_and_injection_replay_max_error": 2.220446049250313e-16,
+      "normalized_metric_report_max_error": 1.1368683772161603e-13,
+      "nt": 16,
+      "numerical_passed": true,
+      "q_log_abs_det_difference_from_repaired_gram": 2.4757973449142745e-14,
+      "q_log_abs_det_svd": 6.472600233564555e-14,
+      "q_orthogonality_max_error": 2.778946323902209e-14,
+      "reference_amplitude_time_gradient_replay_error": 4.3655745685100555e-11,
+      "toy_bank_results": {
+        "blip_like": {
+          "diagonal_channel_centres": {
+            "difference_from_fourier": 0.5901862244435274,
+            "log_bayes_factor": 2.005445688700813
+          },
+          "diagonal_exact_marginals": {
+            "difference_from_fourier": 0.5746681686281829,
+            "log_bayes_factor": 1.9899276328854687
+          },
+          "fourier_posterior": {
+            "conditional_amplitude_mean": [
+              -0.2845653327610552,
+              -0.7195397555746055,
+              -0.4274669078621572,
+              0.5301259431060686,
+              -0.1298388274138944,
+              -0.23166323349406306
+            ],
+            "conditional_amplitude_variance": [
+              0.058823529411764705,
+              0.058823529411764705,
+              0.058823529411764705,
+              0.058823529411764705,
+              0.058823529411764705,
+              0.058823529411764684
+            ],
+            "log_bayes_factor": 1.4152594642572858,
+            "mixture_amplitude_mean": -0.5495232997494842,
+            "mixture_amplitude_variance": 0.21231281780376499,
+            "template_probabilities": [
+              0.019539495288983452,
+              0.8002291164393782,
+              0.04640082831388296,
+              0.10700917256331445,
+              0.01132965588836517,
+              0.015491731506075614
+            ]
+          }
+        },
+        "chirplet": {
+          "diagonal_channel_centres": {
+            "difference_from_fourier": 0.21699790371003047,
+            "log_bayes_factor": 16.974109269731784
+          },
+          "diagonal_exact_marginals": {
+            "difference_from_fourier": 0.0762409461912128,
+            "log_bayes_factor": 16.833352312212966
+          },
+          "fourier_posterior": {
+            "conditional_amplitude_mean": [
+              -0.2789426883464824,
+              0.28976713713280006,
+              1.5326054753054794,
+              0.8725618732093591,
+              0.0422312589309355,
+              0.09116027311332502
+            ],
+            "conditional_amplitude_variance": [
+              0.058823529411764684,
+              0.058823529411764684,
+              0.058823529411764684,
+              0.058823529411764684,
+              0.058823529411764705,
+              0.05882352941176469
+            ],
+            "log_bayes_factor": 16.757111366021753,
+            "mixture_amplitude_mean": 1.5326045454285995,
+            "mixture_amplitude_variance": 0.05882416020759429,
+            "template_probabilities": [
+              4.133667503993243e-09,
+              4.355723714547158e-09,
+              0.9999986076819021,
+              1.379372854488432e-06,
+              2.1661424290428536e-09,
+              2.289709584477115e-09
+            ]
+          }
+        }
+      },
+      "toy_odds_report_max_error": 0.0
+    },
+    {
+      "amplitude_quadrature_max_error": 1.110223024625156e-15,
+      "bank_BF_evidence_conditional_posterior_report_max_error": 1.1368683772161603e-13,
+      "case": "n256_nt16_sharp_feature",
+      "chirplet_target_norm_squared_range": [
+        15.999999999999998,
+        16.0
+      ],
+      "diagonal_noise_log_likelihood_error": {
+        "diagonal_channel_centres": -6.5517539755896905,
+        "diagonal_exact_marginals": -9.046038732096406
+      },
+      "diagonal_signal_plus_noise_log_likelihood_error": {
+        "diagonal_channel_centres": -6.5322427331324775,
+        "diagonal_exact_marginals": 0.7902748776069188
+      },
+      "full_WDM_data_gradient_error": 1.4432899320127035e-14,
+      "full_covariance_rank": 256,
+      "independent_backend": "NumPy",
+      "maximum_offdiagonal_correlation": 0.5859500874189627,
+      "n": 256,
+      "noise_rng_and_injection_replay_max_error": 2.220446049250313e-16,
+      "normalized_metric_report_max_error": 1.7053025658242404e-13,
+      "nt": 16,
+      "numerical_passed": true,
+      "q_log_abs_det_difference_from_repaired_gram": 2.4757973449142745e-14,
+      "q_log_abs_det_svd": 6.472600233564555e-14,
+      "q_orthogonality_max_error": 2.778946323902209e-14,
+      "reference_amplitude_time_gradient_replay_error": 9.094947017729282e-12,
+      "toy_bank_results": {
+        "blip_like": {
+          "diagonal_channel_centres": {
+            "difference_from_fourier": -2.049517630127087,
+            "log_bayes_factor": -0.4598537642902356
+          },
+          "diagonal_exact_marginals": {
+            "difference_from_fourier": -2.0434504291608913,
+            "log_bayes_factor": -0.45378656332403944
+          },
+          "fourier_posterior": {
+            "conditional_amplitude_mean": [
+              0.2770675310416622,
+              -0.4305373854759654,
+              0.3580921231625314,
+              0.6815794482379095,
+              -0.6901256179980153,
+              0.3190108597355032
+            ],
+            "conditional_amplitude_variance": [
+              0.058823529411764705,
+              0.058823529411764684,
+              0.058823529411764705,
+              0.058823529411764705,
+              0.058823529411764684,
+              0.05882352941176469
+            ],
+            "log_bayes_factor": 1.5896638658368487,
+            "mixture_amplitude_mean": -0.03232422633378351,
+            "mixture_amplitude_variance": 0.49524678648588794,
+            "template_probabilities": [
+              0.015835271324558198,
+              0.03985731749594743,
+              0.024524681180545543,
+              0.4276926790656231,
+              0.47250527227940636,
+              0.019584778653919315
+            ]
+          }
+        },
+        "chirplet": {
+          "diagonal_channel_centres": {
+            "difference_from_fourier": -0.0014901987656088522,
+            "log_bayes_factor": 19.29656448629371
+          },
+          "diagonal_exact_marginals": {
+            "difference_from_fourier": -9.51679029562138,
+            "log_bayes_factor": 9.78126438943794
+          },
+          "fourier_posterior": {
+            "conditional_amplitude_mean": [
+              -0.08174231716424639,
+              0.7573404708346918,
+              1.6272105616731447,
+              -0.44856871597015424,
+              0.16229448958233672,
+              0.4280406271082698
+            ],
+            "conditional_amplitude_variance": [
+              0.058823529411764705,
+              0.058823529411764705,
+              0.058823529411764705,
+              0.058823529411764705,
+              0.058823529411764705,
+              0.058823529411764705
+            ],
+            "log_bayes_factor": 19.298054685059306,
+            "mixture_amplitude_mean": 1.6272105390160205,
+            "mixture_amplitude_variance": 0.05882355220140223,
+            "template_probabilities": [
+              1.7793096609581117e-10,
+              2.202424771161097e-08,
+              0.9999999758598971,
+              9.297524609198166e-10,
+              2.1028968890081923e-10,
+              7.978813534292433e-10
+            ]
+          }
+        }
+      },
+      "toy_odds_report_max_error": 5.684341886080802e-14
+    },
+    {
+      "amplitude_quadrature_max_error": 2.664535259100372e-15,
+      "bank_BF_evidence_conditional_posterior_report_max_error": 1.1368683772161603e-13,
+      "case": "n512_nt32_smooth",
+      "chirplet_target_norm_squared_range": [
+        15.999999999999996,
+        16.000000000000007
+      ],
+      "diagonal_noise_log_likelihood_error": {
+        "diagonal_channel_centres": 1.2384613179629014,
+        "diagonal_exact_marginals": 1.2899193764965275
+      },
+      "diagonal_signal_plus_noise_log_likelihood_error": {
+        "diagonal_channel_centres": 0.696551276126911,
+        "diagonal_exact_marginals": 0.9130280650181248
+      },
+      "full_WDM_data_gradient_error": 8.215650382226158e-15,
+      "full_covariance_rank": 512,
+      "independent_backend": "NumPy",
+      "maximum_offdiagonal_correlation": 0.11063664754689308,
+      "n": 512,
+      "noise_rng_and_injection_replay_max_error": 1.713039432527097e-16,
+      "normalized_metric_report_max_error": 2.2737367544323206e-13,
+      "nt": 32,
+      "numerical_passed": true,
+      "q_log_abs_det_difference_from_repaired_gram": 2.3481216970834784e-14,
+      "q_log_abs_det_svd": 2.5091040356516623e-14,
+      "q_orthogonality_max_error": 6.62991464510927e-14,
+      "reference_amplitude_time_gradient_replay_error": 1.0231815394945443e-11,
+      "toy_bank_results": {
+        "blip_like": {
+          "diagonal_channel_centres": {
+            "difference_from_fourier": 0.019825557801081528,
+            "log_bayes_factor": -0.5766485626907472
+          },
+          "diagonal_exact_marginals": {
+            "difference_from_fourier": 0.01402074557995947,
+            "log_bayes_factor": -0.5824533749118692
+          },
+          "fourier_posterior": {
+            "conditional_amplitude_mean": [
+              0.052937643684222636,
+              -0.45111020269383173,
+              0.0203176196098199,
+              0.33030426520123457,
+              -0.27616239477159304,
+              -0.22157780455865392
+            ],
+            "conditional_amplitude_variance": [
+              0.058823529411764684,
+              0.058823529411764684,
+              0.05882352941176469,
+              0.058823529411764656,
+              0.058823529411764684,
+              0.058823529411764705
+            ],
+            "log_bayes_factor": -0.5964741204918296,
+            "mixture_amplitude_mean": -0.18339985941237152,
+            "mixture_amplitude_variance": 0.14607221561415615,
+            "template_probabilities": [
+              0.07516484299161288,
+              0.4138968488862108,
+              0.07365353259467612,
+              0.185530812412621,
+              0.14034749278764427,
+              0.1114064703272349
+            ]
+          }
+        },
+        "chirplet": {
+          "diagonal_channel_centres": {
+            "difference_from_fourier": 0.5278450141122022,
+            "log_bayes_factor": 18.62893142212938
+          },
+          "diagonal_exact_marginals": {
+            "difference_from_fourier": 0.3669913576331574,
+            "log_bayes_factor": 18.468077765650335
+          },
+          "fourier_posterior": {
+            "conditional_amplitude_mean": [
+              0.2211962588815297,
+              0.6190635057088024,
+              1.5833491136052988,
+              0.09540268754236239,
+              -0.025423717775925045,
+              -0.08865409554824913
+            ],
+            "conditional_amplitude_variance": [
+              0.058823529411764684,
+              0.058823529411764684,
+              0.058823529411764684,
+              0.058823529411764684,
+              0.058823529411764684,
+              0.058823529411764705
+            ],
+            "log_bayes_factor": 18.101086408017167,
+            "mixture_amplitude_mean": 1.5833490957240353,
+            "mixture_amplitude_variance": 0.058823548864002984,
+            "template_probabilities": [
+              8.434112994089707e-10,
+              1.4459477653451853e-08,
+              0.9999999829415068,
+              6.012030826572933e-10,
+              5.595107117414591e-10,
+              5.948889385619378e-10
+            ]
+          }
+        }
+      },
+      "toy_odds_report_max_error": 0.0
+    },
+    {
+      "amplitude_quadrature_max_error": 9.992007221626415e-16,
+      "bank_BF_evidence_conditional_posterior_report_max_error": 2.2737367544323206e-13,
+      "case": "n512_nt32_sharp_feature",
+      "chirplet_target_norm_squared_range": [
+        16.0,
+        16.000000000000007
+      ],
+      "diagonal_noise_log_likelihood_error": {
+        "diagonal_channel_centres": -21.899623048117633,
+        "diagonal_exact_marginals": -21.417133041219813
+      },
+      "diagonal_signal_plus_noise_log_likelihood_error": {
+        "diagonal_channel_centres": -18.734021898418177,
+        "diagonal_exact_marginals": -6.101955986423718
+      },
+      "full_WDM_data_gradient_error": 1.9262369477246466e-14,
+      "full_covariance_rank": 512,
+      "independent_backend": "NumPy",
+      "maximum_offdiagonal_correlation": 0.5853857970858666,
+      "n": 512,
+      "noise_rng_and_injection_replay_max_error": 2.220446049250313e-16,
+      "normalized_metric_report_max_error": 2.2737367544323206e-13,
+      "nt": 32,
+      "numerical_passed": true,
+      "q_log_abs_det_difference_from_repaired_gram": 2.3481216970834784e-14,
+      "q_log_abs_det_svd": 2.5091040356516623e-14,
+      "q_orthogonality_max_error": 6.62991464510927e-14,
+      "reference_amplitude_time_gradient_replay_error": 8.731149137020111e-11,
+      "toy_bank_results": {
+        "blip_like": {
+          "diagonal_channel_centres": {
+            "difference_from_fourier": -2.820997710764309,
+            "log_bayes_factor": 0.28908880369125134
+          },
+          "diagonal_exact_marginals": {
+            "difference_from_fourier": -3.2353416721339316,
+            "log_bayes_factor": -0.1252551576783716
+          },
+          "fourier_posterior": {
+            "conditional_amplitude_mean": [
+              -0.1454080917402295,
+              -0.4901054114688711,
+              0.7738676289016576,
+              0.8342000578644865,
+              -0.0662693294200484,
+              -0.5383173399206261
+            ],
+            "conditional_amplitude_variance": [
+              0.058823529411764705,
+              0.058823529411764705,
+              0.058823529411764705,
+              0.058823529411764705,
+              0.05882352941176469,
+              0.058823529411764684
+            ],
+            "log_bayes_factor": 3.1100865144555594,
+            "mixture_amplitude_mean": 0.7652869875048911,
+            "mixture_amplitude_variance": 0.12296106802292561,
+            "template_probabilities": [
+              0.002157656081385372,
+              0.013888078291550374,
+              0.29286361806434946,
+              0.6680515784937653,
+              0.0018712963527537068,
+              0.02116777271619551
+            ]
+          }
+        },
+        "chirplet": {
+          "diagonal_channel_centres": {
+            "difference_from_fourier": -3.504800127649414,
+            "log_bayes_factor": 24.174433852003734
+          },
+          "diagonal_exact_marginals": {
+            "difference_from_fourier": -15.445456507508649,
+            "log_bayes_factor": 12.2337774721445
+          },
+          "fourier_posterior": {
+            "conditional_amplitude_mean": [
+              0.20043422057839155,
+              0.875865663204677,
+              1.9062621300175762,
+              -0.4439616606968992,
+              -0.298693455000627,
+              -0.13923848186640597
+            ],
+            "conditional_amplitude_variance": [
+              0.058823529411764705,
+              0.058823529411764705,
+              0.05882352941176467,
+              0.058823529411764684,
+              0.058823529411764705,
+              0.058823529411764705
+            ],
+            "log_bayes_factor": 27.679233979653144,
+            "mixture_amplitude_mean": 1.9062621299897713,
+            "mixture_amplitude_variance": 0.05882352944142477,
+            "template_probabilities": [
+              5.4198553864440154e-14,
+              2.6156993820244357e-11,
+              0.9999999999734541,
+              2.057255299367547e-13,
+              8.223059251289708e-14,
+              4.542073823542232e-14
+            ]
+          }
+        }
+      },
+      "toy_odds_report_max_error": 0.0
+    }
+  ],
+  "limitations": [
+    "Full-rank parity is conditional on the explicitly stationary periodic Gaussian covariance and known fixed PSD; it validates mathematics, not real detector noise adequacy.",
+    "The toy bank has fixed arrival time and finite uniform template weights with signed Normal(0,1) amplitude; it does not test nuisance integration, continuous VAE latent priors, real CCSN/glitch discrimination or search sensitivity.",
+    "Center-frequency variance and diagonal exact marginal covariance are different approximate Gaussian targets. Neither is equal to the full colored target.",
+    "The actual 576 support after sharp 300--800 Hz projection spans only 502 independent coordinates; a calibrated detector density must use that range and pseudodeterminant or an independent 502-dimensional basis.",
+    "The VAE feature reconstruction objective remains a compression objective. This audit does not validate its feature-error penalty as a detector likelihood."
+  ],
+  "numerical_passed": true,
+  "numerical_repair_preserved_files": [
+    {
+      "bytes": 3780,
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_bayesian_20261010/numerical_repair/input_manifest_initial_transform_slogdet.json",
+      "sha256": "7704b67a5c480ce3498ec50192d5c761552e35a7d91caf591639873ccb68430b"
+    },
+    {
+      "bytes": 74516,
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_bayesian_20261010/numerical_repair/likelihood_probe_initial_transform_slogdet.json",
+      "sha256": "38f0ac48757a940d518371e4681ca38a4aa50b07c9356e055b069eca749dc6e1"
+    },
+    {
+      "bytes": 19565,
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_bayesian_20261010/numerical_repair/likelihood_probe_initial_transform_slogdet.py",
+      "sha256": "d7afe74bcee894918a21054efeb877e04d941e29db8a507d3799e1deb154a7c7"
+    }
+  ],
+  "repair_review": "0.5 logdet(Q Q.T) equals log|det Q| for nonsingular Q. Positive Gram eigenvalues and independent NumPy SVD confirm the final replacement; it changes only an auxiliary volume diagnostic, not covariance, target, evidence or gradients. Initial source and output manifests/reports are retained.",
+  "runtime": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "wdm-transform": "0.5.0"
+  },
+  "scope": "Independent numerical review of synthetic full-rank Bayesian WDM and actual band/mask covariance geometry only. No detector strain, signal waveform values from development/evaluation archives, training or production execution.",
+  "templates_per_bank": 6,
+  "wiki_copy_integrity": {
+    "checks": [
+      {
+        "copy": "/Users/avi/Documents/projects/starccato_jax/WIKI/images/wdm_bayesian_20261010/likelihood_probe.json",
+        "passed": true,
+        "sha256": "6dc5b241110fd9f8b09ca363e3a91a39ae1c747c7d607e70495612b935e0025e",
+        "source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_bayesian_20261010/likelihood_probe.json",
+        "source_sha256": "6dc5b241110fd9f8b09ca363e3a91a39ae1c747c7d607e70495612b935e0025e"
+      },
+      {
+        "copy": "/Users/avi/Documents/projects/starccato_jax/WIKI/images/wdm_bayesian_20261010/input_manifest.json",
+        "passed": true,
+        "sha256": "ff5c162963a16bf2979ed1962fa027c89844beda2ab2200e133474592c6ea121",
+        "source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_bayesian_20261010/input_manifest.json",
+        "source_sha256": "ff5c162963a16bf2979ed1962fa027c89844beda2ab2200e133474592c6ea121"
+      },
+      {
+        "copy": "/Users/avi/Documents/projects/starccato_jax/WIKI/images/wdm_bayesian_20261010/band_rank_probe.json",
+        "passed": true,
+        "sha256": "da9f857c10dbc5f6348d65f6bfa0aa6107e8f826c97885037ed7025a50083358",
+        "source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_bayesian_20261010/band_rank_probe.json",
+        "source_sha256": "da9f857c10dbc5f6348d65f6bfa0aa6107e8f826c97885037ed7025a50083358"
+      },
+      {
+        "copy": "/Users/avi/Documents/projects/starccato_jax/WIKI/images/wdm_bayesian_20261010/band_rank_input_manifest.json",
+        "passed": true,
+        "sha256": "5e0a932c248dca17764fb01745196a3465fe1582fff559503f79b84e6e815948",
+        "source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_bayesian_20261010/band_rank_input_manifest.json",
+        "source_sha256": "5e0a932c248dca17764fb01745196a3465fe1582fff559503f79b84e6e815948"
+      },
+      {
+        "copy": "/Users/avi/Documents/projects/starccato_jax/WIKI/images/wdm_bayesian_20261010/time_wdm_examples.json",
+        "passed": true,
+        "sha256": "c9d4e3ce504c1e7e355fbc7d039e350415db21f91d269fd50c645f028f145a20",
+        "source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_bayesian_20261010/time_wdm_examples.json",
+        "source_sha256": "c9d4e3ce504c1e7e355fbc7d039e350415db21f91d269fd50c645f028f145a20"
+      },
+      {
+        "copy": "/Users/avi/Documents/projects/starccato_jax/WIKI/images/wdm_bayesian_20261010/time_wdm_examples.png",
+        "passed": true,
+        "sha256": "6f06a8ee6eff58cb6ce543ce716e8b583139f80c9cedf88d48912581566bc086",
+        "source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_bayesian_20261010/time_wdm_examples.png",
+        "source_sha256": "6f06a8ee6eff58cb6ce543ce716e8b583139f80c9cedf88d48912581566bc086"
+      },
+      {
+        "copy": "/Users/avi/Documents/projects/starccato_jax/WIKI/images/wdm_bayesian_20261010/time_wdm_examples.pdf",
+        "passed": true,
+        "sha256": "3d2b06fab02932353a25a785083b5278383214fd97f0ecc0c5c57b4d80c532ca",
+        "source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_bayesian_20261010/time_wdm_examples.pdf",
+        "source_sha256": "3d2b06fab02932353a25a785083b5278383214fd97f0ecc0c5c57b4d80c532ca"
+      },
+      {
+        "copy": "/Users/avi/Documents/projects/starccato_jax/WIKI/images/wdm_bayesian_20261010/README_examples.md",
+        "passed": true,
+        "sha256": "e2f829c83cd9b998646708e0856f275d1a720e37dadab428b16bf7ef3e49e533",
+        "source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_bayesian_20261010/README_examples.md",
+        "source_sha256": "e2f829c83cd9b998646708e0856f275d1a720e37dadab428b16bf7ef3e49e533"
+      },
+      {
+        "copy": "/Users/avi/Documents/projects/starccato_jax/WIKI/images/wdm_bayesian_20261010/likelihood_probe.py",
+        "passed": true,
+        "sha256": "77eee146ab1ebc34ef63688cbc13b4a6d1624ddcb0e3d331022f0d2acddf824f",
+        "source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wdm_bayesian_20261010/likelihood_probe.py",
+        "source_sha256": "77eee146ab1ebc34ef63688cbc13b4a6d1624ddcb0e3d331022f0d2acddf824f"
+      },
+      {
+        "copy": "/Users/avi/Documents/projects/starccato_jax/WIKI/images/wdm_bayesian_20261010/band_rank_probe.py",
+        "passed": true,
+        "sha256": "cbe05db0bcc61b82315c6caa38cbfb036fb0913642e0c631eacf9218f956e224",
+        "source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wdm_bayesian_20261010/band_rank_probe.py",
+        "source_sha256": "cbe05db0bcc61b82315c6caa38cbfb036fb0913642e0c631eacf9218f956e224"
+      },
+      {
+        "copy": "/Users/avi/Documents/projects/starccato_jax/WIKI/images/wdm_bayesian_20261010/plot_time_wdm_examples.py",
+        "passed": true,
+        "sha256": "d8522d96676a056abefeb87d5b98f95854f16542d8106150644929a86af8e43d",
+        "source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wdm_bayesian_20261010/plot_time_wdm_examples.py",
+        "source_sha256": "d8522d96676a056abefeb87d5b98f95854f16542d8106150644929a86af8e43d"
+      },
+      {
+        "copy": "/Users/avi/Documents/projects/starccato_jax/WIKI/images/wdm_bayesian_20261010/run_README.md",
+        "passed": true,
+        "sha256": "078f5388557d845029f785f750b71fe3100cb7e1c534f8e50ae557ea7d9f9e58",
+        "source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wdm_bayesian_20261010/README.md",
+        "source_sha256": "078f5388557d845029f785f750b71fe3100cb7e1c534f8e50ae557ea7d9f9e58"
+      }
+    ],
+    "copies": 12,
+    "numerical_and_source_copies_passed": true,
+    "scope": "Byte-level copy integrity only; figure interpretation/real-data validity are outside the independent numerical probe review.",
+    "source_mapping_sha256": "83f31dc5bd68c8d87fad4b421b561db5e5c9b11e694ec34c40d825476795233d"
+  }
+}

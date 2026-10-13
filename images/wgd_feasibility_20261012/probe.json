@@ -1,0 +1,250 @@
+{
+  "full_controls": [
+    {
+      "covariance_cases": [
+        {
+          "amplitude_delay_gradient_max_error": 2.1827872842550278e-11,
+          "bank_log_bayes_factor": 16.196797736934673,
+          "bank_log_bayes_factor_error": -7.105427357601002e-15,
+          "conditional_amplitude_posterior_mean_max_error": 7.771561172376096e-16,
+          "conditional_amplitude_posterior_variance_max_error": 4.85722573273506e-17,
+          "data_gradient_max_error": 6.661338147750939e-15,
+          "diagonal_exact_marginal_bank_logbf_error": 0.2765391614039956,
+          "diagonal_exact_marginal_loglike_error": -0.8460496998351346,
+          "fourier_bank_log_bayes_factor": 16.19679773693468,
+          "fourier_loglike": -536.1797028967285,
+          "full_covariance_passed": true,
+          "logdet_transformed_relation_error": 1.2390088954817383e-13,
+          "maximum_absolute_offdiagonal_correlation": 0.05710108403988188,
+          "normalized_loglike_error": -1.1368683772161603e-13,
+          "normalized_loglike_original_measure": -536.1797028967286,
+          "spectrum": "smooth"
+        },
+        {
+          "amplitude_delay_gradient_max_error": 2.1100277081131935e-10,
+          "bank_log_bayes_factor": 17.307773625522223,
+          "bank_log_bayes_factor_error": 8.881784197001252e-14,
+          "conditional_amplitude_posterior_mean_max_error": 2.3314683517128287e-15,
+          "conditional_amplitude_posterior_variance_max_error": 1.734723475976807e-16,
+          "data_gradient_max_error": 2.042810365310288e-14,
+          "diagonal_exact_marginal_bank_logbf_error": -5.558719688470996,
+          "diagonal_exact_marginal_loglike_error": -12.87120311047886,
+          "fourier_bank_log_bayes_factor": 17.307773625522135,
+          "fourier_loglike": -571.6279241938357,
+          "full_covariance_passed": true,
+          "logdet_transformed_relation_error": -4.6629367034250213e-14,
+          "maximum_absolute_offdiagonal_correlation": 0.639681333866001,
+          "normalized_loglike_error": -1.1368683772161603e-13,
+          "normalized_loglike_original_measure": -571.6279241938358,
+          "spectrum": "sharp_feature"
+        }
+      ],
+      "edge_duplicate_max_error": 3.728573005901126e-12,
+      "independent_coordinate_count": 512,
+      "inverse_metadata": {
+        "nu": null,
+        "support": null,
+        "window": "meyer"
+      },
+      "inverse_roundtrip_relative_error": 3.741301633658556e-14,
+      "log_absdet_actual_operator": 8.015810237793312e-14,
+      "n": 512,
+      "name": "meyer",
+      "nf": 32,
+      "nt": 16,
+      "numpy_jax_forward_relative_error": 1.876857489568393e-16,
+      "options": {
+        "window": "meyer"
+      },
+      "orthogonality_max_error": 4.4250991151166726e-14,
+      "passed": true,
+      "rank": 512,
+      "redundant_coordinate_count": 528,
+      "seconds": 1.6625113750051241,
+      "singular_value_range": [
+        0.999999999999953,
+        1.00000000000004
+      ]
+    },
+    {
+      "covariance_cases": [
+        {
+          "amplitude_delay_gradient_max_error": 7.275957614183426e-12,
+          "bank_log_bayes_factor": 16.196797736934673,
+          "bank_log_bayes_factor_error": -7.105427357601002e-15,
+          "conditional_amplitude_posterior_mean_max_error": 6.661338147750939e-16,
+          "conditional_amplitude_posterior_variance_max_error": 9.020562075079397e-17,
+          "data_gradient_max_error": 7.549516567451064e-15,
+          "diagonal_exact_marginal_bank_logbf_error": 0.12946598062241677,
+          "diagonal_exact_marginal_loglike_error": -1.8619470359906245,
+          "fourier_bank_log_bayes_factor": 16.19679773693468,
+          "fourier_loglike": -536.1797028967285,
+          "full_covariance_passed": true,
+          "logdet_transformed_relation_error": 2.520206280892788e-13,
+          "maximum_absolute_offdiagonal_correlation": 0.06573401727928599,
+          "normalized_loglike_error": -1.1368683772161603e-13,
+          "normalized_loglike_original_measure": -536.1797028967286,
+          "spectrum": "smooth"
+        },
+        {
+          "amplitude_delay_gradient_max_error": 1.3096723705530167e-10,
+          "bank_log_bayes_factor": 17.30777362552209,
+          "bank_log_bayes_factor_error": -4.618527782440651e-14,
+          "conditional_amplitude_posterior_mean_max_error": 3.632510958695434e-15,
+          "conditional_amplitude_posterior_variance_max_error": 2.7755575615628914e-17,
+          "data_gradient_max_error": 1.4988010832439613e-14,
+          "diagonal_exact_marginal_bank_logbf_error": 1.2263426832078643,
+          "diagonal_exact_marginal_loglike_error": -22.610305406254156,
+          "fourier_bank_log_bayes_factor": 17.307773625522135,
+          "fourier_loglike": -571.6279241938357,
+          "full_covariance_passed": true,
+          "logdet_transformed_relation_error": 2.520206280892788e-13,
+          "maximum_absolute_offdiagonal_correlation": 0.6475701816411241,
+          "normalized_loglike_error": 0.0,
+          "normalized_loglike_original_measure": -571.6279241938357,
+          "spectrum": "sharp_feature"
+        }
+      ],
+      "edge_duplicate_max_error": 0.0,
+      "independent_coordinate_count": 512,
+      "inverse_metadata": {
+        "nu": 0.5,
+        "support": 16,
+        "window": "gaussian"
+      },
+      "inverse_roundtrip_relative_error": 3.500569134964842e-12,
+      "log_absdet_actual_operator": 1.609823310738064e-14,
+      "n": 512,
+      "name": "gaussian",
+      "nf": 32,
+      "nt": 16,
+      "numpy_jax_forward_relative_error": 2.1286310249969738e-16,
+      "options": {
+        "nu": 0.5,
+        "support": 16,
+        "window": "gaussian"
+      },
+      "orthogonality_max_error": 3.5214102485886346e-12,
+      "passed": true,
+      "rank": 512,
+      "redundant_coordinate_count": 528,
+      "seconds": 0.7122697500162758,
+      "singular_value_range": [
+        0.9999999999971937,
+        1.0000000000028
+      ]
+    }
+  ],
+  "input_manifest_sha256": "b18d1cf81d0b0b9c154377afb6533dae12c2d52613d77ef0e916c157f9c4aee6",
+  "interpretation": "Modified Gaussian changes localization/frequency spread and computational support, not the underlying exact Gaussian statistical model. Colored noise requires actual transformed covariance (or controlled whitening); a Gaussian window does not make arbitrary coefficients independent.",
+  "localization": [
+    {
+      "atom_frequency_sigma_hz": 19.04901083693576,
+      "atom_time_sigma_seconds": 0.006663190818710226,
+      "descriptive_positive_lobe_localization_product_4pi": 1.5950141622795186,
+      "impulse_excluded_edge_energy_fraction": 0.03789746836893233,
+      "impulse_interior_time_sigma_seconds": 0.006756674260377215,
+      "lattice_delta_f_hz": 64.0,
+      "lattice_delta_t_seconds": 0.0078125,
+      "localization_note": "Matched lattice; centered interior real oscillatory Wilson atom, periodic-distance time moment and positive-frequency-lobe moment aroundcarrier. Their4pi product is a descriptive localization proxy, not the full-real-atom Heisenberg ratio. The one grid-aligned impulse time moment uses interiors only to avoid doubled edge labels; excluded edge energy is reported and all independent edges remain in likelihood controls.",
+      "n": 2048,
+      "name": "meyer",
+      "nf": 32,
+      "nt": 64,
+      "options": {
+        "window": "meyer"
+      },
+      "tone_channel_frequency_sigma_hz": 8.0,
+      "tone_edge_energy_fraction": 2.459470228078018e-29
+    },
+    {
+      "atom_frequency_sigma_hz": 25.831814815626004,
+      "atom_time_sigma_seconds": 0.003153297707379098,
+      "descriptive_positive_lobe_localization_product_4pi": 1.0235987755469576,
+      "impulse_excluded_edge_energy_fraction": 0.057725408899811204,
+      "impulse_interior_time_sigma_seconds": 0.0022677787376940923,
+      "lattice_delta_f_hz": 64.0,
+      "lattice_delta_t_seconds": 0.0078125,
+      "localization_note": "Matched lattice; centered interior real oscillatory Wilson atom, periodic-distance time moment and positive-frequency-lobe moment aroundcarrier. Their4pi product is a descriptive localization proxy, not the full-real-atom Heisenberg ratio. The one grid-aligned impulse time moment uses interiors only to avoid doubled edge labels; excluded edge energy is reported and all independent edges remain in likelihood controls.",
+      "n": 2048,
+      "name": "gaussian",
+      "nf": 32,
+      "nt": 64,
+      "options": {
+        "nu": 0.5,
+        "support": 16,
+        "window": "gaussian"
+      },
+      "tone_channel_frequency_sigma_hz": 20.39592869530096,
+      "tone_edge_energy_fraction": 7.837465395667543e-13
+    }
+  ],
+  "next_gate": "Declare a fixed Gaussian shape/support, rebuild training-only masks and exact PCA controls in the new coordinates, and validate projected covariance/rank and heldout PSD dependence before any VAE retraining or signal/glitch evidence comparison.",
+  "numerical_passed": true,
+  "scope": "Synthetic source/API feasibility, normalized full-rank Gaussian likelihood/evidence/gradient parity and matched localization; no detector data, training or search gain",
+  "source_python_hashes_unchanged": true,
+  "source_status_after": "M .gitignore\n M README.md\n M docs/guide/reconstruction-and-inference.md\n M docs/index.md\n D docs/studies/.gitignore\n D docs/studies/lisa/README.md\n D docs/studies/lisa/export_manuscript_data.py\n D docs/studies/lisa/lisa_common.py\n D docs/studies/lisa/lisa_gb_study.py\n D docs/studies/lisa/plot_gb_study.py\n D docs/studies/lisa/requirements.txt\n D docs/studies/lisa/run_gb_study.sh\n D docs/studies/lisa/summarize_gb_study.py\n D docs/studies/notes.txt\n D docs/studies/toymodels/deglitching.md\n D docs/studies/toymodels/deglitching.py\n D docs/studies/toymodels/monochrome_gaps.md\n D docs/studies/toymodels/monochrome_gaps.py\n D docs/studies/toymodels/monochrome_stationary_psd.md\n D docs/studies/toymodels/monochrome_stationary_psd.py\n D docs/studies/toymodels/monochrome_tv_psd.md\n D docs/studies/toymodels/monochrome_tv_psd.py\n D docs/studies/toymodels/monochrome_white_noise_pe.md\n D docs/studies/toymodels/monochrome_white_noise_pe.py\n D docs/studies/toymodels/run_all.sh\n D docs/studies/toymodels/tv_psd.md\n D docs/studies/toymodels/tv_psd.py\n M mkdocs.yml\n M pyproject.toml\n M uv.lock\n?? docs/examples/lisa/",
+  "source_status_unchanged": true,
+  "status": "completed",
+  "subbands": [
+    {
+      "band_hz": [
+        300,
+        800
+      ],
+      "compact_full_forward_max_error": 1.3322676295501878e-15,
+      "compact_inverse_relative_error": 2.623856144813743e-16,
+      "independent_edge_packed_touched_coordinate_count": 160,
+      "independent_real_band_dimension": 126,
+      "n": 512,
+      "name": "meyer",
+      "nf": 32,
+      "note": "Fourier crop is zero elsewhere; Gaussian finite tails enlarge touched channels. Cropping the inputs induces singular/correlated coefficient covariance. Returning a subband does not establish an independent pixel likelihood.",
+      "nt": 16,
+      "options": {
+        "window": "meyer"
+      },
+      "passed": true,
+      "raw_touched_pixel_count": 160,
+      "retained_positive_bins": 63,
+      "synthesis_output_fourier_span": {
+        "count": 88,
+        "kmin": 24
+      },
+      "touched_channel_count": 10,
+      "touched_channel_start": 4,
+      "white_band_operator_rank": 126
+    },
+    {
+      "band_hz": [
+        300,
+        800
+      ],
+      "compact_full_forward_max_error": 1.1102230246251565e-15,
+      "compact_inverse_relative_error": 3.3089993381148898e-12,
+      "independent_edge_packed_touched_coordinate_count": 456,
+      "independent_real_band_dimension": 126,
+      "n": 512,
+      "name": "gaussian",
+      "nf": 32,
+      "note": "Fourier crop is zero elsewhere; Gaussian finite tails enlarge touched channels. Cropping the inputs induces singular/correlated coefficient covariance. Returning a subband does not establish an independent pixel likelihood.",
+      "nt": 16,
+      "options": {
+        "nu": 0.5,
+        "support": 16,
+        "window": "gaussian"
+      },
+      "passed": true,
+      "raw_touched_pixel_count": 464,
+      "retained_positive_bins": 63,
+      "synthesis_output_fourier_span": {
+        "count": 257,
+        "kmin": 0
+      },
+      "touched_channel_count": 29,
+      "touched_channel_start": 0,
+      "white_band_operator_rank": 126
+    }
+  ],
+  "wall_seconds": 3.4461895000131335
+}

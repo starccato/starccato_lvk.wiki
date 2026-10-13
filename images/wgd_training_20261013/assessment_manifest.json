@@ -1,0 +1,832 @@
+{
+  "inputs": {
+    "status": "All selected artifacts verified before development source values are opened",
+    "assessment_source_sha256": "4a4bd649d62d26cffd1b8ef72531da7d2760475b944a6ebe93bdf62917c7819b",
+    "models_frozen_sha256": "54fc92338a46d4bd8719500d9faefd45c220c90641d80ff8a2bb63c772d9b2d5",
+    "prepare_sha256": "561f101951852a059e9af98fa0ed78fe256e59d134f98c428619996dd90a75f6",
+    "core_sources": {
+      "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wgd_training_20261013/PROTOCOL.md": "372dbd480a24c4a2afb08eb6de89084045e2f8d01d39b2e3bdd68fabd42359be",
+      "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wgd_training_20261013/models.py": "8c85f4799321a33c7aff86ac834bb52bd23893f1641aef6374835a4d8ab7c9d1",
+      "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wgd_training_20261013/geometry.py": "5c0bf4adb1e1fe8db036286dc9646ef6fb36bcf644a0902d3501b524040ee856",
+      "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wgd_training_20261013/run.py": "84f38206090120a5ea28a43a18eebedd2fae4af85e72d4bf83059f9875f137ee"
+    },
+    "geometry_sha256": "01c332c6242ea8514c4d0c60bcb016c9e17fe3533e4ae2e0877b1ed8065bd980",
+    "features_sha256": "26d12a7875368ec7bc61cd37686ba6dee2aae99d9fb1a92e4e2caf0ff902b173",
+    "model_artifacts": [
+      {
+        "fit_sha256": "7910aa3b63ed837e1689849d798797b54d7da898bf36f6a66c0f480d4d0c09b5",
+        "method": "time_dense_beta0_d4_s0",
+        "params_sha256": "3558dfdd999417f3896aee505808261d7764c2bab2c2d84a58a3b1f365c15b3d"
+      },
+      {
+        "fit_sha256": "75e39670d86d48d6c327e58713ab08192f48f79d64ed2e0c0952ab2c1ee7bfac",
+        "method": "time_dense_beta1_d4_s0",
+        "params_sha256": "1ff6aa756a7a6ebdfdf26d08d1db2a53f6267c8ce9bf491774fcfb317c931968"
+      },
+      {
+        "fit_sha256": "ad6c9261cb76a5ae2134f3c5ac50bfb5ce35c719fa99733040929bea5f5e731c",
+        "method": "time_dense_beta0_d4_s1",
+        "params_sha256": "a194b35851c775547a3305f1faf07a7d23f0692e646c9efa1d8b93bd4728d04d"
+      },
+      {
+        "fit_sha256": "aa550918c50593c04f4e2aa6a6de6b823468979398024a1389ec8e8ffd3aeea0",
+        "method": "time_dense_beta1_d4_s1",
+        "params_sha256": "18e1edfa50b707f12ccff87e7b9f63357298f617400fd568508946cb4a23c0c7"
+      },
+      {
+        "fit_sha256": "c90ae0b20f36df55a09def16bcbca441c4c6c7cd1b05159faca01d872f0e42c3",
+        "method": "time_dense_beta0_d4_s2",
+        "params_sha256": "9295cf0a9be1e8a98b282c0aa26514cf1c735b9930a3cab37d03b1e56949146b"
+      },
+      {
+        "fit_sha256": "92004e1371ba0331988720b9d327b098be725c29ad128691d68c26c9bf5a4222",
+        "method": "time_dense_beta1_d4_s2",
+        "params_sha256": "05c590b166c1d0849cfd154d9a0e27918a9fee9d2736b8b85274b2af8746edac"
+      },
+      {
+        "fit_sha256": "56e3da45357235f261422658a33e67a94e7bfe29a7f8fca154d85f1b46bc824e",
+        "method": "time_dense_beta0_d8_s0",
+        "params_sha256": "dd386f896e2a43dd7b789247175cb1ea9cedff50770ae2089f9fd2ba14c7b72d"
+      },
+      {
+        "fit_sha256": "73faa99382848867dd551b926a741e3c01ceae6433f2474ad5cc651b7ffbd574",
+        "method": "time_dense_beta1_d8_s0",
+        "params_sha256": "de41fd860522317a2de8ed60a0ca332a1cfb32c54a737a492202c91fa0bd1237"
+      },
+      {
+        "fit_sha256": "9eabfdcb08039df5d16d43aacdc9919918177eb72fedda80a1dbff4f19cf3257",
+        "method": "time_dense_beta0_d8_s1",
+        "params_sha256": "41e6515766dc95a750788e6025d7014e44d6cf968ca957dbe2b0735ef089d65f"
+      },
+      {
+        "fit_sha256": "2ebba6df0b0bdc24120c42bc099be2edb1160c87718f8b4d6177b977f8fd08da",
+        "method": "time_dense_beta1_d8_s1",
+        "params_sha256": "0e89051094a4e7b76e67a02cd4057a417ec50707252fea77c8fd3ff4d48e8d8f"
+      },
+      {
+        "fit_sha256": "cdfa8011d575b536cc73126b477be98624d53a6faea00871411f13320066f1b7",
+        "method": "time_dense_beta0_d8_s2",
+        "params_sha256": "67ca9ecd21698897ff0add5d8234adb2f63595720512c49574781e7fef518807"
+      },
+      {
+        "fit_sha256": "cf7ddf7faa91a510d4c392b9e01251e275f74a97f895772117479b04c71c76aa",
+        "method": "time_dense_beta1_d8_s2",
+        "params_sha256": "08a43c15db7dcba2e75d3218fd3ccd193fee1317a2b4d6fa9f081b0ada6083df"
+      },
+      {
+        "fit_sha256": "82b473043b17f346d7a999cf6fd5304ea8b9017d6ed03eb29d0ad98945955a07",
+        "method": "meyer_dense_beta0_d4_s0",
+        "params_sha256": "eac7ff9c52f9b02ef910ec6024cd8e2c78f3178dfd2a2b674a309c5e68db1d5e"
+      },
+      {
+        "fit_sha256": "457127f5cd07010acadd351acf6c95a3160391deee1d0ac98466e5c3b327eaf1",
+        "method": "meyer_dense_beta1_d4_s0",
+        "params_sha256": "1e9eb6b46ee417733dfb55599602e9b09f01f6d80038a992f815fc29c5f3e18d"
+      },
+      {
+        "fit_sha256": "baa7e9fd00945ac98be9645c9565490238d42c67eb98477ee89715408bf4f730",
+        "method": "meyer_dense_beta0_d4_s1",
+        "params_sha256": "13d35ea51b93263d33ff0faa8a5ad055e9e94ecb2dac3b934f803088c08691e8"
+      },
+      {
+        "fit_sha256": "9277aa458089f39526a6e01191664c107116d7eee228049ac99e8968317629ed",
+        "method": "meyer_dense_beta1_d4_s1",
+        "params_sha256": "0ebe833391a1f4099f817864c98f34adcb52ca86b9eb5c260b4fa9a4bdf85e51"
+      },
+      {
+        "fit_sha256": "39b39592994d12262e0b2032086726749d71f840fec94a4f9f5496892fc2277f",
+        "method": "meyer_dense_beta0_d4_s2",
+        "params_sha256": "85402e1a6833ee491635cba5389803e894c25d622ed4e66ac107ae8d42e8586d"
+      },
+      {
+        "fit_sha256": "799d1ff353bea63fced0fd871e515fb6e7d4631e3470243fac638eedf50c9bea",
+        "method": "meyer_dense_beta1_d4_s2",
+        "params_sha256": "ddd7d0ad0b7a01b9cd896b37eec9e3b03911145a869e649afb3ea8cca1285c8f"
+      },
+      {
+        "fit_sha256": "d6191d5a224bc5ac1e1171a1d67736898b5643182b47bfad682f7ecf01a17412",
+        "method": "meyer_dense_beta0_d8_s0",
+        "params_sha256": "eadd39571de2c1dfc04d11fb55a31db3405c675fd8f38230729f54a18215c760"
+      },
+      {
+        "fit_sha256": "76301021b51fae99b821b6f99b2fece5b6e4048c89cbc904aaf44c6ea1af6e06",
+        "method": "meyer_dense_beta1_d8_s0",
+        "params_sha256": "8f91b0e32a6136453adb81d8882f8b9113ea2659ff5222986b457dbde2c21f69"
+      },
+      {
+        "fit_sha256": "12713d1838cd56df8ec26292dc09ca3acfcec65ca5c195112e0994a8886ff83c",
+        "method": "meyer_dense_beta0_d8_s1",
+        "params_sha256": "c9b8a520cad632eb0e00b8b4c1132008d1992c417ce40aa729fd91b40205557a"
+      },
+      {
+        "fit_sha256": "c6bb49ede55fb906d0678421d113dc42c4eeb96782e17c7032b1bc2bee1f6b23",
+        "method": "meyer_dense_beta1_d8_s1",
+        "params_sha256": "3b5ffc20b723d0df22a4023a44324ad74a70269adb008df1a94475979639bb69"
+      },
+      {
+        "fit_sha256": "c5fef6cc432112c01da883baad1d829b9ca71fe29fdf26f5cd56ca372d3c1844",
+        "method": "meyer_dense_beta0_d8_s2",
+        "params_sha256": "eca1971aeb8f9c33c298abee1f5c2554ff0b712e78497b09211c82c9b1480f04"
+      },
+      {
+        "fit_sha256": "9ae3dc78396d6b54273708608c846fd5003a23b4056fa76ee5ca70a6e77e5a36",
+        "method": "meyer_dense_beta1_d8_s2",
+        "params_sha256": "1d1bb2c9158e71fddcecb5e71364f01a2247ab060b306de4ec96b0594d0d972d"
+      },
+      {
+        "fit_sha256": "3199beb7bac43889b1eee37ea2f757fba125eda854751cbf8abf3f38e3cf80d2",
+        "method": "gaussian_dense_beta0_d4_s0",
+        "params_sha256": "6caf42ca88d0c256c2cd3f35dd6d03d3a72205641f2d753a178205dfeb99e073"
+      },
+      {
+        "fit_sha256": "3327dcefa1711f079b7b40a17f1ec34f2ceef2b3513d1b5cb87fb95753191748",
+        "method": "gaussian_dense_beta1_d4_s0",
+        "params_sha256": "a53f405ec3bf98b49a87a536ee005c5fddb8b548631835e19cbaff2d9a0824ca"
+      },
+      {
+        "fit_sha256": "4b1247e3b84f79b535f2ef74bac02f8ed95b67a078435e03d95094098276da81",
+        "method": "gaussian_dense_beta0_d4_s1",
+        "params_sha256": "392a6306380a230310cf50ebb14c72b028e6c036617186b4136fd0c954e6bb74"
+      },
+      {
+        "fit_sha256": "a546c29601b06488f9d12221e86792bb4742949394fdc01132b9d2c933ded5fe",
+        "method": "gaussian_dense_beta1_d4_s1",
+        "params_sha256": "cddd9812817cfb21dc0ea84a07276ace5b3c1e053249b33b6dce1fc3d780c00e"
+      },
+      {
+        "fit_sha256": "606c00e316e45b8031f6c18b024ef7286f51f6793ccd00b5cf3407e7ffe19edd",
+        "method": "gaussian_dense_beta0_d4_s2",
+        "params_sha256": "622188b9455e24bbfa532d61538a2dc61f87a5dacbc934142b3064866b71f498"
+      },
+      {
+        "fit_sha256": "3f68642bc69cdaa344e73909e4977a4b920e7c18c84a91790259f95d77f59007",
+        "method": "gaussian_dense_beta1_d4_s2",
+        "params_sha256": "22a672974b1edf0a6434e61e82b921900b5420782eec74205e62d4406f7025bd"
+      },
+      {
+        "fit_sha256": "a724ad87a32e677924095b57319f908dfcfe1c038758e51a7431ef9c76017b73",
+        "method": "gaussian_dense_beta0_d8_s0",
+        "params_sha256": "dd9cfc3359a3b2bb73d7c0446f810992152da9c7d67c96b5a8db439418bc904e"
+      },
+      {
+        "fit_sha256": "5809f5c127a318581e6d96cecf9aa5e013722bbf47328f20fd2327a13147bb99",
+        "method": "gaussian_dense_beta1_d8_s0",
+        "params_sha256": "c136496da582dfd477eb2d3b892dd6265b9608030fd2990978f59c15aa7f3890"
+      },
+      {
+        "fit_sha256": "d5e389528ccf50de024abc3e9a92026b9af5d745d7e9697a893baf521720efe1",
+        "method": "gaussian_dense_beta0_d8_s1",
+        "params_sha256": "8d4675b72371191c411c203729773da3ca435cd594274227a818565710873ac8"
+      },
+      {
+        "fit_sha256": "6eb4659fe21beb170d36f2d7c28ed5d01b964ca9156dd3e445f893ef70df234f",
+        "method": "gaussian_dense_beta1_d8_s1",
+        "params_sha256": "709938b87e23f489c04c5185e61577d4cfeb76dc6f15eeb4c12cbcba0ff81e95"
+      },
+      {
+        "fit_sha256": "c34d364835997bf5ba8a8f25d7ff4aee521057970c17f9158fd0b9731424bdfc",
+        "method": "gaussian_dense_beta0_d8_s2",
+        "params_sha256": "5a5358fa59eb3393c010df5fed344d05cd72a94312780231f7f808120d26bd10"
+      },
+      {
+        "fit_sha256": "4a5073bd265aafe6313040b6eb19e8866d188e4e2db1b29a767bb5b7b82780ec",
+        "method": "gaussian_dense_beta1_d8_s2",
+        "params_sha256": "c5771f14fd7481b3a69e7c9cc7f324f1350f2cc3227034a4fe98d9e8a0feab37"
+      },
+      {
+        "fit_sha256": "de88b5af4ee79f29428948bfb54ab5ed51e24f658259955ec794170a57ff138a",
+        "method": "gaussian_local_beta0_d4_s0",
+        "params_sha256": "02a13b5b9530275de07959e450ad4e5f5205a0aabaa5acac9055d10f31fe979f"
+      },
+      {
+        "fit_sha256": "c3dba41da00a46eea66388a151b62a3e5f0ee73196fa263f1e27b689334509f8",
+        "method": "gaussian_local_beta1_d4_s0",
+        "params_sha256": "2e40ddd48ec551d9a4a285a990bd4b26519e90045d82ddaba13ecb0317db6af1"
+      },
+      {
+        "fit_sha256": "eadaf9f9fce08148911fe56728ec28fff88bf73e8abc0b8d3ffe02642f80ef15",
+        "method": "gaussian_local_beta0_d4_s1",
+        "params_sha256": "b43ef09f34f8b6ad482d681c4948fdd571e109ffa5fd8c167689e242c6168ed0"
+      },
+      {
+        "fit_sha256": "a588297e1778f2a907c00b8696fc4f6fac616376695060c85f5cfed5718d47bf",
+        "method": "gaussian_local_beta1_d4_s1",
+        "params_sha256": "decdb0f228f24d995528238d4a895a42491eaff9657a837e637986fac4fa93af"
+      },
+      {
+        "fit_sha256": "dbf45836868ee1dc865f427612d5cbc8c684d9f0006dbffce7e104fced09d03b",
+        "method": "gaussian_local_beta0_d4_s2",
+        "params_sha256": "d89b280b96b5471c56fd565503831a7a1955613d2093a9ab6a55d7bfae0ab900"
+      },
+      {
+        "fit_sha256": "37446dbde92821caea85ea46c213a974ada291862333404e3a642d3701d16f43",
+        "method": "gaussian_local_beta1_d4_s2",
+        "params_sha256": "d420fafc2869ea96521d7bacf2f158d9e51411c5f7dfeb1c50db33e2e350d5d8"
+      },
+      {
+        "fit_sha256": "cb7c0c602189acb442af73cc11eb2982164de43b0acc9ab8aae6344dc56660de",
+        "method": "gaussian_local_beta0_d8_s0",
+        "params_sha256": "2d645039c53e769a628fa65818e4f2bb43ffdfb03a49821af0b72edc92909fe4"
+      },
+      {
+        "fit_sha256": "f7ef37af4842bdf6c48d42f21b77d77b2bb6cbef1d22f77e464ba2e6a7ded16c",
+        "method": "gaussian_local_beta1_d8_s0",
+        "params_sha256": "b95f6a92da0ffcfb4bc18938d7419723b9f816a107187d7d0b2df0f27a523d89"
+      },
+      {
+        "fit_sha256": "18838885cc7fc7b663daff7aefed4afee0a4f2393024d40bb7baa5ff839395ad",
+        "method": "gaussian_local_beta0_d8_s1",
+        "params_sha256": "4c8e08f5675d0afbde4531fff95b1f13ad850d4b467f0a232d2d7201bebf5940"
+      },
+      {
+        "fit_sha256": "40fa0ce24dcd93fb2c45cc58c8dec57f39f80ebb065186481df21f710d60b7c1",
+        "method": "gaussian_local_beta1_d8_s1",
+        "params_sha256": "068ba5dedba9910736000a43fbc608f08cb3781d6f662158425ed7b97a09bf0d"
+      },
+      {
+        "fit_sha256": "80e997660626389327360150deecdae385fd94cb611eb2782d1571bf8bc22fd7",
+        "method": "gaussian_local_beta0_d8_s2",
+        "params_sha256": "fb267f2eb89c6d1a5149485b552daf7f3d531799e76068c46ffd8f939654054e"
+      },
+      {
+        "fit_sha256": "bd42ed513c6da0022d6f006b157d17d76bc82b3f2b0b9870d9aad297384ce966",
+        "method": "gaussian_local_beta1_d8_s2",
+        "params_sha256": "585ddc3b533eec238a021eebaf2658c497dacfadded50b48fc81da969c3e6648"
+      },
+      {
+        "fit_sha256": "d9464c20a36792893803d245856bf35d7103a97521a1413bfe6c33bc40f08e8d",
+        "method": "compact_time_beta0_d4_s0",
+        "params_sha256": "d613f3e001e027dc86fa8a1aa7aa04c54f716c48dff244a31953641c26b6e97e"
+      },
+      {
+        "fit_sha256": "5a2575c6e9bcd26a88a49c4bf60a5523729b55106b71d9af54ef638046cde625",
+        "method": "compact_time_beta1_d4_s0",
+        "params_sha256": "8edef50eb5876717dbea983078b77764ddf565bd0ef0ca999f52e8ba0cb93de6"
+      },
+      {
+        "fit_sha256": "b757b41c1c430e4caaa2690f3efe9dc11aac4ea0750b225a9e8501466f377985",
+        "method": "compact_time_beta0_d4_s1",
+        "params_sha256": "ee347ed9d23b5cc9592ca5a345bd8f067e8eaf4b0a6e025735d1253f2c089281"
+      },
+      {
+        "fit_sha256": "61fbaa1930cbbd934df3915aa3e4c556d511109d1879e478580132664f5fb0b5",
+        "method": "compact_time_beta1_d4_s1",
+        "params_sha256": "39be5511df2ec808b2b2cd1d6d67d02b64dc3a0914b264078aa71b81bd601b97"
+      },
+      {
+        "fit_sha256": "fbc3e0867b20af97447ce90f39881810509abc50b02e722f567cb03a4069bbd4",
+        "method": "compact_time_beta0_d4_s2",
+        "params_sha256": "d4ea3de74454dc5e92b7c2b215c7d35e65c0ae65a4cc1ec5c1e7506c8d953c39"
+      },
+      {
+        "fit_sha256": "331ce24fb27ad1ae3d669e03808b4da72a73ed2b0442aac4e019de75727fe053",
+        "method": "compact_time_beta1_d4_s2",
+        "params_sha256": "efdeb340aa5bce25aebb50441d22f84559a0f686cc0963e9ec678b00b5c6b84d"
+      },
+      {
+        "fit_sha256": "7259b735e247469514afa66ea96fc561dbc0d323420896d59870b8ed104956da",
+        "method": "compact_time_beta0_d8_s0",
+        "params_sha256": "47cde0ec9c31d75fdb74e0a43c2580d37e5cbf32bb77c6e59a4cdb7020bf22e8"
+      },
+      {
+        "fit_sha256": "456161a3cab5944a5453b3f7a7cfe3724e22efe45cc1d63cf4438157994688a9",
+        "method": "compact_time_beta1_d8_s0",
+        "params_sha256": "66f22f2b4752ac658abaa3530651bc34fc59597e6d9001b3f70105c70e68987d"
+      },
+      {
+        "fit_sha256": "ec0e82c839d1d6dee8304eb8231313d25c2eab607ffa9127221b3555858f7a93",
+        "method": "compact_time_beta0_d8_s1",
+        "params_sha256": "e635b90de65ae47e096dc019c2a811f406bd1fec1ba7d3630c73e46580396add"
+      },
+      {
+        "fit_sha256": "c365c6dfa9878729aead4fb3c5e7b31067b34470b07a8437c062792a45b54700",
+        "method": "compact_time_beta1_d8_s1",
+        "params_sha256": "eb9442bcb66a03501ea3bec4037545ada2dca103d62dde61eb630974126ec274"
+      },
+      {
+        "fit_sha256": "8d764aa9a2c2f21c9e04db3c2cb04a49261f622c450d8438c201e6137a18bc36",
+        "method": "compact_time_beta0_d8_s2",
+        "params_sha256": "2c1a61b2cc1841a17cae70ec980deade2df813fbfdc3f5a660ae87e0ca5fc093"
+      },
+      {
+        "fit_sha256": "6ffd2eff9c35d5d6523e3308096be51fcfdfc95511c0f8c1ef077d336663340d",
+        "method": "compact_time_beta1_d8_s2",
+        "params_sha256": "c92f55aeb9e1452fbe6d817670bf95cb130eb5f84855b1c348de672ebe789310"
+      }
+    ],
+    "pca": [
+      {
+        "artifact_sha256": "9ff076e8691a6430ef15ed4b93918314380fffb3639b800221149e7dd6afc442",
+        "method": "pca_hybrid4",
+        "metric": "hybrid",
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/pca/pca_hybrid4.npz",
+        "rank": 4,
+        "training_only": true
+      },
+      {
+        "artifact_sha256": "0c85b3f87d5c25192bb506b55bcd1a748a87578c0165303796c603cc504c5984",
+        "method": "pca_hybrid8",
+        "metric": "hybrid",
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/pca/pca_hybrid8.npz",
+        "rank": 8,
+        "training_only": true
+      },
+      {
+        "artifact_sha256": "d6952452957d548ef53756ea7f376ca788d486152766636b0abadbeb8e2a4769",
+        "method": "pca_hybrid16",
+        "metric": "hybrid",
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/pca/pca_hybrid16.npz",
+        "rank": 16,
+        "training_only": true
+      },
+      {
+        "artifact_sha256": "1743431dd6936f67639f303d13a0ef9a21da75444ed45f82cc335f5357221014",
+        "method": "pca_hybrid32",
+        "metric": "hybrid",
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/pca/pca_hybrid32.npz",
+        "rank": 32,
+        "training_only": true
+      },
+      {
+        "artifact_sha256": "a853b59a5f60f31fcbecd7c96e5ee17633a972e7055c5ab746afa2762794c809",
+        "method": "pca_physical4",
+        "metric": "physical",
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/pca/pca_physical4.npz",
+        "rank": 4,
+        "training_only": true
+      },
+      {
+        "artifact_sha256": "03468cbad7052748b3c4dccf02b0d392ccf12d89d3d9a051c18565174143f0f3",
+        "method": "pca_physical8",
+        "metric": "physical",
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/pca/pca_physical8.npz",
+        "rank": 8,
+        "training_only": true
+      },
+      {
+        "artifact_sha256": "dc3b41332a868a443ea1b4ee5f6580ac1b4d4b8641c3ed4c621c99a703bc20e9",
+        "method": "pca_physical16",
+        "metric": "physical",
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/pca/pca_physical16.npz",
+        "rank": 16,
+        "training_only": true
+      },
+      {
+        "artifact_sha256": "bc73c1369a858790f943061238de0ee11dfd16569df49d02aef0cf2d9645ba81",
+        "method": "pca_physical32",
+        "metric": "physical",
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/pca/pca_physical32.npz",
+        "rank": 32,
+        "training_only": true
+      },
+      {
+        "artifact_sha256": "3f6d76563fa538f6ad3e6b3db3de7000d747414a9d822af38ba6aa823d1b6125",
+        "method": "pca_band4",
+        "metric": "band",
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/pca/pca_band4.npz",
+        "rank": 4,
+        "training_only": true
+      },
+      {
+        "artifact_sha256": "2f75a5d6d7c6a968501e986fb833b5d2dbce9514425d6a2c1346c59dc8679914",
+        "method": "pca_band8",
+        "metric": "band",
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/pca/pca_band8.npz",
+        "rank": 8,
+        "training_only": true
+      },
+      {
+        "artifact_sha256": "eedad49224408f677bd43d58997a7db39a04a658e7dd82f588accf2a3e60aaf3",
+        "method": "pca_band16",
+        "metric": "band",
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/pca/pca_band16.npz",
+        "rank": 16,
+        "training_only": true
+      },
+      {
+        "artifact_sha256": "c6335425a8f4e32c7c5bb19e739502037b3ce84af533b2e239db4e6e31790ab5",
+        "method": "pca_band32",
+        "metric": "band",
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/pca/pca_band32.npz",
+        "rank": 32,
+        "training_only": true
+      }
+    ],
+    "source_manifest_sha256": "886fa071c972eb6733eee97acbf9aa5164c390d3a6a1c8b94ee4fef2d184b368",
+    "no_final_source_or_noise_access": true,
+    "metric_columns": [
+      "hybrid_relative_residual",
+      "physical_relative_residual",
+      "reference_weighted_relative_residual",
+      "reference_absolute_mismatch",
+      "reference_signed_mismatch",
+      "reference_amplitude_optimized_residual",
+      "secondary_weighted_relative_residual",
+      "secondary_absolute_mismatch",
+      "secondary_signed_mismatch",
+      "secondary_amplitude_optimized_residual",
+      "delay003173_weighted_relative_residual",
+      "delay003173_absolute_mismatch",
+      "delay003173_signed_mismatch",
+      "delay003173_amplitude_optimized_residual",
+      "delay020_weighted_relative_residual",
+      "delay020_absolute_mismatch",
+      "delay020_signed_mismatch",
+      "delay020_amplitude_optimized_residual",
+      "unsupported_raw_feature_fraction",
+      "latent_kl",
+      "encoder_variance_mean",
+      "encoder_mu_squared_mean"
+    ],
+    "batch": 128,
+    "primary_fidelity": "Deployed physical folded dense float32 decoder; local float32 optional source reduction; PCA float32 basis/coordinates",
+    "folded_float32_relative_hybrid_gate": 1e-06
+  },
+  "outputs": {
+    "metrics.csv": "5b4a5266c13ad6dd9c13bfdb4e5c2693dfb1925829e006b8b8b81e006d269dd6",
+    "predictions_source.npz": "37f779c6c2e44c772efa1587589cfb023142d36ee9dde3f1c525fce9b3a8d7cd",
+    "deployments.json": "767e03fccd304b21294db81d7875282ddd1590fc4f8f3142d47ddc7c7cb3e115",
+    "reconstruction_summary.json": "99d75d328e84e4a9d4588ec97661c5a6d24206961d7842f3b422ce3705a63614",
+    "latent_diagnostics.json": "1d17fe3b5909f13b7b84c12c3ed9ddce3e6e2842d9ddda324ce1124c9ad7a472",
+    "deployment_parity.json": "e5c4dc213e40eaf8b3277c3cd1714a684a653c04d4f60ce184a57f744be28e3e"
+  },
+  "deployments": [
+    {
+      "method": "time_dense_beta0_d4_s0",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/time_dense_beta0_d4_s0.npz",
+      "sha256": "4a6ba542c9d59b137185e403970b0b3479b77931041a159deeafa0566216fa38"
+    },
+    {
+      "method": "time_dense_beta1_d4_s0",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/time_dense_beta1_d4_s0.npz",
+      "sha256": "b166eae2d0177680a2aa6a8810ef59dc6233fa42895841a6220bb673fb333897"
+    },
+    {
+      "method": "time_dense_beta0_d4_s1",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/time_dense_beta0_d4_s1.npz",
+      "sha256": "acd122883ec551aabae1cbff5c5fac84a6aa4317dfc0641fb64d935ca905b417"
+    },
+    {
+      "method": "time_dense_beta1_d4_s1",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/time_dense_beta1_d4_s1.npz",
+      "sha256": "7292ff4978b3f425880fa27fb76d6ceccfce8940d24afd9fc6f02cf453de49c9"
+    },
+    {
+      "method": "time_dense_beta0_d4_s2",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/time_dense_beta0_d4_s2.npz",
+      "sha256": "ed23afb04e9886bb5156ea049ccb8a172071d4aba64c53a27b85b5ef74163fae"
+    },
+    {
+      "method": "time_dense_beta1_d4_s2",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/time_dense_beta1_d4_s2.npz",
+      "sha256": "f95e8cbb948ed669552f41046c4d9036b79cd00b6257b6e6bf6d9ba2f97f4da7"
+    },
+    {
+      "method": "time_dense_beta0_d8_s0",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/time_dense_beta0_d8_s0.npz",
+      "sha256": "84dd866df73b1eaac17cb4e67444042a2f20f13d067eec45ed36e93d791d7cee"
+    },
+    {
+      "method": "time_dense_beta1_d8_s0",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/time_dense_beta1_d8_s0.npz",
+      "sha256": "2cfeb8488addbc749b5d3999c23b8e4448b576c8a6d8d24e9aab71f242f7982e"
+    },
+    {
+      "method": "time_dense_beta0_d8_s1",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/time_dense_beta0_d8_s1.npz",
+      "sha256": "c12e397aac70e5e312939c4a7085542bcd067f8ae89e6688b0aef55f9439fcfa"
+    },
+    {
+      "method": "time_dense_beta1_d8_s1",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/time_dense_beta1_d8_s1.npz",
+      "sha256": "3f90b41a5cafc72a82297ed7171c13de4fe2d66915c503a50cc4db80bb8170e8"
+    },
+    {
+      "method": "time_dense_beta0_d8_s2",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/time_dense_beta0_d8_s2.npz",
+      "sha256": "0ecee12be8dc9d3119b2deced2a9a244524b9da344e0c0dfb911733667420f3d"
+    },
+    {
+      "method": "time_dense_beta1_d8_s2",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/time_dense_beta1_d8_s2.npz",
+      "sha256": "56b3c3ab280205ccb64d1b5c6694f6791ac10105bd91061f394888054b56c240"
+    },
+    {
+      "method": "meyer_dense_beta0_d4_s0",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/meyer_dense_beta0_d4_s0.npz",
+      "sha256": "3c2726be0d9346f62da83a0cfe04c224cf84cca57666c95e5ab317301842afe5"
+    },
+    {
+      "method": "meyer_dense_beta1_d4_s0",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/meyer_dense_beta1_d4_s0.npz",
+      "sha256": "ec35b57bee5ce9645460cc5159d0a22032d758dd1c37cf1aaf2ee6d5fce43673"
+    },
+    {
+      "method": "meyer_dense_beta0_d4_s1",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/meyer_dense_beta0_d4_s1.npz",
+      "sha256": "cc6b99063bfbb4c48418653f29102bca4cc3b1985229e73290298417a31b89c6"
+    },
+    {
+      "method": "meyer_dense_beta1_d4_s1",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/meyer_dense_beta1_d4_s1.npz",
+      "sha256": "ef5eb22c9cf48209ffead13b64958e7875042313d0aecbb7f581be17fe99d949"
+    },
+    {
+      "method": "meyer_dense_beta0_d4_s2",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/meyer_dense_beta0_d4_s2.npz",
+      "sha256": "1ef8f7d6767c3620f4991198e9fddc1f76295ff198212de9fc36e705d371884c"
+    },
+    {
+      "method": "meyer_dense_beta1_d4_s2",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/meyer_dense_beta1_d4_s2.npz",
+      "sha256": "a22f556f5f878a1af404adcd8fc3c76097a92e818a9b8170728403c3a357f50b"
+    },
+    {
+      "method": "meyer_dense_beta0_d8_s0",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/meyer_dense_beta0_d8_s0.npz",
+      "sha256": "1cebc55d344f2241c78b7c10174be8164743731931b66a28331c11ca58e87db5"
+    },
+    {
+      "method": "meyer_dense_beta1_d8_s0",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/meyer_dense_beta1_d8_s0.npz",
+      "sha256": "77adedde5e54d3d5540b8d7ff3edeafe81ff701e263089fbbd7373b945d8e715"
+    },
+    {
+      "method": "meyer_dense_beta0_d8_s1",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/meyer_dense_beta0_d8_s1.npz",
+      "sha256": "72ba3d32b3309f0e44e509ceb094efa97f2582524f91240d75282ffe1726c3ec"
+    },
+    {
+      "method": "meyer_dense_beta1_d8_s1",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/meyer_dense_beta1_d8_s1.npz",
+      "sha256": "d5540e6c22dd91bcdde8845a325f08d1235a78f2fdbbc2cf49f6360b9a80cfdd"
+    },
+    {
+      "method": "meyer_dense_beta0_d8_s2",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/meyer_dense_beta0_d8_s2.npz",
+      "sha256": "b1e8a8ec988f8d5e5ac2a2f77441cb8efcbbd87877cf9ba32e4f73d74f65f1ca"
+    },
+    {
+      "method": "meyer_dense_beta1_d8_s2",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/meyer_dense_beta1_d8_s2.npz",
+      "sha256": "de28b8ae571641db55f620279151e6027cb691f88963836dbd5a32572ba9fe71"
+    },
+    {
+      "method": "gaussian_dense_beta0_d4_s0",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/gaussian_dense_beta0_d4_s0.npz",
+      "sha256": "966ec5a6ffd7da94ce736b8b14ea0b9b37769eb31d113dc15c7cbd6c7515b97b"
+    },
+    {
+      "method": "gaussian_dense_beta1_d4_s0",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/gaussian_dense_beta1_d4_s0.npz",
+      "sha256": "0bea8098088a1ae6859f80aeae0c68be6ccfd69fd836e2d632eeb538a2a1c5fe"
+    },
+    {
+      "method": "gaussian_dense_beta0_d4_s1",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/gaussian_dense_beta0_d4_s1.npz",
+      "sha256": "efe05f73b0f82a24d4197ad69c12480f378a64f125f9c0d7dac802c9ddf191cb"
+    },
+    {
+      "method": "gaussian_dense_beta1_d4_s1",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/gaussian_dense_beta1_d4_s1.npz",
+      "sha256": "3d82cb2f091e3729d5f0ee4945a5780715283526ac924615c60eddeb99deac79"
+    },
+    {
+      "method": "gaussian_dense_beta0_d4_s2",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/gaussian_dense_beta0_d4_s2.npz",
+      "sha256": "55d8f5182c239223c8a6babf6b0e54e3fee3740f3e8fc59fd28b8b51f25fed18"
+    },
+    {
+      "method": "gaussian_dense_beta1_d4_s2",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/gaussian_dense_beta1_d4_s2.npz",
+      "sha256": "c845f1eb6d4c776a07650d512aa63168f9bf10344d4b581a98de0c6453e50d2c"
+    },
+    {
+      "method": "gaussian_dense_beta0_d8_s0",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/gaussian_dense_beta0_d8_s0.npz",
+      "sha256": "64e755d57c72b18c37dee226921bb8eec26790335819d527bc171231335fc939"
+    },
+    {
+      "method": "gaussian_dense_beta1_d8_s0",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/gaussian_dense_beta1_d8_s0.npz",
+      "sha256": "7ad5436987c41b2283b43522e6bea90311d03589432f2719603065d892239cfd"
+    },
+    {
+      "method": "gaussian_dense_beta0_d8_s1",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/gaussian_dense_beta0_d8_s1.npz",
+      "sha256": "5ab040ff9567be55a9b53f8c818b53c77616a77af1a9ae9d6190b14118ac6944"
+    },
+    {
+      "method": "gaussian_dense_beta1_d8_s1",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/gaussian_dense_beta1_d8_s1.npz",
+      "sha256": "f3d837b46a96f6c35fa2325d40449417ec52ffa8b662fe229147fdc4a88baaa9"
+    },
+    {
+      "method": "gaussian_dense_beta0_d8_s2",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/gaussian_dense_beta0_d8_s2.npz",
+      "sha256": "1a3a90b9c248c84b6f14d07b7b31ddbf1a1cdd9b455fafe4de4a301a76dfea7c"
+    },
+    {
+      "method": "gaussian_dense_beta1_d8_s2",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/gaussian_dense_beta1_d8_s2.npz",
+      "sha256": "3b027498925a57ca3e70a0cb532e5caf72f1c2a8a87bb9588112bab2427e7137"
+    },
+    {
+      "method": "gaussian_local_beta0_d4_s0",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/gaussian_local_beta0_d4_s0.npz",
+      "sha256": "4248fd543ae28b335d60d39b56cda794d9edf25dfa49e152d5a2985e65646657"
+    },
+    {
+      "method": "gaussian_local_beta1_d4_s0",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/gaussian_local_beta1_d4_s0.npz",
+      "sha256": "fee076de973c9caac38557217cff9d8eba51fb4ffc5b89b037e30850dcdd8b6e"
+    },
+    {
+      "method": "gaussian_local_beta0_d4_s1",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/gaussian_local_beta0_d4_s1.npz",
+      "sha256": "9966ea8ddfdb8dd973e3978851539c7bbe2545c288c55a864246cd429982d654"
+    },
+    {
+      "method": "gaussian_local_beta1_d4_s1",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/gaussian_local_beta1_d4_s1.npz",
+      "sha256": "50e19ac94a62bbc20903763b22c59035156b1470f5521df914acc7194f43e4ff"
+    },
+    {
+      "method": "gaussian_local_beta0_d4_s2",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/gaussian_local_beta0_d4_s2.npz",
+      "sha256": "1dda6dbf76faddcbb933e8ce067388896f51f6042682d69aa6c66e8ec6360ec3"
+    },
+    {
+      "method": "gaussian_local_beta1_d4_s2",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/gaussian_local_beta1_d4_s2.npz",
+      "sha256": "262ca1a070e650611f93a8f1bde7c1a81d3535c1fd89a5e4a4ae001322fe769a"
+    },
+    {
+      "method": "gaussian_local_beta0_d8_s0",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/gaussian_local_beta0_d8_s0.npz",
+      "sha256": "d21a6477bd8c603ad9031c42032bf378f2ee1dcd57acf4c0aecb9bd2e9a3d4cc"
+    },
+    {
+      "method": "gaussian_local_beta1_d8_s0",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/gaussian_local_beta1_d8_s0.npz",
+      "sha256": "1a0143cfb2dab91c9303a80dbb7f93614c7aca4710b0339cce4b2626de491cfa"
+    },
+    {
+      "method": "gaussian_local_beta0_d8_s1",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/gaussian_local_beta0_d8_s1.npz",
+      "sha256": "5f23752288462c9afd39680f5dc50a6838279b8cba82af480a034557db58422b"
+    },
+    {
+      "method": "gaussian_local_beta1_d8_s1",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/gaussian_local_beta1_d8_s1.npz",
+      "sha256": "1f7bc9f22e2c86e4b2c1fb670ecdbbbffac03a76cd5efc0a3a9e5e09df80881b"
+    },
+    {
+      "method": "gaussian_local_beta0_d8_s2",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/gaussian_local_beta0_d8_s2.npz",
+      "sha256": "871a4a09a1565d2f3b74fe00cfa7dce527451efc557f3576d9c35325f44edb47"
+    },
+    {
+      "method": "gaussian_local_beta1_d8_s2",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/gaussian_local_beta1_d8_s2.npz",
+      "sha256": "bf492f4370c2b3602e908de2b182c8fef05f90adfe3a9b534eaa8bcb097e4eec"
+    },
+    {
+      "method": "compact_time_beta0_d4_s0",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/compact_time_beta0_d4_s0.npz",
+      "sha256": "0e07561ca1588487d13df318c0f3a490e0808fb23768e3c1c3d593a89e23ee10"
+    },
+    {
+      "method": "compact_time_beta1_d4_s0",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/compact_time_beta1_d4_s0.npz",
+      "sha256": "77fecbc059ad9efd13c4b4739520d4418e7f6ce34c7cbda23c13e04267f40e0d"
+    },
+    {
+      "method": "compact_time_beta0_d4_s1",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/compact_time_beta0_d4_s1.npz",
+      "sha256": "03299196c40e937270625b72e34e5998de349780f2955c4d5d111387548a16e0"
+    },
+    {
+      "method": "compact_time_beta1_d4_s1",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/compact_time_beta1_d4_s1.npz",
+      "sha256": "84c12a2e4f8a30c84680ea8aaac0b704c8de65ccb71539d8f52e8be6f39a0801"
+    },
+    {
+      "method": "compact_time_beta0_d4_s2",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/compact_time_beta0_d4_s2.npz",
+      "sha256": "d99213e306f0a6a0b734f13ce1e075f61f284c408424227b63095bc16a332728"
+    },
+    {
+      "method": "compact_time_beta1_d4_s2",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/compact_time_beta1_d4_s2.npz",
+      "sha256": "d0e4e26f099d2f4f709dc20ac10919279fbcbb3aafc6bf98c79a8c6bb188bc7a"
+    },
+    {
+      "method": "compact_time_beta0_d8_s0",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/compact_time_beta0_d8_s0.npz",
+      "sha256": "406792808081bd7b99b444b21c39c0b0cf1af936b3e852244fa1c321749da1fb"
+    },
+    {
+      "method": "compact_time_beta1_d8_s0",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/compact_time_beta1_d8_s0.npz",
+      "sha256": "5373100eb279bca363ac208655b504cc7df2c27bf9d2e65a90622a180e0d8c56"
+    },
+    {
+      "method": "compact_time_beta0_d8_s1",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/compact_time_beta0_d8_s1.npz",
+      "sha256": "46b37d39ef0a5eb2e6688389443ccb03bf9fc87053a1752153934458dccc4700"
+    },
+    {
+      "method": "compact_time_beta1_d8_s1",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/compact_time_beta1_d8_s1.npz",
+      "sha256": "c580615ee69c926204592ac84d87724f253e1fbe02b8d153e275d425dfbcdb74"
+    },
+    {
+      "method": "compact_time_beta0_d8_s2",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/compact_time_beta0_d8_s2.npz",
+      "sha256": "4c81a7e29380a7eccee0539451a051d6b369b4d3e11145bb4232ed3bcff653fa"
+    },
+    {
+      "method": "compact_time_beta1_d8_s2",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/compact_time_beta1_d8_s2.npz",
+      "sha256": "2810d779c9d4479645b22f94c7ab7549b27bee6c7c2da633d3d985976b3104c0"
+    },
+    {
+      "method": "pca_hybrid4",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/pca_hybrid4.npz",
+      "sha256": "f6199850303edab80c8a3f5a308aed64ef4d8aeb7840ffdc3f1d8656556a1e43"
+    },
+    {
+      "method": "pca_hybrid8",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/pca_hybrid8.npz",
+      "sha256": "75bfc0277938cd4dc48b444971ccf6b496105141c00b75cf055e912b186768a9"
+    },
+    {
+      "method": "pca_hybrid16",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/pca_hybrid16.npz",
+      "sha256": "4c6c054ee1d5d07a7511cd7cecc252686d2a35a981a9bd63d8018d7d5e47a39b"
+    },
+    {
+      "method": "pca_hybrid32",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/pca_hybrid32.npz",
+      "sha256": "89bb4a0c65ea2a4a7549d664b9f238410811f9c91ef7761a8b08d11dd9aaa8bf"
+    },
+    {
+      "method": "pca_physical4",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/pca_physical4.npz",
+      "sha256": "eacae681dda4ecb20bb59099d5bf32238b4e797b0d5631db5c7d07481c7a3ff5"
+    },
+    {
+      "method": "pca_physical8",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/pca_physical8.npz",
+      "sha256": "1735a85f9eff191f8a4c2fcbb3a8ff79361e6fe32c7a72970638bfc5f45ab096"
+    },
+    {
+      "method": "pca_physical16",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/pca_physical16.npz",
+      "sha256": "0d3890f599e42ac80eea68bf50947f0814e6c32c816c1a61ad089b73e10c131f"
+    },
+    {
+      "method": "pca_physical32",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/pca_physical32.npz",
+      "sha256": "f2a285e996b0fd9ff93d5270596412fe3a4076c2b68312e899be75895512bbb5"
+    },
+    {
+      "method": "pca_band4",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/pca_band4.npz",
+      "sha256": "61e4a2813591f86c6b389251c84e6bffa82a9a97a24a78fb82d1ec35ec1853f2"
+    },
+    {
+      "method": "pca_band8",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/pca_band8.npz",
+      "sha256": "505c70ee609affded8fec32d0a54f0204f6141396268e45c7f78b5a2b9a4c2d9"
+    },
+    {
+      "method": "pca_band16",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/pca_band16.npz",
+      "sha256": "96939e624e75eac37f04274da6c053c2c63be7691436d53bdc2488f1fef58fba"
+    },
+    {
+      "method": "pca_band32",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/pca_band32.npz",
+      "sha256": "a855ddefc4aaabea0b3bf88d26de4f05be0349f3611b4f0284dd023a804647d1"
+    }
+  ],
+  "optional_caches": [
+    {
+      "method": "common_gaussian_projection_optional",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_training_20261013/deployment/gaussian_projection_optional.npz",
+      "artifact_sha256": "147e23ec6f6188d24a06d746033c5cd1f542331dba20add30a61f652dfbc516f",
+      "archive_bytes": 3318046,
+      "payload_bytes": 3317760,
+      "array_payload_bytes": {
+        "source_reduction": 3317760
+      },
+      "mandatory": false,
+      "interpretation": "Optional float32 runtime projection cache; analytic reconstruction from source/grid/window specification avoids mandatory dense matrix storage"
+    }
+  ],
+  "passed": true,
+  "all60_selected_fits_and12PCA_retained": true,
+  "no_final_sources_read": true
+}

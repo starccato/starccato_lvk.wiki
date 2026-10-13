@@ -1,0 +1,529 @@
+{
+  "audit_script_sha256": "279d6461f32586261d93219bf8cb88e658fef3f5defa7a88c28b506c9fb39d63",
+  "code_basis": "Fresh NumPy unique-edge packing and identity operators; Ct via full-FFT spectral multiplication, QR transform volume, direct full-FFT inner products, direct amplitude-prior quadrature, independent native JAX delay gradient, NumPy localization synthesis and interleaved band bases. No producer/helper imports.",
+  "finite_bank_evidence_count": 4,
+  "full_controls": [
+    {
+      "QR_log_absdet": 8.337774914934923e-14,
+      "QR_volume_report_error": 3.2196467714161094e-15,
+      "covariance_cases": [
+        {
+          "amplitude_mixture_mean": 1.5109467456269705,
+          "amplitude_mixture_variance": 0.05882366437870523,
+          "amplitude_prior_quadrature_max_error": 2.664535259100372e-15,
+          "analytic_data_gradient_max_error": 6.5503158452884236e-15,
+          "bank_logBF": 16.196797736934695,
+          "conditional_amplitude_posterior_max_error": 1.3322676295501878e-15,
+          "determinant_relation_error": -5.306866057708243e-14,
+          "diagonal_exact_marginal_bank_logBF_error": 0.2765391614040027,
+          "diagonal_exact_marginal_loglike_error": -0.8460496998350209,
+          "full_covariance_BF_error": 2.1316282072803006e-14,
+          "full_covariance_original_density_error": 1.1368683772161603e-13,
+          "maximum_offdiagonal_correlation": 0.057101084039881865,
+          "native_JAX_amplitude_delay_gradient_max_error": 2.1827872842550278e-11,
+          "passed": true,
+          "scalar_report_max_error": 2.2737367544323206e-13,
+          "source_and_injection_replay_max_error": 1.3582885346293992e-16,
+          "spectrum": "smooth",
+          "template_posterior_probabilities": [
+            3.847002208985934e-09,
+            7.798507518080622e-08,
+            0.9999998802642659,
+            2.464581151296652e-08,
+            7.528920226681105e-09,
+            5.728926619413097e-09
+          ]
+        },
+        {
+          "amplitude_mixture_mean": 1.5535968503510895,
+          "amplitude_mixture_variance": 0.05882362865463042,
+          "amplitude_prior_quadrature_max_error": 4.440892098500625e-16,
+          "analytic_data_gradient_max_error": 1.865174681370263e-14,
+          "bank_logBF": 17.307773625522255,
+          "conditional_amplitude_posterior_max_error": 3.1086244689504383e-15,
+          "determinant_relation_error": -5.306866057708243e-14,
+          "diagonal_exact_marginal_bank_logBF_error": -5.558719688470983,
+          "diagonal_exact_marginal_loglike_error": -12.87120311047886,
+          "full_covariance_BF_error": 1.3145040611561853e-13,
+          "full_covariance_original_density_error": -1.1368683772161603e-13,
+          "maximum_offdiagonal_correlation": 0.6396813338660009,
+          "native_JAX_amplitude_delay_gradient_max_error": 2.0372681319713593e-10,
+          "passed": true,
+          "scalar_report_max_error": 3.197442310920451e-14,
+          "source_and_injection_replay_max_error": 2.220446049250313e-16,
+          "spectrum": "sharp_feature",
+          "template_posterior_probabilities": [
+            1.2382766808216698e-09,
+            1.0223555566655883e-07,
+            0.9999998880780359,
+            3.320440645392942e-09,
+            2.8108953526464883e-09,
+            2.3167951568485846e-09
+          ]
+        }
+      ],
+      "edge_duplicate_max_error": 3.728573005901126e-12,
+      "independent_coordinates": 512,
+      "inverse_roundtrip_relative_error": 3.7409955318743714e-14,
+      "n": 512,
+      "name": "meyer",
+      "nt": 16,
+      "numpy_JAX_forward_relative_error": 1.876857489568393e-16,
+      "options": {
+        "window": "meyer"
+      },
+      "orthogonality_max_error": 4.42488042503998e-14,
+      "passed": true,
+      "rank": 512,
+      "raw_stored_coordinates": 528,
+      "singular_value_range": [
+        0.9999999999999529,
+        1.0000000000000397
+      ]
+    },
+    {
+      "QR_log_absdet": 5.995204261734269e-14,
+      "QR_volume_report_error": 4.385380950996205e-14,
+      "covariance_cases": [
+        {
+          "amplitude_mixture_mean": 1.5109467456269694,
+          "amplitude_mixture_variance": 0.058823664378705676,
+          "amplitude_prior_quadrature_max_error": 3.774758283725525e-15,
+          "analytic_data_gradient_max_error": 8.881784197001252e-15,
+          "bank_logBF": 16.196797736934677,
+          "conditional_amplitude_posterior_max_error": 8.881784197001252e-16,
+          "determinant_relation_error": 5.062617134773867e-14,
+          "diagonal_exact_marginal_bank_logBF_error": 0.12946598062242387,
+          "diagonal_exact_marginal_loglike_error": -1.8619470359902834,
+          "full_covariance_BF_error": 3.552713678800501e-15,
+          "full_covariance_original_density_error": 2.2737367544323206e-13,
+          "maximum_offdiagonal_correlation": 0.06573401727928598,
+          "native_JAX_amplitude_delay_gradient_max_error": 1.4551915228366852e-11,
+          "passed": true,
+          "scalar_report_max_error": 3.410605131648481e-13,
+          "source_and_injection_replay_max_error": 1.3582885346293992e-16,
+          "spectrum": "smooth",
+          "template_posterior_probabilities": [
+            3.847002208986002e-09,
+            7.798507518080732e-08,
+            0.9999998802642659,
+            2.464581151296722e-08,
+            7.528920226681212e-09,
+            5.728926619413178e-09
+          ]
+        },
+        {
+          "amplitude_mixture_mean": 1.5535968503510846,
+          "amplitude_mixture_variance": 0.058823628654630866,
+          "amplitude_prior_quadrature_max_error": 1.554312234475218e-15,
+          "analytic_data_gradient_max_error": 1.6209256159527285e-14,
+          "bank_logBF": 17.307773625522074,
+          "conditional_amplitude_posterior_max_error": 2.869232629265639e-15,
+          "determinant_relation_error": 1.0746959020854668e-13,
+          "diagonal_exact_marginal_bank_logBF_error": 1.2263426832078927,
+          "diagonal_exact_marginal_loglike_error": -22.610305406254042,
+          "full_covariance_BF_error": -4.973799150320701e-14,
+          "full_covariance_original_density_error": 1.1368683772161603e-13,
+          "maximum_offdiagonal_correlation": 0.6475701816411239,
+          "native_JAX_amplitude_delay_gradient_max_error": 1.3096723705530167e-10,
+          "passed": true,
+          "scalar_report_max_error": 1.1368683772161603e-13,
+          "source_and_injection_replay_max_error": 2.220446049250313e-16,
+          "spectrum": "sharp_feature",
+          "template_posterior_probabilities": [
+            1.2382766808218985e-09,
+            1.0223555566657372e-07,
+            0.9999998880780359,
+            3.3204406453935196e-09,
+            2.8108953526470074e-09,
+            2.3167951568490044e-09
+          ]
+        }
+      ],
+      "edge_duplicate_max_error": 0.0,
+      "independent_coordinates": 512,
+      "inverse_roundtrip_relative_error": 3.5005403846936037e-12,
+      "n": 512,
+      "name": "gaussian",
+      "nt": 16,
+      "numpy_JAX_forward_relative_error": 2.1286310249969738e-16,
+      "options": {
+        "nu": 0.5,
+        "support": 16,
+        "window": "gaussian"
+      },
+      "orthogonality_max_error": 3.521430829766257e-12,
+      "passed": true,
+      "rank": 512,
+      "raw_stored_coordinates": 528,
+      "singular_value_range": [
+        0.9999999999971937,
+        1.0000000000028
+      ]
+    }
+  ],
+  "full_covariance_case_count": 4,
+  "hash_checks": [
+    {
+      "expected_sha256": "443d787236547bbf488b62b63a8e3efb36e5b11af8da754a7166aece92c3c4af",
+      "name": "probe source",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wgd_feasibility_20261012/run.py",
+      "sha256": "443d787236547bbf488b62b63a8e3efb36e5b11af8da754a7166aece92c3c4af"
+    },
+    {
+      "expected_sha256": "977e6eed975890691a30d247d65955cbd28a7bb60ffb2336e361c185574bf121",
+      "name": "frozen synthetic input",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_feasibility_20261012/inputs.npz",
+      "sha256": "977e6eed975890691a30d247d65955cbd28a7bb60ffb2336e361c185574bf121"
+    },
+    {
+      "expected_sha256": "b18d1cf81d0b0b9c154377afb6533dae12c2d52613d77ef0e916c157f9c4aee6",
+      "name": "input manifest",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_feasibility_20261012/input_manifest.json",
+      "sha256": "b18d1cf81d0b0b9c154377afb6533dae12c2d52613d77ef0e916c157f9c4aee6"
+    },
+    {
+      "expected_sha256": "ca9ec74fe8b6781df985b2414e6a79de003768b8206872144b291a0ebd54c5e8",
+      "name": "source pyproject",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/wdm/wdm_transform/pyproject.toml",
+      "sha256": "ca9ec74fe8b6781df985b2414e6a79de003768b8206872144b291a0ebd54c5e8"
+    },
+    {
+      "expected_sha256": "f119c07ef2853a4e31f10bcc5f0821f91ab50755c521ab0c10b1aeea28eff456",
+      "name": "src/wdm_transform/__init__.py",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/__init__.py",
+      "sha256": "f119c07ef2853a4e31f10bcc5f0821f91ab50755c521ab0c10b1aeea28eff456"
+    },
+    {
+      "expected_sha256": "c753b1d988ed22cd1420ad0d93ca8b581b814be75ff1c52cf974f5140649b488",
+      "name": "src/wdm_transform/_window_spec.py",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/_window_spec.py",
+      "sha256": "c753b1d988ed22cd1420ad0d93ca8b581b814be75ff1c52cf974f5140649b488"
+    },
+    {
+      "expected_sha256": "e5145b98a0e79fb210f1e1b6f3e1a73fef1d6862d94421d1d4b238a166f49101",
+      "name": "src/wdm_transform/backends/__init__.py",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/backends/__init__.py",
+      "sha256": "e5145b98a0e79fb210f1e1b6f3e1a73fef1d6862d94421d1d4b238a166f49101"
+    },
+    {
+      "expected_sha256": "247e01dca01bc26ed717316a2ae4d3139c485c7e4074527bba505bfa82c3d8c7",
+      "name": "src/wdm_transform/backends/base.py",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/backends/base.py",
+      "sha256": "247e01dca01bc26ed717316a2ae4d3139c485c7e4074527bba505bfa82c3d8c7"
+    },
+    {
+      "expected_sha256": "e1a24722cd07ced293f9d94dab5a48835eef28fe740680e380488605c5dc1fcc",
+      "name": "src/wdm_transform/backends/cupy_backend.py",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/backends/cupy_backend.py",
+      "sha256": "e1a24722cd07ced293f9d94dab5a48835eef28fe740680e380488605c5dc1fcc"
+    },
+    {
+      "expected_sha256": "0d0bd1da5c4f6806f1cf7533a885bbb092bd8e8a454cd140517e43c422758974",
+      "name": "src/wdm_transform/backends/jax_backend.py",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/backends/jax_backend.py",
+      "sha256": "0d0bd1da5c4f6806f1cf7533a885bbb092bd8e8a454cd140517e43c422758974"
+    },
+    {
+      "expected_sha256": "2b3be13fab2f45784680289645aa7e01e755c1cb1b8b03c5b0f404c5d01bfacb",
+      "name": "src/wdm_transform/backends/numpy_backend.py",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/backends/numpy_backend.py",
+      "sha256": "2b3be13fab2f45784680289645aa7e01e755c1cb1b8b03c5b0f404c5d01bfacb"
+    },
+    {
+      "expected_sha256": "1de2df3f65041929ab61c709a2c4ab34a27b155a3adcbee84e5e6c11b579c407",
+      "name": "src/wdm_transform/benchmarking.py",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/benchmarking.py",
+      "sha256": "1de2df3f65041929ab61c709a2c4ab34a27b155a3adcbee84e5e6c11b579c407"
+    },
+    {
+      "expected_sha256": "412534bd6fe8e7c8afc4e92d638c0bd545b2e24fd679035fa1469f037ee6af4a",
+      "name": "src/wdm_transform/benchmarking_gaussian.py",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/benchmarking_gaussian.py",
+      "sha256": "412534bd6fe8e7c8afc4e92d638c0bd545b2e24fd679035fa1469f037ee6af4a"
+    },
+    {
+      "expected_sha256": "08d32c6d19625f56f5b24e0e3ad90841513366c61270ead621406751c8e8820a",
+      "name": "src/wdm_transform/datatypes/__init__.py",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/datatypes/__init__.py",
+      "sha256": "08d32c6d19625f56f5b24e0e3ad90841513366c61270ead621406751c8e8820a"
+    },
+    {
+      "expected_sha256": "97f24d5ab785e6ae8373b23d20ed9c2c137cb1439343fec32b1cf6b817bb59ac",
+      "name": "src/wdm_transform/datatypes/series.py",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/datatypes/series.py",
+      "sha256": "97f24d5ab785e6ae8373b23d20ed9c2c137cb1439343fec32b1cf6b817bb59ac"
+    },
+    {
+      "expected_sha256": "eaad071b23fda02e8902f2d0035f3c142e101cbdf01f475bdb651935ff7252af",
+      "name": "src/wdm_transform/datatypes/wdm.py",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/datatypes/wdm.py",
+      "sha256": "eaad071b23fda02e8902f2d0035f3c142e101cbdf01f475bdb651935ff7252af"
+    },
+    {
+      "expected_sha256": "235df428ff564bdd2278565723681c429d13b416060968c2b00d13f2b1450bae",
+      "name": "src/wdm_transform/plotting.py",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/plotting.py",
+      "sha256": "235df428ff564bdd2278565723681c429d13b416060968c2b00d13f2b1450bae"
+    },
+    {
+      "expected_sha256": "9d49e054aec359003bd6b2ffb1a95a06fa785f99ae8169df1cfa5c6d7dbe2312",
+      "name": "src/wdm_transform/signal_processing.py",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/signal_processing.py",
+      "sha256": "9d49e054aec359003bd6b2ffb1a95a06fa785f99ae8169df1cfa5c6d7dbe2312"
+    },
+    {
+      "expected_sha256": "b4d3ae8f192e2f2e91b114f6f5722fb317696cc4cbe3362a92078abb6a0fa23e",
+      "name": "src/wdm_transform/transforms/__init__.py",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/transforms/__init__.py",
+      "sha256": "b4d3ae8f192e2f2e91b114f6f5722fb317696cc4cbe3362a92078abb6a0fa23e"
+    },
+    {
+      "expected_sha256": "485dd658bed4cf800121fd7c338a36c0b9fa3fe22981928d2efea5fb5b871072",
+      "name": "src/wdm_transform/transforms/_gaussian.py",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/transforms/_gaussian.py",
+      "sha256": "485dd658bed4cf800121fd7c338a36c0b9fa3fe22981928d2efea5fb5b871072"
+    },
+    {
+      "expected_sha256": "d25a3ec87087262c30b57a1052337b739e7a6e15cee74fbefd0e9882711c9b8c",
+      "name": "src/wdm_transform/transforms/_subband.py",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/transforms/_subband.py",
+      "sha256": "d25a3ec87087262c30b57a1052337b739e7a6e15cee74fbefd0e9882711c9b8c"
+    },
+    {
+      "expected_sha256": "5c00b8aba1047e9230cfff7db1d44b40b491d964e814e9482048a867dd837cb4",
+      "name": "src/wdm_transform/transforms/gaussian_subband.py",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/transforms/gaussian_subband.py",
+      "sha256": "5c00b8aba1047e9230cfff7db1d44b40b491d964e814e9482048a867dd837cb4"
+    },
+    {
+      "expected_sha256": "7b135fbdf7f8c91fe2a0a904ce58baea3266b1cd69e3022edd692d8e6489c5b5",
+      "name": "src/wdm_transform/transforms/jax_backend.py",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/transforms/jax_backend.py",
+      "sha256": "7b135fbdf7f8c91fe2a0a904ce58baea3266b1cd69e3022edd692d8e6489c5b5"
+    },
+    {
+      "expected_sha256": "94eaf5d822e2133a22d88fed918b4e7a7e9e0dec4e05e45b9da00292d9bca96b",
+      "name": "src/wdm_transform/transforms/jax_gaussian.py",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/transforms/jax_gaussian.py",
+      "sha256": "94eaf5d822e2133a22d88fed918b4e7a7e9e0dec4e05e45b9da00292d9bca96b"
+    },
+    {
+      "expected_sha256": "2afa8b15ccdaf5493d4ada75d76e7d0c94b55cab73b116b532b2a5f71f750421",
+      "name": "src/wdm_transform/transforms/jax_gaussian_subband.py",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/transforms/jax_gaussian_subband.py",
+      "sha256": "2afa8b15ccdaf5493d4ada75d76e7d0c94b55cab73b116b532b2a5f71f750421"
+    },
+    {
+      "expected_sha256": "dbca6de9853f2f3d7df9d9a78a1369585443f407ea2c3aaae5e1769f68bc2c61",
+      "name": "src/wdm_transform/transforms/jax_subband.py",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/transforms/jax_subband.py",
+      "sha256": "dbca6de9853f2f3d7df9d9a78a1369585443f407ea2c3aaae5e1769f68bc2c61"
+    },
+    {
+      "expected_sha256": "527c3639b53fcee0441603a17af781606a90cb27f7559dd6351c21dfc5e37489",
+      "name": "src/wdm_transform/transforms/xp_backend.py",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/transforms/xp_backend.py",
+      "sha256": "527c3639b53fcee0441603a17af781606a90cb27f7559dd6351c21dfc5e37489"
+    },
+    {
+      "expected_sha256": "3f30cf7bdc78a72856103e8ae11560561068ecdb56ccafc072e7b9b7177a92e9",
+      "name": "src/wdm_transform/transforms/xp_subband.py",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/transforms/xp_subband.py",
+      "sha256": "3f30cf7bdc78a72856103e8ae11560561068ecdb56ccafc072e7b9b7177a92e9"
+    },
+    {
+      "expected_sha256": "5bf0e2ef3694328bdd7491fb5787377cc949b8a21a19b376ccf930269c3c2b4f",
+      "name": "src/wdm_transform/windows.py",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/windows.py",
+      "sha256": "5bf0e2ef3694328bdd7491fb5787377cc949b8a21a19b376ccf930269c3c2b4f"
+    },
+    {
+      "expected_sha256": "5e85c47d6f1777ca56daa7d4ae5cc2faf93fdaf9c837580dccfaa9ec29a7c4b5",
+      "name": "src/wdm_transform/windows_gaussian.py",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/windows_gaussian.py",
+      "sha256": "5e85c47d6f1777ca56daa7d4ae5cc2faf93fdaf9c837580dccfaa9ec29a7c4b5"
+    },
+    {
+      "expected_sha256": "8aedd96d30426bfa78ad7b180d70e70e3971607f0057f8f67cc29a6d8f0c6ffb",
+      "name": "parity_probe.py",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wdm_bank_20261010/parity_probe.py",
+      "sha256": "8aedd96d30426bfa78ad7b180d70e70e3971607f0057f8f67cc29a6d8f0c6ffb"
+    },
+    {
+      "expected_sha256": "77eee146ab1ebc34ef63688cbc13b4a6d1624ddcb0e3d331022f0d2acddf824f",
+      "name": "likelihood_probe.py",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wdm_bayesian_20261010/likelihood_probe.py",
+      "sha256": "77eee146ab1ebc34ef63688cbc13b4a6d1624ddcb0e3d331022f0d2acddf824f"
+    },
+    {
+      "expected_sha256": "64c060bf559c4fc42734e119fa29bb6486bc76cc4fe3dd32ad517d3fb6582f7f",
+      "name": "bank_math.py",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/compressed_bank_20261010/bank_math.py",
+      "sha256": "64c060bf559c4fc42734e119fa29bb6486bc76cc4fe3dd32ad517d3fb6582f7f"
+    },
+    {
+      "expected_sha256": "5c4ec4b49ca256fa8f1253023d6ee1daeebb200d0240b155aa78d0ef22c25d9d",
+      "name": "stable producer report",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_feasibility_20261012/probe.json",
+      "sha256": "5c4ec4b49ca256fa8f1253023d6ee1daeebb200d0240b155aa78d0ef22c25d9d"
+    },
+    {
+      "expected_sha256": "b18d1cf81d0b0b9c154377afb6533dae12c2d52613d77ef0e916c157f9c4aee6",
+      "name": "stable producer manifest",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_feasibility_20261012/input_manifest.json",
+      "sha256": "b18d1cf81d0b0b9c154377afb6533dae12c2d52613d77ef0e916c157f9c4aee6"
+    },
+    {
+      "name": "localization atom output",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_feasibility_20261012/localization_atoms.npz",
+      "sha256": "4ad83c4dcbc1989d3e5ab018f932d92471653895f252d70c6acff53e0970768c"
+    },
+    {
+      "name": "plan snapshot",
+      "passed": true,
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wgd_feasibility_20261012/PLAN.md",
+      "sha256": "518c104df665dee4eccb8d1328952ae17e25810e2b3ebed00aab3b308cc7aab8"
+    }
+  ],
+  "hash_checks_passed": true,
+  "independent_amplitude_integrals": 24,
+  "limitations": [
+    "Full covariance and volume correction validate a fixed stationary-periodic Gaussian target, not actual tapered detector noise or unknown PSD adequacy.",
+    "Only Gaussian nu=.5/support16 and the declared grids were assessed; the result is not uniform over nu/support/resolution.",
+    "Gaussian finite support is close to isometric, not exactly so; retaining actual transformed covariance and log|detQ| avoids assuming exact orthogonality.",
+    "Localization uses one centered interior atom, an impulse and one520Hz tone. It demonstrates a time/frequency tradeoff, not superior burst classification, sparse scoring cost or search sensitivity.",
+    "The 300--800Hz crop here has126 independent real directions at N512. More Gaussian touched coordinates do not add noise dimensions; the separate N2048 retained band has502 directions.",
+    "Any future singular band covariance likelihood must constrain both data and decoded means to its supported range.",
+    "JAX/NumPy CPU results do not validate a CuPy/GPU implementation."
+  ],
+  "localization": [
+    {
+      "atom_output_max_error": 2.7755575615628914e-17,
+      "atom_positive_lobe_frequency_sigma_hz": 19.04901083693576,
+      "atom_time_sigma_seconds": 0.006663190818710223,
+      "excluded_impulse_edge_energy_fraction": 0.037897468368932305,
+      "impulse_interior_time_sigma_seconds": 0.006756674260377214,
+      "interpretation": "Real-atom time-energy and positive-lobe frequency width form a descriptive localization product. This combination is not the standard full-Fourier Heisenberg uncertainty ratio; impulse time widths condition on interior coefficients.",
+      "lattice_delta_f_hz": 64.0,
+      "lattice_delta_t_seconds": 0.0078125,
+      "n": 2048,
+      "name": "meyer",
+      "nf": 32,
+      "nt": 64,
+      "passed": true,
+      "positive_lobe_localization_product": 1.595014162279518,
+      "report_max_error": 2.6020852139652106e-18,
+      "tone_channel_frequency_sigma_hz": 8.0
+    },
+    {
+      "atom_output_max_error": 0.0,
+      "atom_positive_lobe_frequency_sigma_hz": 25.831814815626004,
+      "atom_time_sigma_seconds": 0.003153297707379098,
+      "excluded_impulse_edge_energy_fraction": 0.057725408899811204,
+      "impulse_interior_time_sigma_seconds": 0.0022677787376940923,
+      "interpretation": "Real-atom time-energy and positive-lobe frequency width form a descriptive localization product. This combination is not the standard full-Fourier Heisenberg uncertainty ratio; impulse time widths condition on interior coefficients.",
+      "lattice_delta_f_hz": 64.0,
+      "lattice_delta_t_seconds": 0.0078125,
+      "n": 2048,
+      "name": "gaussian",
+      "nf": 32,
+      "nt": 64,
+      "passed": true,
+      "positive_lobe_localization_product": 1.0235987755469576,
+      "report_max_error": 3.552713678800501e-15,
+      "tone_channel_frequency_sigma_hz": 20.395928695300963
+    }
+  ],
+  "passed": true,
+  "replay_source": "from pathlib import Path\nimport json,hashlib,sys,subprocess\nimport numpy as np\nimport jax,jax.numpy as jnp\nfrom scipy.linalg import cho_factor,cho_solve\nfrom scipy.special import logsumexp\nfrom scipy.integrate import quad\nimport wdm_transform\nfrom wdm_transform import TimeSeries,WDM\nfrom wdm_transform.transforms import from_freq_to_wdm_subband,from_wdm_to_freq_subband\n\nBASE=Path('/Users/avi/Documents/projects/starccato_jax/starccato_lvk')\nSRC=Path('/Users/avi/Documents/projects/wdm/wdm_transform')\nOUT=BASE/'out_wgd_feasibility_20261012'\njax.config.update('jax_enable_x64',True)\ndef sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()\ndef read(p):return json.loads(Path(p).read_text(),parse_constant=lambda x:(_ for _ in ()).throw(ValueError(x)))\ndef coefficients(x,nt,opt,backend='numpy'):\n return TimeSeries(x,dt=1/4096,backend=backend).to_wdm(nt=nt,**opt)\ndef pack(x,nt,opt,backend='numpy'):\n xp=jnp if backend=='jax' else np\n c=coefficients(x,nt,opt,backend).coeffs;n=x.shape[-1]\n return xp.concatenate([c[...,:,1:-1].reshape(c.shape[:-2]+(-1,)),xp.sqrt(2)*c[...,:nt//2,0],xp.sqrt(2)*c[...,:nt//2,-1]],axis=-1)/np.sqrt(n)\ndef shift(x,offset):\n ft=np.fft.fft(x,axis=-1);ft[...,x.shape[-1]//2]=0\n return np.fft.ifft(ft*np.exp(-2j*np.pi*np.fft.fftfreq(x.shape[-1])*offset),axis=-1).real\nmanifest=read(OUT/'input_manifest.json');report=read(OUT/'probe.json')\nchecks=[]\ndef verify(name,path,expected):\n actual=sha(path);checks.append(dict(name=name,path=str(path),sha256=actual,expected_sha256=expected,passed=actual==expected))\nverify('probe source',BASE/'studies/wgd_feasibility_20261012/run.py',manifest['code_sha256'])\nverify('frozen synthetic input',OUT/'inputs.npz',manifest['input_sha256'])\nverify('input manifest',OUT/'input_manifest.json',report['input_manifest_sha256'])\nverify('source pyproject',SRC/'pyproject.toml',manifest['source_pyproject_sha256'])\nfor name,digest in manifest['source_python_sha256'].items():verify(name,SRC/name,digest)\nfor name,folder in [('parity_probe.py','wdm_bank_20261010'),('likelihood_probe.py','wdm_bayesian_20261010'),('bank_math.py','compressed_bank_20261010')]:verify(name,BASE/'studies'/folder/name,manifest['helper_hashes'][name])\nverify('stable producer report',OUT/'probe.json','5c4ec4b49ca256fa8f1253023d6ee1daeebb200d0240b155aa78d0ef22c25d9d')\nverify('stable producer manifest',OUT/'input_manifest.json','b18d1cf81d0b0b9c154377afb6533dae12c2d52613d77ef0e916c157f9c4aee6')\nchecks.append(dict(name='localization atom output',path=str(OUT/'localization_atoms.npz'),sha256=sha(OUT/'localization_atoms.npz'),passed=True))\nchecks.append(dict(name='plan snapshot',path=str(BASE/'studies/wgd_feasibility_20261012/PLAN.md'),sha256=sha(BASE/'studies/wgd_feasibility_20261012/PLAN.md'),passed=True))\nsource_commit=subprocess.check_output(['git','-C',str(SRC),'rev-parse','HEAD'],text=True).strip()\nsource_status=subprocess.check_output(['git','-C',str(SRC),'status','--short'],text=True).strip()\nsource_state_match=source_commit==manifest['source_commit'] and source_status==manifest['source_status_before']\n\nfull=[];local=[];subbands=[]\nwith np.load(OUT/'inputs.npz') as saved:\n n=512;nt=16;normal=n*np.log(2*np.pi)\n white_draw_error=np.max(abs(saved['white_draw']-np.random.default_rng(manifest['seed']).normal(size=n)))\n for control in report['full_controls']:\n  name=control['name'];opt=control['options']\n  # Independently form NumPy operator with unique-edge packing, then obtain\n  # volume from QR (rather than the producer's JAX operator + SVD volume).\n  Q=np.asarray(pack(np.eye(n),nt,opt)).T\n  _,qr=np.linalg.qr(Q);logvolume=np.log(abs(qr.diagonal())).sum()\n  gram=Q@Q.T;s=np.linalg.svd(Q,compute_uv=False)\n  rng=np.random.default_rng(manifest['seed']+1);signals=np.stack([rng.normal(size=n),np.ones(n)*.2,(-1.)**np.arange(n)*.3])\n  obj=coefficients(signals,nt,opt);raw=np.asarray(obj.coeffs);recovered=np.asarray(obj.to_time_series().data)\n  jraw=np.asarray(coefficients(signals,nt,opt,'jax').coeffs)\n  duplicate=max(np.max(abs(raw[:,:nt//2,0]-raw[:,nt//2:,0])),np.max(abs(raw[:,:nt//2,-1]-raw[:,nt//2:,-1])))\n  record=dict(name=name,options=opt,n=n,nt=nt,independent_coordinates=Q.shape[0],raw_stored_coordinates=int(np.prod(raw.shape[-2:])),rank=int(np.linalg.matrix_rank(Q)),orthogonality_max_error=float(np.max(abs(gram-np.eye(n)))),singular_value_range=[float(s.min()),float(s.max())],QR_log_absdet=float(logvolume),QR_volume_report_error=float(abs(logvolume-control['log_absdet_actual_operator'])),inverse_roundtrip_relative_error=float(np.linalg.norm(recovered-signals)/np.linalg.norm(signals)),numpy_JAX_forward_relative_error=float(np.linalg.norm(raw-jraw)/np.linalg.norm(raw)),edge_duplicate_max_error=float(duplicate),covariance_cases=[])\n  for observed in control['covariance_cases']:\n   family=observed['spectrum'];lam=saved[family+'_variance'];eigen=np.r_[lam,lam[-2:0:-1]]\n   data=saved[family+'_data'];bank=shift(saved[family+'_bank'],.371)\n   frequency=np.fft.rfftfreq(n,1/4096);expected=.2+1.5/(1+(frequency/180)**2)+.35*(frequency/frequency[-1])**2\n   if family=='sharp_feature':expected+=18*np.exp(-.5*((frequency-480)/18)**2)\n   source_error=max(np.max(abs(lam-expected)),np.max(abs(data-np.fft.ifft(np.fft.fft(saved['white_draw'])*np.sqrt(eigen)).real-1.7*bank[2])))\n   # Ct via spectral multiplier on identity rows, not circulant row indexing.\n   Ct=np.fft.ifft(np.fft.fft(np.eye(n),axis=1)*eigen,axis=1).real\n   Cw=Q@Ct@Q.T;chol=cho_factor(Cw,lower=True);diag=np.diag(Cw)\n   wd=np.asarray(pack(data,nt,opt))[0];wh=np.asarray(pack(bank,nt,opt))\n   dd=float(wd@cho_solve(chol,wd));ddF=float(np.sum(abs(np.fft.fft(data))**2/eigen)/n)\n   ldW=2*np.log(np.diag(chol[0])).sum();ldF=np.log(eigen).sum()\n   logL=-.5*(normal+ldW+dd)+logvolume;logF=-.5*(normal+ldF+ddF)\n   fd=np.fft.fft(data);fh=np.fft.fft(bank,axis=1)\n   bF=np.real(np.sum(fh.conj()*fd/eigen,axis=1))/n;qF=np.sum(abs(fh)**2/eigen,axis=1)/n\n   b=wh@cho_solve(chol,wd);q=np.sum(wh*cho_solve(chol,wh.T).T,axis=1)\n   individual=-.5*np.log1p(q)+b*b/(2*(1+q));bf=logsumexp(individual)-np.log(len(bank))\n   reference=-.5*np.log1p(qF)+bF*bF/(2*(1+qF));bfF=logsumexp(reference)-np.log(len(bank))\n   posterior_mean=b/(1+q);posterior_var=1/(1+q)\n   posterr=max(np.max(abs(posterior_mean-bF/(1+qF))),np.max(abs(posterior_var-1/(1+qF))))\n   probs=np.exp(individual-logsumexp(individual));mixedmean=probs@posterior_mean;mixedvar=probs@(posterior_var+posterior_mean**2)-mixedmean**2\n   amp_errors=[]\n   for bi,qi,li in zip(b,q,individual,strict=True):\n    integral=quad(lambda a:np.exp(a*bi-.5*a*a*(1+qi)-li)/np.sqrt(2*np.pi),-np.inf,np.inf,epsabs=1e-11,epsrel=1e-11)[0]\n    amp_errors.append(abs(np.log(integral)))\n   diagL=-.5*(normal+np.log(diag).sum()+np.sum(wd*wd/diag))+logvolume\n   bd=wh@(wd/diag);qd=np.sum(wh*wh/diag,axis=1)\n   diagBF=logsumexp(-.5*np.log1p(qd)+bd*bd/(2*(1+qd)))-np.log(len(bank))\n   correlation=Cw/np.sqrt(diag[:,None]*diag[None,:])\n   grad_dense=-Q.T@cho_solve(chol,wd);gradF=-np.fft.ifft(np.fft.fft(data)/eigen).real\n   hf=np.fft.fft(saved[family+'_bank'][2]);hf[n//2]=0;freq=np.fft.fftfreq(n,1/4096);theta=np.array([.9,.713/4096])\n   h=np.fft.ifft(hf*np.exp(-2j*np.pi*freq*theta[1])).real;dh=np.fft.ifft(hf*np.exp(-2j*np.pi*freq*theta[1])*(-2j*np.pi*freq)).real;residual=data-theta[0]*h\n   native_solve=np.fft.ifft(np.fft.fft(residual)/eigen).real;grad_theta=np.array([h@native_solve,theta[0]*(dh@native_solve)])\n   jchol=jnp.asarray(np.linalg.cholesky(Cw))\n   def native_jax_target(parameters):\n    shifted=jnp.fft.ifft(jnp.asarray(hf)*jnp.exp(-2j*jnp.pi*jnp.asarray(freq)*parameters[1])).real\n    w=pack(jnp.asarray(data)-parameters[0]*shifted,nt,opt,'jax')[0]\n    y=jax.scipy.linalg.solve_triangular(jchol,w,lower=True)\n    return -.5*(normal+ldW+jnp.dot(y,y))+logvolume\n   theta_jax=np.asarray(jax.grad(native_jax_target)(jnp.asarray(theta)))\n   comparisons=[abs(logL-observed['normalized_loglike_original_measure']),abs(logF-observed['fourier_loglike']),abs(bf-observed['bank_log_bayes_factor']),abs(bfF-observed['fourier_bank_log_bayes_factor']),abs((diagL-logF)-observed['diagonal_exact_marginal_loglike_error']),abs((diagBF-bfF)-observed['diagonal_exact_marginal_bank_logbf_error'])]\n   c=dict(spectrum=family,source_and_injection_replay_max_error=float(source_error),full_covariance_original_density_error=float(logL-logF),determinant_relation_error=float(ldW-ldF-2*logvolume),full_covariance_BF_error=float(bf-bfF),conditional_amplitude_posterior_max_error=float(posterr),amplitude_prior_quadrature_max_error=float(max(amp_errors)),scalar_report_max_error=float(max(comparisons)),analytic_data_gradient_max_error=float(np.max(abs(grad_dense-gradF))),native_JAX_amplitude_delay_gradient_max_error=float(np.max(abs(theta_jax-grad_theta))),maximum_offdiagonal_correlation=float(np.max(abs(correlation-np.eye(n)))),diagonal_exact_marginal_loglike_error=float(diagL-logF),diagonal_exact_marginal_bank_logBF_error=float(diagBF-bfF),bank_logBF=float(bf),template_posterior_probabilities=probs.tolist(),amplitude_mixture_mean=float(mixedmean),amplitude_mixture_variance=float(mixedvar))\n   c['passed']=bool(max(comparisons)<1e-8 and abs(logL-logF)<1e-8 and abs(bf-bfF)<1e-8 and source_error<1e-10 and posterr<1e-8 and max(amp_errors)<1e-8 and c['native_JAX_amplitude_delay_gradient_max_error']<1e-7)\n   record['covariance_cases'].append(c)\n  record['passed']=bool(record['rank']==n and record['orthogonality_max_error']<1e-10 and record['inverse_roundtrip_relative_error']<1e-10 and record['numpy_JAX_forward_relative_error']<1e-10 and all(c['passed'] for c in record['covariance_cases']))\n  full.append(record)\n\n# Matched grid localization is independently reproduced with NumPy; this tests\n# width descriptors only and does not establish statistical/search optimality.\nfor observed in report['localization']:\n opt=observed['options'];n=observed['n'];nt=observed['nt'];nf=n//nt;dt=1/4096;period=n*dt;time=np.arange(n)*dt\n raw=np.zeros((nt,nf+1));raw[nt//2,8]=np.sqrt(n)\n atom=np.asarray(WDM(raw,dt=dt,backend='numpy',**opt).to_time_series().data)[0]\n displacement=(time-period/2+period/2)%period-period/2\n power=abs(np.fft.rfft(atom))**2;weights=np.full(len(power),2.);weights[[0,-1]]=1.;power*=weights\n freq=np.fft.rfftfreq(n,dt);carrier=8/(2*nf*dt)\n sigmat=np.sqrt(np.sum(atom*atom*displacement*displacement)/np.sum(atom*atom));sigmaf=np.sqrt(np.sum(power*(freq-carrier)**2)/power.sum())\n impulse=np.zeros(n);impulse[n//2]=1;icoeff=np.asarray(coefficients(impulse,nt,opt).coeffs)[0]\n tone=np.cos(2*np.pi*520*time);tcoeff=np.asarray(coefficients(tone,nt,opt).coeffs)[0]\n interior=np.sum(icoeff[:,1:-1]**2,axis=1);centers=np.arange(nt)*nf*dt;distance=(centers-period/2+period/2)%period-period/2\n impulse_sigma=np.sqrt(np.sum(interior*distance**2)/interior.sum());channel=np.sum(tcoeff*tcoeff,axis=0);chfreq=np.arange(nf+1)/(2*nf*dt)\n tone_sigma=np.sqrt(np.sum(channel*(chfreq-520)**2)/channel.sum());edge_fraction=np.sum(icoeff[:,[0,-1]]**2)/np.sum(icoeff*icoeff)\n differences=[abs(sigmat-observed['atom_time_sigma_seconds']),abs(sigmaf-observed['atom_frequency_sigma_hz']),abs(impulse_sigma-observed['impulse_interior_time_sigma_seconds']),abs(tone_sigma-observed['tone_channel_frequency_sigma_hz'])]\n with np.load(OUT/'localization_atoms.npz') as a:atom_error=np.max(abs(a[observed['name']]-atom))\n local.append(dict(name=observed['name'],n=n,nt=nt,nf=nf,lattice_delta_t_seconds=nf*dt,lattice_delta_f_hz=1/(2*nf*dt),atom_time_sigma_seconds=float(sigmat),atom_positive_lobe_frequency_sigma_hz=float(sigmaf),impulse_interior_time_sigma_seconds=float(impulse_sigma),tone_channel_frequency_sigma_hz=float(tone_sigma),excluded_impulse_edge_energy_fraction=float(edge_fraction),positive_lobe_localization_product=float(4*np.pi*sigmat*sigmaf),report_max_error=float(max(differences)),atom_output_max_error=float(atom_error),interpretation='Real-atom time-energy and positive-lobe frequency width form a descriptive localization product. This combination is not the standard full-Fourier Heisenberg uncertainty ratio; impulse time widths condition on interior coefficients.',passed=bool(max(differences)<1e-9 and atom_error<1e-10)))\n\nfor observed in report['subbands']:\n n=observed['n'];nt=observed['nt'];nf=n//nt;opt=observed['options'];frequency=np.fft.rfftfreq(n,1/4096);bins=np.flatnonzero((frequency>=300)&(frequency<=800));rng=np.random.default_rng(manifest['seed']+3)\n crop=rng.normal(size=len(bins))+1j*rng.normal(size=len(bins));spectrum=np.zeros(n//2+1,complex);spectrum[bins]=crop;x=np.fft.irfft(spectrum,n=n)\n raw=np.asarray(coefficients(x,nt,opt).coeffs)[0];kwargs=dict(df=4096/n,nfreqs_fourier=n//2+1,nfreqs_wdm=nf,ntimes_wdm=nt,**opt)\n compact,mmin=from_freq_to_wdm_subband(crop,kmin=int(bins[0]),backend='numpy',**kwargs);compact=np.asarray(compact);stop=mmin+compact.shape[1]\n recovered,kout=from_wdm_to_freq_subband(compact,mmin=mmin,backend='numpy',**kwargs);padded=np.zeros(n//2+1,complex);padded[kout:kout+len(recovered)]=recovered\n phase=2*np.pi*bins[:,None]*np.arange(n)[None,:]/n\n # Interleaved cos/sin row order differs from producer's concatenation.\n basis=np.stack([np.sqrt(2/n)*np.cos(phase),np.sqrt(2/n)*np.sin(phase)],axis=1).reshape(-1,n)\n operator=np.asarray(pack(basis,nt,opt));channels=np.r_[np.tile(np.arange(1,nf),nt),np.zeros(nt//2,int),np.full(nt//2,nf)]\n active=(channels>=mmin)&(channels<stop);B=operator[:,active];sv=np.linalg.svd(B,compute_uv=False);rank=np.linalg.matrix_rank(B)\n ferror=np.max(abs(compact-raw[:,mmin:stop]));ierror=np.linalg.norm(padded-spectrum)/np.linalg.norm(spectrum)\n subbands.append(dict(name=observed['name'],n=n,nt=nt,nf=nf,positive_Fourier_bins=len(bins),independent_real_band_dimension=2*len(bins),touched_channel_start=int(mmin),touched_channel_count=compact.shape[1],redundant_touched_pixel_count=compact.size,unique_edge_packed_touched_coordinates=int(active.sum()),supported_operator_rank=int(rank),constrained_touched_directions=int(active.sum()-rank),nonzero_singular_value_range=[float(sv.min()),float(sv.max())],native_basis_orthogonality_max_error=float(np.max(abs(basis@basis.T-np.eye(len(basis))))),compact_full_forward_max_error=float(ferror),compact_inverse_relative_error=float(ierror),passed=bool(ferror<1e-10 and ierror<1e-10 and rank==2*len(bins) and rank==observed['white_band_operator_rank'] and active.sum()==observed['independent_edge_packed_touched_coordinate_count'])))\n\nsummary=dict(scope='Independent synthetic numerical audit only. No detector strain, source catalogue values, training, production execution or final evaluation reads.',code_basis='Fresh NumPy unique-edge packing and identity operators; Ct via full-FFT spectral multiplication, QR transform volume, direct full-FFT inner products, direct amplitude-prior quadrature, independent native JAX delay gradient, NumPy localization synthesis and interleaved band bases. No producer/helper imports.',replay_source=Path(__file__).read_text(),audit_script_sha256=sha(__file__),source_import_file=str(Path(wdm_transform.__file__).resolve()),source_commit=source_commit,source_state_match=source_state_match,hash_checks=checks,hash_checks_passed=all(c['passed'] for c in checks),synthetic_white_draw_replay_max_error=float(white_draw_error),full_controls=full,full_covariance_case_count=4,finite_bank_evidence_count=4,template_count_per_bank=6,independent_amplitude_integrals=24,localization=local,subbands=subbands,review_correction='Producer replaced the Heisenberg-ratio label with a descriptive positive-lobe product and explicitly reports edge fractions; no numerical or target change was needed.',limitations=['Full covariance and volume correction validate a fixed stationary-periodic Gaussian target, not actual tapered detector noise or unknown PSD adequacy.','Only Gaussian nu=.5/support16 and the declared grids were assessed; the result is not uniform over nu/support/resolution.','Gaussian finite support is close to isometric, not exactly so; retaining actual transformed covariance and log|detQ| avoids assuming exact orthogonality.','Localization uses one centered interior atom, an impulse and one520Hz tone. It demonstrates a time/frequency tradeoff, not superior burst classification, sparse scoring cost or search sensitivity.','The 300--800Hz crop here has126 independent real directions at N512. More Gaussian touched coordinates do not add noise dimensions; the separate N2048 retained band has502 directions.','Any future singular band covariance likelihood must constrain both data and decoded means to its supported range.','JAX/NumPy CPU results do not validate a CuPy/GPU implementation.'],passed=bool(source_state_match and all(c['passed'] for c in checks) and white_draw_error<1e-12 and all(c['passed'] for c in full+local+subbands)))\n(OUT/'independent_audit.json').write_text(json.dumps(summary,indent=2,sort_keys=True,allow_nan=False)+'\\n')\nprint(json.dumps(dict(passed=summary['passed'],hash_checks=len(checks),max_scalar_report_error=max(c['scalar_report_max_error'] for f in full for c in f['covariance_cases']),max_exact_likelihood_error=max(abs(c['full_covariance_original_density_error']) for f in full for c in f['covariance_cases']),max_exact_BF_error=max(abs(c['full_covariance_BF_error']) for f in full for c in f['covariance_cases']),max_amplitude_quadrature_error=max(c['amplitude_prior_quadrature_max_error'] for f in full for c in f['covariance_cases']),max_native_JAX_delay_gradient_error=max(c['native_JAX_amplitude_delay_gradient_max_error'] for f in full for c in f['covariance_cases']),band_ranks=[c['supported_operator_rank'] for c in subbands],audit_sha256=sha(OUT/'independent_audit.json'))))\n",
+  "review_correction": "Producer replaced the Heisenberg-ratio label with a descriptive positive-lobe product and explicitly reports edge fractions; no numerical or target change was needed.",
+  "scope": "Independent synthetic numerical audit only. No detector strain, source catalogue values, training, production execution or final evaluation reads.",
+  "source_commit": "d3dd1cc8b84d07c494099d189412367cd947c8cf",
+  "source_import_file": "/Users/avi/Documents/projects/wdm/wdm_transform/src/wdm_transform/__init__.py",
+  "source_state_match": true,
+  "subbands": [
+    {
+      "compact_full_forward_max_error": 1.3322676295501878e-15,
+      "compact_inverse_relative_error": 2.623856144813743e-16,
+      "constrained_touched_directions": 34,
+      "independent_real_band_dimension": 126,
+      "n": 512,
+      "name": "meyer",
+      "native_basis_orthogonality_max_error": 1.5472638025225712e-14,
+      "nf": 32,
+      "nonzero_singular_value_range": [
+        0.9999999999999967,
+        1.0000000000000024
+      ],
+      "nt": 16,
+      "passed": true,
+      "positive_Fourier_bins": 63,
+      "redundant_touched_pixel_count": 160,
+      "supported_operator_rank": 126,
+      "touched_channel_count": 10,
+      "touched_channel_start": 4,
+      "unique_edge_packed_touched_coordinates": 160
+    },
+    {
+      "compact_full_forward_max_error": 1.1102230246251565e-15,
+      "compact_inverse_relative_error": 3.30899229612163e-12,
+      "constrained_touched_directions": 330,
+      "independent_real_band_dimension": 126,
+      "n": 512,
+      "name": "gaussian",
+      "native_basis_orthogonality_max_error": 1.5472638025225712e-14,
+      "nf": 32,
+      "nonzero_singular_value_range": [
+        0.9999999999987714,
+        1.0000000000012286
+      ],
+      "nt": 16,
+      "passed": true,
+      "positive_Fourier_bins": 63,
+      "redundant_touched_pixel_count": 464,
+      "supported_operator_rank": 126,
+      "touched_channel_count": 29,
+      "touched_channel_start": 0,
+      "unique_edge_packed_touched_coordinates": 456
+    }
+  ],
+  "synthetic_white_draw_replay_max_error": 0.0,
+  "template_count_per_bank": 6
+}

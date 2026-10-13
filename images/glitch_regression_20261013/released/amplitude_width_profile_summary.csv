@@ -1,0 +1,8 @@
+model,count,absolute_amplitude_sigma_median,best_absolute_overlap_median,scope
+released_o2_gengli,25,9.22405563871932,0.5562261239788971,Best finite template/arrival with unrestricted signed amplitude; no prior/evidence interpretation
+released_o3_pca8,25,0.3311134341208777,0.7453650292798304,Best finite template/arrival with unrestricted signed amplitude; no prior/evidence interpretation
+new_global_original,25,2.2424340265341516,0.7374436531061365,Best finite template/arrival with unrestricted signed amplitude; no prior/evidence interpretation
+new_local_original,25,1.7049999397691076,0.7247777986813989,Best finite template/arrival with unrestricted signed amplitude; no prior/evidence interpretation
+old_grouped_pca8_reconstruction,25,0.3284846690324372,0.7357507835519613,Best finite template/arrival with unrestricted signed amplitude; no prior/evidence interpretation
+old_grouped_vae5_reconstruction,25,0.3274780940676849,0.7378984631910247,Best finite template/arrival with unrestricted signed amplitude; no prior/evidence interpretation
+signal__original,25,0.5171926610548148,0.7354234235580266,Best finite template/arrival with unrestricted signed amplitude; no prior/evidence interpretation

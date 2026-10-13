@@ -1,0 +1,69 @@
+{
+  "bank_freeze_sha256": "ee7d97b3f5dcfeaa8beb552d3681d10f7797dbcb1cba31d6a8ae47e8424f95f5",
+  "elapsed_seconds": 10.067951250006445,
+  "no_additional_or_evaluation_role_arrays_read": true,
+  "no_clean_glitch_truth_claim": true,
+  "orchestration_sha256": "5cb7327450647cda6f56bdefd7bbba64f6b19b7316f6e4d015918bd7d421b754",
+  "original_data_Bayes_factors_validated": false,
+  "reference": {
+    "bands": {
+      "primary": [
+        30,
+        1024
+      ],
+      "secondary": [
+        300,
+        800
+      ]
+    },
+    "df": 2.0,
+    "event_id": "H1:1242469890",
+    "fs": 4096,
+    "n": 2048,
+    "operator_definition": "sqrt(4df/PSD)/FS times cos and negative sin; untapered stationary interior real/imag Fourier observations",
+    "optional_primary_operator_float32_bytes": 8159232,
+    "optional_primary_operator_float64_bytes": 16318464,
+    "optional_secondary_operator_float32_bytes": 4112384,
+    "optional_secondary_operator_float64_bytes": 8224768,
+    "physical_psd_sha256": "8bf44e0dc4691008af36fec2a48392ce74d3785478005614e594106a65538c24",
+    "real_noise_adequacy_validated": false,
+    "reference_archive_bytes": 24558708,
+    "reference_archive_sha256": "084616bc871bec242959ffd52f61a8499a57916482a5b7bff1f83202113045bd",
+    "score_context_scope": "Fixed synthetic conditional decoder arithmetic; no real-noise evidence/ranking claim",
+    "source_role": "train",
+    "stationary_periodic_noise_assumption": true,
+    "synthetic_noise_seed": 2026101342,
+    "synthetic_observation": "standardNormal white coordinates plus first original physical bank template at amplitude1"
+  },
+  "runs": [
+    {
+      "assessment_sha256": "f933913fba486b992368dc52a0109767a27ea08b8b6e54652740251c9f5fb808",
+      "augmented_checkpoint": 50,
+      "augmented_training": 194,
+      "bank": "globalPCA8",
+      "convergence_sha256": "4c5c27d7850c91338287c6368336d84873fed822be886af31691e7bfdf01530a",
+      "fit_count": 24,
+      "maximum_score_parity_error": 1.8189894035458565e-10,
+      "original_training_indices": 97,
+      "original_validation_indices": 25,
+      "pca_count": 4,
+      "weighted_metrics_sha256": "33a8e357137205a5da56bca2ff707cdbdf263e584a7d6538bb5b41b7606e3b23"
+    },
+    {
+      "assessment_sha256": "c95403b2dbe6b089fd1778aa4b9581561db1a9dbf909e0302d67120b6112954c",
+      "augmented_checkpoint": 50,
+      "augmented_training": 194,
+      "bank": "localWDGPCA8",
+      "convergence_sha256": "4bcd3c171ceb029b03f331e81ebcf42a3089811842924b1c6b5a7441d1fd1e43",
+      "fit_count": 24,
+      "maximum_score_parity_error": 6.548361852765083e-10,
+      "original_training_indices": 97,
+      "original_validation_indices": 25,
+      "pca_count": 4,
+      "weighted_metrics_sha256": "77a2e365a4de1683bcebba584617b56fa0e8d27c20f7bd1f7d917a300afb5a90"
+    }
+  ],
+  "status": "both predetermined banks completed",
+  "total_PCA_controls": 8,
+  "total_VAE_fits": 48
+}

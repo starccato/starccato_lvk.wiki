@@ -1,0 +1,486 @@
+{
+  "raw_bank_comparison": [
+    {
+      "method": "time_beta0_d8_s0",
+      "role": "train",
+      "source": "Original event norm times new shape estimate; raw original fits remain separate",
+      "teacher_norm_times_prediction_raw_relative_residual_median": 0.05767612789582008
+    },
+    {
+      "method": "time_beta0_d8_s0",
+      "role": "checkpoint",
+      "source": "Original event norm times new shape estimate; raw original fits remain separate",
+      "teacher_norm_times_prediction_raw_relative_residual_median": 0.17926352155415554
+    },
+    {
+      "method": "time_beta1_d8_s0",
+      "role": "train",
+      "source": "Original event norm times new shape estimate; raw original fits remain separate",
+      "teacher_norm_times_prediction_raw_relative_residual_median": 0.06788329672141534
+    },
+    {
+      "method": "time_beta1_d8_s0",
+      "role": "checkpoint",
+      "source": "Original event norm times new shape estimate; raw original fits remain separate",
+      "teacher_norm_times_prediction_raw_relative_residual_median": 0.1651876960245458
+    },
+    {
+      "method": "time_beta0_d8_s1",
+      "role": "train",
+      "source": "Original event norm times new shape estimate; raw original fits remain separate",
+      "teacher_norm_times_prediction_raw_relative_residual_median": 0.15352411815764605
+    },
+    {
+      "method": "time_beta0_d8_s1",
+      "role": "checkpoint",
+      "source": "Original event norm times new shape estimate; raw original fits remain separate",
+      "teacher_norm_times_prediction_raw_relative_residual_median": 0.20219237863877035
+    },
+    {
+      "method": "time_beta1_d8_s1",
+      "role": "train",
+      "source": "Original event norm times new shape estimate; raw original fits remain separate",
+      "teacher_norm_times_prediction_raw_relative_residual_median": 0.05255230880768976
+    },
+    {
+      "method": "time_beta1_d8_s1",
+      "role": "checkpoint",
+      "source": "Original event norm times new shape estimate; raw original fits remain separate",
+      "teacher_norm_times_prediction_raw_relative_residual_median": 0.14569040294150548
+    },
+    {
+      "method": "meyer_beta0_d8_s0",
+      "role": "train",
+      "source": "Original event norm times new shape estimate; raw original fits remain separate",
+      "teacher_norm_times_prediction_raw_relative_residual_median": 0.05788583828692061
+    },
+    {
+      "method": "meyer_beta0_d8_s0",
+      "role": "checkpoint",
+      "source": "Original event norm times new shape estimate; raw original fits remain separate",
+      "teacher_norm_times_prediction_raw_relative_residual_median": 0.20051882196320442
+    },
+    {
+      "method": "meyer_beta1_d8_s0",
+      "role": "train",
+      "source": "Original event norm times new shape estimate; raw original fits remain separate",
+      "teacher_norm_times_prediction_raw_relative_residual_median": 0.05085468757573124
+    },
+    {
+      "method": "meyer_beta1_d8_s0",
+      "role": "checkpoint",
+      "source": "Original event norm times new shape estimate; raw original fits remain separate",
+      "teacher_norm_times_prediction_raw_relative_residual_median": 0.15158442796178873
+    },
+    {
+      "method": "meyer_beta0_d8_s1",
+      "role": "train",
+      "source": "Original event norm times new shape estimate; raw original fits remain separate",
+      "teacher_norm_times_prediction_raw_relative_residual_median": 0.07756690443796864
+    },
+    {
+      "method": "meyer_beta0_d8_s1",
+      "role": "checkpoint",
+      "source": "Original event norm times new shape estimate; raw original fits remain separate",
+      "teacher_norm_times_prediction_raw_relative_residual_median": 0.17432283844862648
+    },
+    {
+      "method": "meyer_beta1_d8_s1",
+      "role": "train",
+      "source": "Original event norm times new shape estimate; raw original fits remain separate",
+      "teacher_norm_times_prediction_raw_relative_residual_median": 0.05808141830805
+    },
+    {
+      "method": "meyer_beta1_d8_s1",
+      "role": "checkpoint",
+      "source": "Original event norm times new shape estimate; raw original fits remain separate",
+      "teacher_norm_times_prediction_raw_relative_residual_median": 0.16143025016980148
+    },
+    {
+      "method": "gaussian_beta0_d8_s0",
+      "role": "train",
+      "source": "Original event norm times new shape estimate; raw original fits remain separate",
+      "teacher_norm_times_prediction_raw_relative_residual_median": 0.06859638806044875
+    },
+    {
+      "method": "gaussian_beta0_d8_s0",
+      "role": "checkpoint",
+      "source": "Original event norm times new shape estimate; raw original fits remain separate",
+      "teacher_norm_times_prediction_raw_relative_residual_median": 0.1765854784444636
+    },
+    {
+      "method": "gaussian_beta1_d8_s0",
+      "role": "train",
+      "source": "Original event norm times new shape estimate; raw original fits remain separate",
+      "teacher_norm_times_prediction_raw_relative_residual_median": 0.05556941028839502
+    },
+    {
+      "method": "gaussian_beta1_d8_s0",
+      "role": "checkpoint",
+      "source": "Original event norm times new shape estimate; raw original fits remain separate",
+      "teacher_norm_times_prediction_raw_relative_residual_median": 0.18294603745091131
+    },
+    {
+      "method": "gaussian_beta0_d8_s1",
+      "role": "train",
+      "source": "Original event norm times new shape estimate; raw original fits remain separate",
+      "teacher_norm_times_prediction_raw_relative_residual_median": 0.0894955431895987
+    },
+    {
+      "method": "gaussian_beta0_d8_s1",
+      "role": "checkpoint",
+      "source": "Original event norm times new shape estimate; raw original fits remain separate",
+      "teacher_norm_times_prediction_raw_relative_residual_median": 0.19511395996297987
+    },
+    {
+      "method": "gaussian_beta1_d8_s1",
+      "role": "train",
+      "source": "Original event norm times new shape estimate; raw original fits remain separate",
+      "teacher_norm_times_prediction_raw_relative_residual_median": 0.06381762272115936
+    },
+    {
+      "method": "gaussian_beta1_d8_s1",
+      "role": "checkpoint",
+      "source": "Original event norm times new shape estimate; raw original fits remain separate",
+      "teacher_norm_times_prediction_raw_relative_residual_median": 0.16282643388524895
+    },
+    {
+      "method": "pca4",
+      "role": "train",
+      "source": "Original event norm times new shape estimate; raw original fits remain separate",
+      "teacher_norm_times_prediction_raw_relative_residual_median": 0.34324800207541617
+    },
+    {
+      "method": "pca4",
+      "role": "checkpoint",
+      "source": "Original event norm times new shape estimate; raw original fits remain separate",
+      "teacher_norm_times_prediction_raw_relative_residual_median": 0.3400018341467029
+    },
+    {
+      "method": "pca8",
+      "role": "train",
+      "source": "Original event norm times new shape estimate; raw original fits remain separate",
+      "teacher_norm_times_prediction_raw_relative_residual_median": 0.13355357022941683
+    },
+    {
+      "method": "pca8",
+      "role": "checkpoint",
+      "source": "Original event norm times new shape estimate; raw original fits remain separate",
+      "teacher_norm_times_prediction_raw_relative_residual_median": 0.15134038018970597
+    },
+    {
+      "method": "pca16",
+      "role": "train",
+      "source": "Original event norm times new shape estimate; raw original fits remain separate",
+      "teacher_norm_times_prediction_raw_relative_residual_median": 0.03453609117232409
+    },
+    {
+      "method": "pca16",
+      "role": "checkpoint",
+      "source": "Original event norm times new shape estimate; raw original fits remain separate",
+      "teacher_norm_times_prediction_raw_relative_residual_median": 0.06296356823045494
+    },
+    {
+      "method": "pca32",
+      "role": "train",
+      "source": "Original event norm times new shape estimate; raw original fits remain separate",
+      "teacher_norm_times_prediction_raw_relative_residual_median": 0.008871928002422905
+    },
+    {
+      "method": "pca32",
+      "role": "checkpoint",
+      "source": "Original event norm times new shape estimate; raw original fits remain separate",
+      "teacher_norm_times_prediction_raw_relative_residual_median": 0.022339215613925913
+    }
+  ],
+  "rows": [
+    {
+      "method": "time_beta0_d8_s0",
+      "predicted_hRSS_max": 1.021456633203842,
+      "predicted_hRSS_median": 0.9401474266010414,
+      "predicted_hRSS_min": 0.8044452056858562,
+      "role": "train",
+      "surrogate_renormalized": false,
+      "teacher_hRSS": 1.0
+    },
+    {
+      "method": "time_beta0_d8_s0",
+      "predicted_hRSS_max": 1.0155199337371408,
+      "predicted_hRSS_median": 0.9047349452008823,
+      "predicted_hRSS_min": 0.7718845617369051,
+      "role": "checkpoint",
+      "surrogate_renormalized": false,
+      "teacher_hRSS": 1.0
+    },
+    {
+      "method": "time_beta1_d8_s0",
+      "predicted_hRSS_max": 1.0381891230110023,
+      "predicted_hRSS_median": 0.9420122892743987,
+      "predicted_hRSS_min": 0.7828225619927041,
+      "role": "train",
+      "surrogate_renormalized": false,
+      "teacher_hRSS": 1.0
+    },
+    {
+      "method": "time_beta1_d8_s0",
+      "predicted_hRSS_max": 1.0040058238266383,
+      "predicted_hRSS_median": 0.9186717051864453,
+      "predicted_hRSS_min": 0.7991641680500612,
+      "role": "checkpoint",
+      "surrogate_renormalized": false,
+      "teacher_hRSS": 1.0
+    },
+    {
+      "method": "time_beta0_d8_s1",
+      "predicted_hRSS_max": 1.0328650451536499,
+      "predicted_hRSS_median": 0.8739834979910264,
+      "predicted_hRSS_min": 0.6478564207387628,
+      "role": "train",
+      "surrogate_renormalized": false,
+      "teacher_hRSS": 1.0
+    },
+    {
+      "method": "time_beta0_d8_s1",
+      "predicted_hRSS_max": 0.9879231505828541,
+      "predicted_hRSS_median": 0.8733871622647671,
+      "predicted_hRSS_min": 0.727595553632483,
+      "role": "checkpoint",
+      "surrogate_renormalized": false,
+      "teacher_hRSS": 1.0
+    },
+    {
+      "method": "time_beta1_d8_s1",
+      "predicted_hRSS_max": 1.023040352790583,
+      "predicted_hRSS_median": 0.9510385643032792,
+      "predicted_hRSS_min": 0.7849976200940488,
+      "role": "train",
+      "surrogate_renormalized": false,
+      "teacher_hRSS": 1.0
+    },
+    {
+      "method": "time_beta1_d8_s1",
+      "predicted_hRSS_max": 1.0192551377652899,
+      "predicted_hRSS_median": 0.9289690200242066,
+      "predicted_hRSS_min": 0.8261044306384505,
+      "role": "checkpoint",
+      "surrogate_renormalized": false,
+      "teacher_hRSS": 1.0
+    },
+    {
+      "method": "meyer_beta0_d8_s0",
+      "predicted_hRSS_max": 1.0134593796103921,
+      "predicted_hRSS_median": 0.9402962891755542,
+      "predicted_hRSS_min": 0.719055306296728,
+      "role": "train",
+      "surrogate_renormalized": false,
+      "teacher_hRSS": 1.0
+    },
+    {
+      "method": "meyer_beta0_d8_s0",
+      "predicted_hRSS_max": 0.9969604244917849,
+      "predicted_hRSS_median": 0.9573656205285238,
+      "predicted_hRSS_min": 0.7331132614904883,
+      "role": "checkpoint",
+      "surrogate_renormalized": false,
+      "teacher_hRSS": 1.0
+    },
+    {
+      "method": "meyer_beta1_d8_s0",
+      "predicted_hRSS_max": 1.0075597453247094,
+      "predicted_hRSS_median": 0.9441032225221274,
+      "predicted_hRSS_min": 0.7389810100346956,
+      "role": "train",
+      "surrogate_renormalized": false,
+      "teacher_hRSS": 1.0
+    },
+    {
+      "method": "meyer_beta1_d8_s0",
+      "predicted_hRSS_max": 1.0406116076780092,
+      "predicted_hRSS_median": 0.9519249002427348,
+      "predicted_hRSS_min": 0.7766948702636474,
+      "role": "checkpoint",
+      "surrogate_renormalized": false,
+      "teacher_hRSS": 1.0
+    },
+    {
+      "method": "meyer_beta0_d8_s1",
+      "predicted_hRSS_max": 0.9954237557077068,
+      "predicted_hRSS_median": 0.920432775923563,
+      "predicted_hRSS_min": 0.7011493392567569,
+      "role": "train",
+      "surrogate_renormalized": false,
+      "teacher_hRSS": 1.0
+    },
+    {
+      "method": "meyer_beta0_d8_s1",
+      "predicted_hRSS_max": 1.04660210528029,
+      "predicted_hRSS_median": 0.9151494826397182,
+      "predicted_hRSS_min": 0.6973308589294981,
+      "role": "checkpoint",
+      "surrogate_renormalized": false,
+      "teacher_hRSS": 1.0
+    },
+    {
+      "method": "meyer_beta1_d8_s1",
+      "predicted_hRSS_max": 1.0119866393164103,
+      "predicted_hRSS_median": 0.9374454642882128,
+      "predicted_hRSS_min": 0.7232261356684434,
+      "role": "train",
+      "surrogate_renormalized": false,
+      "teacher_hRSS": 1.0
+    },
+    {
+      "method": "meyer_beta1_d8_s1",
+      "predicted_hRSS_max": 1.0303629035001962,
+      "predicted_hRSS_median": 0.9373360425706383,
+      "predicted_hRSS_min": 0.6819011180315258,
+      "role": "checkpoint",
+      "surrogate_renormalized": false,
+      "teacher_hRSS": 1.0
+    },
+    {
+      "method": "gaussian_beta0_d8_s0",
+      "predicted_hRSS_max": 1.0230726186530434,
+      "predicted_hRSS_median": 0.9139471634245637,
+      "predicted_hRSS_min": 0.6867221638269381,
+      "role": "train",
+      "surrogate_renormalized": false,
+      "teacher_hRSS": 1.0
+    },
+    {
+      "method": "gaussian_beta0_d8_s0",
+      "predicted_hRSS_max": 1.0502998631558191,
+      "predicted_hRSS_median": 0.9226460027074225,
+      "predicted_hRSS_min": 0.7117812282028285,
+      "role": "checkpoint",
+      "surrogate_renormalized": false,
+      "teacher_hRSS": 1.0
+    },
+    {
+      "method": "gaussian_beta1_d8_s0",
+      "predicted_hRSS_max": 1.0381968941652897,
+      "predicted_hRSS_median": 0.9475168050974071,
+      "predicted_hRSS_min": 0.7214070703395784,
+      "role": "train",
+      "surrogate_renormalized": false,
+      "teacher_hRSS": 1.0
+    },
+    {
+      "method": "gaussian_beta1_d8_s0",
+      "predicted_hRSS_max": 0.9968849468219553,
+      "predicted_hRSS_median": 0.9458722197694491,
+      "predicted_hRSS_min": 0.8052181149357094,
+      "role": "checkpoint",
+      "surrogate_renormalized": false,
+      "teacher_hRSS": 1.0
+    },
+    {
+      "method": "gaussian_beta0_d8_s1",
+      "predicted_hRSS_max": 1.0256579437104854,
+      "predicted_hRSS_median": 0.9126579779922565,
+      "predicted_hRSS_min": 0.6841483580145582,
+      "role": "train",
+      "surrogate_renormalized": false,
+      "teacher_hRSS": 1.0
+    },
+    {
+      "method": "gaussian_beta0_d8_s1",
+      "predicted_hRSS_max": 1.0183368504591297,
+      "predicted_hRSS_median": 0.9095091479666182,
+      "predicted_hRSS_min": 0.8182771098077899,
+      "role": "checkpoint",
+      "surrogate_renormalized": false,
+      "teacher_hRSS": 1.0
+    },
+    {
+      "method": "gaussian_beta1_d8_s1",
+      "predicted_hRSS_max": 1.0278505179406652,
+      "predicted_hRSS_median": 0.9280335629090292,
+      "predicted_hRSS_min": 0.7133526195793841,
+      "role": "train",
+      "surrogate_renormalized": false,
+      "teacher_hRSS": 1.0
+    },
+    {
+      "method": "gaussian_beta1_d8_s1",
+      "predicted_hRSS_max": 1.008347853666891,
+      "predicted_hRSS_median": 0.9204438596236864,
+      "predicted_hRSS_min": 0.8004840966386447,
+      "role": "checkpoint",
+      "surrogate_renormalized": false,
+      "teacher_hRSS": 1.0
+    },
+    {
+      "method": "pca4",
+      "predicted_hRSS_max": 0.988872949595102,
+      "predicted_hRSS_median": 0.8104023393930194,
+      "predicted_hRSS_min": 0.15393739884057267,
+      "role": "train",
+      "surrogate_renormalized": false,
+      "teacher_hRSS": 1.0
+    },
+    {
+      "method": "pca4",
+      "predicted_hRSS_max": 0.9593795500250634,
+      "predicted_hRSS_median": 0.8124027184018506,
+      "predicted_hRSS_min": 0.19122220223116862,
+      "role": "checkpoint",
+      "surrogate_renormalized": false,
+      "teacher_hRSS": 1.0
+    },
+    {
+      "method": "pca8",
+      "predicted_hRSS_max": 0.9935103390811606,
+      "predicted_hRSS_median": 0.9308310230423628,
+      "predicted_hRSS_min": 0.4533774452696407,
+      "role": "train",
+      "surrogate_renormalized": false,
+      "teacher_hRSS": 1.0
+    },
+    {
+      "method": "pca8",
+      "predicted_hRSS_max": 0.9814800800498408,
+      "predicted_hRSS_median": 0.9212272144838277,
+      "predicted_hRSS_min": 0.27986792048240305,
+      "role": "checkpoint",
+      "surrogate_renormalized": false,
+      "teacher_hRSS": 1.0
+    },
+    {
+      "method": "pca16",
+      "predicted_hRSS_max": 0.9987321787424397,
+      "predicted_hRSS_median": 0.9825802126091813,
+      "predicted_hRSS_min": 0.777112538122543,
+      "role": "train",
+      "surrogate_renormalized": false,
+      "teacher_hRSS": 1.0
+    },
+    {
+      "method": "pca16",
+      "predicted_hRSS_max": 0.9978881510523485,
+      "predicted_hRSS_median": 0.9680064081142761,
+      "predicted_hRSS_min": 0.7995567988999132,
+      "role": "checkpoint",
+      "surrogate_renormalized": false,
+      "teacher_hRSS": 1.0
+    },
+    {
+      "method": "pca32",
+      "predicted_hRSS_max": 0.9997289874659318,
+      "predicted_hRSS_median": 0.9955541506552554,
+      "predicted_hRSS_min": 0.9732869012310386,
+      "role": "train",
+      "surrogate_renormalized": false,
+      "teacher_hRSS": 1.0
+    },
+    {
+      "method": "pca32",
+      "predicted_hRSS_max": 0.9990901810545937,
+      "predicted_hRSS_median": 0.988767280619442,
+      "predicted_hRSS_min": 0.9133760404858988,
+      "role": "checkpoint",
+      "surrogate_renormalized": false,
+      "teacher_hRSS": 1.0
+    }
+  ]
+}

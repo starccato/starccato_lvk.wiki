@@ -1,0 +1,51 @@
+{
+  "scores.csv": {
+    "rows": 65310,
+    "identities_and_categorical_fields_equal": true,
+    "numeric_max_absolute_changes": {
+      "logBF_wdg": 2.7284841053187847e-12,
+      "coordinate_absolute_difference": 2.7284841053187847e-12
+    },
+    "timing_fields_excluded": true,
+    "pass_1e_minus8": true
+  },
+  "joint_reference.csv": {
+    "rows": 15360,
+    "identities_and_categorical_fields_equal": true,
+    "numeric_max_absolute_changes": {},
+    "timing_fields_excluded": true,
+    "pass_1e_minus8": true
+  },
+  "noise_audit.csv": {
+    "rows": 2690,
+    "identities_and_categorical_fields_equal": true,
+    "numeric_max_absolute_changes": {
+      "wdg_coordinate_max_error": 2.6645352591003757e-15
+    },
+    "timing_fields_excluded": true,
+    "pass_1e_minus8": true
+  },
+  "prior_predictive.csv": {
+    "rows": 200,
+    "identities_and_categorical_fields_equal": true,
+    "numeric_max_absolute_changes": {},
+    "timing_fields_excluded": true,
+    "pass_1e_minus8": true
+  },
+  "acceptance.csv": {
+    "rows": 660,
+    "identities_and_categorical_fields_equal": true,
+    "numeric_max_absolute_changes": {},
+    "timing_fields_excluded": true,
+    "pass_1e_minus8": true
+  },
+  "paired_differences.csv": {
+    "rows": 486,
+    "identities_and_categorical_fields_equal": true,
+    "numeric_max_absolute_changes": {},
+    "timing_fields_excluded": true,
+    "pass_1e_minus8": true
+  },
+  "frozen_design_and_all_input_hashes_equal": true,
+  "scope": "Replay after NumPy-scalar JSON serialization fixes; no numerical/model/prior/selection changes. Absolute tolerance1e\u22128."
+}

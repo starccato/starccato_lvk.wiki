@@ -1,0 +1,279 @@
+{
+  "controls_passed": true,
+  "domain_gradient_max_error": 2.3646862246096134e-11,
+  "geometry_audit": {
+    "covariance_assumption": "Saved full-grid stationary periodic Gaussian PSD, exact mean/taper/all-source leakage, then declared retained Fourier bins; PSD adequacy remains separate",
+    "covariance_logdet": -253.33944910890042,
+    "data_dd_fourier": 516.9281619617298,
+    "data_dd_gaussian_supported": 516.9281619617307,
+    "data_dd_raw_gaussian": 516.9281619617983,
+    "data_dd_to_stationary_gaussian_expectation": 1.0297373744257565,
+    "delay_convention": "Real periodic Fourier interpolation including Nyquist cosine projection, before mean subtraction/taper/band; no source-grid rounding",
+    "dependent_gaussian_directions": 1546,
+    "embedding_isometry_max_error": 4.240042625213757e-14,
+    "finite_gaussian_gram_identity_max_error": 2.3860301445329628e-12,
+    "gaussian_coordinate_count": 2048,
+    "gaussian_metric": "Exact supported inverse B^+=(B.T B)^\u22121 B.T; raw Gaussian pixels are not independent. Actual Gaussian observations and template columns are transformed separately.",
+    "gaussian_range_rank": 502,
+    "gaussian_supported_log_volume": -1.1690648449303807e-13,
+    "measurement_log_jacobian": 2532.8946422417303,
+    "n": 2048,
+    "nf": 32,
+    "nt": 64,
+    "observed_supported_vs_fourier_white_max_error": 7.993605777301127e-15,
+    "original_weighted_density_mapping_log_jacobian": 126.6697245544501,
+    "real_noise_adequacy_validated": false,
+    "retained_fourier_complex_bins": 251,
+    "retained_real_dimension": 502,
+    "supported_left_inverse_max_error": 3.9968028886505635e-15,
+    "template_normalization": "None in geometry; caller controls source taper and physical amplitude/shape convention"
+  },
+  "gradients": {
+    "fourier": {
+      "finite_difference_max_absolute_error": 0.0001760130744514754,
+      "gradient": [
+        -0.40375957625760317,
+        11844.076408150087,
+        0.4779231283152137
+      ],
+      "independent_analytic_gradient_max_absolute_error": 2.3646862246096134e-11
+    },
+    "gaussian": {
+      "finite_difference_max_absolute_error": 0.00017601305080461316,
+      "gradient": [
+        -0.40375957625762426,
+        11844.076408150064,
+        0.47792312831523986
+      ],
+      "independent_analytic_gradient_max_absolute_error": 4.729372449219227e-11
+    }
+  },
+  "independent_analytic_gradient": [
+    -0.4037595762576096,
+    11844.076408150111,
+    0.47792312831523986
+  ],
+  "independent_finite_difference_gradient": [
+    -0.4037595772388158,
+    11844.076232137013,
+    0.4779231403517769
+  ],
+  "likelihood_rows": [
+    {
+      "amplitude": -1.4,
+      "delay": -0.007913,
+      "domain_loglike": {
+        "fourier": 1922.6953153480083,
+        "gaussian": 1922.6953153480079
+      },
+      "maximum_error": 2.2737367544323206e-13,
+      "reference_loglike": 1922.695315348008
+    },
+    {
+      "amplitude": 0.0,
+      "delay": -0.007913,
+      "domain_loglike": {
+        "fourier": 1939.79314214657,
+        "gaussian": 1939.7931421465696
+      },
+      "maximum_error": 4.547473508864641e-13,
+      "reference_loglike": 1939.79314214657
+    },
+    {
+      "amplitude": 0.9,
+      "delay": -0.007913,
+      "domain_loglike": {
+        "fourier": 1934.224602119495,
+        "gaussian": 1934.2246021194946
+      },
+      "maximum_error": 4.547473508864641e-13,
+      "reference_loglike": 1934.224602119495
+    },
+    {
+      "amplitude": 1.7,
+      "delay": -0.007913,
+      "domain_loglike": {
+        "fourier": 1918.3947886885999,
+        "gaussian": 1918.3947886885994
+      },
+      "maximum_error": 4.547473508864641e-13,
+      "reference_loglike": 1918.3947886885999
+    },
+    {
+      "amplitude": -1.4,
+      "delay": 0.003173,
+      "domain_loglike": {
+        "fourier": 1912.7796130096388,
+        "gaussian": 1912.7796130096383
+      },
+      "maximum_error": 6.821210263296962e-13,
+      "reference_loglike": 1912.779613009639
+    },
+    {
+      "amplitude": 0.0,
+      "delay": 0.003173,
+      "domain_loglike": {
+        "fourier": 1939.79314214657,
+        "gaussian": 1939.7931421465696
+      },
+      "maximum_error": 4.547473508864641e-13,
+      "reference_loglike": 1939.79314214657
+    },
+    {
+      "amplitude": 0.9,
+      "delay": 0.003173,
+      "domain_loglike": {
+        "fourier": 1940.5989823060258,
+        "gaussian": 1940.5989823060254
+      },
+      "maximum_error": 4.547473508864641e-13,
+      "reference_loglike": 1940.5989823060258
+    },
+    {
+      "amplitude": 1.7,
+      "delay": 0.003173,
+      "domain_loglike": {
+        "fourier": 1930.4352846699865,
+        "gaussian": 1930.435284669986
+      },
+      "maximum_error": 2.2737367544323206e-13,
+      "reference_loglike": 1930.4352846699862
+    },
+    {
+      "amplitude": -1.4,
+      "delay": 0.009217,
+      "domain_loglike": {
+        "fourier": 1930.0957139870052,
+        "gaussian": 1930.095713987005
+      },
+      "maximum_error": 2.2737367544323206e-13,
+      "reference_loglike": 1930.0957139870052
+    },
+    {
+      "amplitude": 0.0,
+      "delay": 0.009217,
+      "domain_loglike": {
+        "fourier": 1939.79314214657,
+        "gaussian": 1939.7931421465696
+      },
+      "maximum_error": 4.547473508864641e-13,
+      "reference_loglike": 1939.79314214657
+    },
+    {
+      "amplitude": 0.9,
+      "delay": 0.009217,
+      "domain_loglike": {
+        "fourier": 1929.4672031520927,
+        "gaussian": 1929.4672031520922
+      },
+      "maximum_error": 2.2737367544323206e-13,
+      "reference_loglike": 1929.4672031520925
+    },
+    {
+      "amplitude": 1.7,
+      "delay": 0.009217,
+      "domain_loglike": {
+        "fourier": 1909.4085907426495,
+        "gaussian": 1909.408590742649
+      },
+      "maximum_error": 4.547473508864641e-13,
+      "reference_loglike": 1909.4085907426495
+    }
+  ],
+  "maximum_normalized_likelihood_error": 6.821210263296962e-13,
+  "maximum_pca_analytic_reference_error": 4.457778590705175e-11,
+  "maximum_products_error": 5.5067062021407764e-14,
+  "maximum_signed_amplitude_quadrature_error": 1.1879386363489175e-14,
+  "pca_native_linear_reference_rows": [
+    {
+      "amplitude": 0.7,
+      "domain_logbf": {
+        "fourier": -0.2869583164392123,
+        "gaussian": -0.2869583164392126
+      },
+      "maximum_error": 3.757227862166701e-11,
+      "rank": 4,
+      "reference_logbf": -0.2869583164767846
+    },
+    {
+      "amplitude": 1.4,
+      "domain_logbf": {
+        "fourier": -0.5760833031967979,
+        "gaussian": -0.5760833031967986
+      },
+      "maximum_error": 4.457778590705175e-11,
+      "rank": 4,
+      "reference_logbf": -0.5760833032413757
+    },
+    {
+      "amplitude": 0.7,
+      "domain_logbf": {
+        "fourier": -0.2855346652238534,
+        "gaussian": -0.28553466522385357
+      },
+      "maximum_error": 5.6804561054946134e-12,
+      "rank": 8,
+      "reference_logbf": -0.28553466522953386
+    },
+    {
+      "amplitude": 1.4,
+      "domain_logbf": {
+        "fourier": -0.5702089993853164,
+        "gaussian": -0.5702089993853168
+      },
+      "maximum_error": 2.1670110150751043e-11,
+      "rank": 8,
+      "reference_logbf": -0.5702089994069865
+    },
+    {
+      "amplitude": 0.7,
+      "domain_logbf": {
+        "fourier": -0.27141895353011264,
+        "gaussian": -0.27141895353011275
+      },
+      "maximum_error": 1.6801560143164807e-12,
+      "rank": 16,
+      "reference_logbf": -0.2714189535317928
+    },
+    {
+      "amplitude": 1.4,
+      "domain_logbf": {
+        "fourier": -0.5129488939381835,
+        "gaussian": -0.5129488939381833
+      },
+      "maximum_error": 2.285494016263101e-11,
+      "rank": 16,
+      "reference_logbf": -0.5129488939610383
+    },
+    {
+      "amplitude": 0.7,
+      "domain_logbf": {
+        "fourier": -0.26589032135417345,
+        "gaussian": -0.26589032135417345
+      },
+      "maximum_error": 5.446976203415943e-12,
+      "rank": 32,
+      "reference_logbf": -0.26589032135962043
+    },
+    {
+      "amplitude": 1.4,
+      "domain_logbf": {
+        "fourier": -0.4905833697697335,
+        "gaussian": -0.4905833697697334
+      },
+      "maximum_error": 1.0415002194008594e-12,
+      "rank": 32,
+      "reference_logbf": -0.4905833697707749
+    }
+  ],
+  "reference_covariance_max_error": 0.0,
+  "scope": "Synthetic numerical controls only; not real-noise adequacy or model comparison",
+  "simulated_noise": {
+    "draws": 32,
+    "expected_dd": 502,
+    "mean_dd": 508.8965272584791,
+    "mean_standard_error": 5.60133912560202
+  },
+  "source_offset_seconds": 0.0002290115000000148,
+  "wall_seconds": 1.8329324170190375
+}

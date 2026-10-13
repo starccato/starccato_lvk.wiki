@@ -1,0 +1,29 @@
+{
+  "artifacts": {
+    "compression_fidelity_cost.png": "df11aea84e9e7c88e1cc332f032b7cd267b833c6fe6bbd4bdaf7b440145defe5",
+    "compression_shape_fidelity_cost.png": "e05b0b73d28cb20d96bc604ae7a07edb1cd065848cdc22a355748d248ee0acaf",
+    "evidence_acceptance.png": "d7d8a7652a0da189f938333f5ca40596cbea631fc20cb67a5e5ce7561989b61d",
+    "real_glitch_views.png": "34a2119561a0dcb969666815ea20b6cc6a96fcf1aa352ca9c64a0b6f62f7ed58",
+    "recovery.png": "863a46a21371eda17b5b55246cdbf7c67236c3a98164cc2035cb9387f7df5d08"
+  },
+  "compression_summary_rows": 112,
+  "evidence_summary_rows": 66,
+  "real_observation_diagnostic_rows": 132,
+  "recovery_summary_rows": 112,
+  "scope": "Recovery, target compression and original-data evidence are separate",
+  "shape_compression_summary_rows": 64,
+  "sources": {
+    "PROTOCOL.md": "916143f45e6ac1a3eac63543a58fb69297c08b8b7fb70f3b5151527388174807",
+    "report.py": "b90b247ade5df1964261407ffe88cd758b3fd0ea8339055d1666d0ecbd51b495"
+  },
+  "status": "development figures and summaries",
+  "view_provenance": {
+    "displayed_units": "event-PSD-conditioned WDG squared coefficient / quiet-context variance",
+    "event_ids": [
+      "L1:1246178057",
+      "H1:1241840911",
+      "H1:1246588192"
+    ],
+    "selection": "firstthree validation rows, before visualinspection"
+  }
+}

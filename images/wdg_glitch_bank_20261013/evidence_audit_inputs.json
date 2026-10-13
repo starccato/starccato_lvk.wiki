@@ -1,0 +1,13 @@
+{
+  "absolute_logBF_gate": 0.01,
+  "input_hashes": {
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdg_glitch_bank_20261013/evidence_screen/completion.json": "3186f44e7dbe7895d077b0900ac8f4d391c58e87f2d49c60e67773b03549b119",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wdg_glitch_bank_20261013/SCORING.md": "b9ac6ef06c40f54bb30990477d5c34af827f907c6a7b6a517e38004e9d796546",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wdg_glitch_bank_20261013/bank_scoring.py": "62979bebc5735408c31b02171e2bded3716af429ea0c7b92a31437f1d08194bc",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wdg_glitch_bank_20261013/evidence_audit.py": "0395263d3c73af0619eb3bb0f87e0ee4ddc2a8251b64d801f455aaf677165370"
+  },
+  "metadata_loader_reused": "Only frozen permitted roster/hash loader; no scoring/metric/evidence helper used.",
+  "no_final_or_evaluation_data_reads": true,
+  "reference": "Dense native crop covariance, independent normalized sums and actual NumPy WDG transforms.",
+  "status": "started"
+}

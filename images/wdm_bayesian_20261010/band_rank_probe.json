@@ -1,0 +1,48 @@
+{
+  "band_edge_note": "Sharp band truncation differs from a full orthogonal coordinate change. Dropped Fourier noise directions and the retained-subspace measure must be explicit; fullspace likelihood formulas cannot silently use576 as the independent dimension.",
+  "covariance_eigenvalue_range": [
+    -1.35608017702105e-15,
+    1.0000000000001212
+  ],
+  "covariance_numerical_zero_eigenvalues": 74,
+  "covariance_pseudologdet": 1.1479706074593584e-13,
+  "density_measure": "The576-coordinate covariance is singular: no normalized Lebesgue density inR576. A Gaussian density can be defined on its502-dimensional range, using an orthonormal range basis and pseudodeterminant, or directly on retained independent Fourier coordinates.",
+  "dependent_wdm_directions": 74,
+  "diagonal_exact_marginal_expected_dd": 576,
+  "diagonal_warning": "Treating all576 active WDM entries as independent Gaussian detector-noise samples double-counts constrained coordinates. Exact marginal variances do not restore independence; expected diagonal chi-square sum is576 while the true independent rank is502.",
+  "exact_white_band_expected_dd": 502,
+  "input_manifest_sha256": "5e0a932c248dca17764fb01745196a3465fe1582fff559503f79b84e6e815948",
+  "marginal_variance_range": [
+    0.03846984964342952,
+    1.000000000000006
+  ],
+  "maximum_absolute_offdiagonal_correlation": 0.9885892509390124,
+  "numerical_passed": true,
+  "operator_nonzero_singular_value_range": [
+    0.9999999999999403,
+    1.000000000000061
+  ],
+  "operator_rank": 502,
+  "operator_shape": [
+    502,
+    576
+  ],
+  "psd_gain_note": "The actual positive reference gain preserves rank502. Under its idealreferencePSD whitening, the covariance inselected coordinates is the whiteband projector; the same constraints remain.",
+  "reference_gain_weighted_operator_rank": 502,
+  "retained_independent_real_dimensions": 502,
+  "scope": "White-Gaussian rank/covariance geometry for actual fixed analysis band and WDM support; no waveform values, detector strain, heldout selection or training",
+  "seconds": 0.5816275000106543,
+  "selected_wdm_coordinates": 576,
+  "simulation": {
+    "diagonal_mean_dd": 570.7161418863291,
+    "draws": 128,
+    "exact_mean_dd": 500.68592423045993,
+    "normalized_range_log_likelihood_example": -722.797024759338,
+    "range_vs_native_dd_max_error": 1.1368683772161603e-12,
+    "range_whitened_mean_dd": 500.68592423046016
+  },
+  "support_mask_omitted_basis_energy_maximum": 4.657807685410688e-27,
+  "time_basis": "502 independent orthonormal real cosine/sine vectors from251 retained positive Fourier bins; no DC/Nyquist is in this band",
+  "time_basis_orthogonality_max_error": 4.4427086672740404e-14,
+  "training_distinction": "The directVAE used a declared576-feature reconstruction-error penalty. That is a compression training objective, not a calibrated detector-data likelihood or astrophysical latent prior."
+}

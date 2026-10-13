@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "scope": "Independent NumPy replay of local display arrays and visual review",
+  "numpy_jax_coordinate_max_absolute": 1.11e-16,
+  "inverse_relative": 3.31e-12,
+  "independent_energy_max_absolute": 1.58e-12,
+  "unit_norm_error": 2.22e-16,
+  "weighted_once_tapered_glitch_replay_relative": 3.7e-14,
+  "weighted_source_replay_relative": 4.46e-16,
+  "band_positive_bins": 251,
+  "outband_relative": 2.33e-16,
+  "source_sha256": "4cfbd28c2187d4574b6496fba0cb5f5af16e03bbc4c8d1d803acaa5f668c960a",
+  "provenance_sha256": "deaf0eccfae80afe54d39e30c25eadc4bb63e90a7ad16c7cf6dd2d8dc135c060",
+  "local_arrays_sha256": "d6f7c39c34171f704461d9be88478325b1d955b3758316d98d3f58d452fba924",
+  "no_additional_raw_strain_reads": true,
+  "final_layout_review_passed": true
+}

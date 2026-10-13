@@ -1,0 +1,13 @@
+{
+  "status": "meaningful_float32_score_gate_failed_preserved",
+  "bank": "globalPCA8",
+  "method": "time_beta0_d4_s0",
+  "gate_nat": 0.01,
+  "reference_template_snr": 154.1958832019716,
+  "float32_cache_vs_float32_source_max_error_nat": 0.010695904027670622,
+  "float32_source_vs_float64_affine_max_score_change_nat": 0.010451730828208383,
+  "matched_float64_affine_cache_max_error_nat": 1.0186340659856796e-10,
+  "failed_log": "compression_training.log",
+  "repair": "Isolated orchestration uses float64 final-affine/operator/cache scoring over exact published float32 parameter values; gate unchanged; frozen training source and all selected checkpoints remain unchanged.",
+  "normal_probes_are_not_validated_latent_prior": true
+}

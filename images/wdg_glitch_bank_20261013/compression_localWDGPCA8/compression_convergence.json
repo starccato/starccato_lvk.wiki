@@ -1,0 +1,277 @@
+{
+  "fit_count": 24,
+  "fits": [
+    {
+      "checkpoint_sse": 1689.3277587890625,
+      "last_checkpoint_sse": 2675.388671875,
+      "method": "time_beta0_d4_s0",
+      "selected_at_budget": false,
+      "selected_update": 600,
+      "training_seconds": 6.1203073330034385,
+      "updates": 8000,
+      "validation_replay_difference": 0.0
+    },
+    {
+      "checkpoint_sse": 1921.984619140625,
+      "last_checkpoint_sse": 2738.10888671875,
+      "method": "time_beta1_d4_s0",
+      "selected_at_budget": false,
+      "selected_update": 300,
+      "training_seconds": 5.1179009590050555,
+      "updates": 8000,
+      "validation_replay_difference": 0.0
+    },
+    {
+      "checkpoint_sse": 1681.0308837890625,
+      "last_checkpoint_sse": 2479.48046875,
+      "method": "time_beta0_d4_s1",
+      "selected_at_budget": false,
+      "selected_update": 2200,
+      "training_seconds": 5.269920209000702,
+      "updates": 8000,
+      "validation_replay_difference": 0.0
+    },
+    {
+      "checkpoint_sse": 1776.4674072265625,
+      "last_checkpoint_sse": 3182.63330078125,
+      "method": "time_beta1_d4_s1",
+      "selected_at_budget": false,
+      "selected_update": 300,
+      "training_seconds": 5.623265290996642,
+      "updates": 8000,
+      "validation_replay_difference": 0.0
+    },
+    {
+      "checkpoint_sse": 1783.876953125,
+      "last_checkpoint_sse": 2963.3671875,
+      "method": "time_beta0_d8_s0",
+      "selected_at_budget": false,
+      "selected_update": 500,
+      "training_seconds": 5.901688291000028,
+      "updates": 8000,
+      "validation_replay_difference": 0.0
+    },
+    {
+      "checkpoint_sse": 1648.103515625,
+      "last_checkpoint_sse": 1744.486328125,
+      "method": "time_beta1_d8_s0",
+      "selected_at_budget": false,
+      "selected_update": 4400,
+      "training_seconds": 5.227725958000519,
+      "updates": 8000,
+      "validation_replay_difference": 0.0
+    },
+    {
+      "checkpoint_sse": 1950.0286865234375,
+      "last_checkpoint_sse": 2195.979248046875,
+      "method": "time_beta0_d8_s1",
+      "selected_at_budget": false,
+      "selected_update": 3100,
+      "training_seconds": 5.2492022500009625,
+      "updates": 8000,
+      "validation_replay_difference": 0.0
+    },
+    {
+      "checkpoint_sse": 1768.6510009765625,
+      "last_checkpoint_sse": 2908.426513671875,
+      "method": "time_beta1_d8_s1",
+      "selected_at_budget": false,
+      "selected_update": 1300,
+      "training_seconds": 5.263944416998129,
+      "updates": 8000,
+      "validation_replay_difference": 0.0
+    },
+    {
+      "checkpoint_sse": 1568.812744140625,
+      "last_checkpoint_sse": 1697.310791015625,
+      "method": "meyer_beta0_d4_s0",
+      "selected_at_budget": false,
+      "selected_update": 3600,
+      "training_seconds": 5.143039082999167,
+      "updates": 8000,
+      "validation_replay_difference": 0.0
+    },
+    {
+      "checkpoint_sse": 1574.72314453125,
+      "last_checkpoint_sse": 2179.5859375,
+      "method": "meyer_beta1_d4_s0",
+      "selected_at_budget": false,
+      "selected_update": 2100,
+      "training_seconds": 5.141938917004154,
+      "updates": 8000,
+      "validation_replay_difference": 0.0
+    },
+    {
+      "checkpoint_sse": 1826.521240234375,
+      "last_checkpoint_sse": 2064.624755859375,
+      "method": "meyer_beta0_d4_s1",
+      "selected_at_budget": false,
+      "selected_update": 2700,
+      "training_seconds": 5.141794666997157,
+      "updates": 8000,
+      "validation_replay_difference": 0.0
+    },
+    {
+      "checkpoint_sse": 1606.8472900390625,
+      "last_checkpoint_sse": 1653.7115478515625,
+      "method": "meyer_beta1_d4_s1",
+      "selected_at_budget": false,
+      "selected_update": 6700,
+      "training_seconds": 5.161600665996957,
+      "updates": 8000,
+      "validation_replay_difference": 0.0
+    },
+    {
+      "checkpoint_sse": 1650.2220458984375,
+      "last_checkpoint_sse": 2675.172119140625,
+      "method": "meyer_beta0_d8_s0",
+      "selected_at_budget": false,
+      "selected_update": 1100,
+      "training_seconds": 5.233869499999855,
+      "updates": 8000,
+      "validation_replay_difference": 0.0
+    },
+    {
+      "checkpoint_sse": 1469.2138671875,
+      "last_checkpoint_sse": 1748.46533203125,
+      "method": "meyer_beta1_d8_s0",
+      "selected_at_budget": false,
+      "selected_update": 4700,
+      "training_seconds": 5.250907375004317,
+      "updates": 8000,
+      "validation_replay_difference": 0.0
+    },
+    {
+      "checkpoint_sse": 2005.3831787109375,
+      "last_checkpoint_sse": 2135.911376953125,
+      "method": "meyer_beta0_d8_s1",
+      "selected_at_budget": false,
+      "selected_update": 3900,
+      "training_seconds": 5.237359999999171,
+      "updates": 8000,
+      "validation_replay_difference": 0.0
+    },
+    {
+      "checkpoint_sse": 1344.058349609375,
+      "last_checkpoint_sse": 1475.528076171875,
+      "method": "meyer_beta1_d8_s1",
+      "selected_at_budget": false,
+      "selected_update": 3500,
+      "training_seconds": 5.242745833005756,
+      "updates": 8000,
+      "validation_replay_difference": 0.0
+    },
+    {
+      "checkpoint_sse": 1476.2142333984375,
+      "last_checkpoint_sse": 1679.449951171875,
+      "method": "gaussian_beta0_d4_s0",
+      "selected_at_budget": false,
+      "selected_update": 1800,
+      "training_seconds": 5.119958499999484,
+      "updates": 8000,
+      "validation_replay_difference": 0.0
+    },
+    {
+      "checkpoint_sse": 1775.43505859375,
+      "last_checkpoint_sse": 1878.5369873046875,
+      "method": "gaussian_beta1_d4_s0",
+      "selected_at_budget": false,
+      "selected_update": 2000,
+      "training_seconds": 5.134220125000866,
+      "updates": 8000,
+      "validation_replay_difference": 0.0
+    },
+    {
+      "checkpoint_sse": 1584.62548828125,
+      "last_checkpoint_sse": 1740.12109375,
+      "method": "gaussian_beta0_d4_s1",
+      "selected_at_budget": false,
+      "selected_update": 2700,
+      "training_seconds": 5.135841374998563,
+      "updates": 8000,
+      "validation_replay_difference": 0.0
+    },
+    {
+      "checkpoint_sse": 1742.8465576171875,
+      "last_checkpoint_sse": 2214.72314453125,
+      "method": "gaussian_beta1_d4_s1",
+      "selected_at_budget": false,
+      "selected_update": 1600,
+      "training_seconds": 5.143204124993645,
+      "updates": 8000,
+      "validation_replay_difference": 0.0
+    },
+    {
+      "checkpoint_sse": 1434.2255859375,
+      "last_checkpoint_sse": 1623.8687744140625,
+      "method": "gaussian_beta0_d8_s0",
+      "selected_at_budget": false,
+      "selected_update": 1600,
+      "training_seconds": 5.2380707080010325,
+      "updates": 8000,
+      "validation_replay_difference": 0.0
+    },
+    {
+      "checkpoint_sse": 1522.573974609375,
+      "last_checkpoint_sse": 1766.8619384765625,
+      "method": "gaussian_beta1_d8_s0",
+      "selected_at_budget": false,
+      "selected_update": 3100,
+      "training_seconds": 5.261654166999506,
+      "updates": 8000,
+      "validation_replay_difference": 0.0
+    },
+    {
+      "checkpoint_sse": 1683.13037109375,
+      "last_checkpoint_sse": 2269.3583984375,
+      "method": "gaussian_beta0_d8_s1",
+      "selected_at_budget": false,
+      "selected_update": 700,
+      "training_seconds": 6.029897166998126,
+      "updates": 8000,
+      "validation_replay_difference": 0.0
+    },
+    {
+      "checkpoint_sse": 1632.798095703125,
+      "last_checkpoint_sse": 2642.201904296875,
+      "method": "gaussian_beta1_d8_s1",
+      "selected_at_budget": false,
+      "selected_update": 1900,
+      "training_seconds": 5.332714916999976,
+      "updates": 8000,
+      "validation_replay_difference": 0.0
+    }
+  ],
+  "interpretation": "Fixed8000-update screen; budget-ending selection alone is not convergence validation",
+  "reference": {
+    "bands": {
+      "primary": [
+        30,
+        1024
+      ],
+      "secondary": [
+        300,
+        800
+      ]
+    },
+    "df": 2.0,
+    "event_id": "H1:1242469890",
+    "fs": 4096,
+    "n": 2048,
+    "operator_definition": "sqrt(4df/PSD)/FS times cos and negative sin; untapered stationary interior real/imag Fourier observations",
+    "optional_primary_operator_float32_bytes": 8159232,
+    "optional_primary_operator_float64_bytes": 16318464,
+    "optional_secondary_operator_float32_bytes": 4112384,
+    "optional_secondary_operator_float64_bytes": 8224768,
+    "physical_psd_sha256": "8bf44e0dc4691008af36fec2a48392ce74d3785478005614e594106a65538c24",
+    "real_noise_adequacy_validated": false,
+    "reference_archive_bytes": 24558708,
+    "reference_archive_sha256": "084616bc871bec242959ffd52f61a8499a57916482a5b7bff1f83202113045bd",
+    "score_context_scope": "Fixed synthetic conditional decoder arithmetic; no real-noise evidence/ranking claim",
+    "source_role": "train",
+    "stationary_periodic_noise_assumption": true,
+    "synthetic_noise_seed": 2026101342,
+    "synthetic_observation": "standardNormal white coordinates plus first original physical bank template at amplitude1"
+  },
+  "selected_at_budget_count": 0
+}

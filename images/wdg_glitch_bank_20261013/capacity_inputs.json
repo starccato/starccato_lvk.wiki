@@ -1,0 +1,29 @@
+{
+  "assessment": "Same768 analytic injections,16noise contexts and original CCSN overlap controls. No selection of new hyperparameters or cases.",
+  "noise_weighted_metric": "Untapered stationary short-frame real/imag Fourier reference norm using each donor PSD; bands30\u20131024 and300\u2013800Hz. Diagnostic only, not full-covariance likelihood calibration.",
+  "post_protocol": true,
+  "preserved_original_banks": true,
+  "ranks": [
+    64,
+    96
+  ],
+  "reason": "Local conditional extraction trace91.1/142.5 exceeds original globalPCA8/32 capacity. Add exact training-only PCA64/96 as stronger controls.",
+  "sources_and_inputs": {
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdg_glitch_bank_20261013/calibration_noise.npz": "f35e06ffa06b288df421c8ac71aa05e946794faee9e24adc773f94dbf8b2e293",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdg_glitch_bank_20261013/data_manifest.json": "c0fac00602afa7b2b3ac8c8d95218fb9919f0b437699513fe5c847b4f1b96833",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdg_glitch_bank_20261013/denoiser.npz": "105360f02d9a88094c6c7f8c838365a7f16a990a97a91bc562b323362b0d1af6",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdg_glitch_bank_20261013/denoiser_capacity.json": "d509be55c8c77e26b1b89916a95046cab4c11a94003bb050b2ea5fcc0ac72446",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdg_glitch_bank_20261013/denoising.json": "29b4ab577ad2315fa2031692396bd8bd600bd73f21d099909c62f04d24a213e2",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdg_glitch_bank_20261013/overlap.csv": "a8c7f013e128ce319acd9a0536917d387a3699098f37285620a654479be456ef",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdg_glitch_bank_20261013/prepared.npz": "3e6ccc2727f3c04592cb41bdfcb837584d34340b4cb8b9a85d9cbe1e050d4ef9",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdg_glitch_bank_20261013/recovery.csv": "67aec11e1e73e6b064fd7027300078a99153b38938a9d3bd11c5606c91bc885f",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdg_glitch_bank_20261013/source_floors.csv": "f98792d4039c087df1d573eadc6809493ce679cc559f325876ea7d508e49fca2",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wdg_glitch_bank_20261013/PROTOCOL.md": "916143f45e6ac1a3eac63543a58fb69297c08b8b7fb70f3b5151527388174807",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wdg_glitch_bank_20261013/audit.py": "a2de6535cda71534d78246f6e89c93b95436e61796f269b7380be1497e5ea0ab",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wdg_glitch_bank_20261013/capacity_controls.py": "d04a0d07e803e8d6bf69c7bd777699d0e3eae9d98fed3ef68f57e283231c1831",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wdg_glitch_bank_20261013/denoising.py": "fa3ec6f246d8773b696cc3226b4caf7a000dd9695d6c508bf318c67c368d41c8",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wdg_glitch_bank_20261013/recovery.py": "ae2d1e5dbcb700d3dbe7fa65ab3af8f495707ca56999939ce1537ce61a2aafdf"
+  },
+  "status": "Registered before capacity fitting",
+  "training": "Same97 physical-event primary-whitened frames; zero mean; no validation fitting"
+}

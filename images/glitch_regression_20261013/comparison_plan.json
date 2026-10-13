@@ -1,0 +1,28 @@
+{
+  "calibration": "Same128 Gaussian-noise calibration draws,strict10percent target; no threshold tuning",
+  "data": "Same97 training indices,25 historically exposed validation blips,8existing PSD/noise contexts",
+  "gaussian_cases": "Identical prior screen:oneCCSN,one450Hzpulse,components6/10/20; paired original Gaussian draws",
+  "geometry": "Prior-free span upperbounds for oldPCA8 and newtraining-only shapePCA8/16/32,all33arrivals; not evidence or latent-prior validation",
+  "limitations": [
+    "Post-diagnostic follow-up on reused development data,not blind",
+    "No final/evaluation strain or waveform reads",
+    "No continuous latent integration",
+    "No network-coherence comparison"
+  ],
+  "lineclean": "No retraining:historical PSD-only line mask at inverse synthesis; recipe frozen independently before new evidence outcomes",
+  "models": [
+    "new_global_original",
+    "new_local_original",
+    "old_narrow_training_cores",
+    "old_grouped_pca8_reconstruction",
+    "old_grouped_vae5_reconstruction",
+    "new_global_lineclean",
+    "new_local_lineclean"
+  ],
+  "old_source_sha256": "fd40872b8559a595ea38c1b9ba53f67ac5131f91cffc17e98e0671d14429c826",
+  "priors": "Same SIGMA_H,97uniform event indices,33uniform native shifts; fixed original32signal numerator",
+  "selected_old_model_sha256": "8ccd85d7cea6d6b6125c47e6e5e6b4a4cd1fa5024ead291e370793b784870468",
+  "shape_policy": "Old unitRMS row targets and outputs scaled bysqrt8 and center-padded; PCA prediction error retained. New originals/lineclean normalized by own complete-frame teacher hRSS. No surrogate renormalization added.",
+  "source_sha256": "30e24c1c92e1ae69802659c71eb069b610a5dcb6f4a498063bbc7af088277137",
+  "status": "frozen diagnostic before matched score outcomes"
+}

@@ -1,0 +1,24 @@
+{
+  "band_hz": [
+    300,
+    800
+  ],
+  "control_code_sha256": "a43e971df5f2aa4decb62f13305846f9409a2c29c4daf2d4403c6c55f363f550",
+  "fs": 4096,
+  "geometry_code_sha256": "3ae9be80b74e0a2b85155b4402607ffa0929e9021dc5321b3f7d592c18b510e5",
+  "input_sha256": "a682d776e0db55e58f96f221241e2e04ffb98d42fe581771fed4aae6d1d31e1d",
+  "n": 2048,
+  "nf": 32,
+  "nt": 64,
+  "reference_covariance_source_sha256": "94361f8fa002d874f59f531b2b15ea5f848f500e7812f8dcedfc91994e228a8c",
+  "scope": "Synthetic numerical controls only; not real-noise adequacy or model comparison",
+  "seed": 2026101211,
+  "source_frame_start_seconds": -0.24999123,
+  "versions": {
+    "jax": "0.10.1",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "wdm-transform": "0.5.1.dev11"
+  },
+  "window_alpha": 0.2
+}

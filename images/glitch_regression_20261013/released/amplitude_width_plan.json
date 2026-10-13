@@ -1,0 +1,32 @@
+{
+  "algebra": "-.5log(1+c^2g)+.5c^2b^2/(1+c^2g), exact finite-template/time average",
+  "calibration": "Each width/model strict10percent threshold from same128 Gaussian-noise calibration draws; retain all fixed widths without selection",
+  "glitch_models": [
+    "released_o2_gengli",
+    "released_o3_pca8",
+    "new_global_original",
+    "new_local_original",
+    "old_grouped_pca8_reconstruction",
+    "old_grouped_vae5_reconstruction"
+  ],
+  "inputs": {
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/comparison_training_shapes.npz": "40dd0966bd99e7fad33c55e53629c4043eb2d79d8d4cfa968f0c076d59e82a24",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/released/released_training_shapes.npz": "aaef0479f9941651f2adc4e20871e38971cea5b8d11208358663287e4b9be923"
+  },
+  "observations": "Same2593 development cases and native-crop covariance; no new strain/waveform evaluation arrays",
+  "prior": "Same shared signed Gaussian amplitude width for signal and glitch;97 uniform glitch indices,32 signal indices,33 uniform shifts",
+  "reference_scores": {
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/released/released_scores.csv": "195cd99cb7cc1e18319de02775f00c76ae183aa73fdf170c3693ab8eb015516b",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/scores.csv": "07fda8b21b6954688c50c4813fcb94e1c6efde110d0ebb511d0659633f1eda75"
+  },
+  "scope": "Post-diagnostic development ablation, not restored historical LogNormal amplitude/continuous-latent/noise-scale evidence, not FAR or tuned search performance",
+  "signal_model": "signal__original",
+  "source_sha256": "f53b535d57d33e266c5c8591a86bbeb042f5eff434fceb59eb6bb9877a711671",
+  "status": "frozen before amplitude-width outcomes",
+  "widths": [
+    1.0,
+    10.0,
+    100.0,
+    1000.0
+  ]
+}

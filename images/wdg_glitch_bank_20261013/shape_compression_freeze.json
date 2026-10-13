@@ -1,0 +1,37 @@
+{
+  "PCA_count": 8,
+  "bank_freeze_sha256": "ee7d97b3f5dcfeaa8beb552d3681d10f7797dbcb1cba31d6a8ae47e8424f95f5",
+  "banks": [
+    {
+      "PCA_controls": 4,
+      "augmented_checkpoint": 50,
+      "augmented_training": 194,
+      "bank": "globalPCA8_shape",
+      "checkpoint_events": 25,
+      "neural_fits": 12,
+      "original_training_events": 97,
+      "original_zero_NN_fit_roster_sha256": "00b3e2c40f480f273447fa7ece91ad9157e5b16f56ac4d214e3b692d3f8306d0",
+      "prepare_sha256": "f2d7fa3be4d0ba9848608161691ecc573ffbc351bb5db2825e252b48f03a5f82"
+    },
+    {
+      "PCA_controls": 4,
+      "augmented_checkpoint": 50,
+      "augmented_training": 194,
+      "bank": "localWDGPCA8_shape",
+      "checkpoint_events": 25,
+      "neural_fits": 12,
+      "original_training_events": 97,
+      "original_zero_NN_fit_roster_sha256": "6786d039457a9adbaba0ee701d7c6c3c92db8e6bd8263c3abef49c97e4d64a97",
+      "prepare_sha256": "b1a9c09122b91e794bb1ecf4ac9909c15022391af4c6997f147f8b4ae097857f"
+    }
+  ],
+  "fixed_probe_hRSS": 3.152225156536252e-22,
+  "neural_fit_count": 24,
+  "no_after_surrogate_normalization": true,
+  "normalization": "complete-frame teacher hRSS",
+  "original_raw_fits_retained": true,
+  "precision_helper_sha256": "5cb7327450647cda6f56bdefd7bbba64f6b19b7316f6e4d015918bd7d421b754",
+  "shape_norms_sha256": "c11d642b591a4e7e9a412ed15b7a64e3303bf47fa67fd4b3d4a1e12497b9a2c3",
+  "shape_orchestration_sha256": "69eb2df7e5e775d433261d62f8fdefe94946d96f812849c69c508925e6da7ef8",
+  "status": "Bothd8 shape follow-up rosters frozen before any neural fit"
+}

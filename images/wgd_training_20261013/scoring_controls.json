@@ -1,0 +1,141 @@
+{
+  "draw_seed_separated_by_dimension": true,
+  "draws_repeat_exactly": true,
+  "passed": true,
+  "rows": [
+    {
+      "coordinate_dimension": 4,
+      "float32_max_absolute_error": 0.00018310546875,
+      "float64_affine": {
+        "dtype": "float64",
+        "gate": 1e-08,
+        "independent_source_gram_kernel": true,
+        "max_absolute_score_difference": 1.2505552149377763e-12,
+        "passed": true,
+        "scope": "Arithmetic parity conditional on fixed learned activations/physical decoder tensors",
+        "tested_draws": 256
+      },
+      "float64_source_gram": {
+        "dtype": "float64",
+        "gate": 1e-08,
+        "independent_source_gram_kernel": true,
+        "max_absolute_score_difference": 1.3073986337985843e-12,
+        "passed": true,
+        "scope": "Arithmetic parity conditional on fixed projected float32 source vectors",
+        "tested_draws": 256
+      }
+    },
+    {
+      "coordinate_dimension": 8,
+      "float32_max_absolute_error": 6.103515625e-05,
+      "float64_affine": {
+        "dtype": "float64",
+        "gate": 1e-08,
+        "independent_source_gram_kernel": true,
+        "max_absolute_score_difference": 4.547473508864641e-13,
+        "passed": true,
+        "scope": "Arithmetic parity conditional on fixed learned activations/physical decoder tensors",
+        "tested_draws": 256
+      },
+      "float64_source_gram": {
+        "dtype": "float64",
+        "gate": 1e-08,
+        "independent_source_gram_kernel": true,
+        "max_absolute_score_difference": 7.958078640513122e-13,
+        "passed": true,
+        "scope": "Arithmetic parity conditional on fixed projected float32 source vectors",
+        "tested_draws": 256
+      }
+    },
+    {
+      "coordinate_dimension": 16,
+      "float32_max_absolute_error": 0.0001220703125,
+      "float64_affine": {
+        "dtype": "float64",
+        "gate": 1e-08,
+        "independent_source_gram_kernel": true,
+        "max_absolute_score_difference": 6.821210263296962e-13,
+        "passed": true,
+        "scope": "Arithmetic parity conditional on fixed learned activations/physical decoder tensors",
+        "tested_draws": 256
+      },
+      "float64_source_gram": {
+        "dtype": "float64",
+        "gate": 1e-08,
+        "independent_source_gram_kernel": true,
+        "max_absolute_score_difference": 6.821210263296962e-13,
+        "passed": true,
+        "scope": "Arithmetic parity conditional on fixed projected float32 source vectors",
+        "tested_draws": 256
+      }
+    },
+    {
+      "coordinate_dimension": 32,
+      "float32_max_absolute_error": 9.1552734375e-05,
+      "float64_affine": {
+        "dtype": "float64",
+        "gate": 1e-08,
+        "independent_source_gram_kernel": true,
+        "max_absolute_score_difference": 9.094947017729282e-13,
+        "passed": true,
+        "scope": "Arithmetic parity conditional on fixed learned activations/physical decoder tensors",
+        "tested_draws": 256
+      },
+      "float64_source_gram": {
+        "dtype": "float64",
+        "gate": 1e-08,
+        "independent_source_gram_kernel": true,
+        "max_absolute_score_difference": 7.389644451905042e-13,
+        "passed": true,
+        "scope": "Arithmetic parity conditional on fixed projected float32 source vectors",
+        "tested_draws": 256
+      }
+    },
+    {
+      "coordinate_dimension": 64,
+      "float32_max_absolute_error": 9.1552734375e-05,
+      "float64_affine": {
+        "dtype": "float64",
+        "gate": 1e-08,
+        "independent_source_gram_kernel": true,
+        "max_absolute_score_difference": 1.3642420526593924e-12,
+        "passed": true,
+        "scope": "Arithmetic parity conditional on fixed learned activations/physical decoder tensors",
+        "tested_draws": 256
+      },
+      "float64_source_gram": {
+        "dtype": "float64",
+        "gate": 1e-08,
+        "independent_source_gram_kernel": true,
+        "max_absolute_score_difference": 4.547473508864641e-13,
+        "passed": true,
+        "scope": "Arithmetic parity conditional on fixed projected float32 source vectors",
+        "tested_draws": 256
+      }
+    },
+    {
+      "coordinate_dimension": 405,
+      "float32_max_absolute_error": 9.1552734375e-05,
+      "float64_affine": {
+        "dtype": "float64",
+        "gate": 1e-08,
+        "independent_source_gram_kernel": true,
+        "max_absolute_score_difference": 6.252776074688882e-13,
+        "passed": true,
+        "scope": "Arithmetic parity conditional on fixed learned activations/physical decoder tensors",
+        "tested_draws": 256
+      },
+      "float64_source_gram": {
+        "dtype": "float64",
+        "gate": 1e-08,
+        "independent_source_gram_kernel": true,
+        "max_absolute_score_difference": 5.115907697472721e-13,
+        "passed": true,
+        "scope": "Arithmetic parity conditional on fixed projected float32 source vectors",
+        "tested_draws": 256
+      }
+    }
+  ],
+  "scope": "Independent synthetic measurement/Gram arithmetic only; no checkpoint, source pool or timed throughput benchmark",
+  "scoring_sha256": "cb43bcd100a7fb80641e4f4b9766af8798b1964160ebc3f2a6be2e145bc389fa"
+}

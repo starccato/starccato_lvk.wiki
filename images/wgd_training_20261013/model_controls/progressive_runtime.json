@@ -1,0 +1,62 @@
+{
+  "models_sha256": "8c85f4799321a33c7aff86ac834bb52bd23893f1641aef6374835a4d8ab7c9d1",
+  "architecture": "progressive local conv16x9/32x17 then linear64x33",
+  "jax_version": "0.11.0",
+  "devices": [
+    "cpu:0"
+  ],
+  "scope": "Synthetic Euclidean feature loss and value/gradient only; excludes actual geometry, optimizer, validation and IO",
+  "records": [
+    {
+      "architecture": "dense",
+      "feature_dim": 2048,
+      "dimension": 4,
+      "batch_size": 128,
+      "compile_plus_first_gradient_seconds": 0.12227562499901978,
+      "warm_gradient_seconds": [
+        0.0007770000011078082,
+        0.0005805420005344786,
+        0.0005416669991973322,
+        0.0004929579990857746,
+        0.0005417079992184881
+      ],
+      "median_warm_gradient_seconds": 0.0005417079992184881,
+      "decoder_parameters": 135392,
+      "decoder_float32_payload_bytes": 541568
+    },
+    {
+      "architecture": "gaussian_local",
+      "feature_dim": 2048,
+      "dimension": 4,
+      "batch_size": 128,
+      "compile_plus_first_gradient_seconds": 0.32363887500105193,
+      "warm_gradient_seconds": [
+        0.008279292000224814,
+        0.008075707999523729,
+        0.008330709002621006,
+        0.00809333399956813,
+        0.007976584001880838
+      ],
+      "median_warm_gradient_seconds": 0.00809333399956813,
+      "decoder_parameters": 3182,
+      "decoder_float32_payload_bytes": 12728
+    },
+    {
+      "architecture": "dense",
+      "feature_dim": 407,
+      "dimension": 4,
+      "batch_size": 128,
+      "compile_plus_first_gradient_seconds": 0.1022222920000786,
+      "warm_gradient_seconds": [
+        0.0004866250019404106,
+        0.00036049999835086055,
+        0.0003977089982072357,
+        0.0003893329994753003,
+        0.00035329099773662165
+      ],
+      "median_warm_gradient_seconds": 0.0003893329994753003,
+      "decoder_parameters": 28727,
+      "decoder_float32_payload_bytes": 114908
+    }
+  ]
+}

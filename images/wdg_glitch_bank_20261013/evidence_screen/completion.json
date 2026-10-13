@@ -1,0 +1,32 @@
+{
+  "numerical_passed": true,
+  "outputs": {
+    "acceptance.csv": "48e628ac9c0bc46441441109b7f40eb601c191db1345cb2ec407e1763bdbb7a5",
+    "controls.json": "02b5f522e2d731eb4d02c63e9487c4374cb07e44737a29843093ef75994319b9",
+    "failures.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "gaussian_group0.json": "a009df216d472dc1cba59e1c50572f54b2d2a6910121bf11da1f41add494dfc8",
+    "gaussian_group1.json": "cf67187534c776dca7253005a2a58fc334ca959775d86c8bda61f8403cb4f07a",
+    "gaussian_group2.json": "54346b763aaa05ce6d00c2e9f5bd739b8f6c0ad11c708492aa227e91a7c6612a",
+    "gaussian_group3.json": "08bd4746d9d4e81c69f8c66c044190f963b91e6f446a229eb0ba17baaffc76d0",
+    "gaussian_group4.json": "e30bdcef19dcb0815b958d3b1e6366c680a27044771350cdcfc2250e3d43b21a",
+    "gaussian_group5.json": "5bf2000a27ef46a9159370ff092224b9afadec2f7e63c088546e0f84795c42b7",
+    "gaussian_group6.json": "1cfaa83b649645db4666eaf7f15fc1c1898adb7b74ff1cae8ff4fa2fd0bbcf32",
+    "gaussian_group7.json": "34a3793be2cbb7d31b0401fa354c7583da6767f1dfa0cfccf4d7128e9ba9baee",
+    "joint_reference.csv": "e9d01bbafb18ac2b033eb4e0ba4d6a07326d88a2d58628f9e25ad47741d70710",
+    "noise_audit.csv": "c8595a724edc563419d6a793abbcb8cdac70de82bda4788c3dc4c6904ef3fecf",
+    "paired_differences.csv": "e937666ccbb539d49d0e862aacc23208661f93e2f72e7c295dff4bb32eeab2c4",
+    "plan.json": "559f559e684c07bbde89b9f15ccd3ac2554a6bf1d1c58d6793069466fda29a8c",
+    "prior_predictive.csv": "9ff061f3adfc6f7cbf5b49897ea40a97944c68d84cadef9a4e586e8ba6e8a399",
+    "scores.csv": "76d298bfdad4f723ead1ed65b7567cf1b3375386281d7414941614f9d07cf53b",
+    "summary.json": "4611ac2c4b4efaa47d78bc8e4fbedbae8ecc59f809bb6ee3555d21df1656c0fa"
+  },
+  "plan_sha256": "559f559e684c07bbde89b9f15ccd3ac2554a6bf1d1c58d6793069466fda29a8c",
+  "reporting_outputs": {
+    "README.md": "322e8877949d60e1d7a0119f83f2bcfed95bba56b460124b5ea53d16da49a580",
+    "replay_check.json": "1c33dea7f80d92b7f0e0a0543c0a094282caaec3bffb781e9cea29cc9bb70846"
+  },
+  "reporting_scope": "Post-run concise report and independent serialization-attempt replay check; frozen experiment unchanged",
+  "search_performance_validated": false,
+  "source_sha256": "62979bebc5735408c31b02171e2bded3716af429ea0c7b92a31437f1d08194bc",
+  "status": "complete"
+}

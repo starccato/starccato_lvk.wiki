@@ -1,0 +1,625 @@
+{
+  "definitions": {
+    "actual_fit_q": "The original fitted observation-specificPSD/arrival metric; distinct from referencePSD diagnostic",
+    "fractions": "Unwindowed2048 physicalshape Parseval energy, not colored-noise SNR or evidence",
+    "reference_psd_q": "Common firstcalibrationPSD, originalnative4scrop covariance, sigma_Hfixed; continuous uses selectedarrival, finiteuseszeroarrival",
+    "shape_hrss": "Norm of unit-hRSS shape in s^-1/2; external physicalstrain sqrt(s) amplitude still required"
+  },
+  "inputs_unchanged": true,
+  "output_csv_sha256": "cfb278432f64c58547d3d641b0c205e617e9ed38b507a27d7e888571243a41c9",
+  "reference_psd": {
+    "covariance_sha256": "00bfaab1f2de2369670f9b729cbb08a7d741001c7cf2525e2e7bc9a756185850",
+    "id": "H1_1259747880",
+    "native_psd_sha256": "7696f69828012e3d16957ad4fef07c24841867118af00eb58bdd5b70915abe59",
+    "physical_sigma_H": 3.152225156536252e-22
+  },
+  "rows": 246,
+  "sampling": {
+    "declared_fourier_bin_width_hz": 2.0,
+    "embedding": {
+      "after_decoder_normalization_added": false,
+      "fixed_scale": 2.8284271247461903,
+      "intrinsic_released_zero_mean_unitRMS_normalization_retained": true,
+      "output_samples": 2048,
+      "sample_rate": 4096,
+      "start": 768,
+      "stop": 1280,
+      "units": "Unit-hRSS teacher shape estimate (s^-1/2), external physical strain sqrt(s) amplitude"
+    },
+    "frame_samples": 2048,
+    "native_decoder_samples": 512,
+    "no_sample_rate_defect_established": true,
+    "original_O2_loader_h5_metadata_only": {
+      "blip_dataset_attributes": {},
+      "blip_dataset_shape": [
+        2000,
+        512
+      ],
+      "root_attributes": {},
+      "top_keys": [
+        "blip",
+        "ccsne"
+      ]
+    },
+    "released_H5_metadata": {
+      "released_o2_gengli": {
+        "root_attributes": {
+          "artifact_schema_version": "2",
+          "library_version": "0.2.4.dev3+g6ac32343b"
+        },
+        "top_keys": [
+          "architecture",
+          "artifact_metadata",
+          "config",
+          "model_params"
+        ]
+      },
+      "released_o3_pca8": {
+        "root_attributes": {
+          "artifact_schema_version": "2",
+          "library_version": "0.4.1.dev1+g9d4652dcc"
+        },
+        "top_keys": [
+          "architecture",
+          "artifact_metadata",
+          "config",
+          "model_params"
+        ]
+      }
+    },
+    "study_rate_hz": 4096,
+    "training_time_grid": "No sampling rate/time grid encoded in either releasedH5 or aligned_data.h5 attributes;4096Hz is verified studyadapter/O3extraction convention. IndependentO2trainingtimegrid certification remains unavailable."
+  },
+  "source_hashes": {
+    "/Users/avi/Documents/projects/starccato_jax/starccato_jax/src/starccato_jax/data/default_weights/blip_o2_gengli/model.h5": "4f7d590bfe5f23f07785fa6b16b68ed8115a8ad1e8333c87341b7731c27c9879",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_jax/src/starccato_jax/data/default_weights/blip_o3_pca8/model.h5": "b8b70912267e4853eea5dbda974bbdcb70b89474d6b87d651d8ecf872ddb75f5",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/released/continuous_fit_predictions.npz": "2c035081b3a0fafe5c6043d1c626c5f1f2b2064c3cfb506f6b6c2d962dde7f8e",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/released/continuous_fit_summary.json": "2f2ddfe7a837370f96aa7b8b0c005f806e53f4f5853aa84fe9eafc4f10d0a0ab",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/released/continuous_fits.csv": "4459405faff1d29a580ac92c3d3120083e0585420c1873aa3e051e800bdefa23",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/released/released_input_freeze.json": "833336313c23c354c289e5781fd049a6821b31a82a8b655924f01fd04e421aab",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/released/released_input_provenance.json": "ff69a50cb56cab4ddef22b9dc16b2ee76678eef19add0025f0c8fce9005d0aae",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/released/released_training_shapes.npz": "aaef0479f9941651f2adc4e20871e38971cea5b8d11208358663287e4b9be923",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdg_glitch_bank_20261013/calibration_noise.npz": "f35e06ffa06b288df421c8ac71aa05e946794faee9e24adc773f94dbf8b2e293",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdg_glitch_bank_20261013/data_manifest.json": "c0fac00602afa7b2b3ac8c8d95218fb9919f0b437699513fe5c847b4f1b96833",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/build_blip_training_set.py": "4229b1ce5933f1eb20ed365b11fd103ed8a6628c252fe296678051ecac5cefb7",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/glitch_regression_20261013/released_inputs.py": "ee777bda3694cc77620dc6921d1497541ee9f01bfd3917b9e427be846fae5a58",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/glitch_regression_20261013/released_spectral_diagnosis.py": "c708f1b6296b42d90dc8811d9bf562f4ef7f51b98cdabbc2078deb082be130a3",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wdg_glitch_bank_20261013/bank_scoring.py": "62979bebc5735408c31b02171e2bded3716af429ea0c7b92a31437f1d08194bc"
+  },
+  "status": "complete, unchanged frozen inputs",
+  "summary": {
+    "released_o2_gengli": {
+      "continuous_bestfound_clean_pulse1": {
+        "metrics": {
+          "actual_fit_absolute_amplitude_sigma": {
+            "max": 69.08124911189208,
+            "median": 69.08124911189208,
+            "min": 69.08124911189208,
+            "p10": 69.08124911189208,
+            "p90": 69.08124911189208
+          },
+          "actual_fit_best_overlap": {
+            "max": 0.4921857385885093,
+            "median": 0.4921857385885093,
+            "min": 0.4921857385885093,
+            "p10": 0.4921857385885093,
+            "p90": 0.4921857385885093
+          },
+          "actual_fit_latent_norm": {
+            "max": 0.8342812594075729,
+            "median": 0.8342812594075729,
+            "min": 0.8342812594075729,
+            "p10": 0.8342812594075729,
+            "p90": 0.8342812594075729
+          },
+          "actual_fit_q": {
+            "max": 0.2778080808848124,
+            "median": 0.2778080808848124,
+            "min": 0.2778080808848124,
+            "p10": 0.2778080808848124,
+            "p90": 0.2778080808848124
+          },
+          "energy_centroid_frequency_hz": {
+            "max": 90.9318815682642,
+            "median": 90.9318815682642,
+            "min": 90.9318815682642,
+            "p10": 90.9318815682642,
+            "p90": 90.9318815682642
+          },
+          "peak_physical_frequency_hz": {
+            "max": 68.0,
+            "median": 68.0,
+            "min": 68.0,
+            "p10": 68.0,
+            "p90": 68.0
+          },
+          "peak_retained_band_frequency_hz": {
+            "max": 300.0,
+            "median": 300.0,
+            "min": 300.0,
+            "p10": 300.0,
+            "p90": 300.0
+          },
+          "physical_energy_fraction_above800": {
+            "max": 4.764690992381395e-05,
+            "median": 4.764690992381395e-05,
+            "min": 4.764690992381395e-05,
+            "p10": 4.764690992381395e-05,
+            "p90": 4.764690992381395e-05
+          },
+          "physical_energy_fraction_below30": {
+            "max": 0.003162818983780196,
+            "median": 0.003162818983780196,
+            "min": 0.003162818983780196,
+            "p10": 0.003162818983780196,
+            "p90": 0.003162818983780196
+          },
+          "physical_energy_fraction_from300to800": {
+            "max": 5.303629339204414e-05,
+            "median": 5.303629339204414e-05,
+            "min": 5.303629339204414e-05,
+            "p10": 5.303629339204414e-05,
+            "p90": 5.303629339204414e-05
+          },
+          "physical_energy_fraction_from30to300": {
+            "max": 0.996736497812904,
+            "median": 0.996736497812904,
+            "min": 0.996736497812904,
+            "p10": 0.996736497812904,
+            "p90": 0.996736497812904
+          },
+          "reference_psd_template_q": {
+            "max": 0.2778080808848264,
+            "median": 0.2778080808848264,
+            "min": 0.2778080808848264,
+            "p10": 0.2778080808848264,
+            "p90": 0.2778080808848264
+          },
+          "shape_hrss": {
+            "max": 1.0000000076864706,
+            "median": 1.0000000076864706,
+            "min": 1.0000000076864706,
+            "p10": 1.0000000076864706,
+            "p90": 1.0000000076864706
+          }
+        },
+        "n": 1
+      },
+      "continuous_bestfound_noisy_validation25": {
+        "metrics": {
+          "actual_fit_absolute_amplitude_sigma": {
+            "max": 755.2705993669209,
+            "median": 100.7685562095459,
+            "min": 21.34841314517011,
+            "p10": 50.55953683734835,
+            "p90": 447.97927029066983
+          },
+          "actual_fit_best_overlap": {
+            "max": 0.8112417278736883,
+            "median": 0.6485287431492622,
+            "min": 0.3656421403084177,
+            "p10": 0.5486379821572925,
+            "p90": 0.7610037546576157
+          },
+          "actual_fit_latent_norm": {
+            "max": 1322.5642220902116,
+            "median": 1.150839846874706,
+            "min": 0.303656950836509,
+            "p10": 0.3313176528930755,
+            "p90": 9.3857914567532
+          },
+          "actual_fit_q": {
+            "max": 0.8471969507008263,
+            "median": 0.03242356657250903,
+            "min": 0.004712461513208904,
+            "p10": 0.009347599458446513,
+            "p90": 0.17447992437296594
+          },
+          "energy_centroid_frequency_hz": {
+            "max": 116.18984534086641,
+            "median": 71.16925497190687,
+            "min": 56.280183368150595,
+            "p10": 60.309422943910604,
+            "p90": 94.81801117906306
+          },
+          "peak_physical_frequency_hz": {
+            "max": 86.0,
+            "median": 44.0,
+            "min": 40.0,
+            "p10": 42.0,
+            "p90": 73.2
+          },
+          "peak_retained_band_frequency_hz": {
+            "max": 366.0,
+            "median": 332.0,
+            "min": 300.0,
+            "p10": 300.8,
+            "p90": 339.2
+          },
+          "physical_energy_fraction_above800": {
+            "max": 2.4052842988330544e-05,
+            "median": 2.0078419196726875e-06,
+            "min": 4.6373966276653256e-07,
+            "p10": 6.591942954303492e-07,
+            "p90": 7.462284248750305e-06
+          },
+          "physical_energy_fraction_below30": {
+            "max": 0.007467397126852473,
+            "median": 0.0025294437622866367,
+            "min": 0.0007709335368524772,
+            "p10": 0.0010343987935305691,
+            "p90": 0.004003667556504953
+          },
+          "physical_energy_fraction_from300to800": {
+            "max": 0.00010112159828397132,
+            "median": 4.963537637126014e-06,
+            "min": 9.794262275853824e-07,
+            "p10": 1.906504522203233e-06,
+            "p90": 2.7827187285981604e-05
+          },
+          "physical_energy_fraction_from30to300": {
+            "max": 0.9992274241541587,
+            "median": 0.9974072170610092,
+            "min": 0.9925042448128625,
+            "p10": 0.9959914193586269,
+            "p90": 0.9989571744595661
+          },
+          "reference_psd_template_q": {
+            "max": 0.627344094245354,
+            "median": 0.028369913182789773,
+            "min": 0.004938481418801885,
+            "p10": 0.009972497382819478,
+            "p90": 0.1651815160463603
+          },
+          "shape_hrss": {
+            "max": 1.0000002334505524,
+            "median": 0.9999999996989537,
+            "min": 0.9999998857355444,
+            "p10": 0.9999999437859961,
+            "p90": 1.000000081831834
+          }
+        },
+        "n": 25
+      },
+      "finite97_encoded_O3_training_core": {
+        "metrics": {
+          "energy_centroid_frequency_hz": {
+            "max": 109.51630956919819,
+            "median": 61.98992516842444,
+            "min": 51.67187083083982,
+            "p10": 58.03232240119141,
+            "p90": 66.76611427496412
+          },
+          "peak_physical_frequency_hz": {
+            "max": 68.0,
+            "median": 44.0,
+            "min": 38.0,
+            "p10": 44.0,
+            "p90": 46.0
+          },
+          "peak_retained_band_frequency_hz": {
+            "max": 314.0,
+            "median": 308.0,
+            "min": 300.0,
+            "p10": 300.0,
+            "p90": 308.0
+          },
+          "physical_energy_fraction_above800": {
+            "max": 0.00011229062300734033,
+            "median": 9.53528281745087e-06,
+            "min": 4.234532086144505e-06,
+            "p10": 6.60731658236893e-06,
+            "p90": 1.5891654684585665e-05
+          },
+          "physical_energy_fraction_below30": {
+            "max": 0.01647981072692145,
+            "median": 0.007829899485952066,
+            "min": 0.003294289175236029,
+            "p10": 0.0049498848288871515,
+            "p90": 0.010060885252883997
+          },
+          "physical_energy_fraction_from300to800": {
+            "max": 0.0006726458834001888,
+            "median": 0.0002289296539763813,
+            "min": 5.98107816596252e-05,
+            "p10": 0.0001520516861183608,
+            "p90": 0.0003115128778717087
+          },
+          "physical_energy_fraction_from30to300": {
+            "max": 0.9965917355286896,
+            "median": 0.9918986158828631,
+            "min": 0.982735252766671,
+            "p10": 0.9896874562512769,
+            "p90": 0.9948441373214263
+          },
+          "reference_psd_template_q": {
+            "max": 4.117517927824999,
+            "median": 1.4154567144756087,
+            "min": 0.3185669576166702,
+            "p10": 0.9522484818812319,
+            "p90": 1.9562206566263132
+          },
+          "shape_hrss": {
+            "max": 1.0000000900954034,
+            "median": 1.0000000034508938,
+            "min": 0.9999999267203518,
+            "p10": 0.9999999599465283,
+            "p90": 1.0000000470037633
+          }
+        },
+        "n": 97
+      }
+    },
+    "released_o3_pca8": {
+      "continuous_bestfound_clean_pulse1": {
+        "metrics": {
+          "actual_fit_absolute_amplitude_sigma": {
+            "max": 0.5159484165361459,
+            "median": 0.5159484165361459,
+            "min": 0.5159484165361459,
+            "p10": 0.5159484165361459,
+            "p90": 0.5159484165361459
+          },
+          "actual_fit_best_overlap": {
+            "max": 0.49154960983263635,
+            "median": 0.49154960983263635,
+            "min": 0.49154960983263635,
+            "p10": 0.49154960983263635,
+            "p90": 0.49154960983263635
+          },
+          "actual_fit_latent_norm": {
+            "max": 188.16724057876496,
+            "median": 188.16724057876496,
+            "min": 188.16724057876496,
+            "p10": 188.16724057876496,
+            "p90": 188.16724057876496
+          },
+          "actual_fit_q": {
+            "max": 4967.4022574747105,
+            "median": 4967.4022574747105,
+            "min": 4967.4022574747105,
+            "p10": 4967.4022574747105,
+            "p90": 4967.4022574747105
+          },
+          "energy_centroid_frequency_hz": {
+            "max": 460.9312179507517,
+            "median": 460.9312179507517,
+            "min": 460.9312179507517,
+            "p10": 460.9312179507517,
+            "p90": 460.9312179507517
+          },
+          "peak_physical_frequency_hz": {
+            "max": 514.0,
+            "median": 514.0,
+            "min": 514.0,
+            "p10": 514.0,
+            "p90": 514.0
+          },
+          "peak_retained_band_frequency_hz": {
+            "max": 514.0,
+            "median": 514.0,
+            "min": 514.0,
+            "p10": 514.0,
+            "p90": 514.0
+          },
+          "physical_energy_fraction_above800": {
+            "max": 0.008308706699542794,
+            "median": 0.008308706699542794,
+            "min": 0.008308706699542794,
+            "p10": 0.008308706699542794,
+            "p90": 0.008308706699542794
+          },
+          "physical_energy_fraction_below30": {
+            "max": 9.183915176865281e-05,
+            "median": 9.183915176865281e-05,
+            "min": 9.183915176865281e-05,
+            "p10": 9.183915176865281e-05,
+            "p90": 9.183915176865281e-05
+          },
+          "physical_energy_fraction_from300to800": {
+            "max": 0.9898927920432361,
+            "median": 0.9898927920432361,
+            "min": 0.9898927920432361,
+            "p10": 0.9898927920432361,
+            "p90": 0.9898927920432361
+          },
+          "physical_energy_fraction_from30to300": {
+            "max": 0.001706662105452391,
+            "median": 0.001706662105452391,
+            "min": 0.001706662105452391,
+            "p10": 0.001706662105452391,
+            "p90": 0.001706662105452391
+          },
+          "reference_psd_template_q": {
+            "max": 4967.402257474706,
+            "median": 4967.402257474706,
+            "min": 4967.402257474706,
+            "p10": 4967.402257474706,
+            "p90": 4967.402257474706
+          },
+          "shape_hrss": {
+            "max": 0.9999999933288473,
+            "median": 0.9999999933288473,
+            "min": 0.9999999933288473,
+            "p10": 0.9999999933288473,
+            "p90": 0.9999999933288473
+          }
+        },
+        "n": 1
+      },
+      "continuous_bestfound_noisy_validation25": {
+        "metrics": {
+          "actual_fit_absolute_amplitude_sigma": {
+            "max": 1.58924270387521,
+            "median": 0.3348695661000082,
+            "min": 0.16718248260654475,
+            "p10": 0.21634845926652843,
+            "p90": 0.873313786125248
+          },
+          "actual_fit_best_overlap": {
+            "max": 0.9727935428657131,
+            "median": 0.7504849852184398,
+            "min": 0.41875025989610437,
+            "p10": 0.604706568423359,
+            "p90": 0.9388941540462762
+          },
+          "actual_fit_latent_norm": {
+            "max": 1061.2861785955931,
+            "median": 1.8944669376761427,
+            "min": 0.05322966097806885,
+            "p10": 0.11029843444536029,
+            "p90": 179.97449471058104
+          },
+          "actual_fit_q": {
+            "max": 8121.869335050491,
+            "median": 5092.006151506404,
+            "min": 3558.765082985301,
+            "p10": 3974.5936146058757,
+            "p90": 7274.9166138752025
+          },
+          "energy_centroid_frequency_hz": {
+            "max": 602.9270582245922,
+            "median": 538.5519368117536,
+            "min": 407.7852714230139,
+            "p10": 425.7026773631572,
+            "p90": 568.5152776747733
+          },
+          "peak_physical_frequency_hz": {
+            "max": 792.0,
+            "median": 344.0,
+            "min": 326.0,
+            "p10": 326.0,
+            "p90": 767.6000000000001
+          },
+          "peak_retained_band_frequency_hz": {
+            "max": 792.0,
+            "median": 344.0,
+            "min": 326.0,
+            "p10": 326.0,
+            "p90": 767.6000000000001
+          },
+          "physical_energy_fraction_above800": {
+            "max": 0.0438107233364848,
+            "median": 0.0015894569578146754,
+            "min": 0.0004882497944067607,
+            "p10": 0.0006271470052414609,
+            "p90": 0.006957031565564681
+          },
+          "physical_energy_fraction_below30": {
+            "max": 0.0005557331834750744,
+            "median": 2.0212372023087516e-05,
+            "min": 3.7795471487363667e-06,
+            "p10": 6.069035406801378e-06,
+            "p90": 0.00010858525965436206
+          },
+          "physical_energy_fraction_from300to800": {
+            "max": 0.9993802754259015,
+            "median": 0.9979340776936171,
+            "min": 0.9487621881015226,
+            "p10": 0.9915193013506479,
+            "p90": 0.999254531152852
+          },
+          "physical_energy_fraction_from30to300": {
+            "max": 0.0068713553785175255,
+            "median": 0.00041859764013335576,
+            "min": 0.00010435436978098609,
+            "p10": 0.00011551958969704134,
+            "p90": 0.0011932676016735075
+          },
+          "reference_psd_template_q": {
+            "max": 5986.251248517521,
+            "median": 4675.38781513651,
+            "min": 4116.843285939378,
+            "p10": 4439.43261582271,
+            "p90": 5804.125040374934
+          },
+          "shape_hrss": {
+            "max": 1.00000013090321,
+            "median": 1.0000000088308147,
+            "min": 0.9999998819786063,
+            "p10": 0.9999999106477,
+            "p90": 1.0000000987465933
+          }
+        },
+        "n": 25
+      },
+      "finite97_encoded_O3_training_core": {
+        "metrics": {
+          "energy_centroid_frequency_hz": {
+            "max": 590.3259237571519,
+            "median": 525.2332811253826,
+            "min": 406.5136980020563,
+            "p10": 434.7156192115555,
+            "p90": 554.4795605911698
+          },
+          "peak_physical_frequency_hz": {
+            "max": 792.0,
+            "median": 342.0,
+            "min": 326.0,
+            "p10": 326.0,
+            "p90": 516.8
+          },
+          "peak_retained_band_frequency_hz": {
+            "max": 792.0,
+            "median": 342.0,
+            "min": 326.0,
+            "p10": 326.0,
+            "p90": 516.8
+          },
+          "physical_energy_fraction_above800": {
+            "max": 0.009236186005551266,
+            "median": 0.0006235754531289948,
+            "min": 0.00023693707766201123,
+            "p10": 0.00030628694512925797,
+            "p90": 0.0022587775598477858
+          },
+          "physical_energy_fraction_below30": {
+            "max": 0.0001880437544679429,
+            "median": 8.44476707167227e-06,
+            "min": 1.1393213128126447e-06,
+            "p10": 2.476407620439791e-06,
+            "p90": 2.528835190437881e-05
+          },
+          "physical_energy_fraction_from300to800": {
+            "max": 0.9996863231600162,
+            "median": 0.9991951652559257,
+            "min": 0.9868642778439138,
+            "p10": 0.9970653041299118,
+            "p90": 0.9996117038857468
+          },
+          "physical_energy_fraction_from30to300": {
+            "max": 0.0037114923960672053,
+            "median": 0.00016705777820975008,
+            "min": 5.428878307414518e-05,
+            "p10": 6.884450774959062e-05,
+            "p90": 0.0005980396936302137
+          },
+          "reference_psd_template_q": {
+            "max": 6002.920222201338,
+            "median": 4778.680587369196,
+            "min": 1949.3619381374565,
+            "p10": 4468.473544496866,
+            "p90": 5724.482805376035
+          },
+          "shape_hrss": {
+            "max": 1.0000000887659273,
+            "median": 0.9999999972411344,
+            "min": 0.999999900830236,
+            "p10": 0.9999999509672091,
+            "p90": 1.0000000623783534
+          }
+        },
+        "n": 97
+      }
+    }
+  },
+  "warnings": [
+    "Finite97codes encode O3narrow targets into each releasedmodel; this artificial empirical prior is not its historicalNormal latentprior.",
+    "No prior draws or new fits are performed; spectra characterize these97/25 fixedpoints only.",
+    "Very small retained-band fractions permit profileoverlap to be achieved with large physicalamplitudes; neither fixes morphology nor validates evidence.",
+    "The supplied fixed-width ablation does not rescue O2finitebank classifications; no amplitude-only explanation is asserted.",
+    "No full physical waveform/sample-rate defect is inferred merely from a lowfrequency model in a higherfrequency likelihood band.",
+    "The25noisy development observations may overlap releasedO3training; no cleantruth/generalization claim.",
+    "The existingO2float32 gradient finite-difference discrepancy remains recorded in continuous_fit_readout.json."
+  ]
+}

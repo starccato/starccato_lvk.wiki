@@ -1,0 +1,221 @@
+{
+  "PROTOCOL.md": {
+    "sha256": "7a1b6e898ae88baadf506dc253bd20ff5dbc63ec5c51cd0f31479aee84ad2e8b",
+    "bytes": 4446,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wdm_vae_20261010/PROTOCOL.md"
+  },
+  "README.md": {
+    "sha256": "e3fa9ba04dcfb6250ffa701ce2bca70a1f13441d1b99d486acca3e7b941d68b9",
+    "bytes": 1126
+  },
+  "beta_effect.pdf": {
+    "sha256": "79934f03bbd703a73c5e841f10342db99b7f7eceb65911ad651b62bd0b11f298",
+    "bytes": 68283,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/beta_effect.pdf"
+  },
+  "beta_effect.png": {
+    "sha256": "729a63a0b998b2e71aaba6920d0210292056d1a6d9b30f8e4ecb18423abfcc07",
+    "bytes": 158691,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/beta_effect.png"
+  },
+  "comparison.pdf": {
+    "sha256": "52ef2b8563530f4f54227e34079dac989984c3df15b9f445b08e2741a6d74ed3",
+    "bytes": 74300,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/comparison.pdf"
+  },
+  "comparison.png": {
+    "sha256": "9515498cce30f9651148e7962b2f44b7fea90427dde336714e040c43ac6025ce",
+    "bytes": 207620,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/comparison.png"
+  },
+  "deployments.json": {
+    "sha256": "d5b9d03709f293640d327cff76487d0e44333c5cd9652bea50d46d54f0fde0e0",
+    "bytes": 13965,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/deployments.json"
+  },
+  "fidelity_summary.csv": {
+    "sha256": "e9e83642cf9970f8712878c376c574bae055f40cf62ae4993aede12a1f13ea30",
+    "bytes": 51130,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/fidelity_summary.csv"
+  },
+  "independent_audit.json": {
+    "sha256": "09de99abb346263f1b11907c69230ec52d663fbae9df0bce69849398813f929a",
+    "bytes": 51898,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/independent_audit.json"
+  },
+  "manifest.json": {
+    "sha256": "118c91484f755c28feb90057e14f107f76f9358f97c4e254ab676ec36f96ace3",
+    "bytes": 2430,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/manifest.json"
+  },
+  "model_diagnostics.csv": {
+    "sha256": "a376f7075f0108d89b554e7cb6511aa62954c22e1cf4298430cb6332c781e62a",
+    "bytes": 4796,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/model_diagnostics.csv"
+  },
+  "models/beta0_d4_s0/fit.json": {
+    "sha256": "b148109aeb6d4ec18f9025f968b61217f3c59f4e130fa7f730cde91bd7dbad91",
+    "bytes": 1134,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/models/beta0_d4_s0/fit.json"
+  },
+  "models/beta0_d4_s0/history.csv": {
+    "sha256": "64efce1344dde193a6296a987b78a2e7544bd393ec7a6efd657cc586ff37f614",
+    "bytes": 11371,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/models/beta0_d4_s0/history.csv"
+  },
+  "models/beta0_d4_s1/fit.json": {
+    "sha256": "beffdb368a5cdf180446014273c2cfe3c51b346b9e51ec3b03f729e05f6fc274",
+    "bytes": 1134,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/models/beta0_d4_s1/fit.json"
+  },
+  "models/beta0_d4_s1/history.csv": {
+    "sha256": "25f967d57551d4aa6f114dfb86b49d4a2e7d556f66b13f04b9ba2fc65605b433",
+    "bytes": 11403,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/models/beta0_d4_s1/history.csv"
+  },
+  "models/beta0_d4_s2/fit.json": {
+    "sha256": "0fb04d774d5efed10014d2098b64abfb4c1a92dadd569c8b9db4ca9bf6af3506",
+    "bytes": 1134,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/models/beta0_d4_s2/fit.json"
+  },
+  "models/beta0_d4_s2/history.csv": {
+    "sha256": "b43a7253361cd9147c1a8d8ed4a495fdc673c7aae4fe9b9183658e07173a979c",
+    "bytes": 11307,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/models/beta0_d4_s2/history.csv"
+  },
+  "models/beta0_d8_s0/fit.json": {
+    "sha256": "fbefc64551a0f66a94175dce8a3ed9c79648e2a8d6cf5e81b0e695d469d545fd",
+    "bytes": 1131,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/models/beta0_d8_s0/fit.json"
+  },
+  "models/beta0_d8_s0/history.csv": {
+    "sha256": "2fdc953fa14bce5adf752b46b225d89a28955aabfd51b9e656bd55233dcfca3f",
+    "bytes": 11406,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/models/beta0_d8_s0/history.csv"
+  },
+  "models/beta0_d8_s1/fit.json": {
+    "sha256": "06093c2c2f94dcc066651b0071982dcf3ac895e2b0388cc8e0d47d049a0582a6",
+    "bytes": 1132,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/models/beta0_d8_s1/fit.json"
+  },
+  "models/beta0_d8_s1/history.csv": {
+    "sha256": "ed7e0ae9e2506c146ca3f1ce75fbe0f39f018b195c7d512dbeee83ba50911eb8",
+    "bytes": 11338,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/models/beta0_d8_s1/history.csv"
+  },
+  "models/beta0_d8_s2/fit.json": {
+    "sha256": "d36e092c047e4eb75643f703a6d819dd25664bde43d9a6e57fc0f470499bd6ae",
+    "bytes": 1131,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/models/beta0_d8_s2/fit.json"
+  },
+  "models/beta0_d8_s2/history.csv": {
+    "sha256": "ff09f3a53a7adba6ef153276ce76399c5039eda8cf59a8ebd74bed92a31bda36",
+    "bytes": 11414,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/models/beta0_d8_s2/history.csv"
+  },
+  "models/beta1_d4_s0/fit.json": {
+    "sha256": "7f7c0f3e390a17190958cf6b3f19d72eeb8d61a02c43e8e02ab0854fd9862d9a",
+    "bytes": 1133,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/models/beta1_d4_s0/fit.json"
+  },
+  "models/beta1_d4_s0/history.csv": {
+    "sha256": "459f613725885b0408173e0abb1c6a944fb185bdd28433ee8e6365c80cdd1d48",
+    "bytes": 11306,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/models/beta1_d4_s0/history.csv"
+  },
+  "models/beta1_d4_s1/fit.json": {
+    "sha256": "d41819bd343b2cd645538366247d7cbeb3a6f9301228c3da8379ee3eba815305",
+    "bytes": 1132,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/models/beta1_d4_s1/fit.json"
+  },
+  "models/beta1_d4_s1/history.csv": {
+    "sha256": "90e39614992a74f94e46efc68f3a80d6eca41e1c3a7289cae1380e210c076d71",
+    "bytes": 11307,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/models/beta1_d4_s1/history.csv"
+  },
+  "models/beta1_d4_s2/fit.json": {
+    "sha256": "a78c4739f294004486e0a63cbec11bc48d3a1f63364c22fc315d5b49e3ee0c94",
+    "bytes": 1133,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/models/beta1_d4_s2/fit.json"
+  },
+  "models/beta1_d4_s2/history.csv": {
+    "sha256": "34b2e6405c3dabdb7e122fa0bd94010a87fced4d557c746d246c47964ee3217f",
+    "bytes": 11295,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/models/beta1_d4_s2/history.csv"
+  },
+  "models/beta1_d8_s0/fit.json": {
+    "sha256": "784aca6dbb6137575858f474840ff704a11c4dc649ef48608dd20c881ccdc88e",
+    "bytes": 1131,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/models/beta1_d8_s0/fit.json"
+  },
+  "models/beta1_d8_s0/history.csv": {
+    "sha256": "bc306068366163e42acebd18481be732c54488069c42de66b8d4967b48dc3fd6",
+    "bytes": 11307,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/models/beta1_d8_s0/history.csv"
+  },
+  "models/beta1_d8_s1/fit.json": {
+    "sha256": "5f846dd8c085445abd6cf1aba0ffd99a69fdfb6e70927e141221b8723303bb81",
+    "bytes": 1130,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/models/beta1_d8_s1/fit.json"
+  },
+  "models/beta1_d8_s1/history.csv": {
+    "sha256": "a4fc41e87c057901c3cb795d638a7b630188954fa9c0a320d89f6c181aaabe73",
+    "bytes": 11382,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/models/beta1_d8_s1/history.csv"
+  },
+  "models/beta1_d8_s2/fit.json": {
+    "sha256": "3e5a8411c5035f3a04ce31d70166cf89d5c6eae21ca5c100055080eedab8ad77",
+    "bytes": 1129,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/models/beta1_d8_s2/fit.json"
+  },
+  "models/beta1_d8_s2/history.csv": {
+    "sha256": "f2fe93a039353bec6f73bd86bf15ffbf213190b9c44c25996f2ce269d89fded5",
+    "bytes": 11399,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/models/beta1_d8_s2/history.csv"
+  },
+  "models_frozen.json": {
+    "sha256": "c964818e269cc7e6b30cc679948f2f0efc185196fce66a2f87256405cf64e264",
+    "bytes": 2981,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/models_frozen.json"
+  },
+  "paired_beta_summary.csv": {
+    "sha256": "f2f9d17b6e1c758a0ec09b2a4b146c22b838422f60435bce24356de9f18a81c5",
+    "bytes": 18001,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/paired_beta_summary.csv"
+  },
+  "prepare.json": {
+    "sha256": "00bd139ea5502d8c4cd1c975d76de658f3ed0c0d5cbe983d4413f2cb09841eab",
+    "bytes": 4093,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/prepare.json"
+  },
+  "run.py": {
+    "sha256": "495ecca412fdd419c1a8de76f60fc7003916d03482a2bb13e004439c5ed6ce4f",
+    "bytes": 30074,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wdm_vae_20261010/run.py"
+  },
+  "run_README.md": {
+    "sha256": "070a565d956fcac3a177be4eaecafd5e851361d75ed5bc82d2a92b3687d5024c",
+    "bytes": 1880,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wdm_vae_20261010/README.md"
+  },
+  "summarize.py": {
+    "sha256": "a011384d05583b94cfa003973c0d8f06a48da88c8bf6355550b56980feb540c8",
+    "bytes": 26285,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wdm_vae_20261010/summarize.py"
+  },
+  "summary.json": {
+    "sha256": "d748ed8fb7e5d1262ef8fd34e0dc65824602b3633bbefef105a12d9c74c8f838",
+    "bytes": 260594,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/summary.json"
+  },
+  "training_diagnostics.pdf": {
+    "sha256": "fb5757663a39c8ff975bb3ba8dee4a60e2cebe47526964c4351b1713f14d51f7",
+    "bytes": 69219,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/training_diagnostics.pdf"
+  },
+  "training_diagnostics.png": {
+    "sha256": "f34baf1d8cc77cf1e51598373278890d53fb568d666eaf21a446b350deb29cf4",
+    "bytes": 273517,
+    "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdm_vae_20261010/training_diagnostics.png"
+  }
+}

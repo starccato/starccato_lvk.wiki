@@ -1,0 +1,20 @@
+{
+  "checks": [
+    {
+      "count": 97,
+      "full_complex_fft_fraction_median": 0.00022892965397638133,
+      "max_fraction_error": 1.0842021724855044e-18,
+      "model": "released_o2_gengli"
+    },
+    {
+      "count": 97,
+      "full_complex_fft_fraction_median": 0.9991951652559244,
+      "max_fraction_error": 1.5543122344752192e-15,
+      "model": "released_o3_pca8"
+    }
+  ],
+  "scope": "Independent full-complex FFT control for97 finite shapes per model, no new fits or latent prior draws",
+  "source_csv_sha256": "cfb278432f64c58547d3d641b0c205e617e9ed38b507a27d7e888571243a41c9",
+  "source_npz_sha256": "aaef0479f9941651f2adc4e20871e38971cea5b8d11208358663287e4b9be923",
+  "status": "PASS"
+}

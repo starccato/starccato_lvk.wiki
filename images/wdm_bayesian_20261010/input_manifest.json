@@ -1,0 +1,88 @@
+{
+  "amplitude_helper_sha256": "64c060bf559c4fc42734e119fa29bb6486bc76cc4fe3dd32ad517d3fb6582f7f",
+  "amplitude_prior": "signed Normal(0,1)",
+  "bank_weights": "Uniform1/6 over each of two declared synthetic banks; arbitrary toy populations, not astrophysical/glitch priors",
+  "cases": [
+    {
+      "injected_amplitude": 1.7,
+      "injection_bank": "chirplet",
+      "injection_index": 2,
+      "injection_shift_samples": 0.371,
+      "label": "n256_nt16_smooth",
+      "model_shift_fixed_samples": 0.371,
+      "n": 256,
+      "nt": 16,
+      "seed": 2026101307,
+      "spectrum": "smooth"
+    },
+    {
+      "injected_amplitude": 1.7,
+      "injection_bank": "chirplet",
+      "injection_index": 2,
+      "injection_shift_samples": 0.371,
+      "label": "n256_nt16_sharp_feature",
+      "model_shift_fixed_samples": 0.371,
+      "n": 256,
+      "nt": 16,
+      "seed": 2026101308,
+      "spectrum": "sharp_feature"
+    },
+    {
+      "injected_amplitude": 1.7,
+      "injection_bank": "chirplet",
+      "injection_index": 2,
+      "injection_shift_samples": 0.371,
+      "label": "n512_nt32_smooth",
+      "model_shift_fixed_samples": 0.371,
+      "n": 512,
+      "nt": 32,
+      "seed": 2026101563,
+      "spectrum": "smooth"
+    },
+    {
+      "injected_amplitude": 1.7,
+      "injection_bank": "chirplet",
+      "injection_index": 2,
+      "injection_shift_samples": 0.371,
+      "label": "n512_nt32_sharp_feature",
+      "model_shift_fixed_samples": 0.371,
+      "n": 512,
+      "nt": 32,
+      "seed": 2026101564,
+      "spectrum": "sharp_feature"
+    }
+  ],
+  "code_sha256": "77eee146ab1ebc34ef63688cbc13b4a6d1624ddcb0e3d331022f0d2acddf824f",
+  "coordinates": "Q=independent signed packedWDM/sqrt(N); all interiors and sqrt(2) times firstnt/2 DC/Nyquist coefficients; exactlyN independent coordinates",
+  "covariance": "Positive discrete Fourier covariance eigenvariances lambda_k; Ct=unitary_Fourier^* diag(lambda) unitary_Fourier. White time variance1 gives all lambda1. Interior physical one-sided PSD would be2*dt*lambda; endpoint variances are explicitly retained.",
+  "devices": [
+    "cpu:0"
+  ],
+  "diagonal_variants": [
+    "Exact marginal variances of Q Ct Q.T, ignoring correlations",
+    "Center-channel interpolation of native covariance eigenvariance, ignoring averaging and correlations"
+  ],
+  "input_sha256": "5782b1f23307d6fade85f43b961d11a876d2c93e03ef735ecfe5ff8c932dffb9",
+  "jax_x64": true,
+  "likelihood": "Normalized N-dimensional Gaussian including logdet and Nlog(2pi); full covariance and fixed covariance whitening compared to declared diagonal approximations",
+  "package_source_sha256": {
+    "backends/jax_backend.py": "0d0bd1da5c4f6806f1cf7533a885bbb092bd8e8a454cd140517e43c422758974",
+    "datatypes/series.py": "f7d2ae3265fd5d7e489b4e1f97129c57ad05fc90294d12ee9396db90a9670da5",
+    "datatypes/wdm.py": "70a71e08d125d3c6c7c0e0fa9e241bb0c3b2eb0a2f9d2ad34dc5893ec6f45ed0",
+    "transforms/__init__.py": "8e62bb65117e71bd9be57f57025a2ae41495217b5152c4b94e27b9515369bb34",
+    "transforms/jax_backend.py": "7b135fbdf7f8c91fe2a0a904ce58baea3266b1cd69e3022edd692d8e6489c5b5",
+    "transforms/xp_backend.py": "527c3639b53fcee0441603a17af781606a90cb27f7559dd6351c21dfc5e37489",
+    "windows.py": "a512d531d5436966928a98533244f32465180a792bcc769e67e9e48d9142e653"
+  },
+  "packing_helper_sha256": "8aedd96d30426bfa78ad7b180d70e70e3971607f0057f8f67cc29a6d8f0c6ffb",
+  "python": "3.12.12",
+  "runtime": {
+    "jax": "0.10.1",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "wdm-transform": "0.5.0"
+  },
+  "scope": "Synthetic full-rank stationary-periodic Gaussian correctness only; no taper/band/rank reduction, real data, training or search claim",
+  "seed": 2026101051,
+  "status": "Frozen synthetic arrays and all cases before calculation"
+}

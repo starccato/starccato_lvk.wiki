@@ -1,0 +1,89 @@
+{
+  "status": "Verified radial redundancy; plausible Cartesian MAP/Laplace sampler diagnosis, not a model-adequacy result",
+  "case": "H1_1258965492__blip",
+  "model": "grouped_o3a_pca8__H1",
+  "target_fingerprint": "57d388941f406f24eb97604d6399513d8132d094d1060fdc953f3854839a4dca",
+  "artifact": {
+    "path": "/Users/avi/Documents/projects/starccato_jax/blip_train_grouped/pca8.npz",
+    "file_sha256": "ab381c2d059052ed19d0fa0781f449955d41cb6aa46aac00d98388b5a31dbbcb",
+    "mean_array_sha256": "83db5cdd8a4aeea6f7ba705869460ea569243c6872d9b4865d579d6f9fbd779a",
+    "basis_array_sha256": "bc57418a1f63a6c6f8b128e1eadd7760da5d939eae6238a46755d2d57b42c1dd",
+    "mean_exactly_zero": true,
+    "mean_max_absolute": 0.0,
+    "basis_shape": [
+      512,
+      8
+    ]
+  },
+  "invariance": {
+    "seed": 1012,
+    "draws": 5,
+    "latent_prior": "N(0,I8)",
+    "positive_scale": 2.0,
+    "normalized_wave_max_absolute_difference": 0.0,
+    "normalized_wave_relative_l2_difference": 0.0,
+    "method": "Compare physical_raw(generator(z)) with physical_raw(generator(2z)); complete source-taper/Nyquist normalization as in the fixed target",
+    "algebra": "For zero mean, generator(cz)=c*Bz. Complete linear taper/Nyquist energy scales as c^2; positive c cancels under h_rss normalization.",
+    "scope": "For nonzero native waveforms above the negligible energy floor; normalization is undefined at exactly zero and the implementation floors that measure-zero case"
+  },
+  "map_and_laplace": {
+    "component_count": 2,
+    "student_component_count": 1,
+    "map_radius": 0.00023533049301660805,
+    "optimization_index": 6,
+    "optimizer_success": true,
+    "gradient_l2": 24.512112595176756,
+    "recomputed_precision_eigen_min": 0.031851709206969406,
+    "recomputed_precision_eigen_max": 51359888769.82489,
+    "precision_clip_floor": 0.1,
+    "precision_clip_ceiling": 10000.0,
+    "clipped_eigen_count": 8,
+    "redundant_standard_normal_radius_distribution": "Chi with 8 degrees of freedom; because likelihood is radially invariant, radius remains independent of data/direction",
+    "prior_radius_density_mode": 2.6457513110645907,
+    "prior_radius_mean": 2.741624675377657,
+    "cartesian_density_note": "The Cartesian joint density can increase along a fixed high-likelihood direction as radius approaches zero, while posterior radial probability mass occupies the Chi8 shell. Laplace curvature around a tiny radius need not describe that probability mass."
+  },
+  "representative_importance": {
+    "status": "inconclusive_at_fixed_draw_cap",
+    "draws_per_batch": 65536,
+    "batches": 4,
+    "logB": 254.2045420174501,
+    "minimum_batch_ess": 1.4819094846297536,
+    "minimum_batch_ess_fraction": 2.2612144235683496e-05,
+    "maximum_batch_weight": 0.8180162920490005,
+    "batch_logB_range": 1.7986511830712857,
+    "paired_domain_logB_difference": 4.547473508864641e-13,
+    "paired_coordinate_requirement_passed": true
+  },
+  "independent_reference": {
+    "selected_stage": "refinement",
+    "reference_logB": 257.3722801125231,
+    "maximum_individual_logz_error": 1.8476115165314053,
+    "repeat_logB_difference": 0.11688234416442356,
+    "reference_gate_passed": false,
+    "is_reference_logB_difference": 3.167738095072963,
+    "budget_limited": true
+  },
+  "interpretation": "Radial redundancy and tiny-radius Cartesian optimization are verified. They plausibly cause the poor Laplace proposal/weight concentration, but do not establish model failure or an accurate absolute evidence.",
+  "next_step": "A separately preregistered directional/spherical integral can marginalize the redundant normalized Chi radius exactly, or use a radius-preserving proposal with the same original prior. Retain signed amplitudes, covariance and target measure; validate against independent references before claiming evidence accuracy.",
+  "no_new_sampling_budget": true,
+  "no_model_or_main_source_edits": true,
+  "provenance": {
+    "input_sha256": {
+      "cases.json": "a6b3441337e175477e11b5c14c631e98742da2f5760d90ec7b4ef34350fbf3d5",
+      "prepared.npz": "ee2651743989a19800c24f862baed968949d263a4b5fe29708e09b3ff2ce43cb",
+      "input_inventory.json": "8c03f8e8321e22be970df6847cdf67ded6e8ea9a22398a1a63f99025e4472d37"
+    },
+    "proposal_sha256": "341d9f0266e89c8105e2177d1bddea4ed7a5c64e0a078b59448f52e8cd7e205c",
+    "importance_result_sha256": "a3aff590f7695835268b304c095a2e9842c771317d62293eca37216f09ba930e",
+    "reference_summary_sha256": "766c62e19f5a5cf745a8c6cf05496f3ee70cf3dccfbedece5eed09e9c6002b49",
+    "source_sha256": {
+      "model_adapters.py": "ec8c1f7ecd0d0a6fe57a924d5ade4cfb9ec34341f7489999bd4e75b5f65ccc67",
+      "targets.py": "088ed3d451bff90d5f35692525c74b28614325eaf4326dd8e7145abdfe19136f",
+      "run.py": "52becbcaaff50e2a1183628dc57fe9a7399261bbcd244ed7d93841a79546240e",
+      "importance.py": "70a56833063aa9b37ec8994bcce479a8e1744ce706608c848d133cee2902c035",
+      "reference.py": "27a2b5965337f60531be08b55e6b2a87992512da4628e5c28c6a4dc4e7c0658b",
+      "PROTOCOL.md": "944a85e1e816af46bbdefea18c4259464bf4e683a080366e6be806630bb5fc94"
+    }
+  }
+}

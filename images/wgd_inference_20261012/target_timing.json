@@ -1,0 +1,288 @@
+{
+  "records": [
+    {
+      "model": "pca_gaussian_d8",
+      "role": "signal",
+      "case": "H1_1258965492__noise",
+      "host": null,
+      "latent_dimension": 8,
+      "draws": 65536,
+      "latent_sha256": "938d57bc1eb3716e605e35b5d0d9038d0989ebc67a237158daf94014c25b1840",
+      "target_fingerprint": "6efaf17abae574213828e76d1b8e0440edb8d33d6d0b915820201a140c4c61fd",
+      "target_construction_seconds": 0.05563170899404213,
+      "common_adapter": {
+        "fourier": {
+          "first_compile_call_seconds": 0.07430454200948589,
+          "warm_seconds": [
+            0.1285316249995958,
+            0.12969125001109205,
+            0.13201120801386423
+          ],
+          "median_warm_seconds": 0.12969125001109205,
+          "evaluations_per_second": 505323.21952633606
+        },
+        "gaussian": {
+          "first_compile_call_seconds": 0.048738707992015406,
+          "warm_seconds": [
+            0.13058799999998882,
+            0.13406250000116415,
+            0.12995104200672358
+          ],
+          "median_warm_seconds": 0.13058799999998882,
+          "evaluations_per_second": 501853.1564922168
+        }
+      },
+      "optimized_pca": {
+        "construction_seconds": 0.06417054199846461,
+        "formula": "Exact affine (d+1) b/Gram and complete taper/Nyquist energy quadratic; per-draw physical normalization retained",
+        "domains": {
+          "fourier": {
+            "first_compile_call_seconds": 0.026293415983673185,
+            "warm_seconds": [
+              0.013495708000846207,
+              0.012480333010898903,
+              0.012397582991980016
+            ],
+            "median_warm_seconds": 0.012480333010898903,
+            "evaluations_per_second": 5251141.932091741,
+            "main_target_max_log_bayes_factor_difference": 5.051514762044462e-15,
+            "matched_target_gate": 1e-08,
+            "passed": true
+          },
+          "gaussian": {
+            "first_compile_call_seconds": 0.024019292002776638,
+            "warm_seconds": [
+              0.013103958015562966,
+              0.012476458010496572,
+              0.01260833302512765
+            ],
+            "median_warm_seconds": 0.01260833302512765,
+            "evaluations_per_second": 5197832.248671628,
+            "main_target_max_log_bayes_factor_difference": 7.216449660063518e-15,
+            "matched_target_gate": 1e-08,
+            "passed": true
+          }
+        }
+      },
+      "domain_max_log_bayes_factor_difference": 1.0547118733938987e-14
+    },
+    {
+      "model": "pca_gaussian_d32",
+      "role": "signal",
+      "case": "H1_1258965492__noise",
+      "host": null,
+      "latent_dimension": 32,
+      "draws": 65536,
+      "latent_sha256": "9b97cb5d859fa0e53a80589571cae2e844bbba209a7caac7b34939e635f891b5",
+      "target_fingerprint": "ccab003444a4bfdeff92af62e5a89d81cca4a9b85a1f48fcc5f51d9f87ef231c",
+      "target_construction_seconds": 0.05527599999913946,
+      "common_adapter": {
+        "fourier": {
+          "first_compile_call_seconds": 0.0727216670056805,
+          "warm_seconds": [
+            0.1494276669982355,
+            0.14960799997788854,
+            0.16653683301410638
+          ],
+          "median_warm_seconds": 0.14960799997788854,
+          "evaluations_per_second": 438051.4411641487
+        },
+        "gaussian": {
+          "first_compile_call_seconds": 0.046996832999866456,
+          "warm_seconds": [
+            0.14867495899670757,
+            0.1637968749855645,
+            0.19839329100796022
+          ],
+          "median_warm_seconds": 0.1637968749855645,
+          "evaluations_per_second": 400105.3133997564
+        }
+      },
+      "optimized_pca": {
+        "construction_seconds": 0.06017716700443998,
+        "formula": "Exact affine (d+1) b/Gram and complete taper/Nyquist energy quadratic; per-draw physical normalization retained",
+        "domains": {
+          "fourier": {
+            "first_compile_call_seconds": 0.025174458016408607,
+            "warm_seconds": [
+              0.02187658302136697,
+              0.021564041991950944,
+              0.023177958995802328
+            ],
+            "median_warm_seconds": 0.02187658302136697,
+            "evaluations_per_second": 2995714.638615668,
+            "main_target_max_log_bayes_factor_difference": 5.440092820663267e-15,
+            "matched_target_gate": 1e-08,
+            "passed": true
+          },
+          "gaussian": {
+            "first_compile_call_seconds": 0.023892665980383754,
+            "warm_seconds": [
+              0.021787584002595395,
+              0.02138849999755621,
+              0.09808799999882467
+            ],
+            "median_warm_seconds": 0.021787584002595395,
+            "evaluations_per_second": 3007951.684417748,
+            "main_target_max_log_bayes_factor_difference": 8.1601392309949e-15,
+            "matched_target_gate": 1e-08,
+            "passed": true
+          }
+        }
+      },
+      "domain_max_log_bayes_factor_difference": 1.6764367671839864e-14
+    },
+    {
+      "model": "vae_d4_seed0",
+      "role": "signal",
+      "case": "H1_1258965492__noise",
+      "host": null,
+      "latent_dimension": 4,
+      "draws": 65536,
+      "latent_sha256": "c87e7f436dc1e89fc7cb88ea7b4e89407c097d79a2afc9667e056464b1197468",
+      "target_fingerprint": "d1e328451ac0fdf34531f2c6c304986b9bdaf65e1a01788abfce15e1ce086b8f",
+      "target_construction_seconds": 0.05654145800508559,
+      "common_adapter": {
+        "fourier": {
+          "first_compile_call_seconds": 0.12269958399701864,
+          "warm_seconds": [
+            0.1705209169886075,
+            0.1585291670053266,
+            0.1573490419832524
+          ],
+          "median_warm_seconds": 0.1585291670053266,
+          "evaluations_per_second": 413400.2672063368
+        },
+        "gaussian": {
+          "first_compile_call_seconds": 0.07263758400222287,
+          "warm_seconds": [
+            0.16945454198867083,
+            0.15268441700027324,
+            0.15378408299875446
+          ],
+          "median_warm_seconds": 0.15378408299875446,
+          "evaluations_per_second": 426155.93709090684
+        }
+      },
+      "optimized_pca": null,
+      "domain_max_log_bayes_factor_difference": 7.216449660063518e-15
+    },
+    {
+      "model": "vae_d8_seed0",
+      "role": "signal",
+      "case": "H1_1258965492__noise",
+      "host": null,
+      "latent_dimension": 8,
+      "draws": 65536,
+      "latent_sha256": "938d57bc1eb3716e605e35b5d0d9038d0989ebc67a237158daf94014c25b1840",
+      "target_fingerprint": "04e131490b21338ccbcfb078e70edc9e53aeae5d122d903f8c1e09f4ee5f7aad",
+      "target_construction_seconds": 0.054501458012964576,
+      "common_adapter": {
+        "fourier": {
+          "first_compile_call_seconds": 0.10792874998878688,
+          "warm_seconds": [
+            0.179016958019929,
+            0.1524769590178039,
+            0.16738779202569276
+          ],
+          "median_warm_seconds": 0.16738779202569276,
+          "evaluations_per_second": 391521.9814234763
+        },
+        "gaussian": {
+          "first_compile_call_seconds": 0.07183920801617205,
+          "warm_seconds": [
+            0.20949029200710356,
+            0.18937079200986773,
+            0.21955999999772757
+          ],
+          "median_warm_seconds": 0.20949029200710356,
+          "evaluations_per_second": 312835.49882959615
+        }
+      },
+      "optimized_pca": null,
+      "domain_max_log_bayes_factor_difference": 9.159339953157541e-15
+    },
+    {
+      "model": "grouped_o3a_pca8",
+      "role": "glitch",
+      "case": "H1_1258965492__noise",
+      "host": "H1",
+      "latent_dimension": 8,
+      "draws": 65536,
+      "latent_sha256": "938d57bc1eb3716e605e35b5d0d9038d0989ebc67a237158daf94014c25b1840",
+      "target_fingerprint": "af0f3450c19e93bcb7d85f3f11632a95c286358fd779b655c5da676a7c762de8",
+      "target_construction_seconds": 0.07300649999524467,
+      "common_adapter": {
+        "fourier": {
+          "first_compile_call_seconds": 0.0680401670106221,
+          "warm_seconds": [
+            0.18683925000368617,
+            0.19342695901286788,
+            0.19215483401785605
+          ],
+          "median_warm_seconds": 0.19215483401785605,
+          "evaluations_per_second": 341058.2946558089
+        },
+        "gaussian": {
+          "first_compile_call_seconds": 0.049230959004489705,
+          "warm_seconds": [
+            0.16231070898356847,
+            0.1652006249933038,
+            0.1685169999836944
+          ],
+          "median_warm_seconds": 0.1652006249933038,
+          "evaluations_per_second": 396705.52095463575
+        }
+      },
+      "optimized_pca": null,
+      "domain_max_log_bayes_factor_difference": 5.950795411990839e-14
+    },
+    {
+      "model": "grouped_o3a_vae5",
+      "role": "glitch",
+      "case": "H1_1258965492__noise",
+      "host": "H1",
+      "latent_dimension": 5,
+      "draws": 65536,
+      "latent_sha256": "06aa851890cbf721c4e13d0d78f44c06e37b1899bd313d65197f79c9a28b77d5",
+      "target_fingerprint": "cb9cdd910ca4ed9c8fb7a8d62e842157ca050f31306bd640712295f1ca6c1ee1",
+      "target_construction_seconds": 0.0730647919990588,
+      "common_adapter": {
+        "fourier": {
+          "first_compile_call_seconds": 0.11520833399845287,
+          "warm_seconds": [
+            0.20530112501000986,
+            0.22570345900021493,
+            0.2329548749839887
+          ],
+          "median_warm_seconds": 0.22570345900021493,
+          "evaluations_per_second": 290363.29478644626
+        },
+        "gaussian": {
+          "first_compile_call_seconds": 0.07288387499283999,
+          "warm_seconds": [
+            0.20174895800300874,
+            0.19628579201526009,
+            0.19474420900223777
+          ],
+          "median_warm_seconds": 0.19628579201526009,
+          "evaluations_per_second": 333880.50824842666
+        }
+      },
+      "optimized_pca": null,
+      "domain_max_log_bayes_factor_difference": 7.105427357601002e-14
+    }
+  ],
+  "seed": 1621012,
+  "draws": 65536,
+  "repeats": 3,
+  "internal_batch": 256,
+  "scope": "Cached likelihood only; adapter/optional exact PCA optimization timings. No training, shape integration, evidence accuracy, or whole search-speed claim",
+  "code_sha256": "c9ab9e6dad2f070f63b9fc8d5803876a5ce143bdd2e0065c933bb3ecf34a6e5f",
+  "target_code_sha256": "088ed3d451bff90d5f35692525c74b28614325eaf4326dd8e7145abdfe19136f",
+  "prepared_sha256": "ee2651743989a19800c24f862baed968949d263a4b5fe29708e09b3ff2ce43cb",
+  "passed": true,
+  "source_snapshot": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wgd_inference_20261012/target_timing_source_snapshot.py",
+  "timing_context": "Local CPU; concurrent workspace activity was not controlled. Repeat spread is retained; first compile call and target construction are separate. Gaussian geometry transforms/covariance caching are excluded.",
+  "metadata_note": "Context and verified source snapshot appended after the bounded benchmark; numerical results unchanged."
+}

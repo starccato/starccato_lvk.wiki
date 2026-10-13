@@ -1,0 +1,280 @@
+{
+  "exact_basis_covariance_audit": {
+    "arbitrary_cotangent_adjoint": {
+      "cotangent_role": "arbitrary independent coordinates, including unique edges; not restricted to a chosen template bank",
+      "dot_product_absolute_error": 7.105427357601002e-15,
+      "jax_vjp_vs_inverse_relative_error": 2.5627333309008114e-14,
+      "normalization": "Q=packed_forward/sqrt(N); Q.T*v=inverse(unpack(sqrt(N)*v))"
+    },
+    "method": "Transform every time-domain unit vector, then calculate A.T@A/N exactly",
+    "n": 1024,
+    "nf": 32,
+    "nt": 32,
+    "packed_covariance_identity_max_error": 1.1718948840186538e-13,
+    "packed_max_offdiagonal_covariance": 1.1718948840186538e-13,
+    "packed_variance_range": [
+      0.9999999999999974,
+      1.000000000000002
+    ],
+    "passed": true,
+    "raw_interior_variance_range": [
+      0.9999999999999973,
+      1.000000000000002
+    ],
+    "raw_unique_edge_variance_range": [
+      0.49999999999999983,
+      0.5000000000000007
+    ],
+    "seconds": 0.5508344170084456
+  },
+  "finite_bank_and_fractional_shift_audit": {
+    "amplitude_prior": "signed Normal(0,1)",
+    "fourier_log_bayes_factor": 9.715219449823941,
+    "fractional_shift": {
+      "b_max_error": 1.0658141036401503e-14,
+      "frequency_jax_vs_time_numpy_coeff_relative_error": 3.07716442620533e-16,
+      "log_bayes_factor_absolute_error": 1.9539925233402755e-14,
+      "maximum_ifft_imaginary_residue": 1.0067418301613296e-16,
+      "nyquist_rule": "zero before fractional shift so the periodic signal remains real",
+      "q_max_error": 7.105427357601002e-15,
+      "shift_samples": 0.371,
+      "shift_seconds": 9.0576171875e-05,
+      "time_log_bayes_factor": 10.37205394973922,
+      "wdm_log_bayes_factor": 10.3720539497392
+    },
+    "gradient_absolute_error": 1.6653345369377348e-16,
+    "jax_score_gradient": 0.23483529681441107,
+    "log_bayes_factor_max_absolute_error": 1.2434497875801753e-14,
+    "n": 1024,
+    "noise_time_sigma": 0.7,
+    "nt": 32,
+    "nuisance": "fixed",
+    "passed": true,
+    "seconds": 0.9539442079985747,
+    "template_weights": [
+      0.01098901098901099,
+      0.02197802197802198,
+      0.03296703296703297,
+      0.04395604395604396,
+      0.054945054945054944,
+      0.06593406593406594,
+      0.07692307692307693,
+      0.08791208791208792,
+      0.0989010989010989,
+      0.10989010989010989,
+      0.12087912087912088,
+      0.13186813186813187,
+      0.14285714285714285
+    ],
+    "templates": 13,
+    "time_analytic_score_gradient": 0.2348352968144109,
+    "time_log_bayes_factor": 9.71521944982395,
+    "wdm": {
+      "jax": {
+        "b_max_error": 3.894662370385049e-13,
+        "log_bayes_factor": 9.715219449823937,
+        "q_max_error": 7.105427357601002e-15
+      },
+      "numpy": {
+        "b_max_error": 3.894662370385049e-13,
+        "log_bayes_factor": 9.715219449823937,
+        "q_max_error": 7.105427357601002e-15
+      }
+    }
+  },
+  "independent_layout": "All interior coefficients plus first nt/2 DC and Nyquist coefficients, unique edges multiplied by sqrt(2); divide inner products by N*time_variance",
+  "numerical_passed": true,
+  "provenance": {
+    "bank_math_sha256": "64c060bf559c4fc42734e119fa29bb6486bc76cc4fe3dd32ad517d3fb6582f7f",
+    "package_source_sha256": {
+      "backends/jax_backend.py": "0d0bd1da5c4f6806f1cf7533a885bbb092bd8e8a454cd140517e43c422758974",
+      "datatypes/series.py": "f7d2ae3265fd5d7e489b4e1f97129c57ad05fc90294d12ee9396db90a9670da5",
+      "datatypes/wdm.py": "70a71e08d125d3c6c7c0e0fa9e241bb0c3b2eb0a2f9d2ad34dc5893ec6f45ed0",
+      "signal_processing.py": "6b1ba540d08e020aad80d1177f93d4e073d0f07faa06b7a05795eeb15385ac8b",
+      "transforms/__init__.py": "8e62bb65117e71bd9be57f57025a2ae41495217b5152c4b94e27b9515369bb34",
+      "transforms/jax_backend.py": "7b135fbdf7f8c91fe2a0a904ce58baea3266b1cd69e3022edd692d8e6489c5b5",
+      "transforms/xp_backend.py": "527c3639b53fcee0441603a17af781606a90cb27f7559dd6351c21dfc5e37489",
+      "windows.py": "a512d531d5436966928a98533244f32465180a792bcc769e67e9e48d9142e653"
+    },
+    "script_sha256": "8aedd96d30426bfa78ad7b180d70e70e3971607f0057f8f67cc29a6d8f0c6ffb"
+  },
+  "runtime": {
+    "devices": [
+      "cpu:0"
+    ],
+    "jax": "0.10.1",
+    "jax_x64": true,
+    "numpy": "2.4.6",
+    "python": "3.12.12",
+    "scipy": "1.17.1",
+    "wdm_transform": "0.5.0"
+  },
+  "scope": "Deterministic white-Gaussian numerical/normalization preflight only; no real data, colored PSD, sparse-cell approximation, t/psi marginalization, or search result",
+  "seed": 2026101031,
+  "status": "completed",
+  "transform_cases": [
+    {
+      "batch": 8,
+      "edge_duplicate_max_error": 1.4388490399142029e-11,
+      "full_norm": [
+        188.0816326530612,
+        334.36734693877577,
+        1118.1588137113101,
+        1028.2126986684814,
+        1063.7448715938556,
+        1001.0277078051441,
+        1047.9821471411394,
+        1051.493326204465
+      ],
+      "helper_edge_drop_lost_energy_fraction": [
+        1.0,
+        1.0,
+        0.15137234089049156,
+        0.036980586116600045,
+        0.027542206054223195,
+        0.04133857703230359,
+        0.039732471101051825,
+        0.024670968665993165
+      ],
+      "helper_edge_drop_norm": [
+        0.0,
+        0.0,
+        948.900496592494,
+        990.1887904191899,
+        1034.4469911512945,
+        959.6466467945709,
+        1006.3432267654358,
+        1025.5519673011736
+      ],
+      "helper_edge_drop_note": "Public wdm_noise_variance marks edges NaN and wdm_inner_product skips them; this is not a full-space likelihood parity test",
+      "independent_packed_coordinates": 1024,
+      "jax_first_forward_seconds": 0.34490983400610276,
+      "jax_inverse_relative_error": 5.208807192641078e-14,
+      "jax_time_inner_product_max_absolute_error": 3.637978807091713e-12,
+      "jax_warm_forward_median_seconds": 0.00026604199956636876,
+      "n": 1024,
+      "nf": 32,
+      "nt": 32,
+      "numpy_forward_seconds": 0.0029218749987194315,
+      "numpy_inverse_relative_error": 5.20875513715413e-14,
+      "numpy_jax_forward_relative_error": 2.253313975988251e-16,
+      "packed_fourier_inner_product_max_absolute_error": 3.979039320256561e-12,
+      "packed_time_inner_product_max_absolute_error": 3.524291969370097e-12,
+      "passed": true,
+      "redundant_full_grid_time_inner_product_max_absolute_error": 2.6147972675971687e-12,
+      "redundant_grid_coordinates": 1056,
+      "redundant_grid_note": "Full-grid weighted energy also equals time energy, because the duplicated raw edges have half the independent normalized variance; full-grid coordinates are not independent Gaussian DOFs",
+      "seconds": 0.43980125000234693,
+      "window_a": 0.3333333333333333
+    },
+    {
+      "batch": 8,
+      "edge_duplicate_max_error": 4.2234660213580355e-11,
+      "full_norm": [
+        376.1632653061222,
+        668.7346938775515,
+        2339.5966673191324,
+        2046.8590390941313,
+        1959.5018268342658,
+        1976.7005697085344,
+        2027.0488960045568,
+        2012.0333458828395
+      ],
+      "helper_edge_drop_lost_energy_fraction": [
+        1.0,
+        1.0,
+        0.1341801364034596,
+        0.030140806512200524,
+        0.03699906471012804,
+        0.025431852799395083,
+        0.027187713087590493,
+        0.028448654159353604
+      ],
+      "helper_edge_drop_norm": [
+        0.0,
+        0.0,
+        2025.6692673691716,
+        1985.1650568390464,
+        1887.0020919436106,
+        1926.4294117912266,
+        1971.938072205468,
+        1954.7937050687315
+      ],
+      "helper_edge_drop_note": "Public wdm_noise_variance marks edges NaN and wdm_inner_product skips them; this is not a full-space likelihood parity test",
+      "independent_packed_coordinates": 2048,
+      "jax_first_forward_seconds": 0.29036445800738875,
+      "jax_inverse_relative_error": 1.0938045059120878e-13,
+      "jax_time_inner_product_max_absolute_error": 6.103562100179261e-12,
+      "jax_warm_forward_median_seconds": 0.0004098750068806112,
+      "n": 2048,
+      "nf": 32,
+      "nt": 64,
+      "numpy_forward_seconds": 0.003146584000205621,
+      "numpy_inverse_relative_error": 1.0938043621793134e-13,
+      "numpy_jax_forward_relative_error": 2.7480209484210896e-16,
+      "packed_fourier_inner_product_max_absolute_error": 6.117772954894463e-12,
+      "packed_time_inner_product_max_absolute_error": 6.103562100179261e-12,
+      "passed": true,
+      "redundant_full_grid_time_inner_product_max_absolute_error": 5.6843418860808015e-12,
+      "redundant_grid_coordinates": 2112,
+      "redundant_grid_note": "Full-grid weighted energy also equals time energy, because the duplicated raw edges have half the independent normalized variance; full-grid coordinates are not independent Gaussian DOFs",
+      "seconds": 0.3967873329966096,
+      "window_a": 0.3333333333333333
+    },
+    {
+      "batch": 8,
+      "edge_duplicate_max_error": 1.2217782341394923e-11,
+      "full_norm": [
+        188.0816326530612,
+        334.36734693877577,
+        1266.8884700938502,
+        954.2204845177471,
+        967.7387095899246,
+        1045.9626704653815,
+        1034.9167615938777,
+        1064.382910202047
+      ],
+      "helper_edge_drop_lost_energy_fraction": [
+        1.0,
+        1.0,
+        0.16509218633933076,
+        0.0376087198401448,
+        0.030160071423089185,
+        0.028797267989571718,
+        0.03753537981844879,
+        0.027526519381604997
+      ],
+      "helper_edge_drop_norm": [
+        0.0,
+        0.0,
+        1057.7350827179666,
+        918.3334736497919,
+        938.5516409898044,
+        1015.8418031369018,
+        996.0707678669725,
+        1035.0841533949213
+      ],
+      "helper_edge_drop_note": "Public wdm_noise_variance marks edges NaN and wdm_inner_product skips them; this is not a full-space likelihood parity test",
+      "independent_packed_coordinates": 1024,
+      "jax_first_forward_seconds": 0.0005191249947529286,
+      "jax_inverse_relative_error": 5.021862894249568e-14,
+      "jax_time_inner_product_max_absolute_error": 3.2862601528904634e-12,
+      "jax_warm_forward_median_seconds": 0.00023674999829381704,
+      "n": 1024,
+      "nf": 32,
+      "nt": 32,
+      "numpy_forward_seconds": 0.002461458003381267,
+      "numpy_inverse_relative_error": 5.02176452490451e-14,
+      "numpy_jax_forward_relative_error": 2.257567855727769e-16,
+      "packed_fourier_inner_product_max_absolute_error": 3.410605131648481e-12,
+      "packed_time_inner_product_max_absolute_error": 3.2809310823722626e-12,
+      "passed": true,
+      "redundant_full_grid_time_inner_product_max_absolute_error": 2.779110275241692e-12,
+      "redundant_grid_coordinates": 1056,
+      "redundant_grid_note": "Full-grid weighted energy also equals time energy, because the duplicated raw edges have half the independent normalized variance; full-grid coordinates are not independent Gaussian DOFs",
+      "seconds": 0.007715709012700245,
+      "window_a": 0.25
+    }
+  ],
+  "wall_seconds": 2.372111042001052
+}

@@ -1,0 +1,18 @@
+{
+  "bank_arrays_sha256": "6e4527de989affa56902fb379363d31c6ec11f293d478f67a789b79e17e3e810",
+  "bank_targets": [
+    "time_pca8",
+    "wdg_local8"
+  ],
+  "data_manifest_sha256": "c0fac00602afa7b2b3ac8c8d95218fb9919f0b437699513fe5c847b4f1b96833",
+  "denoiser_sha256": "105360f02d9a88094c6c7f8c838365a7f16a990a97a91bc562b323362b0d1af6",
+  "prepared_sha256": "3e6ccc2727f3c04592cb41bdfcb837584d34340b4cb8b9a85d9cbe1e050d4ef9",
+  "scope": "No clean real-glitch truth; existing97/25 event groups are historically exposed development inputs. No new posterior/evidence claim.",
+  "sources": {
+    "PROTOCOL.md": "916143f45e6ac1a3eac63543a58fb69297c08b8b7fb70f3b5151527388174807",
+    "bank_compression.py": "a9ccf88b0abdb3d21dc46e8954a60096c33b6bbc3a4ffac0f32e1bd232ed0883",
+    "data.py": "c7b4ba387ac61aadc7d1178909d4d027c46fa9681391a2191d5c986b15b5d2a9",
+    "denoising.py": "fa3ec6f246d8773b696cc3226b4caf7a000dd9695d6c508bf318c67c368d41c8"
+  },
+  "status": "Two predetermined physical development bank targets frozen before compression"
+}

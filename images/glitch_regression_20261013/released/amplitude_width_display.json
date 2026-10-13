@@ -1,0 +1,23 @@
+{
+  "acceptance_sha256": "6747075df59c97d8d0caafa98692b63d83f1010d09b4b72349c125532628f5d3",
+  "displayed_models": {
+    "new_global_original": "New global bank",
+    "new_local_original": "New local bank",
+    "old_grouped_pca8_reconstruction": "Earlier grouped PCA8",
+    "old_grouped_vae5_reconstruction": "Earlier grouped VAE5",
+    "released_o2_gengli": "Released O2 VAE5",
+    "released_o3_pca8": "Cached O3 VAE5"
+  },
+  "outputs": {
+    "amplitude_widths.pdf": "d7156eab4c9c5f2173f20ae8e75ca24ad09083ceb09bc312b445058d39e0484b",
+    "amplitude_widths.png": "2cc34906355724032bc423385bad450ec5251926b235a8af4b604986755d1b52"
+  },
+  "scope": "All fixed width outcomes displayed; no selection, new fits or calibration changes",
+  "source_sha256": "02e618cdca3690fbf51ad3ee3e3d52eefe6cb3b24cede4b59d5a0701846819ee",
+  "widths": [
+    1.0,
+    10.0,
+    100.0,
+    1000.0
+  ]
+}

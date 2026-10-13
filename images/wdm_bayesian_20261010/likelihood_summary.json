@@ -1,0 +1,62 @@
+{
+  "actual_wdm_vae_band": {
+    "active_feature_coordinates": 576,
+    "constrained_directions": 74,
+    "diagonal_marginal_expected_dd": 576,
+    "independent_real_rank": 502,
+    "max_offdiagonal_correlation": 0.9885892509390124,
+    "training_distinction": "The directVAE used a declared576-feature reconstruction-error penalty. That is a compression training objective, not a calibrated detector-data likelihood or astrophysical latent prior.",
+    "true_expected_dd": 502
+  },
+  "diagonal_approximations": {
+    "diagonal_channel_centres": {
+      "bank_log_bayes_factor_error_range": [
+        -3.5048001276494,
+        0.5901862244435279
+      ],
+      "conditional_amplitude_mean_max_error": 0.73356510469661,
+      "conditional_amplitude_variance_max_error": 0.20427728280612667,
+      "normalized_log_likelihood_error_range": [
+        -21.899623048117746,
+        1.2384613179627877
+      ],
+      "toy_bank_model_log_odds_error_range": [
+        -0.6838024168851007,
+        2.0480274313614473
+      ]
+    },
+    "diagonal_exact_marginals": {
+      "bank_log_bayes_factor_error_range": [
+        -15.445456507508643,
+        0.5746681686281851
+      ],
+      "conditional_amplitude_mean_max_error": 0.9032461846069927,
+      "conditional_amplitude_variance_max_error": 0.26192855946919974,
+      "normalized_log_likelihood_error_range": [
+        -21.417133041219927,
+        1.2899193764965275
+      ],
+      "toy_bank_model_log_odds_error_range": [
+        -12.210114835374725,
+        0.352970612053241
+      ]
+    }
+  },
+  "exact": {
+    "absolute_bank_log_evidence_max_error": 4.547473508864641e-13,
+    "amplitude_time_gradient_max_error": 1.2369127944111824e-10,
+    "conditional_amplitude_posterior_mean_max_error": 4.718447854656915e-15,
+    "conditional_amplitude_posterior_variance_max_error": 4.163336342344337e-16,
+    "data_gradient_max_error": 6.927791673660977e-14,
+    "normalized_log_likelihood_max_error": 4.547473508864641e-13,
+    "toy_bank_log_odds_max_error": 1.1368683772161603e-13
+  },
+  "hashes": {
+    "band_rank_probe": "da9f857c10dbc5f6348d65f6bfa0aa6107e8f826c97885037ed7025a50083358",
+    "likelihood_probe": "6dc5b241110fd9f8b09ca363e3a91a39ae1c747c7d607e70495612b935e0025e",
+    "summary_code": "e2311dd49f49792220972b5da7b84b1fd3c8cb11e38c131dd2eedb29c024d92b"
+  },
+  "interpretation": "Exact coordinate equivalence requires covariance and normalization, or fixed-covariance whitening with its Jacobian. Diagonal-WDM is a separate likelihood approximation; band-limited active coordinates need a retained-subspace measure. These synthetic banks do not prove CCSN/glitch discrimination or search gain.",
+  "numerical_passed": true,
+  "scope": "Synthetic colored full-rank likelihood parity plus covariance/rank geometry of the frozen VAE band projection; no detector strain, waveform evaluation, training or search performance"
+}

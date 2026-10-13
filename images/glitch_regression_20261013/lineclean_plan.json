@@ -1,0 +1,63 @@
+{
+  "design_status": "Post-protocol diagnostic designed after original evidence results; no independent ranking validation claim",
+  "mask_recipe": {
+    "active_mask": "primary_mask_long AND NOT dilated_seed_mask",
+    "dilation_hz": 0.75,
+    "dilation_native_bins": 3,
+    "edge_behavior": "scipy.signal.medfilt zero padding; replace nonpositive floor with global positive-PSD median",
+    "frequency_grid_hz": 0.25,
+    "primary_band_hz": [
+      30.0,
+      1024.0
+    ],
+    "provenance": "Same verified historical _line_notch_mask recipe; expanded from old300\u2013800 to current30\u20131024 support",
+    "running_median_kernel_bins": 17,
+    "running_median_width_hz": 4.0,
+    "seed_condition": "PSD>8*median_floor, within primary band",
+    "threshold": 8.0
+  },
+  "no_evidence_computed": true,
+  "no_fit": true,
+  "operation_order": [
+    "Read existing train97 primarywhite globalPCA8/localWDGPCA8 predictions",
+    "Zero pad at each unchanged original4s crop index",
+    "FFT to original16384 grid",
+    "Retain primary band minus PSD-only line mask",
+    "Divide by original per-event primary whitening gains",
+    "Inverse FFT and extract original2048 crop"
+  ],
+  "outputs": {
+    "archive": "lineclean_banks.npz",
+    "expected_shape": [
+      97,
+      2048
+    ],
+    "fields": [
+      "physical_global",
+      "physical_local",
+      "event_ids"
+    ],
+    "waveform_units": "Physical strain, unnormalized; caller applies declared original-observation priors"
+  },
+  "preserved": [
+    "Denoiser and all learned parameters",
+    "Event IDs/order/split",
+    "Original PSD/gain",
+    "White predictions",
+    "Crop/epoch/sign",
+    "Frame/band",
+    "No extra taper or mean subtraction"
+  ],
+  "scope": "Original97 training events only; no refit or validation/evaluation template prior",
+  "source_hashes": {
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/extraction_diagnosis.json": "552391b89182af0697e75c819954c2becc7a76abdde35bd3eb85aa74246f595f",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/extraction_diagnosis.py": "08ad868346f911ff25540ea0b5a560a21892d96406b4eee77cf1cf964fa9d8a8",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/lineclean_counterfactual.py": "cf94beb0ab6d64c4b248e5083537a2434fe138d17d10b6c61d53d2eb69faff47",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdg_glitch_bank_20261013/bank_arrays.npz": "6e4527de989affa56902fb379363d31c6ec11f293d478f67a789b79e17e3e810",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdg_glitch_bank_20261013/bank_freeze.json": "ee7d97b3f5dcfeaa8beb552d3681d10f7797dbcb1cba31d6a8ae47e8424f95f5",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdg_glitch_bank_20261013/data_manifest.json": "c0fac00602afa7b2b3ac8c8d95218fb9919f0b437699513fe5c847b4f1b96833",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdg_glitch_bank_20261013/denoising.json": "29b4ab577ad2315fa2031692396bd8bd600bd73f21d099909c62f04d24a213e2",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdg_glitch_bank_20261013/prepared.npz": "3e6ccc2727f3c04592cb41bdfcb837584d34340b4cb8b9a85d9cbe1e050d4ef9"
+  },
+  "study": "Synthesis-only line-masked counterfactual,13October2026"
+}

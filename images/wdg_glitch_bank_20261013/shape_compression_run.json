@@ -1,0 +1,35 @@
+{
+  "PCA_controls": 8,
+  "banks": [
+    {
+      "PCA_controls": 4,
+      "assessment_sha256": "76a800d71bebb568f4421404f22bf36a333cd13d7689aabde003a03ae7002533",
+      "bank": "globalPCA8_shape",
+      "convergence_sha256": "f68ccdd709583c0f5d7c2756768a81de0a653ee28605fb3626146c093c609d58",
+      "empirical_original_indices": 97,
+      "maximum_score_parity_error": 1.2732925824820995e-11,
+      "neural_fits": 12,
+      "predicted_hRSS_is_estimate": true,
+      "predictions_sha256": "9a4c6f23d3cf9d8160ad3883458b6245acd008c0de7fe87839fb903f87a4fbce"
+    },
+    {
+      "PCA_controls": 4,
+      "assessment_sha256": "b4a0504fb3447a097ba1b846575919bea13fd31446dbdc783047897c06532758",
+      "bank": "localWDGPCA8_shape",
+      "convergence_sha256": "40c8ea3c66de25592b505e953b32e830820ca3870c23eef8f1bf3e35bb69b3de",
+      "empirical_original_indices": 97,
+      "maximum_score_parity_error": 1.0913936421275139e-11,
+      "neural_fits": 12,
+      "predicted_hRSS_is_estimate": true,
+      "predictions_sha256": "534179419406326554fcc26357ada1309a12fab87f03b6d758b2940f77ec2e1c"
+    }
+  ],
+  "elapsed_seconds": 135.59487454099872,
+  "fixed_probe_hRSS": 3.152225156536252e-22,
+  "neural_fits": 24,
+  "no_after_surrogate_normalization": true,
+  "no_clean_glitch_truth_or_evidence_validity_claim": true,
+  "original_raw48fits_unchanged": true,
+  "shape_freeze_sha256": "f36f1e4c57afe579f75c1c089ef9ade7d6de686505eac00d1d217db34dfcc95b",
+  "status": "explicit shape follow-up complete"
+}

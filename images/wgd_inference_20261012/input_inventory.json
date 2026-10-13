@@ -1,0 +1,1414 @@
+{
+  "status": "Read-only input inventory and proposed cases; no inference results or outcome-based selection",
+  "no_sealed_waveforms_opened": true,
+  "no_evaluation_strain_opened": true,
+  "no_downloads": true,
+  "no_training": true,
+  "waveform_sources": {
+    "train": {
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/waveforms_train.npz",
+      "sha256": "bd68fd76b89181a1de42c6821135b4e8872aca0672565ed92be92555def3a888",
+      "bytes": 6695126,
+      "shape": [
+        1065,
+        407
+      ],
+      "eos": [
+        "BHBL",
+        "BHBLP",
+        "GShenNL3",
+        "HSDD2",
+        "HSFSG",
+        "HSTM1",
+        "HSTMA",
+        "HShen",
+        "LS220",
+        "LS375",
+        "SFHo"
+      ],
+      "time_start": -0.0495669059455395,
+      "time_end": 0.0495541878044605,
+      "sample_spacing": 0.000244140625
+    },
+    "checkpoint_validation": {
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/waveforms_checkpoint_validation.npz",
+      "sha256": "14ba325c56816de8d62405a845943a1291bceb13dbaabe4075916dde3b33b5f5",
+      "bytes": 1114524,
+      "shape": [
+        177,
+        407
+      ],
+      "eos": [
+        "GShenFSU1.7",
+        "HShenH"
+      ],
+      "time_start": -0.0495669059455395,
+      "time_end": 0.0495541878044605,
+      "sample_spacing": 0.000244140625
+    },
+    "evidence_validation": {
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/waveforms_evidence_validation.npz",
+      "sha256": "1c1d5043fb32960ede5d4c5f465f3220f544d0aca4d060785d31f335076ddb04",
+      "bytes": 1222099,
+      "shape": [
+        194,
+        407
+      ],
+      "eos": [
+        "HSIUF",
+        "SFHx"
+      ],
+      "time_start": -0.0495669059455395,
+      "time_end": 0.0495541878044605,
+      "sample_spacing": 0.000244140625
+    }
+  },
+  "signal_models": [
+    {
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/models/pca_gaussian_d4.npz",
+      "sha256": "3297291f5214938ab7ddd44c1b6b1b263154a5d3f4374bbdf5987a934b6243df",
+      "bytes": 20009,
+      "name": "pca_gaussian_d4",
+      "family": "pca_gaussian",
+      "dimension": 4,
+      "grid_role": "407-sample frozen source grid",
+      "prior": "normal",
+      "metadata": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/models/pca_gaussian_d4.json",
+        "sha256": "2430b194859cfc106aa130b08af226e3e7a1131dc62636e59253d0988c8882c4",
+        "bytes": 813
+      },
+      "train_sha256": "bd68fd76b89181a1de42c6821135b4e8872aca0672565ed92be92555def3a888",
+      "training_basis_replay_max_error": 0.0,
+      "gaussian_prior_definition": "mean + basis @ z; z ~ N(0,I), basis uses sample covariance ddof1",
+      "bounded_prior_definition": null
+    },
+    {
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/models/pca_smee_d4.npz",
+      "sha256": "8e030526df07957c3219a4a5b06fe47835590ca9dfeccc4ab7694abd62339254",
+      "bytes": 16927,
+      "name": "pca_smee_d4",
+      "family": "pca_smee",
+      "dimension": 4,
+      "grid_role": "407-sample frozen source grid",
+      "prior": "uniform",
+      "metadata": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/models/pca_smee_d4.json",
+        "sha256": "e2332d9813b8a063a3de6731264d6f45a24c56396bef31c604777f33b74a1395",
+        "bytes": 1183
+      },
+      "train_sha256": "bd68fd76b89181a1de42c6821135b4e8872aca0672565ed92be92555def3a888",
+      "training_basis_replay_max_error": null,
+      "gaussian_prior_definition": null,
+      "bounded_prior_definition": "Uncentered training SVD; independent uniform coefficients on training min/max with 10% range padding"
+    },
+    {
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/models/pca_gaussian_d8.npz",
+      "sha256": "2bb57d821e99ae38723aa2ff2b3819b9b2647dc34031fdb3557f2ec6209e884e",
+      "bytes": 32494,
+      "name": "pca_gaussian_d8",
+      "family": "pca_gaussian",
+      "dimension": 8,
+      "grid_role": "407-sample frozen source grid",
+      "prior": "normal",
+      "metadata": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/models/pca_gaussian_d8.json",
+        "sha256": "5b4703d71eb98b2dc2161a232060e85a1892a078fb956b25fc184d719fca3528",
+        "bytes": 814
+      },
+      "train_sha256": "bd68fd76b89181a1de42c6821135b4e8872aca0672565ed92be92555def3a888",
+      "training_basis_replay_max_error": 0.0,
+      "gaussian_prior_definition": "mean + basis @ z; z ~ N(0,I), basis uses sample covariance ddof1",
+      "bounded_prior_definition": null
+    },
+    {
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/models/pca_smee_d8.npz",
+      "sha256": "4e4bab391c0e96cb722a68f06790f945cea00797b7612974ac3a2e0020178247",
+      "bytes": 29456,
+      "name": "pca_smee_d8",
+      "family": "pca_smee",
+      "dimension": 8,
+      "grid_role": "407-sample frozen source grid",
+      "prior": "uniform",
+      "metadata": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/models/pca_smee_d8.json",
+        "sha256": "a7dfbb9b752da930ad6ca2db480b0ca48eb5ba7766a566e6a50833dbf7cbb0ce",
+        "bytes": 1183
+      },
+      "train_sha256": "bd68fd76b89181a1de42c6821135b4e8872aca0672565ed92be92555def3a888",
+      "training_basis_replay_max_error": null,
+      "gaussian_prior_definition": null,
+      "bounded_prior_definition": "Uncentered training SVD; independent uniform coefficients on training min/max with 10% range padding"
+    },
+    {
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/models/pca_gaussian_d16.npz",
+      "sha256": "d3ae0c3fd40eb24cc402416312a09d143aa1ae560b2e8670115baf447a182409",
+      "bytes": 57487,
+      "name": "pca_gaussian_d16",
+      "family": "pca_gaussian",
+      "dimension": 16,
+      "grid_role": "407-sample frozen source grid",
+      "prior": "normal",
+      "metadata": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/models/pca_gaussian_d16.json",
+        "sha256": "0a503d29eab2d13a263fc8f5b20d7ad980333df6008292c93ef59ececfbe7fdf",
+        "bytes": 816
+      },
+      "train_sha256": "bd68fd76b89181a1de42c6821135b4e8872aca0672565ed92be92555def3a888",
+      "training_basis_replay_max_error": 0.0,
+      "gaussian_prior_definition": "mean + basis @ z; z ~ N(0,I), basis uses sample covariance ddof1",
+      "bounded_prior_definition": null
+    },
+    {
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/models/pca_smee_d16.npz",
+      "sha256": "e68816dcbc786c14bca520bdb9f67c396076fdac90efe2d69358c277f89aee56",
+      "bytes": 54506,
+      "name": "pca_smee_d16",
+      "family": "pca_smee",
+      "dimension": 16,
+      "grid_role": "407-sample frozen source grid",
+      "prior": "uniform",
+      "metadata": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/models/pca_smee_d16.json",
+        "sha256": "65f5a75a9208eb5d53821019ca08f2d424e6006889a71b73baba99e83625ffe4",
+        "bytes": 1181
+      },
+      "train_sha256": "bd68fd76b89181a1de42c6821135b4e8872aca0672565ed92be92555def3a888",
+      "training_basis_replay_max_error": null,
+      "gaussian_prior_definition": null,
+      "bounded_prior_definition": "Uncentered training SVD; independent uniform coefficients on training min/max with 10% range padding"
+    },
+    {
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/models/pca_gaussian_d32.npz",
+      "sha256": "08d541250b14edfd056473b35648acfbf0d08aeac5f99726aa29cfd5e6b44b45",
+      "bytes": 107396,
+      "name": "pca_gaussian_d32",
+      "family": "pca_gaussian",
+      "dimension": 32,
+      "grid_role": "407-sample frozen source grid",
+      "prior": "normal",
+      "metadata": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/models/pca_gaussian_d32.json",
+        "sha256": "74b5c337de16d618e5d043cd61a2657b111d045b0a9a559169151a7ac4b4888c",
+        "bytes": 818
+      },
+      "train_sha256": "bd68fd76b89181a1de42c6821135b4e8872aca0672565ed92be92555def3a888",
+      "training_basis_replay_max_error": 0.0,
+      "gaussian_prior_definition": "mean + basis @ z; z ~ N(0,I), basis uses sample covariance ddof1",
+      "bounded_prior_definition": null
+    },
+    {
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/models/pca_smee_d32.npz",
+      "sha256": "079d47d6a20b6c1c4ff5094ba1fc253a0faa3ed9694d16ba832adf8c22d715b1",
+      "bytes": 104519,
+      "name": "pca_smee_d32",
+      "family": "pca_smee",
+      "dimension": 32,
+      "grid_role": "407-sample frozen source grid",
+      "prior": "uniform",
+      "metadata": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/models/pca_smee_d32.json",
+        "sha256": "795d421dcf94832b3305c5b7bf7afe2541b75d5b0169a3c0a2d79863222fe02d",
+        "bytes": 1181
+      },
+      "train_sha256": "bd68fd76b89181a1de42c6821135b4e8872aca0672565ed92be92555def3a888",
+      "training_basis_replay_max_error": null,
+      "gaussian_prior_definition": null,
+      "bounded_prior_definition": "Uncentered training SVD; independent uniform coefficients on training min/max with 10% range padding"
+    },
+    {
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/models/vae_d4_seed0/best_8000.msgpack",
+      "sha256": "63e605e6ab00038d8c3479dda8f7a457776c3fdc6869e6abaeb2380e7ac067c9",
+      "bytes": 829541,
+      "name": "vae_d4_seed0",
+      "family": "vae",
+      "dimension": 4,
+      "seed": 0,
+      "fit": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/models/vae_d4_seed0/fit_8000.json",
+        "sha256": "154b4818e732746f143e0b715e7b696c1fb6544ff0b71684649b6cfbe78ef243",
+        "bytes": 888
+      },
+      "selected_update": 7952,
+      "training_updates": 8000,
+      "grid_role": "407-sample frozen source grid",
+      "prior": "Explicit normalized N(0,I) latent prior, unvalidated waveform-prior coverage",
+      "implementation_sha256": "983b9f73e7f1037b8be41ad4a19923ee9e3fcc933bfad8fd4882c5eb19d5435f",
+      "training_objective": "Capacity penalty, not a new beta0/1 or direct-WDM trained fit",
+      "generator": "faithful_pilot.train.load_vae; model.apply({'params':params},z[None],method=model.generate)[0]",
+      "normalizes_decoder_output": true
+    },
+    {
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/models/vae_d4_seed1/best_8000.msgpack",
+      "sha256": "d376cd3fa68516d729be4546605953810e8019c03c2a7247dffe3aba3fbf49e1",
+      "bytes": 829541,
+      "name": "vae_d4_seed1",
+      "family": "vae",
+      "dimension": 4,
+      "seed": 1,
+      "fit": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/models/vae_d4_seed1/fit_8000.json",
+        "sha256": "a91f7d0ea3d9a36958af674184e8ca8a2a1b4af39240cbcef76b46dae855c717",
+        "bytes": 889
+      },
+      "selected_update": 7963,
+      "training_updates": 8000,
+      "grid_role": "407-sample frozen source grid",
+      "prior": "Explicit normalized N(0,I) latent prior, unvalidated waveform-prior coverage",
+      "implementation_sha256": "983b9f73e7f1037b8be41ad4a19923ee9e3fcc933bfad8fd4882c5eb19d5435f",
+      "training_objective": "Capacity penalty, not a new beta0/1 or direct-WDM trained fit",
+      "generator": "faithful_pilot.train.load_vae; model.apply({'params':params},z[None],method=model.generate)[0]",
+      "normalizes_decoder_output": true
+    },
+    {
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/models/vae_d4_seed2/best_8000.msgpack",
+      "sha256": "b6019381ce5314ed93ee45b57e76b03b206393ad7f806f1486d103c6aba420dc",
+      "bytes": 829541,
+      "name": "vae_d4_seed2",
+      "family": "vae",
+      "dimension": 4,
+      "seed": 2,
+      "fit": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/models/vae_d4_seed2/fit_8000.json",
+        "sha256": "c657c42fcb140ae495ae333ae96e780ba117d797de5f1203acd39c67aa688a12",
+        "bytes": 888
+      },
+      "selected_update": 7936,
+      "training_updates": 8000,
+      "grid_role": "407-sample frozen source grid",
+      "prior": "Explicit normalized N(0,I) latent prior, unvalidated waveform-prior coverage",
+      "implementation_sha256": "983b9f73e7f1037b8be41ad4a19923ee9e3fcc933bfad8fd4882c5eb19d5435f",
+      "training_objective": "Capacity penalty, not a new beta0/1 or direct-WDM trained fit",
+      "generator": "faithful_pilot.train.load_vae; model.apply({'params':params},z[None],method=model.generate)[0]",
+      "normalizes_decoder_output": true
+    },
+    {
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/models/vae_d8_seed0/best_8000.msgpack",
+      "sha256": "fd891976be1137f10a75e5619e49be1ef76554d30cb89c5903a6d18a847e1a7c",
+      "bytes": 832645,
+      "name": "vae_d8_seed0",
+      "family": "vae",
+      "dimension": 8,
+      "seed": 0,
+      "fit": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/models/vae_d8_seed0/fit_8000.json",
+        "sha256": "b8fa9c567a2a214a5f87de11106758a9ff77d21ec0b2f775b160d77bfa6297ea",
+        "bytes": 888
+      },
+      "selected_update": 7971,
+      "training_updates": 8000,
+      "grid_role": "407-sample frozen source grid",
+      "prior": "Explicit normalized N(0,I) latent prior, unvalidated waveform-prior coverage",
+      "implementation_sha256": "983b9f73e7f1037b8be41ad4a19923ee9e3fcc933bfad8fd4882c5eb19d5435f",
+      "training_objective": "Capacity penalty, not a new beta0/1 or direct-WDM trained fit",
+      "generator": "faithful_pilot.train.load_vae; model.apply({'params':params},z[None],method=model.generate)[0]",
+      "normalizes_decoder_output": true
+    },
+    {
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/models/vae_d8_seed1/best_8000.msgpack",
+      "sha256": "98492e151a157547439bb6aa687cfb98f86e9607c7ef109c525bd1190382f91c",
+      "bytes": 832645,
+      "name": "vae_d8_seed1",
+      "family": "vae",
+      "dimension": 8,
+      "seed": 1,
+      "fit": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/models/vae_d8_seed1/fit_8000.json",
+        "sha256": "cd3dfccb4237ae2f2ee46d5f5d24eb8d44fd01f7b856fd541c1ee9be00c8542b",
+        "bytes": 888
+      },
+      "selected_update": 7840,
+      "training_updates": 8000,
+      "grid_role": "407-sample frozen source grid",
+      "prior": "Explicit normalized N(0,I) latent prior, unvalidated waveform-prior coverage",
+      "implementation_sha256": "983b9f73e7f1037b8be41ad4a19923ee9e3fcc933bfad8fd4882c5eb19d5435f",
+      "training_objective": "Capacity penalty, not a new beta0/1 or direct-WDM trained fit",
+      "generator": "faithful_pilot.train.load_vae; model.apply({'params':params},z[None],method=model.generate)[0]",
+      "normalizes_decoder_output": true
+    },
+    {
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/models/vae_d8_seed2/best_8000.msgpack",
+      "sha256": "d5cf8164fe97a07be0c7e0fdadd9d3cb81d6fa31cddfcfd9f771f7f942ef3c1b",
+      "bytes": 832645,
+      "name": "vae_d8_seed2",
+      "family": "vae",
+      "dimension": 8,
+      "seed": 2,
+      "fit": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/models/vae_d8_seed2/fit_8000.json",
+        "sha256": "d50c4ed57da6b2791b1bd2ff2366a328b841e475e80d91ddfa235eb7c5a94342",
+        "bytes": 889
+      },
+      "selected_update": 7893,
+      "training_updates": 8000,
+      "grid_role": "407-sample frozen source grid",
+      "prior": "Explicit normalized N(0,I) latent prior, unvalidated waveform-prior coverage",
+      "implementation_sha256": "983b9f73e7f1037b8be41ad4a19923ee9e3fcc933bfad8fd4882c5eb19d5435f",
+      "training_objective": "Capacity penalty, not a new beta0/1 or direct-WDM trained fit",
+      "generator": "faithful_pilot.train.load_vae; model.apply({'params':params},z[None],method=model.generate)[0]",
+      "normalizes_decoder_output": true
+    }
+  ],
+  "glitch_models": [
+    {
+      "path": "/Users/avi/Documents/projects/starccato_jax/blip_train_grouped/pca8.npz",
+      "sha256": "ab381c2d059052ed19d0fa0781f449955d41cb6aa46aac00d98388b5a31dbbcb",
+      "bytes": 37368,
+      "name": "grouped_o3a_pca8",
+      "family": "pca_gaussian",
+      "dimension": 8,
+      "samples": 512,
+      "prior": "N(0,I) coefficients; training-only empirical covariance ddof1 after original TrainValData loader normalization",
+      "normalizes_decoder_output": false,
+      "training_basis_replay_max_error": 0.0
+    },
+    {
+      "path": "/Users/avi/Documents/projects/starccato_jax/blip_train_grouped/vae5_seed0/model.h5",
+      "sha256": "8ccd85d7cea6d6b6125c47e6e5e6b4a4cd1fa5024ead291e370793b784870468",
+      "bytes": 1052696,
+      "name": "grouped_o3a_vae5",
+      "family": "vae",
+      "dimension": 5,
+      "samples": 512,
+      "seed": 0,
+      "prior": "Explicit normalized N(0,I) latent prior, unvalidated waveform-prior coverage",
+      "normalizes_decoder_output": true,
+      "explicit_generator": "StarccatoVAE(model_dir=<explicit local parent directory>); do not invoke default downloader",
+      "grouped_split_provenance": true,
+      "same_as_grouped_selected": true
+    },
+    {
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_jax/src/starccato_jax/data/default_weights/blip_o3_pca8/model.h5",
+      "sha256": "b8b70912267e4853eea5dbda974bbdcb70b89474d6b87d651d8ecf872ddb75f5",
+      "bytes": 1015184,
+      "name": "shipped_o3a_vae5",
+      "family": "vae",
+      "dimension": 5,
+      "samples": 512,
+      "seed": 2,
+      "prior": "Explicit normalized N(0,I) latent prior, unvalidated waveform-prior coverage",
+      "normalizes_decoder_output": true,
+      "explicit_generator": "StarccatoVAE(model_dir=<explicit local parent directory>); do not invoke default downloader",
+      "grouped_split_provenance": false,
+      "same_as_grouped_selected": false
+    }
+  ],
+  "glitch_training": {
+    "selection": {
+      "path": "/Users/avi/Documents/projects/starccato_jax/blip_train_grouped/selection.json",
+      "sha256": "0e22e8710f767a909a838444a79fcc14773569c2160d8b1616f4a8197e16b6c3",
+      "bytes": 97581
+    },
+    "dataset": {
+      "path": "/Users/avi/Documents/projects/starccato_jax/blip_train_grouped/blip_o3a_grouped.npz",
+      "sha256": "fd40872b8559a595ea38c1b9ba53f67ac5131f91cffc17e98e0671d14429c826",
+      "bytes": 1158034
+    },
+    "train_shapes": [
+      194,
+      512
+    ],
+    "validation_shapes": [
+      50,
+      512
+    ],
+    "unique_train_events": 97,
+    "unique_validation_events": 25,
+    "grouping": "detector plus integer GPS second; duplicate pipeline rows removed before selection",
+    "event_gps_range": [
+      1238307495,
+      1253882051
+    ],
+    "preprocessing": "event-local PSD whitening and peak/floor>=10 selection; training-only PCA8 denoising; event-local unwhitening; sign augmentation after split",
+    "train_fitted_scale": 6.509022097457883e-22
+  },
+  "template_support": {
+    "sample_rate": 4096,
+    "signal_samples": 407,
+    "signal_grid": [
+      -0.0495669059455395,
+      0.0495541878044605
+    ],
+    "glitch_samples": 512,
+    "glitch_declared_application_grid": [
+      -0.0625,
+      0.062255859375
+    ],
+    "glitch_grid_basis": "512-sample peak-centered core; build_blip_training_set.py t_ms=(arange(512)-256)/4096",
+    "minimum_supported_frame_note": "A 0.5 s / N2048 frame contains all native template samples and \u00b10.01 s timing plus inter-site delays; no existing model samples should be cropped. Fourier delay operations remain periodic on the chosen frame and must be declared.",
+    "source_grid_fractional_offset_required": true
+  },
+  "episodes": [
+    {
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_o3_gravityspy_prior_test/data/H1_1258965492.npz",
+      "sha256": "5c746676d34fe3582d371fdc7f78f28b4787234b2170514e6cd80f326bf7e6e7",
+      "bytes": 8983886,
+      "id": "H1_1258965492",
+      "host": "H1",
+      "split": "calibration",
+      "source_block": 1258962944,
+      "virtual_gps": 1258965492.84619,
+      "catalog_snr": 23.1912593841553,
+      "waveform": {
+        "a_km": 467.0,
+        "eos": "HSIUF",
+        "name": "A467w3.00_HSIUF",
+        "omega": 3.0,
+        "role": "development",
+        "row": 133,
+        "packed_row": 133,
+        "original_source_row": 1366,
+        "frozen_file_role": "evidence_validation"
+      },
+      "sky": {
+        "arrival": 0.003173,
+        "dec": 0.9310601566320278,
+        "psi": 1.127568303957278,
+        "ra": 5.369625863537989
+      },
+      "weak_partner": true,
+      "donors": [
+        {
+          "category": "noise",
+          "detector": "H1",
+          "source_gps": 1258965364.84619,
+          "t0": 1258965298.3459473,
+          "lag_from_virtual_gps": -128.0,
+          "full_strain_shape": [
+            282625
+          ],
+          "psd_shape": [
+            8193
+          ],
+          "full_strain_key": "noise_H1_full",
+          "psd_key": "noise_H1_psd",
+          "frame_gps": 1258962944.0,
+          "original_sample_range": [
+            9643401,
+            9926026
+          ],
+          "dq_values": [
+            127
+          ],
+          "injection_flag_values": [
+            23
+          ],
+          "grouped_glitch_event_overlap": false
+        },
+        {
+          "category": "noise",
+          "detector": "L1",
+          "source_gps": 1258965748.84619,
+          "t0": 1258965682.3459473,
+          "lag_from_virtual_gps": 256.0,
+          "full_strain_shape": [
+            282625
+          ],
+          "psd_shape": [
+            8193
+          ],
+          "full_strain_key": "noise_L1_full",
+          "psd_key": "noise_L1_psd",
+          "frame_gps": 1258962944.0,
+          "original_sample_range": [
+            11216265,
+            11498890
+          ],
+          "dq_values": [
+            127
+          ],
+          "injection_flag_values": [
+            23
+          ],
+          "grouped_glitch_event_overlap": false
+        },
+        {
+          "category": "glitch",
+          "detector": "H1",
+          "source_gps": 1258965492.84619,
+          "t0": 1258965426.3459473,
+          "lag_from_virtual_gps": 0.0,
+          "full_strain_shape": [
+            282625
+          ],
+          "psd_shape": [
+            8193
+          ],
+          "full_strain_key": "glitch_H1_full",
+          "psd_key": "glitch_H1_psd",
+          "frame_gps": 1258962944.0,
+          "original_sample_range": [
+            10167689,
+            10450314
+          ],
+          "dq_values": [
+            127
+          ],
+          "injection_flag_values": [
+            23
+          ],
+          "grouped_glitch_event_overlap": false
+        },
+        {
+          "category": "glitch",
+          "detector": "L1",
+          "source_gps": 1258965620.84619,
+          "t0": 1258965554.3459473,
+          "lag_from_virtual_gps": 128.0,
+          "full_strain_shape": [
+            282625
+          ],
+          "psd_shape": [
+            8193
+          ],
+          "full_strain_key": "glitch_L1_full",
+          "psd_key": "glitch_L1_psd",
+          "frame_gps": 1258962944.0,
+          "original_sample_range": [
+            10691977,
+            10974602
+          ],
+          "dq_values": [
+            127
+          ],
+          "injection_flag_values": [
+            23
+          ],
+          "grouped_glitch_event_overlap": false
+        }
+      ],
+      "no_grouped_glitch_train_or_validation_overlap": true
+    },
+    {
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_o3_gravityspy_prior_test/data/L1_1260008183.npz",
+      "sha256": "31c0282a2d14bc452dbc024ad55f782087370188886d5051d5dac7de2983091b",
+      "bytes": 8956613,
+      "id": "L1_1260008183",
+      "host": "L1",
+      "split": "calibration",
+      "source_block": 1260007424,
+      "virtual_gps": 1260008183.26123,
+      "catalog_snr": 7.6168098449707,
+      "waveform": {
+        "a_km": 300.0,
+        "eos": "HSIUF",
+        "name": "A300w9.50_HSIUF",
+        "omega": 9.5,
+        "role": "development",
+        "row": 115,
+        "packed_row": 115,
+        "original_source_row": 1348,
+        "frozen_file_role": "evidence_validation"
+      },
+      "sky": {
+        "arrival": 0.003173,
+        "dec": 0.17019575370197204,
+        "psi": 2.3971522789561073,
+        "ra": 2.0037846156846766
+      },
+      "weak_partner": false,
+      "donors": [
+        {
+          "category": "noise",
+          "detector": "H1",
+          "source_gps": 1260008439.26123,
+          "t0": 1260008372.7609863,
+          "lag_from_virtual_gps": 256.0,
+          "full_strain_shape": [
+            282625
+          ],
+          "psd_shape": [
+            8193
+          ],
+          "full_strain_key": "noise_H1_full",
+          "psd_key": "noise_H1_psd",
+          "frame_gps": 1260007424.0,
+          "original_sample_range": [
+            3886125,
+            4168750
+          ],
+          "dq_values": [
+            31,
+            127
+          ],
+          "injection_flag_values": [
+            23
+          ],
+          "grouped_glitch_event_overlap": false
+        },
+        {
+          "category": "noise",
+          "detector": "L1",
+          "source_gps": 1260008055.26123,
+          "t0": 1260007988.7609863,
+          "lag_from_virtual_gps": -128.0,
+          "full_strain_shape": [
+            282625
+          ],
+          "psd_shape": [
+            8193
+          ],
+          "full_strain_key": "noise_L1_full",
+          "psd_key": "noise_L1_psd",
+          "frame_gps": 1260007424.0,
+          "original_sample_range": [
+            2313261,
+            2595886
+          ],
+          "dq_values": [
+            127
+          ],
+          "injection_flag_values": [
+            23
+          ],
+          "grouped_glitch_event_overlap": false
+        },
+        {
+          "category": "glitch",
+          "detector": "H1",
+          "source_gps": 1260008311.26123,
+          "t0": 1260008244.7609863,
+          "lag_from_virtual_gps": 128.0,
+          "full_strain_shape": [
+            282625
+          ],
+          "psd_shape": [
+            8193
+          ],
+          "full_strain_key": "glitch_H1_full",
+          "psd_key": "glitch_H1_psd",
+          "frame_gps": 1260007424.0,
+          "original_sample_range": [
+            3361837,
+            3644462
+          ],
+          "dq_values": [
+            127
+          ],
+          "injection_flag_values": [
+            23
+          ],
+          "grouped_glitch_event_overlap": false
+        },
+        {
+          "category": "glitch",
+          "detector": "L1",
+          "source_gps": 1260008183.26123,
+          "t0": 1260008116.7609863,
+          "lag_from_virtual_gps": 0.0,
+          "full_strain_shape": [
+            282625
+          ],
+          "psd_shape": [
+            8193
+          ],
+          "full_strain_key": "glitch_L1_full",
+          "psd_key": "glitch_L1_psd",
+          "frame_gps": 1260007424.0,
+          "original_sample_range": [
+            2837549,
+            3120174
+          ],
+          "dq_values": [
+            127
+          ],
+          "injection_flag_values": [
+            23
+          ],
+          "grouped_glitch_event_overlap": false
+        }
+      ],
+      "no_grouped_glitch_train_or_validation_overlap": true
+    }
+  ],
+  "proposed_cases": [
+    {
+      "id": "H1_1258965492_noise_snr0",
+      "episode": "H1_1258965492",
+      "host": "H1",
+      "role": "calibration development",
+      "category": "noise",
+      "nominal_network_injected_snr": 0,
+      "waveform_name": null,
+      "packed_waveform_row": null,
+      "noise_category": "noise",
+      "geometry_role": "weak partner",
+      "arrival": null,
+      "preserve_saved_real_strain_amplitude": true,
+      "display_normalization_forbidden": true
+    },
+    {
+      "id": "H1_1258965492_glitch_snr0",
+      "episode": "H1_1258965492",
+      "host": "H1",
+      "role": "calibration development",
+      "category": "glitch",
+      "nominal_network_injected_snr": 0,
+      "waveform_name": null,
+      "packed_waveform_row": null,
+      "noise_category": "glitch",
+      "geometry_role": "weak partner",
+      "arrival": null,
+      "preserve_saved_real_strain_amplitude": true,
+      "display_normalization_forbidden": true
+    },
+    {
+      "id": "H1_1258965492_signal_snr4",
+      "episode": "H1_1258965492",
+      "host": "H1",
+      "role": "calibration development",
+      "category": "signal",
+      "nominal_network_injected_snr": 4,
+      "waveform_name": "A467w3.00_HSIUF",
+      "packed_waveform_row": 133,
+      "noise_category": "noise",
+      "geometry_role": "weak partner",
+      "arrival": 0.003173,
+      "preserve_saved_real_strain_amplitude": true,
+      "display_normalization_forbidden": true
+    },
+    {
+      "id": "H1_1258965492_signal_snr8",
+      "episode": "H1_1258965492",
+      "host": "H1",
+      "role": "calibration development",
+      "category": "signal",
+      "nominal_network_injected_snr": 8,
+      "waveform_name": "A467w3.00_HSIUF",
+      "packed_waveform_row": 133,
+      "noise_category": "noise",
+      "geometry_role": "weak partner",
+      "arrival": 0.003173,
+      "preserve_saved_real_strain_amplitude": true,
+      "display_normalization_forbidden": true
+    },
+    {
+      "id": "H1_1258965492_signal_snr16",
+      "episode": "H1_1258965492",
+      "host": "H1",
+      "role": "calibration development",
+      "category": "signal",
+      "nominal_network_injected_snr": 16,
+      "waveform_name": "A467w3.00_HSIUF",
+      "packed_waveform_row": 133,
+      "noise_category": "noise",
+      "geometry_role": "weak partner",
+      "arrival": 0.003173,
+      "preserve_saved_real_strain_amplitude": true,
+      "display_normalization_forbidden": true
+    },
+    {
+      "id": "H1_1258965492_signal_plus_glitch_snr8",
+      "episode": "H1_1258965492",
+      "host": "H1",
+      "role": "calibration development",
+      "category": "signal_plus_glitch",
+      "nominal_network_injected_snr": 8,
+      "waveform_name": "A467w3.00_HSIUF",
+      "packed_waveform_row": 133,
+      "noise_category": "glitch",
+      "geometry_role": "weak partner",
+      "arrival": 0.003173,
+      "preserve_saved_real_strain_amplitude": true,
+      "display_normalization_forbidden": true
+    },
+    {
+      "id": "L1_1260008183_noise_snr0",
+      "episode": "L1_1260008183",
+      "host": "L1",
+      "role": "calibration development",
+      "category": "noise",
+      "nominal_network_injected_snr": 0,
+      "waveform_name": null,
+      "packed_waveform_row": null,
+      "noise_category": "noise",
+      "geometry_role": "balanced-labelled inherited geometry",
+      "arrival": null,
+      "preserve_saved_real_strain_amplitude": true,
+      "display_normalization_forbidden": true
+    },
+    {
+      "id": "L1_1260008183_glitch_snr0",
+      "episode": "L1_1260008183",
+      "host": "L1",
+      "role": "calibration development",
+      "category": "glitch",
+      "nominal_network_injected_snr": 0,
+      "waveform_name": null,
+      "packed_waveform_row": null,
+      "noise_category": "glitch",
+      "geometry_role": "balanced-labelled inherited geometry",
+      "arrival": null,
+      "preserve_saved_real_strain_amplitude": true,
+      "display_normalization_forbidden": true
+    },
+    {
+      "id": "L1_1260008183_signal_snr4",
+      "episode": "L1_1260008183",
+      "host": "L1",
+      "role": "calibration development",
+      "category": "signal",
+      "nominal_network_injected_snr": 4,
+      "waveform_name": "A300w9.50_HSIUF",
+      "packed_waveform_row": 115,
+      "noise_category": "noise",
+      "geometry_role": "balanced-labelled inherited geometry",
+      "arrival": 0.003173,
+      "preserve_saved_real_strain_amplitude": true,
+      "display_normalization_forbidden": true
+    },
+    {
+      "id": "L1_1260008183_signal_snr8",
+      "episode": "L1_1260008183",
+      "host": "L1",
+      "role": "calibration development",
+      "category": "signal",
+      "nominal_network_injected_snr": 8,
+      "waveform_name": "A300w9.50_HSIUF",
+      "packed_waveform_row": 115,
+      "noise_category": "noise",
+      "geometry_role": "balanced-labelled inherited geometry",
+      "arrival": 0.003173,
+      "preserve_saved_real_strain_amplitude": true,
+      "display_normalization_forbidden": true
+    },
+    {
+      "id": "L1_1260008183_signal_snr16",
+      "episode": "L1_1260008183",
+      "host": "L1",
+      "role": "calibration development",
+      "category": "signal",
+      "nominal_network_injected_snr": 16,
+      "waveform_name": "A300w9.50_HSIUF",
+      "packed_waveform_row": 115,
+      "noise_category": "noise",
+      "geometry_role": "balanced-labelled inherited geometry",
+      "arrival": 0.003173,
+      "preserve_saved_real_strain_amplitude": true,
+      "display_normalization_forbidden": true
+    },
+    {
+      "id": "L1_1260008183_signal_plus_glitch_snr8",
+      "episode": "L1_1260008183",
+      "host": "L1",
+      "role": "calibration development",
+      "category": "signal_plus_glitch",
+      "nominal_network_injected_snr": 8,
+      "waveform_name": "A300w9.50_HSIUF",
+      "packed_waveform_row": 115,
+      "noise_category": "glitch",
+      "geometry_role": "balanced-labelled inherited geometry",
+      "arrival": 0.003173,
+      "preserve_saved_real_strain_amplitude": true,
+      "display_normalization_forbidden": true
+    }
+  ],
+  "case_selection": "First calibration host H1 and L1 in the existing compressed-bank plan; inherited paired waveform/sky; 6 fixed categories each. Geometry roles require independent response validation before freezing.",
+  "runtime": {
+    "jax": {
+      "version": "0.11.0",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/.venv/lib/python3.12/site-packages/jax/__init__.py"
+    },
+    "jaxlib": {
+      "version": "0.11.0",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/.venv/lib/python3.12/site-packages/jaxlib/__init__.py"
+    },
+    "flax": {
+      "version": "0.12.7",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/.venv/lib/python3.12/site-packages/flax/__init__.py"
+    },
+    "numpyro": {
+      "version": "0.21.0",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/.venv/lib/python3.12/site-packages/numpyro/__init__.py"
+    },
+    "dynesty": {
+      "version": "3.1.0",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/.venv/lib/python3.12/site-packages/dynesty/__init__.py"
+    },
+    "jaxns": {
+      "version": "2.6.9",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/.venv/lib/python3.12/site-packages/jaxns/__init__.py"
+    },
+    "optax": {
+      "version": "0.2.8",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/.venv/lib/python3.12/site-packages/optax/__init__.py"
+    },
+    "numpy": {
+      "version": "2.5.1",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/.venv/lib/python3.12/site-packages/numpy/__init__.py"
+    },
+    "scipy": {
+      "version": "1.18.0",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/.venv/lib/python3.12/site-packages/scipy/__init__.py"
+    },
+    "h5py": {
+      "version": "3.16.0",
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/.venv/lib/python3.12/site-packages/h5py/__init__.py"
+    }
+  },
+  "recommended_runtime": "uv run --no-sync --project starccato_lvk with PYTHONDONTWRITEBYTECODE=1; PYTHONPATH=/Users/avi/Documents/projects/wdm/wdm_transform/src for updated Gaussian package; no package install",
+  "runtime_other_projects": {
+    "starccato_jax": "JAX 0.10.2 / Flax 0.12.7; NumPyro/Dynesty/WDM absent",
+    "wdm_psd": "JAX 0.10.1 / WDM 0.5.0 / NumPyro 0.21.0; Flax/Dynesty absent"
+  },
+  "measured_decoder_smoke": {
+    "model": "vae_d4_seed0",
+    "batch": 256,
+    "samples": 407,
+    "warm_median_seconds": 0.00012254100874997675,
+    "finite": true,
+    "implementation_hash_current_equals_fit": true,
+    "integrated_flax_numpyro_dynesty_updated_wdm_imports_passed": true
+  },
+  "historical_development_cost_summary": {
+    "pca_gaussian": {
+      "n": 25,
+      "minimum": 10.202106499986257,
+      "median": 63.94917591700505,
+      "maximum": 689.7337769169972,
+      "caveat": "Historical compressed DEVELOPMENT targets; new covariance, nuisance dimension and sampler change cost. This is not a run-time guarantee."
+    },
+    "pca_smee": {
+      "n": 2,
+      "minimum": 10.120371541997883,
+      "median": 15.073657542001456,
+      "maximum": 20.02694354200503,
+      "caveat": "Historical compressed DEVELOPMENT targets; new covariance, nuisance dimension and sampler change cost. This is not a run-time guarantee."
+    },
+    "vae": {
+      "n": 7,
+      "minimum": 11.47127070899296,
+      "median": 107.34972458300763,
+      "maximum": 257.16163141700963,
+      "caveat": "Historical compressed DEVELOPMENT targets; new covariance, nuisance dimension and sampler change cost. This is not a run-time guarantee."
+    }
+  },
+  "historical_development_cost_records": [
+    {
+      "file": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/development_evidence/07b9f16e8d3993e31724.json",
+        "sha256": "d02b7b65a2d42123bbc6e78910c800d2db7a2288531c66cd2762cc2fbf2c7aae",
+        "bytes": 2364
+      },
+      "family": "pca_gaussian",
+      "dimension": 4,
+      "nlive": 500,
+      "seconds": 11.156766082989634
+    },
+    {
+      "file": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/development_evidence/0d4640bfa9b3de65856a.json",
+        "sha256": "cc342b6554652c6b290a415f6d8d854760005067bb2305b2ccfaa2bfd5875c57",
+        "bytes": 2369
+      },
+      "family": "pca_gaussian",
+      "dimension": 4,
+      "nlive": 500,
+      "seconds": 19.530496250008582
+    },
+    {
+      "file": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/development_evidence/0ebfdc91adab16bd3f3b.json",
+        "sha256": "3334eb481d4afa1bd8febd1bc2d8a30549cddf682f76cb59bda37ac45ed1f4eb",
+        "bytes": 2369
+      },
+      "family": "pca_gaussian",
+      "dimension": 4,
+      "nlive": 1500,
+      "seconds": 360.2391520000092
+    },
+    {
+      "file": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/development_evidence/1269291e3f8627d46dfa.json",
+        "sha256": "98b59925ae8dd9ffd2a2ae22b651218c3e3a821e3895b50a7a4a4c042189bdca",
+        "bytes": 2357
+      },
+      "family": "vae",
+      "dimension": 8,
+      "nlive": 500,
+      "seconds": 184.06017379200784
+    },
+    {
+      "file": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/development_evidence/19a2a8ecdf39466b6353.json",
+        "sha256": "ad226295661d36ab7de11286fb61f30907b4994479a4a211ed3587bb7e0d16fb",
+        "bytes": 2376
+      },
+      "family": "pca_gaussian",
+      "dimension": 32,
+      "nlive": 500,
+      "seconds": 13.439846875000512
+    },
+    {
+      "file": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/development_evidence/1f03b0dbe3d33fb43c5b.json",
+        "sha256": "7f1227af9030ebcbf8e6731be9e92fd955c26e987f5f904dfd8bb5fc0afb1650",
+        "bytes": 2357
+      },
+      "family": "vae",
+      "dimension": 16,
+      "nlive": 500,
+      "seconds": 11.47127070899296
+    },
+    {
+      "file": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/development_evidence/21705f76aedd450b6431.json",
+        "sha256": "9f429faf14b6461b516ec2fa72432db89202b11b02930a1385a4398bb79d7ae7",
+        "bytes": 2374
+      },
+      "family": "pca_gaussian",
+      "dimension": 4,
+      "nlive": 500,
+      "seconds": 22.454829165988485
+    },
+    {
+      "file": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/development_evidence/235757e6411be6e8773c.json",
+        "sha256": "3c2598141c71b35c7ff4fce48c0b6314f65cad974ce9a09e95ca9cd76a5a8023",
+        "bytes": 2378
+      },
+      "family": "pca_gaussian",
+      "dimension": 4,
+      "nlive": 1500,
+      "seconds": 689.7337769169972
+    },
+    {
+      "file": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/development_evidence/26d0a1d3ecbefb6da2e9.json",
+        "sha256": "2cde891941eb01a4047d15e9cd2df31846d85c9336d9cc91920e8193f2724883",
+        "bytes": 2372
+      },
+      "family": "pca_gaussian",
+      "dimension": 4,
+      "nlive": 500,
+      "seconds": 16.581651250016876
+    },
+    {
+      "file": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/development_evidence/30c4730e780ef9a82b6c.json",
+        "sha256": "9c1f7ba5bd6286ee38c87754607618875ec49a27fb0cd84ea8a62529fda557b8",
+        "bytes": 2708
+      },
+      "family": "pca_gaussian",
+      "dimension": 4,
+      "nlive": 500,
+      "seconds": 111.53892687500047
+    },
+    {
+      "file": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/development_evidence/47799041805ee72044d7.json",
+        "sha256": "784abec343c3715069e98292812c444bd2e4c48aea4955f5b22b8802bf4f1b76",
+        "bytes": 2358
+      },
+      "family": "pca_smee",
+      "dimension": 4,
+      "nlive": 500,
+      "seconds": 10.120371541997883
+    },
+    {
+      "file": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/development_evidence/48f4bf7b5c92a845e978.json",
+        "sha256": "afc607bb0260d2bb16fc8012d6159abc5062886912f0eb905bde054aa0a998f0",
+        "bytes": 2379
+      },
+      "family": "pca_gaussian",
+      "dimension": 32,
+      "nlive": 500,
+      "seconds": 127.29065166700457
+    },
+    {
+      "file": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/development_evidence/55edcae355eb3ad5bc2c.json",
+        "sha256": "b6cf3b47323fcd491d65f71765dff019ce7e47569152a77e034801e0e8a4ccdc",
+        "bytes": 2376
+      },
+      "family": "pca_gaussian",
+      "dimension": 4,
+      "nlive": 500,
+      "seconds": 37.18789604199992
+    },
+    {
+      "file": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/development_evidence/5d412b7cbf4c9d51d998.json",
+        "sha256": "68c6e605907595cbfa203af0d6e62fc1ea630ebd69e42fdc12e4b080ef5b2e37",
+        "bytes": 2374
+      },
+      "family": "pca_gaussian",
+      "dimension": 32,
+      "nlive": 500,
+      "seconds": 18.08876720900298
+    },
+    {
+      "file": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/development_evidence/68f6b42e5cbc5f20dd37.json",
+        "sha256": "93bd21dda11fb7fd999e53c33f8ef5e07f6ab192b1f954546ffe9be446903b1a",
+        "bytes": 2376
+      },
+      "family": "pca_gaussian",
+      "dimension": 8,
+      "nlive": 500,
+      "seconds": 115.69549912499497
+    },
+    {
+      "file": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/development_evidence/815a1ff1f549aeeebab5.json",
+        "sha256": "e026a186dfa046f11241648dc02919ada37b70e3b7f579dd8f0ff0be1d140625",
+        "bytes": 2355
+      },
+      "family": "vae",
+      "dimension": 4,
+      "nlive": 500,
+      "seconds": 12.139533624984324
+    },
+    {
+      "file": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/development_evidence/858e6836a95ab2e1176d.json",
+        "sha256": "b51854bee409c417b30d7008488994d80df9c7783047923a64a9920473a07548",
+        "bytes": 2378
+      },
+      "family": "pca_gaussian",
+      "dimension": 32,
+      "nlive": 500,
+      "seconds": 124.60240458400222
+    },
+    {
+      "file": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/development_evidence/8aa58eddaa1912b78700.json",
+        "sha256": "b0110af8d689d39e914db94ead6f3c169360a99ac44d9e06ca699c0b8d73a6ab",
+        "bytes": 2364
+      },
+      "family": "pca_gaussian",
+      "dimension": 4,
+      "nlive": 500,
+      "seconds": 10.202106499986257
+    },
+    {
+      "file": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/development_evidence/92f12a900fb4d0ed9bd5.json",
+        "sha256": "719c0bce2bbf5cb21d81fe30bba7d6b0f96078e3b1d18fb86f8d23eb7ac89e41",
+        "bytes": 2360
+      },
+      "family": "vae",
+      "dimension": 16,
+      "nlive": 500,
+      "seconds": 257.16163141700963
+    },
+    {
+      "file": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/development_evidence/95c053822ef95ea34c8c.json",
+        "sha256": "68493542eebd429c8c7611508848036010e8ae273b8f572febda7569e221c3a8",
+        "bytes": 2376
+      },
+      "family": "pca_gaussian",
+      "dimension": 16,
+      "nlive": 500,
+      "seconds": 98.77680612499535
+    },
+    {
+      "file": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/development_evidence/976521743463cf33af53.json",
+        "sha256": "a45a25a9e3e1d2880e5947c78b91c82aa5628862aee7c7a219f876373a6e73bf",
+        "bytes": 2693
+      },
+      "family": "pca_gaussian",
+      "dimension": 4,
+      "nlive": 500,
+      "seconds": 63.94917591700505
+    },
+    {
+      "file": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/development_evidence/9f2f043735427290855c.json",
+        "sha256": "e59fa0594ee150acaa0026b8f697cccb2fe14432b3ee0e70e08bef02164ab861",
+        "bytes": 2363
+      },
+      "family": "pca_smee",
+      "dimension": 4,
+      "nlive": 500,
+      "seconds": 20.02694354200503
+    },
+    {
+      "file": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/development_evidence/a1c3849a87ee3a9ecb88.json",
+        "sha256": "fb1dcbe1713800641aa33d0085eb1803fc83fe319a1164d6a5887cb7e5401ea9",
+        "bytes": 2370
+      },
+      "family": "pca_gaussian",
+      "dimension": 4,
+      "nlive": 1500,
+      "seconds": 50.390934791998006
+    },
+    {
+      "file": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/development_evidence/ab796c2941be78df4c81.json",
+        "sha256": "9a2b71e578862cef50172c9d2652d719ec7255a2c4f0f5759be674635f245b25",
+        "bytes": 2373
+      },
+      "family": "pca_gaussian",
+      "dimension": 4,
+      "nlive": 500,
+      "seconds": 73.81825716599997
+    },
+    {
+      "file": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/development_evidence/b3993d6daf7a69482660.json",
+        "sha256": "a9a951c998a2ce77f38b57e997785f78a171c6ffcd4aaf88018fedf176d00e8e",
+        "bytes": 2376
+      },
+      "family": "pca_gaussian",
+      "dimension": 4,
+      "nlive": 1500,
+      "seconds": 98.94791004199942
+    },
+    {
+      "file": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/development_evidence/b5b6ef227523278ed24c.json",
+        "sha256": "0270b3f6ed562a6dabeeed3124287c4b28ecb3348716041fe207033547b42f5c",
+        "bytes": 2357
+      },
+      "family": "vae",
+      "dimension": 4,
+      "nlive": 500,
+      "seconds": 107.34972458300763
+    },
+    {
+      "file": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/development_evidence/d1ddab7c06f8fb0cb2e1.json",
+        "sha256": "5e37e8bd83b11d5c2554ffed21da37ae3689523b6b3227d002cc5f51aeae604a",
+        "bytes": 2702
+      },
+      "family": "pca_gaussian",
+      "dimension": 4,
+      "nlive": 500,
+      "seconds": 104.1896426250023
+    },
+    {
+      "file": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/development_evidence/deac257ebc0e33d64a18.json",
+        "sha256": "2d6e7d06c46e8e43ad8807e0f031c7ce3033b358bc494a915702aa050f199c7f",
+        "bytes": 2364
+      },
+      "family": "pca_gaussian",
+      "dimension": 4,
+      "nlive": 500,
+      "seconds": 19.478749667003285
+    },
+    {
+      "file": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/development_evidence/e4a055a8c4d6ae37e2b3.json",
+        "sha256": "f4a71957329422fa1f030358d1cf783ba2810a7375bc284ea25b7bbdde710ffa",
+        "bytes": 2355
+      },
+      "family": "vae",
+      "dimension": 16,
+      "nlive": 500,
+      "seconds": 13.193255957987276
+    },
+    {
+      "file": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/development_evidence/e8381e744a747b3c55c9.json",
+        "sha256": "ce420f4e03450578fb50d2e3681ebf963373add223194c8a893209d7791e1e39",
+        "bytes": 2358
+      },
+      "family": "vae",
+      "dimension": 16,
+      "nlive": 500,
+      "seconds": 248.77414979100286
+    },
+    {
+      "file": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/development_evidence/ea2333f02293021eb9e1.json",
+        "sha256": "b16fa6af42eb97eb35bb11bdf0991b815cb621c7bf5a7b1ba5907e015f6daa1b",
+        "bytes": 2695
+      },
+      "family": "pca_gaussian",
+      "dimension": 4,
+      "nlive": 500,
+      "seconds": 62.44266733300174
+    },
+    {
+      "file": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/development_evidence/ec2164e7c45724208e83.json",
+        "sha256": "fa33bc53cd639fece7e126998d1b98e7faa5b9d184c92c398d9d3c1c7f6d1886",
+        "bytes": 2371
+      },
+      "family": "pca_gaussian",
+      "dimension": 4,
+      "nlive": 500,
+      "seconds": 35.53467933399952
+    },
+    {
+      "file": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/development_evidence/ee86578ebce6593c5d4e.json",
+        "sha256": "2ecaec6b2acfb941aa2ba8a9379eadec7e5bc7502763a440a246f43ce0b81641",
+        "bytes": 2364
+      },
+      "family": "pca_gaussian",
+      "dimension": 4,
+      "nlive": 500,
+      "seconds": 77.8220058750012
+    },
+    {
+      "file": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/development_evidence/f27efc13f5155c09f7db.json",
+        "sha256": "da5ffa6206604e6e2a07785a7eb1c0780aa56a689770c5c54acd338f886d0da6",
+        "bytes": 2378
+      },
+      "family": "pca_gaussian",
+      "dimension": 4,
+      "nlive": 500,
+      "seconds": 231.84115791700606
+    }
+  ],
+  "compute_recommendation": "Start 2 cases \u00d7 6 signal models (seed0 VAE4/8 + PCA4/8/16/32) \u00d7 2 coordinates \u00d7 2 repeats = 48 sampling runs; retain all remaining VAE seeds as frozen secondary controls. A 12-case / all 6 VAE + 4 PCA \u00d7 2 coordinate \u00d7 2 repeat matrix is 480 runs, before glitch/joint hypotheses; allow hours and freeze a per-run cap. Analytic Gaussian-PCA coefficient marginalization is the practical cost/reference control.",
+  "limitations": [
+    "This inventory proposes membership and records existing provenance; the parent must freeze likelihood, priors, frame, conditioning and resource limits before scoring.",
+    "Real detector strain/PSD remain in physical units; do not replace inference data with the normalized visualization arrays.",
+    "Partner/source donors can differ by 128/256 s; source-GPS and virtual-GPS metadata must stay separate. Two-detector injections use declared synthetic geometry, not simultaneous observed transients.",
+    "Some donor full intervals contain DQ values 31 as well as 127; retained and reported, not silently cut after outcomes.",
+    "Gaussian-window full supported covariance and volume correction must use the same measured-data support as Fourier. Diagonal cells are a separate approximate experiment.",
+    "Signed latent priors and amplitude priors must be matched across representations; decoder normalization/PCA coefficient scales do not automatically imply a common h_rss prior.",
+    "The grouped glitch training loader standardizes each raw row to zero mean/unit variance; the recorded dataset amplitude scale is not the generated model's physical strain scale.",
+    "Both proposed waveform examples use heldout HSIUF EOS; this 12-case list does not cover both available development EOS or the full rotation/source population.",
+    "Bounded uncentered PCA is a SMEE-style proxy, not a reproduction of a published full SMEE classification study.",
+    "All selected archives and development waveforms have historical exposure; this is a development experiment, not independent final evaluation."
+  ],
+  "provenance": {
+    "script": {
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wgd_inference_20261012/inventory_inputs.py",
+      "sha256": "ce3417eb9e473cbfd20e8860cfe3f1f601ffa96fb114b99e1a8a6240ce55fcc4",
+      "bytes": 20957
+    },
+    "frozen_manifest": {
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/manifest.json",
+      "sha256": "886fa071c972eb6733eee97acbf9aa5164c390d3a6a1c8b94ee4fef2d184b368",
+      "bytes": 20247
+    },
+    "compressed_plan": {
+      "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_compressed_bank_20261010/plan.json",
+      "sha256": "acf3c32fdeda28a5b93d89f1204b1d9e002bd64c4c21c8242ebc89846476cc45",
+      "bytes": 55585
+    },
+    "source_helpers": {
+      "train.py": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/faithful_pilot/train.py",
+        "sha256": "3c8ba55f870b835f9b86fd13bccf1b50778c9044b9226d4ffbdb31c7de31d51e",
+        "bytes": 9391
+      },
+      "models.py": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/faithful_pilot/models.py",
+        "sha256": "1966abc0aa3f59b8776fec90a80f5c3bcb9c8f4e48e5064cd9d4f75e3bea3037",
+        "bytes": 6900
+      },
+      "build_blip_training_set.py": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/build_blip_training_set.py",
+        "sha256": "4229b1ce5933f1eb20ed365b11fd103ed8a6628c252fe296678051ecac5cefb7",
+        "bytes": 13243
+      },
+      "train_grouped_blip.py": {
+        "path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/train_grouped_blip.py",
+        "sha256": "e66adfd4efde365b974ec0ad03fdf28e81993934fbdd295d70762aec6cd99734",
+        "bytes": 2801
+      }
+    }
+  }
+}

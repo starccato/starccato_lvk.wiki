@@ -1,0 +1,102 @@
+{
+  "convergence_not_established_by_fixed_budget": true,
+  "fits": [
+    {
+      "checkpoint_sse": 448.0450744628906,
+      "method": "time_beta0_d8_s0",
+      "replay_difference": 0.0,
+      "selected_update": 700,
+      "training_seconds": 5.629796583001735,
+      "updates": 8000
+    },
+    {
+      "checkpoint_sse": 478.9764099121094,
+      "method": "time_beta1_d8_s0",
+      "replay_difference": 0.0,
+      "selected_update": 800,
+      "training_seconds": 5.203172000001359,
+      "updates": 8000
+    },
+    {
+      "checkpoint_sse": 514.55419921875,
+      "method": "time_beta0_d8_s1",
+      "replay_difference": 0.0,
+      "selected_update": 400,
+      "training_seconds": 5.203049791001831,
+      "updates": 8000
+    },
+    {
+      "checkpoint_sse": 425.8282470703125,
+      "method": "time_beta1_d8_s1",
+      "replay_difference": 0.0,
+      "selected_update": 900,
+      "training_seconds": 5.19840112500242,
+      "updates": 8000
+    },
+    {
+      "checkpoint_sse": 532.6436767578125,
+      "method": "meyer_beta0_d8_s0",
+      "replay_difference": 0.0,
+      "selected_update": 1000,
+      "training_seconds": 5.200586167004076,
+      "updates": 8000
+    },
+    {
+      "checkpoint_sse": 397.6600646972656,
+      "method": "meyer_beta1_d8_s0",
+      "replay_difference": 0.0,
+      "selected_update": 1300,
+      "training_seconds": 5.953307000003406,
+      "updates": 8000
+    },
+    {
+      "checkpoint_sse": 507.0895080566406,
+      "method": "meyer_beta0_d8_s1",
+      "replay_difference": 0.0,
+      "selected_update": 900,
+      "training_seconds": 5.194611958999303,
+      "updates": 8000
+    },
+    {
+      "checkpoint_sse": 477.09893798828125,
+      "method": "meyer_beta1_d8_s1",
+      "replay_difference": 0.0,
+      "selected_update": 1300,
+      "training_seconds": 5.238827958004549,
+      "updates": 8000
+    },
+    {
+      "checkpoint_sse": 522.9932861328125,
+      "method": "gaussian_beta0_d8_s0",
+      "replay_difference": 0.0,
+      "selected_update": 900,
+      "training_seconds": 5.149493083001289,
+      "updates": 8000
+    },
+    {
+      "checkpoint_sse": 399.6188049316406,
+      "method": "gaussian_beta1_d8_s0",
+      "replay_difference": 0.0,
+      "selected_update": 1300,
+      "training_seconds": 5.138223666996055,
+      "updates": 8000
+    },
+    {
+      "checkpoint_sse": 576.5318603515625,
+      "method": "gaussian_beta0_d8_s1",
+      "replay_difference": 0.0,
+      "selected_update": 900,
+      "training_seconds": 5.1427772079987335,
+      "updates": 8000
+    },
+    {
+      "checkpoint_sse": 466.2847595214844,
+      "method": "gaussian_beta1_d8_s1",
+      "replay_difference": 0.0,
+      "selected_update": 1100,
+      "training_seconds": 5.183086500001082,
+      "updates": 8000
+    }
+  ],
+  "selected_at_budget_count": 0
+}

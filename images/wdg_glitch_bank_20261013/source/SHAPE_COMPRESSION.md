@@ -1,0 +1,11 @@
+# Explicit amplitude-factored follow-up
+
+- Poor raw-bank compression may partly reflect event amplitude variation. This follow-up is declared separately; the original48 fits and their negative comparisons remain unchanged.
+- Divide each noisy/reference-denoised teacher bank's complete2048sample frame by its event-local `sqrt(sum h²/4096)`. Retain every original97/25 event norm/index. This defines unit-hRSS shape targets and does not establish clean truth or denoising recovery.
+- Roles precede sign augmentation. One zero mean and common global training RMS are shared across time/Meyer/Gaussian coordinates. No band-specific norm, event reweighting or surrogate-output renormalization.
+- Before any neural fit, preserve the generic zero-NN-fit preparation and freeze the explicit d8-only roster: time/Meyer/Gaussian, beta0/1, seeds0/1. Twelve fits per bank,24 total; exact training-only physical PCA4/8/16/32 is retained for both banks.
+- Fit8000 updates with the same physical objective and checkpoint rule. Every seed/objective remains visible. Fixed budget and early best checkpoints do not prove convergence.
+- Reuse the audited float64 final-affine/operator/cache scorer over float32 parameters. Its sole helper adaptation replaces the old24-per-bank roster gate with the frozen preparation's length; both source hashes and that change are recorded. The frozen training module and raw-bank helper remain unchanged.
+- Physical score probes use fixed hRSS `1e-21*sqrt(407/4096)`, approximately `3.1522e-22 strain sqrt(s)`. Multiply the original stationary Fourier operator by that constant. The observation is common whitened noise plus the first shape at that fixed physical scale; this is cost/arithmetic control, not a valid continuous VAE prior or real-noise evidence claim.
+- Prediction hRSS remains an estimate. Publish its distribution, retain signed shape error, and store original norm times shape prediction for optional raw-bank comparisons. Parent finite-index inference uses predicted shapes directly; no hidden norm division follows the surrogate.
+- Separate directories `compression_globalPCA8_shape` and `compression_localWDGPCA8_shape`, plus `shape_compression_freeze.json`, make the follow-up and original results reviewable.

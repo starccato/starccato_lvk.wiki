@@ -1,0 +1,47 @@
+{
+  "deployments_sha256": "d5b9d03709f293640d327cff76487d0e44333c5cd9652bea50d46d54f0fde0e0",
+  "eos_evidence_validation": [
+    "HSIUF",
+    "SFHx"
+  ],
+  "evidence_validation_source_sha256": "1c1d5043fb32960ede5d4c5f465f3220f544d0aca4d060785d31f335076ddb04",
+  "limitations": "Fixed reference PSD, canonical-time reconstruction; K576 mask floor retained; arbitrary learned coefficients band-projected before PSD fidelity; no real-noise adequacy, continuous latent prior, posterior or search evidence claim",
+  "metric_scope": "Feature SSE/full-Q residual includes generated out-of-band energy; physical300\u2013800Hz metric inverse-transforms and reapplies band mask",
+  "metrics_sha256": "360746e46fb13aa2832a1112aa6d1aab0784df7bdecafebb81f35994a26fb768",
+  "models_frozen_sha256": "c964818e269cc7e6b30cc679948f2f0efc185196fce66a2f87256405cf64e264",
+  "n_checkpoint_validation": 177,
+  "n_evidence_validation": 194,
+  "n_train": 1065,
+  "no_sealed_evaluation": true,
+  "payload_convention": "float32 decoder and1065latents+maskedmean+globalscale+uint16mask+1025float32referencegain; encoder excluded static deployment but reported; full weightedPCA407source mean+basis+coeffs preserves stronger compact storage comparator",
+  "predictions_sha256": "e492de889ea27bac5b211c5b3bbaa930227a198fd63ddb88b2c9b41f8bc52209",
+  "preparation_sha256": "00bd139ea5502d8c4cd1c975d76de658f3ed0c0d5cbe983d4413f2cb09841eab",
+  "source_hashes": {
+    "studies/wdm_bank_20261010/sparsity_probe.py": "56c525db4ea3724a05857e42b56ac078a2a6e02afbd5bb877121b6567c90ff43",
+    "studies/wdm_vae_20261010/PROTOCOL.md": "7a1b6e898ae88baadf506dc253bd20ff5dbc63ec5c51cd0f31479aee84ad2e8b",
+    "studies/wdm_vae_20261010/run.py": "495ecca412fdd419c1a8de76f60fc7003916d03482a2bb13e004439c5ed6ce4f"
+  },
+  "status": "All12 direct WDM fits and exact masked/full PCA assessed after checkpoint freeze",
+  "validation_checks": [
+    {
+      "check": "full_weighted_pca_source_basis_replay",
+      "maximum_error": 6.4254157550180935e-15,
+      "rank": 4
+    },
+    {
+      "check": "full_weighted_pca_source_basis_replay",
+      "maximum_error": 6.4254157550180935e-15,
+      "rank": 8
+    },
+    {
+      "check": "full_weighted_pca_source_basis_replay",
+      "maximum_error": 6.4254157550180935e-15,
+      "rank": 16
+    },
+    {
+      "check": "full_weighted_pca_source_basis_replay",
+      "maximum_error": 6.4254157550180935e-15,
+      "rank": 32
+    }
+  ]
+}

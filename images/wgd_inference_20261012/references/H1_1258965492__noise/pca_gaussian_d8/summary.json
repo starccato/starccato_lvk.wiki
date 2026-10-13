@@ -1,0 +1,56 @@
+{
+  "base": {
+    "aggregation": "Arithmetic mean of the two evidence estimates, logsumexp(logB)-log2; neither repeat is selected",
+    "individual_precision_gate": true,
+    "logB": -0.221509351585093,
+    "maximum_individual_error": 0.008502675483583695,
+    "no_run_hit_call_cap": true,
+    "reference_gate_passed": true,
+    "refinement_required": false,
+    "repeat_gate": true,
+    "repeat_logB_difference": 0.00048609103612473614,
+    "status": "reference_pair_complete"
+  },
+  "case": "H1_1258965492__noise",
+  "is_comparison": {
+    "absolute_logB_disagreement": 0.0065878024125221035,
+    "agreement_gate_passed": true,
+    "is_engine_sha256": "70a56833063aa9b37ec8994bcce479a8e1744ce706608c848d133cee2902c035",
+    "is_importance_gates_passed": true,
+    "is_logB": -0.2149215491725709,
+    "is_result_sha256": "48ed273b155bfd2cbca43f05245eedfe0a80b318e779c85db9a480870de07bfe",
+    "is_status": "importance_gates_passed",
+    "reference_gate_passed": true,
+    "reference_logB": -0.221509351585093,
+    "required_agreement": 0.1,
+    "status": "comparison_available"
+  },
+  "model": "pca_gaussian_d8",
+  "protocol_sha256": "944a85e1e816af46bbdefea18c4259464bf4e683a080366e6be806630bb5fc94",
+  "reference_code_sha256": "27a2b5965337f60531be08b55e6b2a87992512da4628e5c28c6a4dc4e7c0658b",
+  "refinement": null,
+  "scalar_main_target_parity": {
+    "draws": 64,
+    "maximum_loglike_error": 1.4432899320127035e-15,
+    "note": "Scalar and batched Flax execution may round differently; same model/covariance/prior and target fingerprint are retained",
+    "required_tolerance": 0.01,
+    "requirement_passed": true,
+    "seed": 1755409652,
+    "target_tolerance": 1e-08,
+    "target_tolerance_achieved": true
+  },
+  "selected_reference": {
+    "aggregation": "Arithmetic mean of the two evidence estimates, logsumexp(logB)-log2; neither repeat is selected",
+    "individual_precision_gate": true,
+    "logB": -0.221509351585093,
+    "maximum_individual_error": 0.008502675483583695,
+    "no_run_hit_call_cap": true,
+    "reference_gate_passed": true,
+    "refinement_required": false,
+    "repeat_gate": true,
+    "repeat_logB_difference": 0.00048609103612473614,
+    "status": "reference_pair_complete"
+  },
+  "selected_stage": "base",
+  "target_fingerprint": "6efaf17abae574213828e76d1b8e0440edb8d33d6d0b915820201a140c4c61fd"
+}

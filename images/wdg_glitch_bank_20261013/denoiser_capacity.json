@@ -1,0 +1,22 @@
+{
+  "global": {
+    "conditional_degrees_of_freedom_equal_rank": true,
+    "ranks": [
+      4,
+      8,
+      16,
+      32
+    ]
+  },
+  "scope": "Trace of conditional linear extraction operator at mean training noise variance; not bank dimension or likelihood independent degrees of freedom.",
+  "wdg_local4": {
+    "basis_components_per_block": 4,
+    "conditional_effective_degrees_of_freedom": 91.11231308524616,
+    "local_blocks": 240
+  },
+  "wdg_local8": {
+    "basis_components_per_block": 8,
+    "conditional_effective_degrees_of_freedom": 142.49162816252831,
+    "local_blocks": 240
+  }
+}

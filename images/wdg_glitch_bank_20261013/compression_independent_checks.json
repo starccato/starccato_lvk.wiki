@@ -1,0 +1,349 @@
+{
+  "PCA_count": 8,
+  "PCA_optimum_checks": [
+    {
+      "bank": "globalPCA8",
+      "effective_rank": 4,
+      "rank": 4,
+      "relative_SSE_optimum_error": 1.0767380558723252e-17
+    },
+    {
+      "bank": "globalPCA8",
+      "effective_rank": 8,
+      "rank": 8,
+      "relative_SSE_optimum_error": 1.0767380558723252e-17
+    },
+    {
+      "bank": "globalPCA8",
+      "effective_rank": 16,
+      "rank": 16,
+      "relative_SSE_optimum_error": 2.01888385476061e-18
+    },
+    {
+      "bank": "globalPCA8",
+      "effective_rank": 32,
+      "rank": 32,
+      "relative_SSE_optimum_error": 1.0515020076878176e-19
+    },
+    {
+      "bank": "localWDGPCA8",
+      "effective_rank": 4,
+      "rank": 4,
+      "relative_SSE_optimum_error": 7.560906521485639e-17
+    },
+    {
+      "bank": "localWDGPCA8",
+      "effective_rank": 8,
+      "rank": 8,
+      "relative_SSE_optimum_error": 9.451133151857049e-18
+    },
+    {
+      "bank": "localWDGPCA8",
+      "effective_rank": 16,
+      "rank": 16,
+      "relative_SSE_optimum_error": 1.1813916439821311e-18
+    },
+    {
+      "bank": "localWDGPCA8",
+      "effective_rank": 32,
+      "rank": 32,
+      "relative_SSE_optimum_error": 2.215109332466496e-19
+    }
+  ],
+  "all48updates8000_and80validation_records": true,
+  "fit_count": 48,
+  "maximum_PCA_relative_optimum_error": 7.560906521485639e-17,
+  "maximum_checkpoint_SSE_replay_error": 0.0002682670251488162,
+  "no_additional_or_evaluation_roles_read": true,
+  "selected_checkpoint_checks": [
+    {
+      "bank": "globalPCA8",
+      "method": "time_beta0_d4_s0",
+      "score_error": 0.00010275021850247867,
+      "selected_update": 1000
+    },
+    {
+      "bank": "globalPCA8",
+      "method": "time_beta1_d4_s0",
+      "score_error": 4.288824675313663e-05,
+      "selected_update": 600
+    },
+    {
+      "bank": "globalPCA8",
+      "method": "time_beta0_d4_s1",
+      "score_error": 3.262329619246884e-05,
+      "selected_update": 4300
+    },
+    {
+      "bank": "globalPCA8",
+      "method": "time_beta1_d4_s1",
+      "score_error": 0.00024315293057952658,
+      "selected_update": 300
+    },
+    {
+      "bank": "globalPCA8",
+      "method": "time_beta0_d8_s0",
+      "score_error": 9.69508282651077e-05,
+      "selected_update": 400
+    },
+    {
+      "bank": "globalPCA8",
+      "method": "time_beta1_d8_s0",
+      "score_error": 0.00011799722869909601,
+      "selected_update": 300
+    },
+    {
+      "bank": "globalPCA8",
+      "method": "time_beta0_d8_s1",
+      "score_error": 0.0002278734768879076,
+      "selected_update": 1600
+    },
+    {
+      "bank": "globalPCA8",
+      "method": "time_beta1_d8_s1",
+      "score_error": 0.00021059137770862435,
+      "selected_update": 1200
+    },
+    {
+      "bank": "globalPCA8",
+      "method": "meyer_beta0_d4_s0",
+      "score_error": 4.742324813378218e-05,
+      "selected_update": 1500
+    },
+    {
+      "bank": "globalPCA8",
+      "method": "meyer_beta1_d4_s0",
+      "score_error": 0.00017014986588037573,
+      "selected_update": 3100
+    },
+    {
+      "bank": "globalPCA8",
+      "method": "meyer_beta0_d4_s1",
+      "score_error": 2.2841672944196034e-05,
+      "selected_update": 3300
+    },
+    {
+      "bank": "globalPCA8",
+      "method": "meyer_beta1_d4_s1",
+      "score_error": 0.00020104896611883305,
+      "selected_update": 4400
+    },
+    {
+      "bank": "globalPCA8",
+      "method": "meyer_beta0_d8_s0",
+      "score_error": 0.00011868622959809727,
+      "selected_update": 1500
+    },
+    {
+      "bank": "globalPCA8",
+      "method": "meyer_beta1_d8_s0",
+      "score_error": 4.854534381593112e-05,
+      "selected_update": 1200
+    },
+    {
+      "bank": "globalPCA8",
+      "method": "meyer_beta0_d8_s1",
+      "score_error": 0.0001737073102958675,
+      "selected_update": 1300
+    },
+    {
+      "bank": "globalPCA8",
+      "method": "meyer_beta1_d8_s1",
+      "score_error": 6.461087332354509e-05,
+      "selected_update": 1800
+    },
+    {
+      "bank": "globalPCA8",
+      "method": "gaussian_beta0_d4_s0",
+      "score_error": 0.000158224879669433,
+      "selected_update": 4400
+    },
+    {
+      "bank": "globalPCA8",
+      "method": "gaussian_beta1_d4_s0",
+      "score_error": 6.454970275626692e-05,
+      "selected_update": 2400
+    },
+    {
+      "bank": "globalPCA8",
+      "method": "gaussian_beta0_d4_s1",
+      "score_error": 8.361138679902069e-05,
+      "selected_update": 1300
+    },
+    {
+      "bank": "globalPCA8",
+      "method": "gaussian_beta1_d4_s1",
+      "score_error": 3.8531184145540465e-06,
+      "selected_update": 2700
+    },
+    {
+      "bank": "globalPCA8",
+      "method": "gaussian_beta0_d8_s0",
+      "score_error": 0.00011128254732284404,
+      "selected_update": 3800
+    },
+    {
+      "bank": "globalPCA8",
+      "method": "gaussian_beta1_d8_s0",
+      "score_error": 6.728774678776972e-06,
+      "selected_update": 6100
+    },
+    {
+      "bank": "globalPCA8",
+      "method": "gaussian_beta0_d8_s1",
+      "score_error": 0.00015724599575150933,
+      "selected_update": 1600
+    },
+    {
+      "bank": "globalPCA8",
+      "method": "gaussian_beta1_d8_s1",
+      "score_error": 7.584375089209061e-05,
+      "selected_update": 1700
+    },
+    {
+      "bank": "localWDGPCA8",
+      "method": "time_beta0_d4_s0",
+      "score_error": 0.00011789829750341596,
+      "selected_update": 600
+    },
+    {
+      "bank": "localWDGPCA8",
+      "method": "time_beta1_d4_s0",
+      "score_error": 0.0002682670251488162,
+      "selected_update": 300
+    },
+    {
+      "bank": "localWDGPCA8",
+      "method": "time_beta0_d4_s1",
+      "score_error": 5.956482891633641e-05,
+      "selected_update": 2200
+    },
+    {
+      "bank": "localWDGPCA8",
+      "method": "time_beta1_d4_s1",
+      "score_error": 8.720348500901309e-05,
+      "selected_update": 300
+    },
+    {
+      "bank": "localWDGPCA8",
+      "method": "time_beta0_d8_s0",
+      "score_error": 0.00017192866243931348,
+      "selected_update": 500
+    },
+    {
+      "bank": "localWDGPCA8",
+      "method": "time_beta1_d8_s0",
+      "score_error": 0.00013169741578167304,
+      "selected_update": 4400
+    },
+    {
+      "bank": "localWDGPCA8",
+      "method": "time_beta0_d8_s1",
+      "score_error": 4.822859182240791e-06,
+      "selected_update": 3100
+    },
+    {
+      "bank": "localWDGPCA8",
+      "method": "time_beta1_d8_s1",
+      "score_error": 7.898473154455132e-05,
+      "selected_update": 1300
+    },
+    {
+      "bank": "localWDGPCA8",
+      "method": "meyer_beta0_d4_s0",
+      "score_error": 5.04187876231299e-05,
+      "selected_update": 3600
+    },
+    {
+      "bank": "localWDGPCA8",
+      "method": "meyer_beta1_d4_s0",
+      "score_error": 0.00014133385002423893,
+      "selected_update": 2100
+    },
+    {
+      "bank": "localWDGPCA8",
+      "method": "meyer_beta0_d4_s1",
+      "score_error": 4.965835637449345e-05,
+      "selected_update": 2700
+    },
+    {
+      "bank": "localWDGPCA8",
+      "method": "meyer_beta1_d4_s1",
+      "score_error": 3.0800181320955744e-06,
+      "selected_update": 6700
+    },
+    {
+      "bank": "localWDGPCA8",
+      "method": "meyer_beta0_d8_s0",
+      "score_error": 3.215175593140884e-05,
+      "selected_update": 1100
+    },
+    {
+      "bank": "localWDGPCA8",
+      "method": "meyer_beta1_d8_s0",
+      "score_error": 1.0886334848692059e-05,
+      "selected_update": 4700
+    },
+    {
+      "bank": "localWDGPCA8",
+      "method": "meyer_beta0_d8_s1",
+      "score_error": 8.558405943404068e-05,
+      "selected_update": 3900
+    },
+    {
+      "bank": "localWDGPCA8",
+      "method": "meyer_beta1_d8_s1",
+      "score_error": 6.25428097009717e-05,
+      "selected_update": 3500
+    },
+    {
+      "bank": "localWDGPCA8",
+      "method": "gaussian_beta0_d4_s0",
+      "score_error": 7.255158584484889e-05,
+      "selected_update": 1800
+    },
+    {
+      "bank": "localWDGPCA8",
+      "method": "gaussian_beta1_d4_s0",
+      "score_error": 0.00016893051542865578,
+      "selected_update": 2000
+    },
+    {
+      "bank": "localWDGPCA8",
+      "method": "gaussian_beta0_d4_s1",
+      "score_error": 0.00010389117005615844,
+      "selected_update": 2700
+    },
+    {
+      "bank": "localWDGPCA8",
+      "method": "gaussian_beta1_d4_s1",
+      "score_error": 6.009449839439185e-05,
+      "selected_update": 1600
+    },
+    {
+      "bank": "localWDGPCA8",
+      "method": "gaussian_beta0_d8_s0",
+      "score_error": 0.0001420895598585048,
+      "selected_update": 1600
+    },
+    {
+      "bank": "localWDGPCA8",
+      "method": "gaussian_beta1_d8_s0",
+      "score_error": 5.273522060633695e-05,
+      "selected_update": 3100
+    },
+    {
+      "bank": "localWDGPCA8",
+      "method": "gaussian_beta0_d8_s1",
+      "score_error": 0.0001104868767924927,
+      "selected_update": 700
+    },
+    {
+      "bank": "localWDGPCA8",
+      "method": "gaussian_beta1_d8_s1",
+      "score_error": 2.415386461507296e-06,
+      "selected_update": 1900
+    }
+  ],
+  "status": "independent_compression_checks_passed"
+}

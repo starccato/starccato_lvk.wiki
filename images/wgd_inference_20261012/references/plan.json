@@ -1,0 +1,60 @@
+{
+  "dlogz": 0.02,
+  "main_input_hashes": {
+    "cases.json": "a6b3441337e175477e11b5c14c631e98742da2f5760d90ec7b4ef34350fbf3d5",
+    "input_inventory.json": "8c03f8e8321e22be970df6847cdf67ded6e8ea9a22398a1a63f99025e4472d37",
+    "prepared.npz": "ee2651743989a19800c24f862baed968949d263a4b5fe29708e09b3ff2ce43cb"
+  },
+  "protocol_sha256": "944a85e1e816af46bbdefea18c4259464bf4e683a080366e6be806630bb5fc94",
+  "reference_code_sha256": "27a2b5965337f60531be08b55e6b2a87992512da4628e5c28c6a4dc4e7c0658b",
+  "references": [
+    [
+      "H1_1258965492__noise",
+      "vae_d4_seed0"
+    ],
+    [
+      "H1_1258965492__noise",
+      "pca_gaussian_d8"
+    ],
+    [
+      "H1_1258965492__signal8",
+      "vae_d4_seed0"
+    ],
+    [
+      "H1_1258965492__signal8",
+      "pca_gaussian_d8"
+    ],
+    [
+      "H1_1258965492__blip",
+      "vae_d4_seed0"
+    ],
+    [
+      "H1_1258965492__blip",
+      "pca_gaussian_d8"
+    ],
+    [
+      "H1_1258965492__signal8",
+      "pca_gaussian_d32"
+    ],
+    [
+      "H1_1258965492__blip",
+      "grouped_o3a_pca8__H1"
+    ]
+  ],
+  "refinement": "Both4000-live/500000-call fresh repeats only if either base error>=.05 or base repeat logB difference>=.1; base remains archived",
+  "repeats": [
+    0,
+    1
+  ],
+  "scope": "Eight predetermined representative targets; no outcome-based target selection",
+  "stages": {
+    "base": {
+      "maxcall": 250000,
+      "nlive": 1500
+    },
+    "refinement": {
+      "maxcall": 500000,
+      "nlive": 4000
+    }
+  }
+}

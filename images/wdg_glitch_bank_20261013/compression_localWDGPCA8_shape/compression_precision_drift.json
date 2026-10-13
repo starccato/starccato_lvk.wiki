@@ -1,0 +1,293 @@
+{
+  "interpretation": "Static published float32 templates define parent finite-bank model; arithmetic f64 applies to their exact stored values. Normal draw source drift is a separate diagnostic, not a latent-prior validity claim.",
+  "records": [
+    {
+      "method": "time_beta0_d8_s0",
+      "published_float32_vs_float64_affine_max_score_change": 0.00014410429594136076,
+      "published_representation": "float32 waveform, parent inference casts exact stored array to float64",
+      "role": "train"
+    },
+    {
+      "method": "time_beta0_d8_s0",
+      "published_float32_vs_float64_affine_max_score_change": 0.00013354023940337356,
+      "published_representation": "float32 waveform, parent inference casts exact stored array to float64",
+      "role": "checkpoint"
+    },
+    {
+      "interpretation": "Separate deployment quantization/association drift; not the identical-representation arithmetic gate",
+      "method": "time_beta0_d8_s0",
+      "original_float32_decoder_to_folded_float64_max_score_change": 0.00024705842020011914,
+      "physical_relative_raw_to_folded_max": 8.105665183557056e-16,
+      "raw_float64_affine_to_folded_parameter_quantization_max_score_change": 5.8036513337356155e-06,
+      "role": "512_timing_probes"
+    },
+    {
+      "method": "time_beta1_d8_s0",
+      "published_float32_vs_float64_affine_max_score_change": 0.0001276113807762158,
+      "published_representation": "float32 waveform, parent inference casts exact stored array to float64",
+      "role": "train"
+    },
+    {
+      "method": "time_beta1_d8_s0",
+      "published_float32_vs_float64_affine_max_score_change": 0.0001053444739227416,
+      "published_representation": "float32 waveform, parent inference casts exact stored array to float64",
+      "role": "checkpoint"
+    },
+    {
+      "interpretation": "Separate deployment quantization/association drift; not the identical-representation arithmetic gate",
+      "method": "time_beta1_d8_s0",
+      "original_float32_decoder_to_folded_float64_max_score_change": 0.0004144715230722795,
+      "physical_relative_raw_to_folded_max": 8.165723679084584e-16,
+      "raw_float64_affine_to_folded_parameter_quantization_max_score_change": 9.23016523302067e-06,
+      "role": "512_timing_probes"
+    },
+    {
+      "method": "time_beta0_d8_s1",
+      "published_float32_vs_float64_affine_max_score_change": 0.00010203851343248971,
+      "published_representation": "float32 waveform, parent inference casts exact stored array to float64",
+      "role": "train"
+    },
+    {
+      "method": "time_beta0_d8_s1",
+      "published_float32_vs_float64_affine_max_score_change": 4.742213059216738e-05,
+      "published_representation": "float32 waveform, parent inference casts exact stored array to float64",
+      "role": "checkpoint"
+    },
+    {
+      "interpretation": "Separate deployment quantization/association drift; not the identical-representation arithmetic gate",
+      "method": "time_beta0_d8_s1",
+      "original_float32_decoder_to_folded_float64_max_score_change": 0.0004179784034477052,
+      "physical_relative_raw_to_folded_max": 4.870289102951453e-16,
+      "raw_float64_affine_to_folded_parameter_quantization_max_score_change": 6.405129397535347e-06,
+      "role": "512_timing_probes"
+    },
+    {
+      "method": "time_beta1_d8_s1",
+      "published_float32_vs_float64_affine_max_score_change": 0.00015544275811407715,
+      "published_representation": "float32 waveform, parent inference casts exact stored array to float64",
+      "role": "train"
+    },
+    {
+      "method": "time_beta1_d8_s1",
+      "published_float32_vs_float64_affine_max_score_change": 9.490079582974431e-05,
+      "published_representation": "float32 waveform, parent inference casts exact stored array to float64",
+      "role": "checkpoint"
+    },
+    {
+      "interpretation": "Separate deployment quantization/association drift; not the identical-representation arithmetic gate",
+      "method": "time_beta1_d8_s1",
+      "original_float32_decoder_to_folded_float64_max_score_change": 0.0005385947606555419,
+      "physical_relative_raw_to_folded_max": 1.1015716499977e-15,
+      "raw_float64_affine_to_folded_parameter_quantization_max_score_change": 2.0883647721348098e-05,
+      "role": "512_timing_probes"
+    },
+    {
+      "method": "meyer_beta0_d8_s0",
+      "published_float32_vs_float64_affine_max_score_change": 0.00016444671564386226,
+      "published_representation": "float32 waveform, parent inference casts exact stored array to float64",
+      "role": "train"
+    },
+    {
+      "method": "meyer_beta0_d8_s0",
+      "published_float32_vs_float64_affine_max_score_change": 0.00020102604275962221,
+      "published_representation": "float32 waveform, parent inference casts exact stored array to float64",
+      "role": "checkpoint"
+    },
+    {
+      "interpretation": "Separate deployment quantization/association drift; not the identical-representation arithmetic gate",
+      "method": "meyer_beta0_d8_s0",
+      "original_float32_decoder_to_folded_float64_max_score_change": 0.00027851329650729895,
+      "physical_relative_raw_to_folded_max": 7.583978226506672e-16,
+      "raw_float64_affine_to_folded_parameter_quantization_max_score_change": 2.588024972283165e-05,
+      "role": "512_timing_probes"
+    },
+    {
+      "method": "meyer_beta1_d8_s0",
+      "published_float32_vs_float64_affine_max_score_change": 9.51518213696545e-05,
+      "published_representation": "float32 waveform, parent inference casts exact stored array to float64",
+      "role": "train"
+    },
+    {
+      "method": "meyer_beta1_d8_s0",
+      "published_float32_vs_float64_affine_max_score_change": 7.970767001097556e-05,
+      "published_representation": "float32 waveform, parent inference casts exact stored array to float64",
+      "role": "checkpoint"
+    },
+    {
+      "interpretation": "Separate deployment quantization/association drift; not the identical-representation arithmetic gate",
+      "method": "meyer_beta1_d8_s0",
+      "original_float32_decoder_to_folded_float64_max_score_change": 0.00043160839049960487,
+      "physical_relative_raw_to_folded_max": 4.930526956335627e-16,
+      "raw_float64_affine_to_folded_parameter_quantization_max_score_change": 1.535580327072239e-05,
+      "role": "512_timing_probes"
+    },
+    {
+      "method": "meyer_beta0_d8_s1",
+      "published_float32_vs_float64_affine_max_score_change": 8.533386653652997e-05,
+      "published_representation": "float32 waveform, parent inference casts exact stored array to float64",
+      "role": "train"
+    },
+    {
+      "method": "meyer_beta0_d8_s1",
+      "published_float32_vs_float64_affine_max_score_change": 8.433759103354532e-05,
+      "published_representation": "float32 waveform, parent inference casts exact stored array to float64",
+      "role": "checkpoint"
+    },
+    {
+      "interpretation": "Separate deployment quantization/association drift; not the identical-representation arithmetic gate",
+      "method": "meyer_beta0_d8_s1",
+      "original_float32_decoder_to_folded_float64_max_score_change": 0.00021721129542129347,
+      "physical_relative_raw_to_folded_max": 5.847734838060631e-16,
+      "raw_float64_affine_to_folded_parameter_quantization_max_score_change": 1.427433016942814e-05,
+      "role": "512_timing_probes"
+    },
+    {
+      "method": "meyer_beta1_d8_s1",
+      "published_float32_vs_float64_affine_max_score_change": 0.00012947961795362062,
+      "published_representation": "float32 waveform, parent inference casts exact stored array to float64",
+      "role": "train"
+    },
+    {
+      "method": "meyer_beta1_d8_s1",
+      "published_float32_vs_float64_affine_max_score_change": 0.0001194763253806741,
+      "published_representation": "float32 waveform, parent inference casts exact stored array to float64",
+      "role": "checkpoint"
+    },
+    {
+      "interpretation": "Separate deployment quantization/association drift; not the identical-representation arithmetic gate",
+      "method": "meyer_beta1_d8_s1",
+      "original_float32_decoder_to_folded_float64_max_score_change": 0.00023237001778397826,
+      "physical_relative_raw_to_folded_max": 7.888503719799694e-16,
+      "raw_float64_affine_to_folded_parameter_quantization_max_score_change": 1.4005220009494224e-05,
+      "role": "512_timing_probes"
+    },
+    {
+      "method": "gaussian_beta0_d8_s0",
+      "published_float32_vs_float64_affine_max_score_change": 7.952413079692633e-05,
+      "published_representation": "float32 waveform, parent inference casts exact stored array to float64",
+      "role": "train"
+    },
+    {
+      "method": "gaussian_beta0_d8_s0",
+      "published_float32_vs_float64_affine_max_score_change": 7.274838390003424e-05,
+      "published_representation": "float32 waveform, parent inference casts exact stored array to float64",
+      "role": "checkpoint"
+    },
+    {
+      "interpretation": "Separate deployment quantization/association drift; not the identical-representation arithmetic gate",
+      "method": "gaussian_beta0_d8_s0",
+      "original_float32_decoder_to_folded_float64_max_score_change": 0.0003574844522518106,
+      "physical_relative_raw_to_folded_max": 6.501691772378812e-16,
+      "raw_float64_affine_to_folded_parameter_quantization_max_score_change": 1.289150395678007e-05,
+      "role": "512_timing_probes"
+    },
+    {
+      "method": "gaussian_beta1_d8_s0",
+      "published_float32_vs_float64_affine_max_score_change": 0.00013483299017025274,
+      "published_representation": "float32 waveform, parent inference casts exact stored array to float64",
+      "role": "train"
+    },
+    {
+      "method": "gaussian_beta1_d8_s0",
+      "published_float32_vs_float64_affine_max_score_change": 0.00012273087349967682,
+      "published_representation": "float32 waveform, parent inference casts exact stored array to float64",
+      "role": "checkpoint"
+    },
+    {
+      "interpretation": "Separate deployment quantization/association drift; not the identical-representation arithmetic gate",
+      "method": "gaussian_beta1_d8_s0",
+      "original_float32_decoder_to_folded_float64_max_score_change": 0.0004896420123259304,
+      "physical_relative_raw_to_folded_max": 7.114915480246516e-16,
+      "raw_float64_affine_to_folded_parameter_quantization_max_score_change": 1.4836588206890156e-05,
+      "role": "512_timing_probes"
+    },
+    {
+      "method": "gaussian_beta0_d8_s1",
+      "published_float32_vs_float64_affine_max_score_change": 0.00010545392842686852,
+      "published_representation": "float32 waveform, parent inference casts exact stored array to float64",
+      "role": "train"
+    },
+    {
+      "method": "gaussian_beta0_d8_s1",
+      "published_float32_vs_float64_affine_max_score_change": 0.00012829715660700458,
+      "published_representation": "float32 waveform, parent inference casts exact stored array to float64",
+      "role": "checkpoint"
+    },
+    {
+      "interpretation": "Separate deployment quantization/association drift; not the identical-representation arithmetic gate",
+      "method": "gaussian_beta0_d8_s1",
+      "original_float32_decoder_to_folded_float64_max_score_change": 0.0003139813190955465,
+      "physical_relative_raw_to_folded_max": 6.832580378599972e-16,
+      "raw_float64_affine_to_folded_parameter_quantization_max_score_change": 6.748033797521202e-06,
+      "role": "512_timing_probes"
+    },
+    {
+      "method": "gaussian_beta1_d8_s1",
+      "published_float32_vs_float64_affine_max_score_change": 0.00017067801991288434,
+      "published_representation": "float32 waveform, parent inference casts exact stored array to float64",
+      "role": "train"
+    },
+    {
+      "method": "gaussian_beta1_d8_s1",
+      "published_float32_vs_float64_affine_max_score_change": 0.00014529403142660158,
+      "published_representation": "float32 waveform, parent inference casts exact stored array to float64",
+      "role": "checkpoint"
+    },
+    {
+      "interpretation": "Separate deployment quantization/association drift; not the identical-representation arithmetic gate",
+      "method": "gaussian_beta1_d8_s1",
+      "original_float32_decoder_to_folded_float64_max_score_change": 0.0006078351570977247,
+      "physical_relative_raw_to_folded_max": 6.2739409388632e-16,
+      "raw_float64_affine_to_folded_parameter_quantization_max_score_change": 1.2403661003190791e-05,
+      "role": "512_timing_probes"
+    },
+    {
+      "method": "pca4",
+      "published_float32_vs_float64_affine_max_score_change": 0.00014134489993011812,
+      "published_representation": "float32 waveform, parent inference casts exact stored array to float64",
+      "role": "train"
+    },
+    {
+      "method": "pca4",
+      "published_float32_vs_float64_affine_max_score_change": 0.00011209701233383385,
+      "published_representation": "float32 waveform, parent inference casts exact stored array to float64",
+      "role": "checkpoint"
+    },
+    {
+      "method": "pca8",
+      "published_float32_vs_float64_affine_max_score_change": 0.00012782181784132263,
+      "published_representation": "float32 waveform, parent inference casts exact stored array to float64",
+      "role": "train"
+    },
+    {
+      "method": "pca8",
+      "published_float32_vs_float64_affine_max_score_change": 0.00010240875371891889,
+      "published_representation": "float32 waveform, parent inference casts exact stored array to float64",
+      "role": "checkpoint"
+    },
+    {
+      "method": "pca16",
+      "published_float32_vs_float64_affine_max_score_change": 0.00019235755326008075,
+      "published_representation": "float32 waveform, parent inference casts exact stored array to float64",
+      "role": "train"
+    },
+    {
+      "method": "pca16",
+      "published_float32_vs_float64_affine_max_score_change": 4.749007143800554e-05,
+      "published_representation": "float32 waveform, parent inference casts exact stored array to float64",
+      "role": "checkpoint"
+    },
+    {
+      "method": "pca32",
+      "published_float32_vs_float64_affine_max_score_change": 0.00012137373960285913,
+      "published_representation": "float32 waveform, parent inference casts exact stored array to float64",
+      "role": "train"
+    },
+    {
+      "method": "pca32",
+      "published_float32_vs_float64_affine_max_score_change": 0.0001363914088869933,
+      "published_representation": "float32 waveform, parent inference casts exact stored array to float64",
+      "role": "checkpoint"
+    }
+  ]
+}

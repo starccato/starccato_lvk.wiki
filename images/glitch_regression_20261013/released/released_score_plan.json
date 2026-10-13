@@ -1,0 +1,17 @@
+{
+  "calibration": "128Gaussian noisecalibration,strict10percent rule;existingcasesreused",
+  "input_freeze_sha256": "833336313c23c354c289e5781fd049a6821b31a82a8b655924f01fd04e421aab",
+  "inputs_sha256": "aaef0479f9941651f2adc4e20871e38971cea5b8d11208358663287e4b9be923",
+  "models": [
+    "released_o2_gengli",
+    "released_o3_pca8"
+  ],
+  "normalization": "Released intrinsic512zeroMean/unitRMS generation;centerpadding and fixedsqrt8;noadded renormalization",
+  "observation": "Same25historicalvalidation blips,8real-noise crops and2560pairedGaussian cases",
+  "prior": "97uniform encoded O3atraining indices;33uniform shifts;signedNormal physicalSIGMA_H amplitude;original32signal numerator",
+  "reference_plan_sha256": "919a5c90086297ac36c2725dfd383a7d159d607cf82b768da4d7a9b996ef9d1c",
+  "reference_scores_sha256": "07fda8b21b6954688c50c4813fcb94e1c6efde110d0ebb511d0659633f1eda75",
+  "scope": "Released decoder evaluated as a97point empirical bank,not continuousNormal latent prior;not historical amplitude/noise-scale/BCR replication or FAR",
+  "source_sha256": "208f222e30a3c42ccde46066e4b8dc2e197eeec4566ee8960da8eb1a5891fe18",
+  "status": "frozen before released finite score outcomes"
+}

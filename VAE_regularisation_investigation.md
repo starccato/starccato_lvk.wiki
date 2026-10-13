@@ -35,6 +35,7 @@
 - **β=0 is not a general improvement.** It helps chirps but barely changes this Richers slice, while train KL rises to roughly **42–64 nats**. PCA16 reaches **0.0608** MSE on the same slice.
 - **Prior generation is still a problem:** for the d=4 chirp, both capacity and β=0 produce over **99%** of Gaussian-prior draws farther than mismatch 0.01 from the exact family. Shape proximity alone also does not check population coverage or density.
 - **Limits:** one split per family; only seven Richers test waveforms; two seeds are not population uncertainty. These are reconstruction/prior-shape checks, not event posterior, multimode or evidence tests.
+- **Later WDM control:** with summed, globally scaled feature error, beta1 improves aggregate median/tail fidelity over beta0 in all six pairs. VAE8 beats PCA8; PCA16/32 remain stronger. This changes the loss scale, architecture and representation, so it does not isolate a WDM benefit. [Direct WDM-VAE results](WDM_VAE_investigation.md).
 
 ![Paired reconstruction and KL checks](images/regularisation_20261010/results.png)
 

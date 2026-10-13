@@ -1,0 +1,80 @@
+{
+  "records": [
+    {
+      "case": "H1_1258965492__signal4",
+      "nominal_snr": 4,
+      "injected_amplitude_in_prior_sigma": 4.996798823498839,
+      "injected_hrss": 1.575103495358379e-22,
+      "log_two_sided_prior_tail_mass": -14.355253254983463,
+      "known_shape_q": 0.6408202888670446,
+      "expected_known_shape_amplitude_fraction": 0.3905487354191109
+    },
+    {
+      "case": "H1_1258965492__signal8",
+      "nominal_snr": 8,
+      "injected_amplitude_in_prior_sigma": 9.993597646997678,
+      "injected_hrss": 3.150206990716758e-22,
+      "log_two_sided_prior_tail_mass": -52.47350671381855,
+      "known_shape_q": 0.6408202888670446,
+      "expected_known_shape_amplitude_fraction": 0.3905487354191109
+    },
+    {
+      "case": "H1_1258965492__signal16",
+      "nominal_snr": 16,
+      "injected_amplitude_in_prior_sigma": 17.769952053047813,
+      "injected_hrss": 5.601488989206034e-22,
+      "log_two_sided_prior_tail_mass": -160.99204044111906,
+      "known_shape_q": 0.8107135903119307,
+      "expected_known_shape_amplitude_fraction": 0.4477315433261146
+    },
+    {
+      "case": "H1_1258965492__signal8_blip",
+      "nominal_snr": 8,
+      "injected_amplitude_in_prior_sigma": 10.099801013575801,
+      "injected_hrss": 3.1836846831003983e-22,
+      "log_two_sided_prior_tail_mass": -53.55087128583092,
+      "known_shape_q": 0.6274141935366709,
+      "expected_known_shape_amplitude_fraction": 0.3855282791734686
+    },
+    {
+      "case": "L1_1260008183__signal4",
+      "nominal_snr": 4,
+      "injected_amplitude_in_prior_sigma": 0.8558089873534483,
+      "injected_hrss": 2.697702619125356e-23,
+      "log_two_sided_prior_tail_mass": -0.936229588260021,
+      "known_shape_q": 21.845716670814376,
+      "expected_known_shape_amplitude_fraction": 0.9562281186268273
+    },
+    {
+      "case": "L1_1260008183__signal8",
+      "nominal_snr": 8,
+      "injected_amplitude_in_prior_sigma": 1.7116179747068967,
+      "injected_hrss": 5.395405238250711e-23,
+      "log_two_sided_prior_tail_mass": -2.4422254662139826,
+      "known_shape_q": 21.845716670814376,
+      "expected_known_shape_amplitude_fraction": 0.9562281186268273
+    },
+    {
+      "case": "L1_1260008183__signal16",
+      "nominal_snr": 16,
+      "injected_amplitude_in_prior_sigma": 8.172302659685663,
+      "injected_hrss": 2.576093803068927e-22,
+      "log_two_sided_prior_tail_mass": -35.73425753512762,
+      "known_shape_q": 3.833108219293135,
+      "expected_known_shape_amplitude_fraction": 0.7930938115542021
+    },
+    {
+      "case": "L1_1260008183__signal8_blip",
+      "nominal_snr": 8,
+      "injected_amplitude_in_prior_sigma": 1.7351485414861187,
+      "injected_hrss": 5.469578882799731e-23,
+      "log_two_sided_prior_tail_mass": -2.4923603803215153,
+      "known_shape_q": 21.25722918616763,
+      "expected_known_shape_amplitude_fraction": 0.9550707776050813
+    }
+  ],
+  "physical_amplitude_prior_sigma": 3.1522251565362526e-23,
+  "interpretation": "Proper common physical-amplitude prior, but several fixed injections lie5-18sigma from its centre; high-SNR posterior shrinkage/model scores cannot establish waveform-recovery superiority or calibrated sensitivity.",
+  "next": "Choose and justify a broader common physical amplitude or distance prior on development inputs before a new frozen rerun; no outcome-based correction to this matrix.",
+  "known_shape_diagnostic": "For a perfectly matched unit shape and zero-mean noise, A posterior mean is a_true*q/(1+q), q=rho^2/a_true^2; this is an analytic prior-shrinkage expectation, not actual waveform recovery."
+}

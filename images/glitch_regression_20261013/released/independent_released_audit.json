@@ -1,0 +1,674 @@
+{
+  "audit_source_sha256": "19a71c732a7d9726762f4825cdd59198d3e7d25508dec1d1c83eb1f6435d6ea4",
+  "elapsed_seconds": 1.7398861250039772,
+  "exact_released_input_checks": [
+    {
+      "codes_exact": true,
+      "finite_indices": 97,
+      "model": "released_o2_gengli",
+      "model_sha256": "4f7d590bfe5f23f07785fa6b16b68ed8115a8ad1e8333c87341b7731c27c9879",
+      "padded_reconstruction_exact": true,
+      "saved_training_rows": 1600,
+      "saved_validation_rows": 400
+    },
+    {
+      "codes_exact": true,
+      "finite_indices": 97,
+      "model": "released_o3_pca8",
+      "model_sha256": "b8b70912267e4853eea5dbda974bbdcb70b89474d6b87d651d8ecf872ddb75f5",
+      "padded_reconstruction_exact": true,
+      "saved_training_rows": 195,
+      "saved_validation_rows": 49
+    }
+  ],
+  "existing_outputs_and_models_unchanged": true,
+  "independent_geometry_and_synthetic_replay": {
+    "covariance": "Dense native4s Toeplitz, independent direct sinusoid/mean/Tukey map",
+    "coverage": [
+      {
+        "best_absolute_overlap": 0.21344225750146437,
+        "model": "released_o2_gengli",
+        "psd_group": 0,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.4546670853870503,
+        "model": "released_o3_pca8",
+        "psd_group": 0,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.4898096775662272,
+        "model": "signal__original",
+        "psd_group": 0,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.3127858789317582,
+        "model": "released_o2_gengli",
+        "psd_group": 0,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.1330283309523127,
+        "model": "released_o3_pca8",
+        "psd_group": 0,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.6310432000159119,
+        "model": "signal__original",
+        "psd_group": 0,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.20718814235665206,
+        "model": "released_o2_gengli",
+        "psd_group": 1,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.4491647448869068,
+        "model": "released_o3_pca8",
+        "psd_group": 1,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.4829876981433614,
+        "model": "signal__original",
+        "psd_group": 1,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.3083592375427174,
+        "model": "released_o2_gengli",
+        "psd_group": 1,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.12633658525182792,
+        "model": "released_o3_pca8",
+        "psd_group": 1,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.630509227524706,
+        "model": "signal__original",
+        "psd_group": 1,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.21041221977734664,
+        "model": "released_o2_gengli",
+        "psd_group": 2,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.4533530035365443,
+        "model": "released_o3_pca8",
+        "psd_group": 2,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.48810275285396215,
+        "model": "signal__original",
+        "psd_group": 2,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.3144997131510004,
+        "model": "released_o2_gengli",
+        "psd_group": 2,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.13213712529760252,
+        "model": "released_o3_pca8",
+        "psd_group": 2,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.636810523288816,
+        "model": "signal__original",
+        "psd_group": 2,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.20518639465607255,
+        "model": "released_o2_gengli",
+        "psd_group": 3,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.44440528074369007,
+        "model": "released_o3_pca8",
+        "psd_group": 3,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.4794778255201692,
+        "model": "signal__original",
+        "psd_group": 3,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.3073832850872718,
+        "model": "released_o2_gengli",
+        "psd_group": 3,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.13352066522321157,
+        "model": "released_o3_pca8",
+        "psd_group": 3,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.6321310189963989,
+        "model": "signal__original",
+        "psd_group": 3,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.21670481630001903,
+        "model": "released_o2_gengli",
+        "psd_group": 4,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.45937516403424805,
+        "model": "released_o3_pca8",
+        "psd_group": 4,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.4937224919781284,
+        "model": "signal__original",
+        "psd_group": 4,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.2191171186814348,
+        "model": "released_o2_gengli",
+        "psd_group": 4,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.11406625246587057,
+        "model": "released_o3_pca8",
+        "psd_group": 4,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.6217769795399529,
+        "model": "signal__original",
+        "psd_group": 4,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.218723517701483,
+        "model": "released_o2_gengli",
+        "psd_group": 5,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.4622534678627202,
+        "model": "released_o3_pca8",
+        "psd_group": 5,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.49766098943264886,
+        "model": "signal__original",
+        "psd_group": 5,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.22907836683153887,
+        "model": "released_o2_gengli",
+        "psd_group": 5,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.1081988215855769,
+        "model": "released_o3_pca8",
+        "psd_group": 5,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.6195316230903513,
+        "model": "signal__original",
+        "psd_group": 5,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.22117306000841802,
+        "model": "released_o2_gengli",
+        "psd_group": 6,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.46745564612692597,
+        "model": "released_o3_pca8",
+        "psd_group": 6,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.5025015700766365,
+        "model": "signal__original",
+        "psd_group": 6,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.2306636661253133,
+        "model": "released_o2_gengli",
+        "psd_group": 6,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.0992559656883557,
+        "model": "released_o3_pca8",
+        "psd_group": 6,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.6198694671041602,
+        "model": "signal__original",
+        "psd_group": 6,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.21495223812980097,
+        "model": "released_o2_gengli",
+        "psd_group": 7,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.46047598420896985,
+        "model": "released_o3_pca8",
+        "psd_group": 7,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.49514453603641817,
+        "model": "signal__original",
+        "psd_group": 7,
+        "truth": "analytic_glitch"
+      },
+      {
+        "best_absolute_overlap": 0.23800715197561248,
+        "model": "released_o2_gengli",
+        "psd_group": 7,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.09032540206121074,
+        "model": "released_o3_pca8",
+        "psd_group": 7,
+        "truth": "CCSN"
+      },
+      {
+        "best_absolute_overlap": 0.6229266099049799,
+        "model": "signal__original",
+        "psd_group": 7,
+        "truth": "CCSN"
+      }
+    ],
+    "coverage_max_absolute_error": 7.881131303122402e-10,
+    "coverage_rows": 48,
+    "required_logBF_gate": 0.01,
+    "synthetic_released_logBF_max_absolute_error": 5.727516239062425e-07,
+    "synthetic_released_score_rows": 5120,
+    "synthetic_signal_logBF_max_absolute_error": 1.1557220460645112e-06
+  },
+  "limitations": [
+    "97 empirical codes are a different prior from released continuous Normal latent distribution",
+    "The Gaussian amplitude and33 arrivals are the current diagnostic priors,not restored historical LogNormal/BCR priors",
+    "Real finite evidences were not all numerically rerun; synthetic evidences and acceptance aggregation are independently replayed",
+    "Profile optimization remains a best-found lower bound with the recorded float32 gradient warning"
+  ],
+  "no_final_or_evaluation_reads": true,
+  "preserved_inputs": {
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/released/released_acceptance.csv": "fac5ecee7a4d19695a19251fb2c882f7d37079ed99df0b0c8d68c5c192df0bdc",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/released/released_coverage.csv": "de1017620ebf0a2a3b4e9d40d87248dc7526a28dd7f18e4a3659f31253d77cef",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/released/released_encoded_prior_diagnostic.csv": "9c179bfdd444851df07e15d74ff704e3e10d53361e0ef8cb02e89d49f093d9d1",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/released/released_input_freeze.json": "833336313c23c354c289e5781fd049a6821b31a82a8b655924f01fd04e421aab",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/released/released_input_provenance.json": "ff69a50cb56cab4ddef22b9dc16b2ee76678eef19add0025f0c8fce9005d0aae",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/released/released_score_plan.json": "9dd254e87b91e6aa925c87927e75e4d0db1e0775ccd9686224947f1537213cef",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/released/released_score_summary.json": "6b6d75841ee3d3404be7db90cd1c24e28607f4277f1516961790ce0c869519fb",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/released/released_scores.csv": "195cd99cb7cc1e18319de02775f00c76ae183aa73fdf170c3693ab8eb015516b",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/released/released_statistics.csv": "a5013178f3bffa762e35d3a3f7fe224a0a5c2398a9afd58798884df3daf4e630",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/released/released_training_shapes.npz": "aaef0479f9941651f2adc4e20871e38971cea5b8d11208358663287e4b9be923",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/glitch_regression_20261013/released_compare.py": "208f222e30a3c42ccde46066e4b8dc2e197eeec4566ee8960da8eb1a5891fe18"
+  },
+  "real_observation_scope": "Historically exposed25 validation scores aggregated; representative first validation event replayed for profile residual only",
+  "scalar_replay": {
+    "acceptance": [
+      {
+        "accepted": 9,
+        "calibration_accepts": 12,
+        "kind": "noise",
+        "model": "released_o2_gengli",
+        "nominal_snr": 0.0,
+        "role": "confirmation",
+        "trials": 128
+      },
+      {
+        "accepted": 121,
+        "calibration_accepts": 12,
+        "kind": "signal",
+        "model": "released_o2_gengli",
+        "nominal_snr": 6.0,
+        "role": "confirmation",
+        "trials": 128
+      },
+      {
+        "accepted": 128,
+        "calibration_accepts": 12,
+        "kind": "signal",
+        "model": "released_o2_gengli",
+        "nominal_snr": 10.0,
+        "role": "confirmation",
+        "trials": 128
+      },
+      {
+        "accepted": 128,
+        "calibration_accepts": 12,
+        "kind": "signal",
+        "model": "released_o2_gengli",
+        "nominal_snr": 20.0,
+        "role": "confirmation",
+        "trials": 128
+      },
+      {
+        "accepted": 110,
+        "calibration_accepts": 12,
+        "kind": "glitch",
+        "model": "released_o2_gengli",
+        "nominal_snr": 6.0,
+        "role": "confirmation",
+        "trials": 128
+      },
+      {
+        "accepted": 128,
+        "calibration_accepts": 12,
+        "kind": "glitch",
+        "model": "released_o2_gengli",
+        "nominal_snr": 10.0,
+        "role": "confirmation",
+        "trials": 128
+      },
+      {
+        "accepted": 128,
+        "calibration_accepts": 12,
+        "kind": "glitch",
+        "model": "released_o2_gengli",
+        "nominal_snr": 20.0,
+        "role": "confirmation",
+        "trials": 128
+      },
+      {
+        "accepted": 127,
+        "calibration_accepts": 12,
+        "kind": "overlap",
+        "model": "released_o2_gengli",
+        "nominal_snr": 6.0,
+        "role": "confirmation",
+        "trials": 128
+      },
+      {
+        "accepted": 128,
+        "calibration_accepts": 12,
+        "kind": "overlap",
+        "model": "released_o2_gengli",
+        "nominal_snr": 10.0,
+        "role": "confirmation",
+        "trials": 128
+      },
+      {
+        "accepted": 128,
+        "calibration_accepts": 12,
+        "kind": "overlap",
+        "model": "released_o2_gengli",
+        "nominal_snr": 20.0,
+        "role": "confirmation",
+        "trials": 128
+      },
+      {
+        "accepted": 25,
+        "calibration_accepts": 12,
+        "kind": "observed_blip",
+        "model": "released_o2_gengli",
+        "nominal_snr": -1.0,
+        "role": "validation",
+        "trials": 25
+      },
+      {
+        "accepted": 1,
+        "calibration_accepts": 12,
+        "kind": "real_noise",
+        "model": "released_o2_gengli",
+        "nominal_snr": -1.0,
+        "role": "original_calibration_development",
+        "trials": 8
+      },
+      {
+        "accepted": 7,
+        "calibration_accepts": 12,
+        "kind": "noise",
+        "model": "released_o3_pca8",
+        "nominal_snr": 0.0,
+        "role": "confirmation",
+        "trials": 128
+      },
+      {
+        "accepted": 119,
+        "calibration_accepts": 12,
+        "kind": "signal",
+        "model": "released_o3_pca8",
+        "nominal_snr": 6.0,
+        "role": "confirmation",
+        "trials": 128
+      },
+      {
+        "accepted": 128,
+        "calibration_accepts": 12,
+        "kind": "signal",
+        "model": "released_o3_pca8",
+        "nominal_snr": 10.0,
+        "role": "confirmation",
+        "trials": 128
+      },
+      {
+        "accepted": 128,
+        "calibration_accepts": 12,
+        "kind": "signal",
+        "model": "released_o3_pca8",
+        "nominal_snr": 20.0,
+        "role": "confirmation",
+        "trials": 128
+      },
+      {
+        "accepted": 109,
+        "calibration_accepts": 12,
+        "kind": "glitch",
+        "model": "released_o3_pca8",
+        "nominal_snr": 6.0,
+        "role": "confirmation",
+        "trials": 128
+      },
+      {
+        "accepted": 125,
+        "calibration_accepts": 12,
+        "kind": "glitch",
+        "model": "released_o3_pca8",
+        "nominal_snr": 10.0,
+        "role": "confirmation",
+        "trials": 128
+      },
+      {
+        "accepted": 128,
+        "calibration_accepts": 12,
+        "kind": "glitch",
+        "model": "released_o3_pca8",
+        "nominal_snr": 20.0,
+        "role": "confirmation",
+        "trials": 128
+      },
+      {
+        "accepted": 127,
+        "calibration_accepts": 12,
+        "kind": "overlap",
+        "model": "released_o3_pca8",
+        "nominal_snr": 6.0,
+        "role": "confirmation",
+        "trials": 128
+      },
+      {
+        "accepted": 127,
+        "calibration_accepts": 12,
+        "kind": "overlap",
+        "model": "released_o3_pca8",
+        "nominal_snr": 10.0,
+        "role": "confirmation",
+        "trials": 128
+      },
+      {
+        "accepted": 128,
+        "calibration_accepts": 12,
+        "kind": "overlap",
+        "model": "released_o3_pca8",
+        "nominal_snr": 20.0,
+        "role": "confirmation",
+        "trials": 128
+      },
+      {
+        "accepted": 1,
+        "calibration_accepts": 12,
+        "kind": "observed_blip",
+        "model": "released_o3_pca8",
+        "nominal_snr": -1.0,
+        "role": "validation",
+        "trials": 25
+      },
+      {
+        "accepted": 2,
+        "calibration_accepts": 12,
+        "kind": "real_noise",
+        "model": "released_o3_pca8",
+        "nominal_snr": -1.0,
+        "role": "original_calibration_development",
+        "trials": 8
+      }
+    ],
+    "acceptance_rows": 24,
+    "encoded_prior_diagnostics": [
+      {
+        "fraction_above_Normal5_radial99percent": 0.0,
+        "model": "released_o2_gengli",
+        "norm_max": 0.6461214754005816,
+        "norm_median": 0.49200938330848887,
+        "standard_Normal_logdensity_median": -4.715729282655163
+      },
+      {
+        "fraction_above_Normal5_radial99percent": 0.0,
+        "model": "released_o3_pca8",
+        "norm_max": 3.5073015040261795,
+        "norm_median": 1.9897339614653864,
+        "standard_Normal_logdensity_median": -6.574213284727733
+      }
+    ],
+    "encoded_prior_max_absolute_error": 0.0,
+    "original_signal_recorded_exact_replay": 0.0,
+    "score_rows": 5186,
+    "statistic_max_absolute_error": 4.547473508864641e-13,
+    "statistic_rows": 5186,
+    "threshold_max_absolute_error": 0.0
+  },
+  "selected_prior_free_profile_audit": {
+    "O2_float32_gradient_mismatch_warning_preserved": true,
+    "all_starts_retained": 416,
+    "full_completed_roster": 52,
+    "gradient_pass_claim": false,
+    "interpretation": "Unrestricted signed amplitude profile and bounded nonconvex latent optimization; not amplitude-marginal or continuous-prior evidence",
+    "max_profile_loglikelihood_error": 2.860490440070862e-07,
+    "original_gradient_diagnostics": [
+      {
+        "finite_difference": [
+          {
+            "maximum_absolute_error": 0.0013332889952846622,
+            "relative_norm_error": 0.049573644732003305,
+            "step": 0.001
+          },
+          {
+            "maximum_absolute_error": 0.00039685226819980574,
+            "relative_norm_error": 0.02130982103897481,
+            "step": 0.002
+          }
+        ],
+        "model": "released_o2_gengli"
+      },
+      {
+        "finite_difference": [
+          {
+            "maximum_absolute_error": 4.6979659974466514e-06,
+            "relative_norm_error": 5.641182149541449e-05,
+            "step": 0.001
+          },
+          {
+            "maximum_absolute_error": 2.231403559871392e-06,
+            "relative_norm_error": 3.395117858971138e-05,
+            "step": 0.002
+          }
+        ],
+        "model": "released_o3_pca8"
+      }
+    ],
+    "plan_sha256": "fa0806c8f27cf9c0c06a4acf47c7050b2e4501dd0984bc25ca9b9d2d658739b7",
+    "selected_residual_checks": [
+      {
+        "amplitude_sigma_replay_error": 1.321791387454141e-08,
+        "case": "clean_450Hz_pulse",
+        "max_absolute_profile_error": 2.860490440070862e-07,
+        "model": "released_o2_gengli",
+        "profile_delta_lnL_by_residual": 662.8804983255382,
+        "profile_formula": 662.8804983255385,
+        "published_profile": 662.8804980394891,
+        "signed_amplitude_mle_sigma": 69.08124912510999
+      },
+      {
+        "amplitude_sigma_replay_error": 9.385270338668761e-11,
+        "case": "clean_450Hz_pulse",
+        "max_absolute_profile_error": 2.6536474706517765e-07,
+        "model": "released_o3_pca8",
+        "profile_delta_lnL_by_residual": 661.1681169267881,
+        "profile_formula": 661.1681169267881,
+        "published_profile": 661.1681166614234,
+        "signed_amplitude_mle_sigma": 0.5159484166299986
+      },
+      {
+        "amplitude_sigma_replay_error": 2.3874235921539366e-12,
+        "case": "observed_L1:1246178057",
+        "max_absolute_profile_error": 1.716185238365142e-08,
+        "model": "released_o2_gengli",
+        "profile_delta_lnL_by_residual": 144.77824670285526,
+        "profile_formula": 144.7782467028552,
+        "published_profile": 144.7782466856934,
+        "signed_amplitude_mle_sigma": 81.42996822049014
+      },
+      {
+        "amplitude_sigma_replay_error": 4.843453416114585e-11,
+        "case": "observed_L1:1246178057",
+        "max_absolute_profile_error": 4.717986712421407e-08,
+        "model": "released_o3_pca8",
+        "profile_delta_lnL_by_residual": 195.19251983670515,
+        "profile_formula": 195.1925198367051,
+        "published_profile": 195.192519883885,
+        "signed_amplitude_mle_sigma": -0.2298315280349432
+      }
+    ],
+    "source_sha256": "276bd37d6fb31a7892d520cf2ffac68b41a5df9d3e5efdc125f4a01041955cc6",
+    "summary_sha256": "2f2ddfe7a837370f96aa7b8b0c005f806e53f4f5853aa84fe9eafc4f10d0a0ab"
+  },
+  "status": "PASS"
+}

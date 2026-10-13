@@ -1,0 +1,3092 @@
+{
+  "acceptance": [
+    {
+      "accepted": 9,
+      "calibration_accepts": 12,
+      "kind": "noise",
+      "model": "released_o2_gengli",
+      "nominal_snr": 0.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 121,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "released_o2_gengli",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "released_o2_gengli",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "released_o2_gengli",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 110,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "released_o2_gengli",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "released_o2_gengli",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "released_o2_gengli",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 127,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "released_o2_gengli",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "released_o2_gengli",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "released_o2_gengli",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 25,
+      "calibration_accepts": 12,
+      "kind": "observed_blip",
+      "model": "released_o2_gengli",
+      "nominal_snr": -1.0,
+      "role": "validation",
+      "trials": 25,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 1,
+      "calibration_accepts": 12,
+      "kind": "real_noise",
+      "model": "released_o2_gengli",
+      "nominal_snr": -1.0,
+      "role": "original_calibration_development",
+      "trials": 8,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 7,
+      "calibration_accepts": 12,
+      "kind": "noise",
+      "model": "released_o3_pca8",
+      "nominal_snr": 0.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 119,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "released_o3_pca8",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "released_o3_pca8",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "released_o3_pca8",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 109,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "released_o3_pca8",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 125,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "released_o3_pca8",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "released_o3_pca8",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 127,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "released_o3_pca8",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 127,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "released_o3_pca8",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "released_o3_pca8",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 1,
+      "calibration_accepts": 12,
+      "kind": "observed_blip",
+      "model": "released_o3_pca8",
+      "nominal_snr": -1.0,
+      "role": "validation",
+      "trials": 25,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 2,
+      "calibration_accepts": 12,
+      "kind": "real_noise",
+      "model": "released_o3_pca8",
+      "nominal_snr": -1.0,
+      "role": "original_calibration_development",
+      "trials": 8,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 6,
+      "calibration_accepts": 12,
+      "kind": "noise",
+      "model": "new_global_original",
+      "nominal_snr": 0.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 121,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "new_global_original",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "new_global_original",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "new_global_original",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 88,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "new_global_original",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 123,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "new_global_original",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "new_global_original",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 125,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "new_global_original",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "new_global_original",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "new_global_original",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 5,
+      "calibration_accepts": 12,
+      "kind": "observed_blip",
+      "model": "new_global_original",
+      "nominal_snr": -1.0,
+      "role": "validation",
+      "trials": 25,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 2,
+      "calibration_accepts": 12,
+      "kind": "real_noise",
+      "model": "new_global_original",
+      "nominal_snr": -1.0,
+      "role": "original_calibration_development",
+      "trials": 8,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 6,
+      "calibration_accepts": 12,
+      "kind": "noise",
+      "model": "new_local_original",
+      "nominal_snr": 0.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 121,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "new_local_original",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "new_local_original",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "new_local_original",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 81,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "new_local_original",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 114,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "new_local_original",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 118,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "new_local_original",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 124,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "new_local_original",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 126,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "new_local_original",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "new_local_original",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 8,
+      "calibration_accepts": 12,
+      "kind": "observed_blip",
+      "model": "new_local_original",
+      "nominal_snr": -1.0,
+      "role": "validation",
+      "trials": 25,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 3,
+      "calibration_accepts": 12,
+      "kind": "real_noise",
+      "model": "new_local_original",
+      "nominal_snr": -1.0,
+      "role": "original_calibration_development",
+      "trials": 8,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 7,
+      "calibration_accepts": 12,
+      "kind": "noise",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 0.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 120,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 109,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 110,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 73,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 125,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 120,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 124,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 2,
+      "calibration_accepts": 12,
+      "kind": "observed_blip",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": -1.0,
+      "role": "validation",
+      "trials": 25,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 2,
+      "calibration_accepts": 12,
+      "kind": "real_noise",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": -1.0,
+      "role": "original_calibration_development",
+      "trials": 8,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 7,
+      "calibration_accepts": 12,
+      "kind": "noise",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 0.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 120,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 110,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 127,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 2,
+      "calibration_accepts": 12,
+      "kind": "observed_blip",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": -1.0,
+      "role": "validation",
+      "trials": 25,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 2,
+      "calibration_accepts": 12,
+      "kind": "real_noise",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": -1.0,
+      "role": "original_calibration_development",
+      "trials": 8,
+      "width_multiplier": 1.0
+    },
+    {
+      "accepted": 10,
+      "calibration_accepts": 12,
+      "kind": "noise",
+      "model": "released_o2_gengli",
+      "nominal_snr": 0.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 119,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "released_o2_gengli",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "released_o2_gengli",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "released_o2_gengli",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 111,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "released_o2_gengli",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "released_o2_gengli",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "released_o2_gengli",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 125,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "released_o2_gengli",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "released_o2_gengli",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "released_o2_gengli",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 25,
+      "calibration_accepts": 12,
+      "kind": "observed_blip",
+      "model": "released_o2_gengli",
+      "nominal_snr": -1.0,
+      "role": "validation",
+      "trials": 25,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 1,
+      "calibration_accepts": 12,
+      "kind": "real_noise",
+      "model": "released_o2_gengli",
+      "nominal_snr": -1.0,
+      "role": "original_calibration_development",
+      "trials": 8,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 7,
+      "calibration_accepts": 12,
+      "kind": "noise",
+      "model": "released_o3_pca8",
+      "nominal_snr": 0.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 118,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "released_o3_pca8",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "released_o3_pca8",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "released_o3_pca8",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 112,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "released_o3_pca8",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "released_o3_pca8",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "released_o3_pca8",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "released_o3_pca8",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "released_o3_pca8",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "released_o3_pca8",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 1,
+      "calibration_accepts": 12,
+      "kind": "observed_blip",
+      "model": "released_o3_pca8",
+      "nominal_snr": -1.0,
+      "role": "validation",
+      "trials": 25,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 2,
+      "calibration_accepts": 12,
+      "kind": "real_noise",
+      "model": "released_o3_pca8",
+      "nominal_snr": -1.0,
+      "role": "original_calibration_development",
+      "trials": 8,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 6,
+      "calibration_accepts": 12,
+      "kind": "noise",
+      "model": "new_global_original",
+      "nominal_snr": 0.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 118,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "new_global_original",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "new_global_original",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "new_global_original",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 109,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "new_global_original",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "new_global_original",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "new_global_original",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "new_global_original",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "new_global_original",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "new_global_original",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 5,
+      "calibration_accepts": 12,
+      "kind": "observed_blip",
+      "model": "new_global_original",
+      "nominal_snr": -1.0,
+      "role": "validation",
+      "trials": 25,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 2,
+      "calibration_accepts": 12,
+      "kind": "real_noise",
+      "model": "new_global_original",
+      "nominal_snr": -1.0,
+      "role": "original_calibration_development",
+      "trials": 8,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 7,
+      "calibration_accepts": 12,
+      "kind": "noise",
+      "model": "new_local_original",
+      "nominal_snr": 0.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 118,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "new_local_original",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "new_local_original",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "new_local_original",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 110,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "new_local_original",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 126,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "new_local_original",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 123,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "new_local_original",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 127,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "new_local_original",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 127,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "new_local_original",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "new_local_original",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 9,
+      "calibration_accepts": 12,
+      "kind": "observed_blip",
+      "model": "new_local_original",
+      "nominal_snr": -1.0,
+      "role": "validation",
+      "trials": 25,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 2,
+      "calibration_accepts": 12,
+      "kind": "real_noise",
+      "model": "new_local_original",
+      "nominal_snr": -1.0,
+      "role": "original_calibration_development",
+      "trials": 8,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 7,
+      "calibration_accepts": 12,
+      "kind": "noise",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 0.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 118,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 112,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 125,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 90,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 127,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 125,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 124,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 4,
+      "calibration_accepts": 12,
+      "kind": "observed_blip",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": -1.0,
+      "role": "validation",
+      "trials": 25,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 2,
+      "calibration_accepts": 12,
+      "kind": "real_noise",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": -1.0,
+      "role": "original_calibration_development",
+      "trials": 8,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 7,
+      "calibration_accepts": 12,
+      "kind": "noise",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 0.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 118,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 112,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 4,
+      "calibration_accepts": 12,
+      "kind": "observed_blip",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": -1.0,
+      "role": "validation",
+      "trials": 25,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 2,
+      "calibration_accepts": 12,
+      "kind": "real_noise",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": -1.0,
+      "role": "original_calibration_development",
+      "trials": 8,
+      "width_multiplier": 10.0
+    },
+    {
+      "accepted": 8,
+      "calibration_accepts": 12,
+      "kind": "noise",
+      "model": "released_o2_gengli",
+      "nominal_snr": 0.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 118,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "released_o2_gengli",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "released_o2_gengli",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "released_o2_gengli",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 112,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "released_o2_gengli",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "released_o2_gengli",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "released_o2_gengli",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "released_o2_gengli",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "released_o2_gengli",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "released_o2_gengli",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 25,
+      "calibration_accepts": 12,
+      "kind": "observed_blip",
+      "model": "released_o2_gengli",
+      "nominal_snr": -1.0,
+      "role": "validation",
+      "trials": 25,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 2,
+      "calibration_accepts": 12,
+      "kind": "real_noise",
+      "model": "released_o2_gengli",
+      "nominal_snr": -1.0,
+      "role": "original_calibration_development",
+      "trials": 8,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 7,
+      "calibration_accepts": 12,
+      "kind": "noise",
+      "model": "released_o3_pca8",
+      "nominal_snr": 0.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 118,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "released_o3_pca8",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "released_o3_pca8",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "released_o3_pca8",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 112,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "released_o3_pca8",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "released_o3_pca8",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "released_o3_pca8",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "released_o3_pca8",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "released_o3_pca8",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "released_o3_pca8",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 2,
+      "calibration_accepts": 12,
+      "kind": "observed_blip",
+      "model": "released_o3_pca8",
+      "nominal_snr": -1.0,
+      "role": "validation",
+      "trials": 25,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 2,
+      "calibration_accepts": 12,
+      "kind": "real_noise",
+      "model": "released_o3_pca8",
+      "nominal_snr": -1.0,
+      "role": "original_calibration_development",
+      "trials": 8,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 7,
+      "calibration_accepts": 12,
+      "kind": "noise",
+      "model": "new_global_original",
+      "nominal_snr": 0.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 118,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "new_global_original",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "new_global_original",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "new_global_original",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 112,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "new_global_original",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "new_global_original",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "new_global_original",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "new_global_original",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "new_global_original",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "new_global_original",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 8,
+      "calibration_accepts": 12,
+      "kind": "observed_blip",
+      "model": "new_global_original",
+      "nominal_snr": -1.0,
+      "role": "validation",
+      "trials": 25,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 2,
+      "calibration_accepts": 12,
+      "kind": "real_noise",
+      "model": "new_global_original",
+      "nominal_snr": -1.0,
+      "role": "original_calibration_development",
+      "trials": 8,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 7,
+      "calibration_accepts": 12,
+      "kind": "noise",
+      "model": "new_local_original",
+      "nominal_snr": 0.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 118,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "new_local_original",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "new_local_original",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "new_local_original",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 112,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "new_local_original",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "new_local_original",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 127,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "new_local_original",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "new_local_original",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "new_local_original",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "new_local_original",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 10,
+      "calibration_accepts": 12,
+      "kind": "observed_blip",
+      "model": "new_local_original",
+      "nominal_snr": -1.0,
+      "role": "validation",
+      "trials": 25,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 2,
+      "calibration_accepts": 12,
+      "kind": "real_noise",
+      "model": "new_local_original",
+      "nominal_snr": -1.0,
+      "role": "original_calibration_development",
+      "trials": 8,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 7,
+      "calibration_accepts": 12,
+      "kind": "noise",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 0.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 118,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 112,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 127,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 98,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 127,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 127,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 6,
+      "calibration_accepts": 12,
+      "kind": "observed_blip",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": -1.0,
+      "role": "validation",
+      "trials": 25,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 2,
+      "calibration_accepts": 12,
+      "kind": "real_noise",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": -1.0,
+      "role": "original_calibration_development",
+      "trials": 8,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 7,
+      "calibration_accepts": 12,
+      "kind": "noise",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 0.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 118,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 112,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 5,
+      "calibration_accepts": 12,
+      "kind": "observed_blip",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": -1.0,
+      "role": "validation",
+      "trials": 25,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 2,
+      "calibration_accepts": 12,
+      "kind": "real_noise",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": -1.0,
+      "role": "original_calibration_development",
+      "trials": 8,
+      "width_multiplier": 100.0
+    },
+    {
+      "accepted": 8,
+      "calibration_accepts": 12,
+      "kind": "noise",
+      "model": "released_o2_gengli",
+      "nominal_snr": 0.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 118,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "released_o2_gengli",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "released_o2_gengli",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "released_o2_gengli",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 112,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "released_o2_gengli",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "released_o2_gengli",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "released_o2_gengli",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "released_o2_gengli",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "released_o2_gengli",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "released_o2_gengli",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 25,
+      "calibration_accepts": 12,
+      "kind": "observed_blip",
+      "model": "released_o2_gengli",
+      "nominal_snr": -1.0,
+      "role": "validation",
+      "trials": 25,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 2,
+      "calibration_accepts": 12,
+      "kind": "real_noise",
+      "model": "released_o2_gengli",
+      "nominal_snr": -1.0,
+      "role": "original_calibration_development",
+      "trials": 8,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 7,
+      "calibration_accepts": 12,
+      "kind": "noise",
+      "model": "released_o3_pca8",
+      "nominal_snr": 0.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 118,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "released_o3_pca8",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "released_o3_pca8",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "released_o3_pca8",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 112,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "released_o3_pca8",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "released_o3_pca8",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "released_o3_pca8",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "released_o3_pca8",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "released_o3_pca8",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "released_o3_pca8",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 6,
+      "calibration_accepts": 12,
+      "kind": "observed_blip",
+      "model": "released_o3_pca8",
+      "nominal_snr": -1.0,
+      "role": "validation",
+      "trials": 25,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 2,
+      "calibration_accepts": 12,
+      "kind": "real_noise",
+      "model": "released_o3_pca8",
+      "nominal_snr": -1.0,
+      "role": "original_calibration_development",
+      "trials": 8,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 7,
+      "calibration_accepts": 12,
+      "kind": "noise",
+      "model": "new_global_original",
+      "nominal_snr": 0.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 118,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "new_global_original",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "new_global_original",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "new_global_original",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 112,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "new_global_original",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "new_global_original",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "new_global_original",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "new_global_original",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "new_global_original",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "new_global_original",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 9,
+      "calibration_accepts": 12,
+      "kind": "observed_blip",
+      "model": "new_global_original",
+      "nominal_snr": -1.0,
+      "role": "validation",
+      "trials": 25,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 2,
+      "calibration_accepts": 12,
+      "kind": "real_noise",
+      "model": "new_global_original",
+      "nominal_snr": -1.0,
+      "role": "original_calibration_development",
+      "trials": 8,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 7,
+      "calibration_accepts": 12,
+      "kind": "noise",
+      "model": "new_local_original",
+      "nominal_snr": 0.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 118,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "new_local_original",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "new_local_original",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "new_local_original",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 112,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "new_local_original",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "new_local_original",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "new_local_original",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "new_local_original",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "new_local_original",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "new_local_original",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 12,
+      "calibration_accepts": 12,
+      "kind": "observed_blip",
+      "model": "new_local_original",
+      "nominal_snr": -1.0,
+      "role": "validation",
+      "trials": 25,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 2,
+      "calibration_accepts": 12,
+      "kind": "real_noise",
+      "model": "new_local_original",
+      "nominal_snr": -1.0,
+      "role": "original_calibration_development",
+      "trials": 8,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 7,
+      "calibration_accepts": 12,
+      "kind": "noise",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 0.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 118,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 112,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 112,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 127,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 127,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 10,
+      "calibration_accepts": 12,
+      "kind": "observed_blip",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": -1.0,
+      "role": "validation",
+      "trials": 25,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 2,
+      "calibration_accepts": 12,
+      "kind": "real_noise",
+      "model": "old_grouped_pca8_reconstruction",
+      "nominal_snr": -1.0,
+      "role": "original_calibration_development",
+      "trials": 8,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 7,
+      "calibration_accepts": 12,
+      "kind": "noise",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 0.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 118,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "signal",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 112,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "glitch",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 6.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 10.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 128,
+      "calibration_accepts": 12,
+      "kind": "overlap",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": 20.0,
+      "role": "confirmation",
+      "trials": 128,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 10,
+      "calibration_accepts": 12,
+      "kind": "observed_blip",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": -1.0,
+      "role": "validation",
+      "trials": 25,
+      "width_multiplier": 1000.0
+    },
+    {
+      "accepted": 2,
+      "calibration_accepts": 12,
+      "kind": "real_noise",
+      "model": "old_grouped_vae5_reconstruction",
+      "nominal_snr": -1.0,
+      "role": "original_calibration_development",
+      "trials": 8,
+      "width_multiplier": 1000.0
+    }
+  ],
+  "acceptance_rows": 288,
+  "all_declared_widths_retained": true,
+  "amplitude_quadrature": {
+    "actual_finite_profile_points": 700,
+    "actual_max_log_integral_error": 9.094947017729282e-13,
+    "finite_model_evidence_integrated": false,
+    "normalized_prior": "a~Normal(0,c\u00b2), including1/c normalization; posterior-centered original integrand over12sigma",
+    "toy_max_log_integral_error": 2.2204460492503128e-16,
+    "toy_points": 16
+  },
+  "audit_source_sha256": "b5ac34fd69dcee61751abdb785c20f95e1df4b499f9c5bade97bf2a76a576ad0",
+  "elapsed_seconds": 3.871661541998037,
+  "existing_artifacts_unchanged": true,
+  "finite_profile_rows": 175,
+  "finite_profile_summary_max_error": 0.0,
+  "finite_profile_summary_rows": 7,
+  "independent_all_score_replay": {
+    "contexts": [
+      {
+        "context": "gaussian_group0",
+        "max_logBF_error_nats": 2.5239593526293902e-08
+      },
+      {
+        "context": "gaussian_group1",
+        "max_logBF_error_nats": 1.6831954496865364e-08
+      },
+      {
+        "context": "gaussian_group2",
+        "max_logBF_error_nats": 2.42755788804061e-08
+      },
+      {
+        "context": "gaussian_group3",
+        "max_logBF_error_nats": 2.2046251046958787e-08
+      },
+      {
+        "context": "gaussian_group4",
+        "max_logBF_error_nats": 2.938828629339696e-07
+      },
+      {
+        "context": "gaussian_group5",
+        "max_logBF_error_nats": 7.517982822946578e-07
+      },
+      {
+        "context": "gaussian_group6",
+        "max_logBF_error_nats": 1.769338808799148e-07
+      },
+      {
+        "context": "gaussian_group7",
+        "max_logBF_error_nats": 1.157187313083341e-06
+      },
+      {
+        "context": "observed_L1:1246178057",
+        "max_logBF_error_nats": 5.332273644853558e-08
+      },
+      {
+        "context": "observed_H1:1241840911",
+        "max_logBF_error_nats": 1.8995478967553936e-08
+      },
+      {
+        "context": "observed_H1:1246588192",
+        "max_logBF_error_nats": 2.7037856398237636e-09
+      },
+      {
+        "context": "observed_L1:1253743541",
+        "max_logBF_error_nats": 1.48420099321811e-07
+      },
+      {
+        "context": "observed_H1:1248613039",
+        "max_logBF_error_nats": 4.369780981505755e-09
+      },
+      {
+        "context": "observed_L1:1246783092",
+        "max_logBF_error_nats": 4.712028385256417e-07
+      },
+      {
+        "context": "observed_H1:1244789495",
+        "max_logBF_error_nats": 6.351524461933877e-08
+      },
+      {
+        "context": "observed_H1:1239276123",
+        "max_logBF_error_nats": 5.957624011898588e-07
+      },
+      {
+        "context": "observed_L1:1250488816",
+        "max_logBF_error_nats": 3.5384499597057584e-07
+      },
+      {
+        "context": "observed_L1:1253438289",
+        "max_logBF_error_nats": 3.458728627947494e-07
+      },
+      {
+        "context": "observed_H1:1247475069",
+        "max_logBF_error_nats": 8.222912128985627e-09
+      },
+      {
+        "context": "observed_H1:1242650201",
+        "max_logBF_error_nats": 6.767805871277233e-09
+      },
+      {
+        "context": "observed_H1:1242143255",
+        "max_logBF_error_nats": 3.4465301723685116e-08
+      },
+      {
+        "context": "observed_H1:1242775311",
+        "max_logBF_error_nats": 9.433620107301977e-08
+      },
+      {
+        "context": "observed_L1:1245856210",
+        "max_logBF_error_nats": 2.0767487285411335e-08
+      },
+      {
+        "context": "observed_L1:1243718998",
+        "max_logBF_error_nats": 2.3574855845254206e-07
+      },
+      {
+        "context": "observed_H1:1253516704",
+        "max_logBF_error_nats": 5.0046992328134365e-08
+      },
+      {
+        "context": "observed_L1:1253303275",
+        "max_logBF_error_nats": 4.565054041449912e-07
+      },
+      {
+        "context": "observed_H1:1252847073",
+        "max_logBF_error_nats": 6.63465016259579e-09
+      },
+      {
+        "context": "observed_H1:1251014824",
+        "max_logBF_error_nats": 9.253994903701823e-09
+      },
+      {
+        "context": "observed_H1:1253882051",
+        "max_logBF_error_nats": 7.971436843945412e-09
+      },
+      {
+        "context": "observed_H1:1252726486",
+        "max_logBF_error_nats": 6.2996150518301874e-09
+      },
+      {
+        "context": "observed_H1:1249529269",
+        "max_logBF_error_nats": 3.3757601158868056e-08
+      },
+      {
+        "context": "observed_L1:1253878218",
+        "max_logBF_error_nats": 2.1753351120423758e-07
+      },
+      {
+        "context": "observed_L1:1248203140",
+        "max_logBF_error_nats": 1.4469023881247267e-06
+      },
+      {
+        "context": "real_noise_H1_1259747880",
+        "max_logBF_error_nats": 4.792291008470784e-10
+      },
+      {
+        "context": "real_noise_H1_1257144987",
+        "max_logBF_error_nats": 2.000692944648108e-10
+      },
+      {
+        "context": "real_noise_H1_1261782087",
+        "max_logBF_error_nats": 3.738609422043737e-10
+      },
+      {
+        "context": "real_noise_H1_1259504744",
+        "max_logBF_error_nats": 4.2786751919265953e-10
+      },
+      {
+        "context": "real_noise_L1_1260520796",
+        "max_logBF_error_nats": 5.726262131133808e-09
+      },
+      {
+        "context": "real_noise_L1_1258535957",
+        "max_logBF_error_nats": 4.235933381835366e-09
+      },
+      {
+        "context": "real_noise_L1_1258354373",
+        "max_logBF_error_nats": 1.1191994886416978e-08
+      },
+      {
+        "context": "real_noise_L1_1260934643",
+        "max_logBF_error_nats": 8.92796414575514e-09
+      }
+    ],
+    "covariance": "Dense native4s Toeplitz with direct sinusoid/mean/Tukey observation map",
+    "max_logBF_error_nats": 1.4469023881247267e-06,
+    "required_gate_nats": 0.01
+  },
+  "no_final_or_evaluation_inputs_read": true,
+  "preserved_inputs": {
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/released/amplitude_width_acceptance.csv": "6747075df59c97d8d0caafa98692b63d83f1010d09b4b72349c125532628f5d3",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/released/amplitude_width_plan.json": "17703574a1e08302689232a95b221637fc4f181f12d89e326c01a01919ec7c23",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/released/amplitude_width_profile_summary.csv": "b5a8efe008f235bb969132a3f094fbf04a99c16a6232f033043056155b62bc0b",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/released/amplitude_width_profiles.csv": "910ff8e4788882df2f525f22d6d2b8fc6f49c33314ecbf9806583d0ef0b209db",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/released/amplitude_width_scores.csv": "efd26ef5225bee1b93aab3047def6d4c5c56ced588416c59e683a6a2ce93fccd",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/released/amplitude_width_statistics.csv": "e6bf4df7bca7476789bda72b96567e6fb54d6d8e347d29e8b398df198e5ed62b",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/released/amplitude_width_summary.json": "db730db37dbd18de4fe5d689ffd9ad8d894e670d66207f4687f516b49556b892",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/glitch_regression_20261013/released_widths.py": "f53b535d57d33e266c5c8591a86bbeb042f5eff434fceb59eb6bb9877a711671"
+  },
+  "scope": "Fixed reused-development Gaussian-width ablation. It does not restore historical LogNormal, continuous latent, noise-scale or network/BCR priors; no tuned search/FAR claim.",
+  "score_rows": 72604,
+  "shared_signal_and_glitch_amplitude_width": true,
+  "statistic_max_absolute_error": 4.547473508864641e-13,
+  "statistic_rows": 62232,
+  "status": "PASS",
+  "strict_calibration_accepts_max": 12,
+  "threshold_max_absolute_error": 8.881784197001252e-16,
+  "width1_exact_replay_rows": 18151,
+  "width1_max_error": 0.0
+}

@@ -75,6 +75,7 @@
 - Use enough independent calibration/evaluation backgrounds to resolve the operating point; 8 evaluation episodes are only a feasibility check.
 - **Next experiment:** validate tapered full covariance **and PSD/noise-scale treatment** on stationary noise controls, then rerun this fixed bank control. After that, add a coherent-versus-detector-local glitch denominator.
 - Keep continuous VAE-prior evidence and posterior sanity as separate extensions. This finite-bank control does not validate a Gaussian latent prior.
+- **Representation follow-up:** [WDM template-bank preflight](WDM_template_bank_investigation.md); JAX parity checks pass, while sparse WDM does not beat weighted PCA32 in the first single-PSD storage/fidelity comparison. Search cost remains unmeasured.
 
 ## Reproduce and inspect
 

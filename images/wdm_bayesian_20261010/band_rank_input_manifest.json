@@ -1,0 +1,20 @@
+{
+  "code_sha256": "cbe05db0bcc61b82315c6caa38cbfb036fb0913642e0c631eacf9218f956e224",
+  "coordinates": 576,
+  "fs": 4096,
+  "input_sha256": "791530e86b5535e7cdba3d9f9d2969d415775b4d78cb371f2ffc8f01db29d8ad",
+  "n": 2048,
+  "nf": 32,
+  "nt": 64,
+  "packing_helper_sha256": "8aedd96d30426bfa78ad7b180d70e70e3971607f0057f8f67cc29a6d8f0c6ffb",
+  "positive_bins": 251,
+  "scope": "White-Gaussian rank/covariance geometry for actual fixed analysis band and WDM support; no waveform values, detector strain, heldout selection or training",
+  "source_features_sha256": "0c87dcadf09c9823dda6194af60b673d799b2be31786b587f392ccc36f22c017",
+  "source_preparation_sha256": "00bd139ea5502d8c4cd1c975d76de658f3ed0c0d5cbe983d4413f2cb09841eab",
+  "status": "Frozen actual training-only metadata before basis calculation",
+  "versions": {
+    "jax": "0.10.1",
+    "numpy": "2.4.6",
+    "wdm-transform": "0.5.0"
+  }
+}

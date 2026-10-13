@@ -1,0 +1,359 @@
+{
+  "archive_bytes": 3047532,
+  "array_shapes": {
+    "event_ids": [
+      97
+    ],
+    "physical_global": [
+      97,
+      2048
+    ],
+    "physical_local": [
+      97,
+      2048
+    ]
+  },
+  "inputs_unchanged": true,
+  "limitations": [
+    "Designed after observed original-bank weaknesses; assessment will be a diagnostic ablation",
+    "PSD-outlier masks and energy/tail summaries do not establish clean real-glitch truth",
+    "No waveform prior or inference statistic changed here; complete-hRSS normalization remains a caller choice",
+    "Line exclusion removes available source/noise frequencies; it is an extraction hypothesis, not a claim to recover them"
+  ],
+  "line_mask_sha256": "7d63b24d66e2d81b491b584e22db028a794aad27c6eb3be9514bb37ab1a6a165",
+  "methods": {
+    "global": {
+      "frame_hrss_ratio_clean_to_original": {
+        "max": 0.9886264856385323,
+        "median": 0.29714525888428894,
+        "min": 0.061958009001106325,
+        "p10": 0.09361637527036863,
+        "p90": 0.9671649013040973
+      },
+      "full_physical_energy_ratio_clean_to_original": {
+        "max": 0.9618019663562891,
+        "median": 0.04823088907452596,
+        "min": 0.0026962452004092702,
+        "p10": 0.005727511383717191,
+        "p90": 0.8817044900924358
+      },
+      "lineclean_frame_physical_fractions": {
+        "300to800": {
+          "max": 0.9629060105783439,
+          "median": 0.37021041704489516,
+          "min": 0.02413230545911227,
+          "p10": 0.12737204440299008,
+          "p90": 0.5128079077628122
+        },
+        "30to300": {
+          "max": 0.8435283072119486,
+          "median": 0.32053466182026363,
+          "min": 0.02388100119720207,
+          "p10": 0.11339512613553235,
+          "p90": 0.6986735341272249
+        },
+        "above800": {
+          "max": 0.928461177775045,
+          "median": 0.19843382955199765,
+          "min": 0.007940256731189813,
+          "p10": 0.039956146859559685,
+          "p90": 0.6889557420302688
+        },
+        "below30": {
+          "max": 0.0005411376682380813,
+          "median": 5.17096380335709e-05,
+          "min": 2.143488727844251e-06,
+          "p10": 1.2796588133138888e-05,
+          "p90": 0.0002736932029252858
+        }
+      },
+      "lineclean_physical_tail": {
+        "max": 0.4260028622575699,
+        "median": 0.09784927977776414,
+        "min": 0.018977553271268488,
+        "p10": 0.021076109377643128,
+        "p90": 0.3467579867815984
+      },
+      "null_templates": 0,
+      "original_frame_physical_fractions": {
+        "300to800": {
+          "max": 0.9994823008750584,
+          "median": 0.13993832590435423,
+          "min": 0.001573388066593249,
+          "p10": 0.013953087310332513,
+          "p90": 0.851440491222481
+        },
+        "30to300": {
+          "max": 0.7107472938356311,
+          "median": 0.026859585085273637,
+          "min": 0.000350788222741299,
+          "p10": 0.0016647134575779943,
+          "p90": 0.4969040607213146
+        },
+        "above800": {
+          "max": 0.9951445959466322,
+          "median": 0.8181791693620247,
+          "min": 0.00010516651540706193,
+          "p10": 0.02267740246611233,
+          "p90": 0.9820114265128147
+        },
+        "below30": {
+          "max": 0.0004974465437394348,
+          "median": 1.0534822222845645e-05,
+          "min": 7.87708281629158e-08,
+          "p10": 6.812663043065465e-07,
+          "p90": 0.00014651136361503337
+        }
+      },
+      "original_physical_tail": {
+        "max": 0.7062575848632636,
+        "median": 0.5439820514199949,
+        "min": 0.03327758207009601,
+        "p10": 0.07458081346499533,
+        "p90": 0.579729733946979
+      },
+      "original_synthesis_relative_replay": {
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "p10": 0.0,
+        "p90": 0.0
+      },
+      "physical_array_sha256": "fded2c58267fa84d3f3c34d4c68cbcd06745501c8a6f3b477e0f75477da8fda0",
+      "synthesis_support_loss": {
+        "max": 0.02133460977127928,
+        "median": 0.0060796343465208975,
+        "min": 0.0016315216494187236,
+        "p10": 0.004447351123580814,
+        "p90": 0.009292562064673703
+      }
+    },
+    "local": {
+      "frame_hrss_ratio_clean_to_original": {
+        "max": 0.9886647199163179,
+        "median": 0.293357354987022,
+        "min": 0.04786615771244807,
+        "p10": 0.11882189410392331,
+        "p90": 0.9552482684336779
+      },
+      "full_physical_energy_ratio_clean_to_original": {
+        "max": 0.9666093650517427,
+        "median": 0.04093186037245959,
+        "min": 0.0015212509281094155,
+        "p10": 0.007883616440064242,
+        "p90": 0.839263550349186
+      },
+      "lineclean_frame_physical_fractions": {
+        "300to800": {
+          "max": 0.9441149512682295,
+          "median": 0.3787176205520289,
+          "min": 0.02612389177144843,
+          "p10": 0.1469842010080795,
+          "p90": 0.5341315241954441
+        },
+        "30to300": {
+          "max": 0.8956679693138533,
+          "median": 0.32336526422508316,
+          "min": 0.018182231126543467,
+          "p10": 0.10886001094004308,
+          "p90": 0.7222132194527735
+        },
+        "above800": {
+          "max": 0.9556907439873829,
+          "median": 0.18687980290162484,
+          "min": 0.0046097222240864865,
+          "p10": 0.03398389909085024,
+          "p90": 0.5157451447005268
+        },
+        "below30": {
+          "max": 0.0003494111899407669,
+          "median": 4.38902909685805e-05,
+          "min": 7.487039472547111e-07,
+          "p10": 6.1999779807572365e-06,
+          "p90": 0.00019292165782946715
+        }
+      },
+      "lineclean_physical_tail": {
+        "max": 0.5550189634277807,
+        "median": 0.06963245897654524,
+        "min": 0.019832914532204815,
+        "p10": 0.021823011474953493,
+        "p90": 0.32845594399533196
+      },
+      "null_templates": 0,
+      "original_frame_physical_fractions": {
+        "300to800": {
+          "max": 0.999260324565558,
+          "median": 0.21444339797966522,
+          "min": 0.0011302740617451503,
+          "p10": 0.027554832600306816,
+          "p90": 0.9086544468015714
+        },
+        "30to300": {
+          "max": 0.7327349562245797,
+          "median": 0.027209532502317696,
+          "min": 0.0005140466297204836,
+          "p10": 0.0023451229416770907,
+          "p90": 0.5180017189361616
+        },
+        "above800": {
+          "max": 0.9981759594010501,
+          "median": 0.6371334564825264,
+          "min": 0.00011616501874073574,
+          "p10": 0.018645643539386882,
+          "p90": 0.956973672851325
+        },
+        "below30": {
+          "max": 0.0003137766591767643,
+          "median": 1.3318105389773145e-05,
+          "min": 9.443652679788693e-08,
+          "p10": 9.738179491750894e-07,
+          "p90": 0.00010363476157882965
+        }
+      },
+      "original_physical_tail": {
+        "max": 0.6892412444208365,
+        "median": 0.5438722689194253,
+        "min": 0.03180151796631159,
+        "p10": 0.10136075181465654,
+        "p90": 0.6075483374398842
+      },
+      "original_synthesis_relative_replay": {
+        "max": 0.0,
+        "median": 0.0,
+        "min": 0.0,
+        "p10": 0.0,
+        "p90": 0.0
+      },
+      "physical_array_sha256": "dc4ae56cc5821d6b24b317a96ce79d930f1ebe940dc683fc994a693c0d818f16",
+      "synthesis_support_loss": {
+        "max": 0.014585330788403192,
+        "median": 0.007909459754833205,
+        "min": 0.0023293418507499878,
+        "p10": 0.00570169780009855,
+        "p90": 0.011780923394846484
+      }
+    }
+  },
+  "output_path": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/lineclean_banks.npz",
+  "output_sha256": "090faa87559e867a17a432c16bd0bf2ba71439b05321d44db1d24d1f7f0a204b",
+  "plan_sha256": "d52346fad9c781a6709840774079f762da887e2a8563e431d6c6145968bf1634",
+  "removed_native_bins": {
+    "max": 133.0,
+    "median": 79.0,
+    "min": 45.0,
+    "p10": 59.6,
+    "p90": 105.4
+  },
+  "source_hashes": {
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/extraction_diagnosis.json": "552391b89182af0697e75c819954c2becc7a76abdde35bd3eb85aa74246f595f",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/extraction_diagnosis.py": "08ad868346f911ff25540ea0b5a560a21892d96406b4eee77cf1cf964fa9d8a8",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_glitch_regression_20261013/lineclean_counterfactual.py": "cf94beb0ab6d64c4b248e5083537a2434fe138d17d10b6c61d53d2eb69faff47",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdg_glitch_bank_20261013/bank_arrays.npz": "6e4527de989affa56902fb379363d31c6ec11f293d478f67a789b79e17e3e810",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdg_glitch_bank_20261013/bank_freeze.json": "ee7d97b3f5dcfeaa8beb552d3681d10f7797dbcb1cba31d6a8ae47e8424f95f5",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdg_glitch_bank_20261013/data_manifest.json": "c0fac00602afa7b2b3ac8c8d95218fb9919f0b437699513fe5c847b4f1b96833",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdg_glitch_bank_20261013/denoising.json": "29b4ab577ad2315fa2031692396bd8bd600bd73f21d099909c62f04d24a213e2",
+    "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_wdg_glitch_bank_20261013/prepared.npz": "3e6ccc2727f3c04592cb41bdfcb837584d34340b4cb8b9a85d9cbe1e050d4ef9"
+  },
+  "status": "PASS; frozen synthesis-only counterfactual; no evidence outcome",
+  "training_event_ids": [
+    "H1:1242469890",
+    "H1:1243999008",
+    "L1:1241687611",
+    "H1:1242209448",
+    "L1:1241110353",
+    "L1:1248286640",
+    "L1:1243988601",
+    "L1:1240962629",
+    "L1:1238346352",
+    "H1:1253417416",
+    "H1:1242792257",
+    "H1:1248608690",
+    "L1:1245315828",
+    "H1:1241104083",
+    "L1:1239835122",
+    "H1:1253369770",
+    "H1:1244346871",
+    "L1:1244073588",
+    "H1:1251702709",
+    "L1:1244982169",
+    "H1:1243504931",
+    "H1:1244633706",
+    "L1:1238327124",
+    "L1:1243047458",
+    "H1:1243520277",
+    "H1:1248606204",
+    "L1:1242699401",
+    "H1:1239921339",
+    "H1:1239220019",
+    "L1:1253423403",
+    "L1:1250442380",
+    "L1:1238547911",
+    "L1:1238307495",
+    "L1:1253682896",
+    "L1:1249912210",
+    "L1:1240265837",
+    "H1:1242816943",
+    "L1:1253267794",
+    "H1:1245111120",
+    "L1:1249444950",
+    "H1:1243240187",
+    "H1:1246596196",
+    "L1:1249808197",
+    "H1:1244174373",
+    "H1:1249006176",
+    "L1:1244560804",
+    "L1:1253405891",
+    "H1:1244532891",
+    "L1:1253360027",
+    "L1:1239146490",
+    "H1:1243490535",
+    "H1:1253033746",
+    "H1:1253275573",
+    "L1:1250186883",
+    "L1:1239691597",
+    "H1:1253150165",
+    "L1:1247613122",
+    "L1:1246844134",
+    "L1:1253219440",
+    "L1:1242966788",
+    "L1:1243119797",
+    "L1:1249982105",
+    "L1:1246840176",
+    "L1:1246404960",
+    "L1:1240359939",
+    "L1:1250016991",
+    "H1:1248588229",
+    "H1:1241409343",
+    "L1:1253774642",
+    "L1:1253552328",
+    "L1:1244620955",
+    "L1:1250274097",
+    "L1:1245549661",
+    "L1:1244007818",
+    "L1:1245079864",
+    "H1:1253413937",
+    "L1:1250446857",
+    "H1:1243428617",
+    "H1:1245159953",
+    "L1:1253095155",
+    "H1:1248825897",
+    "L1:1242925628",
+    "H1:1248597414",
+    "L1:1243516822",
+    "L1:1244805623",
+    "L1:1249464608",
+    "H1:1241836488",
+    "H1:1250267350",
+    "H1:1251689804",
+    "H1:1241489509",
+    "H1:1241452129",
+    "H1:1241581484",
+    "L1:1243663484",
+    "H1:1248583219",
+    "H1:1253148554",
+    "H1:1241273361",
+    "L1:1244163104"
+  ],
+  "wall_seconds": 0.4738514999990002
+}

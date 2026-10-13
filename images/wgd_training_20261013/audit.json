@@ -1,0 +1,1222 @@
+{
+  "PCA_replays": [
+    {
+      "independent_training_optimum_SSE_error": 1.4551915228366852e-11,
+      "method": "pca_hybrid4",
+      "saved_cache_vs_physical_max_score_error": 3.6862032608553363e-06
+    },
+    {
+      "independent_training_optimum_SSE_error": 1.4551915228366852e-11,
+      "method": "pca_hybrid8",
+      "saved_cache_vs_physical_max_score_error": 2.8409146111130212e-06
+    },
+    {
+      "independent_training_optimum_SSE_error": 3.637978807091713e-12,
+      "method": "pca_hybrid16",
+      "saved_cache_vs_physical_max_score_error": 4.910369163724226e-06
+    },
+    {
+      "independent_training_optimum_SSE_error": 1.8189894035458565e-12,
+      "method": "pca_hybrid32",
+      "saved_cache_vs_physical_max_score_error": 8.553556931190087e-06
+    },
+    {
+      "independent_training_optimum_SSE_error": 0.0,
+      "method": "pca_physical4",
+      "saved_cache_vs_physical_max_score_error": 3.594987177280018e-06
+    },
+    {
+      "independent_training_optimum_SSE_error": 2.9103830456733704e-11,
+      "method": "pca_physical8",
+      "saved_cache_vs_physical_max_score_error": 6.344760706156194e-06
+    },
+    {
+      "independent_training_optimum_SSE_error": 7.275957614183426e-12,
+      "method": "pca_physical16",
+      "saved_cache_vs_physical_max_score_error": 5.310796979074439e-06
+    },
+    {
+      "independent_training_optimum_SSE_error": 1.8189894035458565e-12,
+      "method": "pca_physical32",
+      "saved_cache_vs_physical_max_score_error": 5.741300931561e-06
+    },
+    {
+      "independent_training_optimum_SSE_error": 1.4551915228366852e-11,
+      "method": "pca_band4",
+      "saved_cache_vs_physical_max_score_error": 4.0357134380997195e-06
+    },
+    {
+      "independent_training_optimum_SSE_error": 7.275957614183426e-12,
+      "method": "pca_band8",
+      "saved_cache_vs_physical_max_score_error": 5.299019903759472e-06
+    },
+    {
+      "independent_training_optimum_SSE_error": 3.637978807091713e-12,
+      "method": "pca_band16",
+      "saved_cache_vs_physical_max_score_error": 5.460364448595101e-06
+    },
+    {
+      "independent_training_optimum_SSE_error": 4.547473508864641e-13,
+      "method": "pca_band32",
+      "saved_cache_vs_physical_max_score_error": 7.753697765622292e-06
+    }
+  ],
+  "all_reported_full_draw_score_gates_passed": true,
+  "assessment_manifest_sha256": "91ad06d996d851cc696feda84b6af1c06e5f1235d24a7c4c56843ef169a0e6c4",
+  "audit_sha256": "65fbc0f3c7d32113854bece0018639da199a123a852447130762a85d2375843e",
+  "development_values_read": true,
+  "final_source_or_strain_values_read": false,
+  "frozen_manifest_sha256": "54fc92338a46d4bd8719500d9faefd45c220c90641d80ff8a2bb63c772d9b2d5",
+  "independent_native_source_replay": true,
+  "isolated_local_candidate": {
+    "arbitrary_coordinate_draws": 256,
+    "arbitrary_coordinate_float64_max_source_error": 1.7319479184152442e-14,
+    "arbitrary_coordinate_gate": 1e-08,
+    "benchmark_scope": "One selected local checkpoint;4096 draws; all4 fixed synthetic contexts; CPU warm kernel comparison, not full72-method benchmark",
+    "contexts": [
+      {
+        "baseline": {
+          "chunk": 256,
+          "draws": 4096,
+          "first_pass_compile_seconds": 0.3837706670019543,
+          "warm_median_seconds": 0.09349479200318456,
+          "warm_seconds": [
+            0.09349479200318456,
+            0.09320875000412343,
+            0.09358433300076285
+          ]
+        },
+        "baseline_over_candidate_speed_ratio": 0.26747735301690223,
+        "cache_setup_seconds": 0.0006308340016403235,
+        "candidate": {
+          "chunk": 256,
+          "draws": 4096,
+          "first_pass_compile_seconds": 0.5598176669955137,
+          "warm_median_seconds": 0.3495428339956561,
+          "warm_seconds": [
+            0.3495428339956561,
+            0.3552547919971403,
+            0.3427250829990953
+          ]
+        },
+        "float32_score_max_error": 9.059906005859375e-06,
+        "gate": 0.01,
+        "name": "reference_delay0",
+        "optional_score_cache_float32_bytes": 657724,
+        "passed": true,
+        "source_map_runtime_required": false
+      },
+      {
+        "baseline": {
+          "chunk": 256,
+          "draws": 4096,
+          "first_pass_compile_seconds": 0.2623764169984497,
+          "warm_median_seconds": 0.09428020899940748,
+          "warm_seconds": [
+            0.09428020899940748,
+            0.0930392500013113,
+            0.09564170799421845
+          ]
+        },
+        "baseline_over_candidate_speed_ratio": 0.27410208159448785,
+        "cache_setup_seconds": 0.0007403749987133779,
+        "candidate": {
+          "chunk": 256,
+          "draws": 4096,
+          "first_pass_compile_seconds": 0.5636342500001774,
+          "warm_median_seconds": 0.3439602080034092,
+          "warm_seconds": [
+            0.34141258300223853,
+            0.3439602080034092,
+            0.3464945839950815
+          ]
+        },
+        "float32_score_max_error": 6.198883056640625e-06,
+        "gate": 0.01,
+        "name": "reference_delay0p003173",
+        "optional_score_cache_float32_bytes": 657724,
+        "passed": true,
+        "source_map_runtime_required": false
+      },
+      {
+        "baseline": {
+          "chunk": 256,
+          "draws": 4096,
+          "first_pass_compile_seconds": 0.2837064169943915,
+          "warm_median_seconds": 0.14674050000030547,
+          "warm_seconds": [
+            0.09720833400206175,
+            0.15961679199972423,
+            0.14674050000030547
+          ]
+        },
+        "baseline_over_candidate_speed_ratio": 0.41988484887182537,
+        "cache_setup_seconds": 0.0006814170046709478,
+        "candidate": {
+          "chunk": 256,
+          "draws": 4096,
+          "first_pass_compile_seconds": 0.5604489999968791,
+          "warm_median_seconds": 0.34947795900370693,
+          "warm_seconds": [
+            0.34947795900370693,
+            0.34796429199923296,
+            0.4678506669952185
+          ]
+        },
+        "float32_score_max_error": 6.67572021484375e-06,
+        "gate": 0.01,
+        "name": "reference_delay0p02",
+        "optional_score_cache_float32_bytes": 657724,
+        "passed": true,
+        "source_map_runtime_required": false
+      },
+      {
+        "baseline": {
+          "chunk": 256,
+          "draws": 4096,
+          "first_pass_compile_seconds": 0.3000274169971817,
+          "warm_median_seconds": 0.10408120899955975,
+          "warm_seconds": [
+            0.10408120899955975,
+            0.10274145799485268,
+            0.10610979199555004
+          ]
+        },
+        "baseline_over_candidate_speed_ratio": 0.29133220184315084,
+        "cache_setup_seconds": 0.0010275000022375025,
+        "candidate": {
+          "chunk": 256,
+          "draws": 4096,
+          "first_pass_compile_seconds": 0.5622553330031224,
+          "warm_median_seconds": 0.3572595419973368,
+          "warm_seconds": [
+            0.3572595419973368,
+            0.377330458999495,
+            0.35266983300243737
+          ]
+        },
+        "float32_score_max_error": 9.5367431640625e-06,
+        "gate": 0.01,
+        "name": "secondary_delay0",
+        "optional_score_cache_float32_bytes": 657724,
+        "passed": true,
+        "source_map_runtime_required": false
+      }
+    ],
+    "interpretation": "Isolated actual Gaussian synthesis/analytic source projection; frozen scorer unchanged",
+    "setup": {
+      "final_conv_expanded_variable_map_MACs_per_draw": 6635520,
+      "final_conv_expanded_variable_map_float32_bytes": 26542080,
+      "final_conv_fixed_position_bias_can_fold_into_one_source_offset": true,
+      "finite_gaussian_image_gram_max_error": 4.892863891825527e-12,
+      "gaussian_kernel_window_float64_bytes": 8192,
+      "optional_native_to_source_float64_bytes": 1312200,
+      "original_source_map_MACs_per_draw": 829440,
+      "original_source_map_float32_bytes": 3317760,
+      "runtime_active_indices_int32_bytes": 1620,
+      "runtime_undo_phase_complex128_bytes": 16400,
+      "setup_seconds": 0.014968792005674914
+    },
+    "status": "bounded_checkpoint_benchmark_passed",
+    "timed": true
+  },
+  "mandatory_archive_replay": [
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "time_dense_beta0_d4_s0",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 154237,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "time_dense_beta1_d4_s0",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 154237,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "time_dense_beta0_d4_s1",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 154237,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "time_dense_beta1_d4_s1",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 154237,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "time_dense_beta0_d4_s2",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 154237,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "time_dense_beta1_d4_s2",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 154237,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "time_dense_beta0_d8_s0",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 171789,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "time_dense_beta1_d8_s0",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 171789,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "time_dense_beta0_d8_s1",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 171789,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "time_dense_beta1_d8_s1",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 171789,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "time_dense_beta0_d8_s2",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 171789,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "time_dense_beta1_d8_s2",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 171789,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "meyer_dense_beta0_d4_s0",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 154238,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "meyer_dense_beta1_d4_s0",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 154238,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "meyer_dense_beta0_d4_s1",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 154238,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "meyer_dense_beta1_d4_s1",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 154238,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "meyer_dense_beta0_d4_s2",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 154238,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "meyer_dense_beta1_d4_s2",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 154238,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "meyer_dense_beta0_d8_s0",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 171790,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "meyer_dense_beta1_d8_s0",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 171790,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "meyer_dense_beta0_d8_s1",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 171790,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "meyer_dense_beta1_d8_s1",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 171790,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "meyer_dense_beta0_d8_s2",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 171790,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "meyer_dense_beta1_d8_s2",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 171790,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "gaussian_dense_beta0_d4_s0",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 154241,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "gaussian_dense_beta1_d4_s0",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 154241,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "gaussian_dense_beta0_d4_s1",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 154241,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "gaussian_dense_beta1_d4_s1",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 154241,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "gaussian_dense_beta0_d4_s2",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 154241,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "gaussian_dense_beta1_d4_s2",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 154241,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "gaussian_dense_beta0_d8_s0",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 171793,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "gaussian_dense_beta1_d8_s0",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 171793,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "gaussian_dense_beta0_d8_s1",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 171793,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "gaussian_dense_beta1_d8_s1",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 171793,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "gaussian_dense_beta0_d8_s2",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 171793,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "gaussian_dense_beta1_d8_s2",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 171793,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "gaussian_local_beta0_d4_s0",
+      "optional_projection_bytes": 3317760,
+      "payload_archive_bytes": 53181,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "gaussian_local_beta1_d4_s0",
+      "optional_projection_bytes": 3317760,
+      "payload_archive_bytes": 53181,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "gaussian_local_beta0_d4_s1",
+      "optional_projection_bytes": 3317760,
+      "payload_archive_bytes": 53181,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "gaussian_local_beta1_d4_s1",
+      "optional_projection_bytes": 3317760,
+      "payload_archive_bytes": 53181,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "gaussian_local_beta0_d4_s2",
+      "optional_projection_bytes": 3317760,
+      "payload_archive_bytes": 53181,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "gaussian_local_beta1_d4_s2",
+      "optional_projection_bytes": 3317760,
+      "payload_archive_bytes": 53181,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "gaussian_local_beta0_d8_s0",
+      "optional_projection_bytes": 3317760,
+      "payload_archive_bytes": 74317,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "gaussian_local_beta1_d8_s0",
+      "optional_projection_bytes": 3317760,
+      "payload_archive_bytes": 74317,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "gaussian_local_beta0_d8_s1",
+      "optional_projection_bytes": 3317760,
+      "payload_archive_bytes": 74317,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "gaussian_local_beta1_d8_s1",
+      "optional_projection_bytes": 3317760,
+      "payload_archive_bytes": 74317,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "gaussian_local_beta0_d8_s2",
+      "optional_projection_bytes": 3317760,
+      "payload_archive_bytes": 74317,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "gaussian_local_beta1_d8_s2",
+      "optional_projection_bytes": 3317760,
+      "payload_archive_bytes": 74317,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "compact_time_beta0_d4_s0",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 154240,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "compact_time_beta1_d4_s0",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 154240,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "compact_time_beta0_d4_s1",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 154240,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "compact_time_beta1_d4_s1",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 154240,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "compact_time_beta0_d4_s2",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 154240,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "compact_time_beta1_d4_s2",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 154240,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "compact_time_beta0_d8_s0",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 171792,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "compact_time_beta1_d8_s0",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 171792,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "compact_time_beta0_d8_s1",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 171792,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "compact_time_beta1_d8_s1",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 171792,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "compact_time_beta0_d8_s2",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 171792,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "compact_time_beta1_d8_s2",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 171792,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "pca_hybrid4",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 45104,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "pca_hybrid8",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 68640,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "pca_hybrid16",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 115713,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "pca_hybrid32",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 209857,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "pca_physical4",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 45104,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "pca_physical8",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 68640,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "pca_physical16",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 115713,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "pca_physical32",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 209857,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "pca_band4",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 45104,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "pca_band8",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 68640,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "pca_band16",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 115713,
+      "shared_optional_source_basis_bytes": 3317760
+    },
+    {
+      "actual_tensor_archive_accounting_passed": true,
+      "method": "pca_band32",
+      "optional_projection_bytes": 0,
+      "payload_archive_bytes": 209857,
+      "shared_optional_source_basis_bytes": 3317760
+    }
+  ],
+  "maximum_metric_absolute_replay_error": 1.3902286433165045e-08,
+  "maximum_original_checkpoint_to_deployment_score_error": 1.1476276110755634e-05,
+  "number_PCA_controls": 12,
+  "number_selected_fits": 60,
+  "passed": true,
+  "scope": "Independent selected-checkpoint, source, PCA optimum and scalar reconstruction/deployment arithmetic; bounded local candidate; no evidence/prior/noise adequacy/search validation",
+  "score_deployment_gate": 0.01,
+  "score_probe_count_per_selected_fit": 512,
+  "scoring_completion_sha256": "2836824fd62cbc5babdbadefe746e0e06a79025b5cf3fb931631f958d58a39ab",
+  "seconds": 189.60823829100264,
+  "selected_fit_replays": [
+    {
+      "independent_checkpoint_sse": 633.9596178650062,
+      "method": "time_dense_beta0_d4_s0",
+      "original_to_deployed_score_max_error": 2.672134577608176e-06,
+      "saved_cache_vs_physical_max_score_error": 1.6409554604024379e-06,
+      "score_probe_count": 512,
+      "selected_update": 2200
+    },
+    {
+      "independent_checkpoint_sse": 633.4990103342896,
+      "method": "time_dense_beta1_d4_s0",
+      "original_to_deployed_score_max_error": 4.101031699121904e-06,
+      "saved_cache_vs_physical_max_score_error": 3.2668067682095625e-06,
+      "score_probe_count": 512,
+      "selected_update": 2300
+    },
+    {
+      "independent_checkpoint_sse": 671.0182705505102,
+      "method": "time_dense_beta0_d4_s1",
+      "original_to_deployed_score_max_error": 3.710170602744256e-06,
+      "saved_cache_vs_physical_max_score_error": 2.2108156088052056e-06,
+      "score_probe_count": 512,
+      "selected_update": 1400
+    },
+    {
+      "independent_checkpoint_sse": 630.5886228295785,
+      "method": "time_dense_beta1_d4_s1",
+      "original_to_deployed_score_max_error": 4.1744978034330416e-06,
+      "saved_cache_vs_physical_max_score_error": 4.263043923202758e-06,
+      "score_probe_count": 512,
+      "selected_update": 2500
+    },
+    {
+      "independent_checkpoint_sse": 632.623480965752,
+      "method": "time_dense_beta0_d4_s2",
+      "original_to_deployed_score_max_error": 3.4755622380089335e-06,
+      "saved_cache_vs_physical_max_score_error": 2.6521491776065886e-06,
+      "score_probe_count": 512,
+      "selected_update": 2000
+    },
+    {
+      "independent_checkpoint_sse": 607.2764568633531,
+      "method": "time_dense_beta1_d4_s2",
+      "original_to_deployed_score_max_error": 3.96239210331828e-06,
+      "saved_cache_vs_physical_max_score_error": 4.117339049258817e-06,
+      "score_probe_count": 512,
+      "selected_update": 3100
+    },
+    {
+      "independent_checkpoint_sse": 526.1717223875628,
+      "method": "time_dense_beta0_d8_s0",
+      "original_to_deployed_score_max_error": 3.5726532843227687e-06,
+      "saved_cache_vs_physical_max_score_error": 2.353923360232102e-06,
+      "score_probe_count": 512,
+      "selected_update": 1600
+    },
+    {
+      "independent_checkpoint_sse": 474.9762331097585,
+      "method": "time_dense_beta1_d8_s0",
+      "original_to_deployed_score_max_error": 5.8979898760469496e-06,
+      "saved_cache_vs_physical_max_score_error": 4.393893817677963e-06,
+      "score_probe_count": 512,
+      "selected_update": 3900
+    },
+    {
+      "independent_checkpoint_sse": 507.65687932251933,
+      "method": "time_dense_beta0_d8_s1",
+      "original_to_deployed_score_max_error": 3.1169456953250574e-06,
+      "saved_cache_vs_physical_max_score_error": 2.51792283023633e-06,
+      "score_probe_count": 512,
+      "selected_update": 2100
+    },
+    {
+      "independent_checkpoint_sse": 488.09819470546773,
+      "method": "time_dense_beta1_d8_s1",
+      "original_to_deployed_score_max_error": 7.139413732204503e-06,
+      "saved_cache_vs_physical_max_score_error": 3.9267135782949936e-06,
+      "score_probe_count": 512,
+      "selected_update": 2600
+    },
+    {
+      "independent_checkpoint_sse": 501.0286854030691,
+      "method": "time_dense_beta0_d8_s2",
+      "original_to_deployed_score_max_error": 3.913019458678946e-06,
+      "saved_cache_vs_physical_max_score_error": 3.2062251520414975e-06,
+      "score_probe_count": 512,
+      "selected_update": 2000
+    },
+    {
+      "independent_checkpoint_sse": 487.4043906810154,
+      "method": "time_dense_beta1_d8_s2",
+      "original_to_deployed_score_max_error": 3.646524898925918e-06,
+      "saved_cache_vs_physical_max_score_error": 4.227587215410722e-06,
+      "score_probe_count": 512,
+      "selected_update": 2600
+    },
+    {
+      "independent_checkpoint_sse": 654.5413033666065,
+      "method": "meyer_dense_beta0_d4_s0",
+      "original_to_deployed_score_max_error": 3.663932560016292e-06,
+      "saved_cache_vs_physical_max_score_error": 3.017814361072624e-06,
+      "score_probe_count": 512,
+      "selected_update": 1600
+    },
+    {
+      "independent_checkpoint_sse": 635.1664285365592,
+      "method": "meyer_dense_beta1_d4_s0",
+      "original_to_deployed_score_max_error": 4.422499241485411e-06,
+      "saved_cache_vs_physical_max_score_error": 3.8349665629766605e-06,
+      "score_probe_count": 512,
+      "selected_update": 2700
+    },
+    {
+      "independent_checkpoint_sse": 695.971388386221,
+      "method": "meyer_dense_beta0_d4_s1",
+      "original_to_deployed_score_max_error": 4.52611155488114e-06,
+      "saved_cache_vs_physical_max_score_error": 2.752150013662913e-06,
+      "score_probe_count": 512,
+      "selected_update": 2200
+    },
+    {
+      "independent_checkpoint_sse": 619.5756480245124,
+      "method": "meyer_dense_beta1_d4_s1",
+      "original_to_deployed_score_max_error": 5.248596885110146e-06,
+      "saved_cache_vs_physical_max_score_error": 3.368341111809059e-06,
+      "score_probe_count": 512,
+      "selected_update": 2500
+    },
+    {
+      "independent_checkpoint_sse": 689.5082908890537,
+      "method": "meyer_dense_beta0_d4_s2",
+      "original_to_deployed_score_max_error": 4.269166112180756e-06,
+      "saved_cache_vs_physical_max_score_error": 2.828636674223617e-06,
+      "score_probe_count": 512,
+      "selected_update": 2000
+    },
+    {
+      "independent_checkpoint_sse": 634.3431115594999,
+      "method": "meyer_dense_beta1_d4_s2",
+      "original_to_deployed_score_max_error": 3.5525288151205814e-06,
+      "saved_cache_vs_physical_max_score_error": 3.4215399438153327e-06,
+      "score_probe_count": 512,
+      "selected_update": 2500
+    },
+    {
+      "independent_checkpoint_sse": 521.3867972902863,
+      "method": "meyer_dense_beta0_d8_s0",
+      "original_to_deployed_score_max_error": 5.5794371114359365e-06,
+      "saved_cache_vs_physical_max_score_error": 4.056175566091724e-06,
+      "score_probe_count": 512,
+      "selected_update": 2000
+    },
+    {
+      "independent_checkpoint_sse": 491.06804859408606,
+      "method": "meyer_dense_beta1_d8_s0",
+      "original_to_deployed_score_max_error": 4.979151842832152e-06,
+      "saved_cache_vs_physical_max_score_error": 4.287315263695746e-06,
+      "score_probe_count": 512,
+      "selected_update": 3400
+    },
+    {
+      "independent_checkpoint_sse": 545.434769722917,
+      "method": "meyer_dense_beta0_d8_s1",
+      "original_to_deployed_score_max_error": 4.418350407320304e-06,
+      "saved_cache_vs_physical_max_score_error": 3.9780953997592405e-06,
+      "score_probe_count": 512,
+      "selected_update": 2500
+    },
+    {
+      "independent_checkpoint_sse": 490.769782087917,
+      "method": "meyer_dense_beta1_d8_s1",
+      "original_to_deployed_score_max_error": 4.399618234174341e-06,
+      "saved_cache_vs_physical_max_score_error": 5.88650740240837e-06,
+      "score_probe_count": 512,
+      "selected_update": 3300
+    },
+    {
+      "independent_checkpoint_sse": 550.0232195803948,
+      "method": "meyer_dense_beta0_d8_s2",
+      "original_to_deployed_score_max_error": 4.5272094340020885e-06,
+      "saved_cache_vs_physical_max_score_error": 3.308187999095935e-06,
+      "score_probe_count": 512,
+      "selected_update": 2300
+    },
+    {
+      "independent_checkpoint_sse": 483.38419785068237,
+      "method": "meyer_dense_beta1_d8_s2",
+      "original_to_deployed_score_max_error": 3.983435416188286e-06,
+      "saved_cache_vs_physical_max_score_error": 3.7235910639310532e-06,
+      "score_probe_count": 512,
+      "selected_update": 2900
+    },
+    {
+      "independent_checkpoint_sse": 643.4497012679017,
+      "method": "gaussian_dense_beta0_d4_s0",
+      "original_to_deployed_score_max_error": 5.326662694926654e-06,
+      "saved_cache_vs_physical_max_score_error": 2.2698174291235773e-06,
+      "score_probe_count": 512,
+      "selected_update": 1800
+    },
+    {
+      "independent_checkpoint_sse": 632.4476879828638,
+      "method": "gaussian_dense_beta1_d4_s0",
+      "original_to_deployed_score_max_error": 6.6380623806594485e-06,
+      "saved_cache_vs_physical_max_score_error": 3.660511520564569e-06,
+      "score_probe_count": 512,
+      "selected_update": 2800
+    },
+    {
+      "independent_checkpoint_sse": 659.9019374919762,
+      "method": "gaussian_dense_beta0_d4_s1",
+      "original_to_deployed_score_max_error": 5.588156458458116e-06,
+      "saved_cache_vs_physical_max_score_error": 2.7467307965878263e-06,
+      "score_probe_count": 512,
+      "selected_update": 2200
+    },
+    {
+      "independent_checkpoint_sse": 637.4726764400003,
+      "method": "gaussian_dense_beta1_d4_s1",
+      "original_to_deployed_score_max_error": 4.981258129532762e-06,
+      "saved_cache_vs_physical_max_score_error": 3.704796416315048e-06,
+      "score_probe_count": 512,
+      "selected_update": 2300
+    },
+    {
+      "independent_checkpoint_sse": 643.8690305240466,
+      "method": "gaussian_dense_beta0_d4_s2",
+      "original_to_deployed_score_max_error": 3.295064818331639e-06,
+      "saved_cache_vs_physical_max_score_error": 2.57348837351401e-06,
+      "score_probe_count": 512,
+      "selected_update": 1800
+    },
+    {
+      "independent_checkpoint_sse": 631.6194771919654,
+      "method": "gaussian_dense_beta1_d4_s2",
+      "original_to_deployed_score_max_error": 7.136228727944172e-06,
+      "saved_cache_vs_physical_max_score_error": 2.889166204056437e-06,
+      "score_probe_count": 512,
+      "selected_update": 2100
+    },
+    {
+      "independent_checkpoint_sse": 554.6426559230188,
+      "method": "gaussian_dense_beta0_d8_s0",
+      "original_to_deployed_score_max_error": 4.881173598647592e-06,
+      "saved_cache_vs_physical_max_score_error": 2.9710902254009852e-06,
+      "score_probe_count": 512,
+      "selected_update": 2300
+    },
+    {
+      "independent_checkpoint_sse": 485.862951389183,
+      "method": "gaussian_dense_beta1_d8_s0",
+      "original_to_deployed_score_max_error": 5.727784980535944e-06,
+      "saved_cache_vs_physical_max_score_error": 3.857380495020379e-06,
+      "score_probe_count": 512,
+      "selected_update": 3000
+    },
+    {
+      "independent_checkpoint_sse": 543.13719945437,
+      "method": "gaussian_dense_beta0_d8_s1",
+      "original_to_deployed_score_max_error": 6.045516336428136e-06,
+      "saved_cache_vs_physical_max_score_error": 4.507081438731575e-06,
+      "score_probe_count": 512,
+      "selected_update": 3200
+    },
+    {
+      "independent_checkpoint_sse": 512.8187674013368,
+      "method": "gaussian_dense_beta1_d8_s1",
+      "original_to_deployed_score_max_error": 6.921618577848676e-06,
+      "saved_cache_vs_physical_max_score_error": 4.019429802326613e-06,
+      "score_probe_count": 512,
+      "selected_update": 2800
+    },
+    {
+      "independent_checkpoint_sse": 520.7118715576195,
+      "method": "gaussian_dense_beta0_d8_s2",
+      "original_to_deployed_score_max_error": 5.192841115331248e-06,
+      "saved_cache_vs_physical_max_score_error": 4.012622163429569e-06,
+      "score_probe_count": 512,
+      "selected_update": 2300
+    },
+    {
+      "independent_checkpoint_sse": 484.3783591390312,
+      "method": "gaussian_dense_beta1_d8_s2",
+      "original_to_deployed_score_max_error": 5.8061660332953124e-06,
+      "saved_cache_vs_physical_max_score_error": 3.472050803310367e-06,
+      "score_probe_count": 512,
+      "selected_update": 2600
+    },
+    {
+      "independent_checkpoint_sse": 2067.3369559090097,
+      "method": "gaussian_local_beta0_d4_s0",
+      "original_to_deployed_score_max_error": 3.895574375079036e-06,
+      "saved_cache_vs_physical_max_score_error": 1.5174485845648178e-07,
+      "score_probe_count": 512,
+      "selected_update": 3500
+    },
+    {
+      "independent_checkpoint_sse": 2054.341873058926,
+      "method": "gaussian_local_beta1_d4_s0",
+      "original_to_deployed_score_max_error": 4.8923798630085e-06,
+      "saved_cache_vs_physical_max_score_error": 1.6346756481766533e-07,
+      "score_probe_count": 512,
+      "selected_update": 3200
+    },
+    {
+      "independent_checkpoint_sse": 2025.8300183894985,
+      "method": "gaussian_local_beta0_d4_s1",
+      "original_to_deployed_score_max_error": 4.672230275559741e-06,
+      "saved_cache_vs_physical_max_score_error": 1.743473685422714e-07,
+      "score_probe_count": 512,
+      "selected_update": 2200
+    },
+    {
+      "independent_checkpoint_sse": 2024.2217957982346,
+      "method": "gaussian_local_beta1_d4_s1",
+      "original_to_deployed_score_max_error": 6.9045527020250574e-06,
+      "saved_cache_vs_physical_max_score_error": 1.6395347302022856e-07,
+      "score_probe_count": 512,
+      "selected_update": 4400
+    },
+    {
+      "independent_checkpoint_sse": 2058.6702974338705,
+      "method": "gaussian_local_beta0_d4_s2",
+      "original_to_deployed_score_max_error": 3.5380883396385343e-06,
+      "saved_cache_vs_physical_max_score_error": 1.4138179338374357e-07,
+      "score_probe_count": 512,
+      "selected_update": 2600
+    },
+    {
+      "independent_checkpoint_sse": 2023.6984995293917,
+      "method": "gaussian_local_beta1_d4_s2",
+      "original_to_deployed_score_max_error": 4.8132605385831084e-06,
+      "saved_cache_vs_physical_max_score_error": 1.6463078011952348e-07,
+      "score_probe_count": 512,
+      "selected_update": 3000
+    },
+    {
+      "independent_checkpoint_sse": 2025.4601347586897,
+      "method": "gaussian_local_beta0_d8_s0",
+      "original_to_deployed_score_max_error": 4.938021499256706e-06,
+      "saved_cache_vs_physical_max_score_error": 1.8321996542169927e-07,
+      "score_probe_count": 512,
+      "selected_update": 2800
+    },
+    {
+      "independent_checkpoint_sse": 1945.6086885453626,
+      "method": "gaussian_local_beta1_d8_s0",
+      "original_to_deployed_score_max_error": 7.4973746606588065e-06,
+      "saved_cache_vs_physical_max_score_error": 2.176562379219149e-07,
+      "score_probe_count": 512,
+      "selected_update": 7500
+    },
+    {
+      "independent_checkpoint_sse": 1997.2233495957068,
+      "method": "gaussian_local_beta0_d8_s1",
+      "original_to_deployed_score_max_error": 6.8508499992958605e-06,
+      "saved_cache_vs_physical_max_score_error": 1.9203599777029012e-07,
+      "score_probe_count": 512,
+      "selected_update": 2700
+    },
+    {
+      "independent_checkpoint_sse": 1932.1192322673467,
+      "method": "gaussian_local_beta1_d8_s1",
+      "original_to_deployed_score_max_error": 5.7675146933888755e-06,
+      "saved_cache_vs_physical_max_score_error": 2.7251865830635325e-07,
+      "score_probe_count": 512,
+      "selected_update": 8000
+    },
+    {
+      "independent_checkpoint_sse": 2005.857237398267,
+      "method": "gaussian_local_beta0_d8_s2",
+      "original_to_deployed_score_max_error": 1.1476276110755634e-05,
+      "saved_cache_vs_physical_max_score_error": 3.124181056080033e-07,
+      "score_probe_count": 512,
+      "selected_update": 3400
+    },
+    {
+      "independent_checkpoint_sse": 1947.195609458112,
+      "method": "gaussian_local_beta1_d8_s2",
+      "original_to_deployed_score_max_error": 6.411734394973223e-06,
+      "saved_cache_vs_physical_max_score_error": 2.1256162252569766e-07,
+      "score_probe_count": 512,
+      "selected_update": 8000
+    },
+    {
+      "independent_checkpoint_sse": 692.5080413648727,
+      "method": "compact_time_beta0_d4_s0",
+      "original_to_deployed_score_max_error": 2.4989647329221043e-06,
+      "saved_cache_vs_physical_max_score_error": 2.71170350885086e-06,
+      "score_probe_count": 512,
+      "selected_update": 1400
+    },
+    {
+      "independent_checkpoint_sse": 681.9175937606988,
+      "method": "compact_time_beta1_d4_s0",
+      "original_to_deployed_score_max_error": 3.5683544723497107e-06,
+      "saved_cache_vs_physical_max_score_error": 3.2981657085429106e-06,
+      "score_probe_count": 512,
+      "selected_update": 1800
+    },
+    {
+      "independent_checkpoint_sse": 687.4462465878346,
+      "method": "compact_time_beta0_d4_s1",
+      "original_to_deployed_score_max_error": 2.6637520171846063e-06,
+      "saved_cache_vs_physical_max_score_error": 1.5684370424651206e-06,
+      "score_probe_count": 512,
+      "selected_update": 1400
+    },
+    {
+      "independent_checkpoint_sse": 676.6481813786319,
+      "method": "compact_time_beta1_d4_s1",
+      "original_to_deployed_score_max_error": 3.964424898583729e-06,
+      "saved_cache_vs_physical_max_score_error": 3.467667252010642e-06,
+      "score_probe_count": 512,
+      "selected_update": 1600
+    },
+    {
+      "independent_checkpoint_sse": 687.0531575241221,
+      "method": "compact_time_beta0_d4_s2",
+      "original_to_deployed_score_max_error": 2.4561236955378263e-06,
+      "saved_cache_vs_physical_max_score_error": 1.4955053124765527e-06,
+      "score_probe_count": 512,
+      "selected_update": 1400
+    },
+    {
+      "independent_checkpoint_sse": 646.945937682009,
+      "method": "compact_time_beta1_d4_s2",
+      "original_to_deployed_score_max_error": 3.82201017856687e-06,
+      "saved_cache_vs_physical_max_score_error": 3.8766059695660715e-06,
+      "score_probe_count": 512,
+      "selected_update": 1700
+    },
+    {
+      "independent_checkpoint_sse": 557.079213287062,
+      "method": "compact_time_beta0_d8_s0",
+      "original_to_deployed_score_max_error": 3.6317354847881234e-06,
+      "saved_cache_vs_physical_max_score_error": 2.9952651949827214e-06,
+      "score_probe_count": 512,
+      "selected_update": 1600
+    },
+    {
+      "independent_checkpoint_sse": 509.84049851337886,
+      "method": "compact_time_beta1_d8_s0",
+      "original_to_deployed_score_max_error": 3.951746116115373e-06,
+      "saved_cache_vs_physical_max_score_error": 3.5845455492733436e-06,
+      "score_probe_count": 512,
+      "selected_update": 2700
+    },
+    {
+      "independent_checkpoint_sse": 572.459939541742,
+      "method": "compact_time_beta0_d8_s1",
+      "original_to_deployed_score_max_error": 4.535260305971178e-06,
+      "saved_cache_vs_physical_max_score_error": 3.011412427866844e-06,
+      "score_probe_count": 512,
+      "selected_update": 1700
+    },
+    {
+      "independent_checkpoint_sse": 503.25876948394745,
+      "method": "compact_time_beta1_d8_s1",
+      "original_to_deployed_score_max_error": 4.878255737139625e-06,
+      "saved_cache_vs_physical_max_score_error": 3.0194290587814976e-06,
+      "score_probe_count": 512,
+      "selected_update": 3100
+    },
+    {
+      "independent_checkpoint_sse": 556.3934498305439,
+      "method": "compact_time_beta0_d8_s2",
+      "original_to_deployed_score_max_error": 3.6789277402249354e-06,
+      "saved_cache_vs_physical_max_score_error": 2.8048058879903692e-06,
+      "score_probe_count": 512,
+      "selected_update": 1600
+    },
+    {
+      "independent_checkpoint_sse": 511.52808375333353,
+      "method": "compact_time_beta1_d8_s2",
+      "original_to_deployed_score_max_error": 7.43002851777419e-06,
+      "saved_cache_vs_physical_max_score_error": 5.207451454936063e-06,
+      "score_probe_count": 512,
+      "selected_update": 2500
+    }
+  ],
+  "status": "final_independent_audit_passed"
+}

@@ -1,0 +1,95 @@
+{
+  "architecture": "Encoder K576->64tanh->32tanh->mu/logvar Dense; decoder z->32tanh->64tanh->576 linear; no LayerNorm/dropout/output-energy normalization",
+  "batch_size": 128,
+  "beta_values": [
+    0,
+    1
+  ],
+  "checkpoint": "Every100updates: lowest deterministic encoder-mean masked feature SSE on177 existing checkpoint-validation waveforms only; ties retain earlier checkpoint",
+  "devices": [
+    "cpu:0"
+  ],
+  "dtype_reference": "float64",
+  "dtype_training": "float32",
+  "eos_checkpoint_validation": [
+    "GShenFSU1.7",
+    "HShenH"
+  ],
+  "eos_train": [
+    "BHBL",
+    "BHBLP",
+    "GShenNL3",
+    "HSDD2",
+    "HSFSG",
+    "HSTM1",
+    "HSTMA",
+    "HShen",
+    "LS220",
+    "LS375",
+    "SFHo"
+  ],
+  "evaluation_scope": "Representation study, no continuous-latent prior/evidence or search validation",
+  "feature_global_scale": 0.37117926412412516,
+  "features_sha256": "0c87dcadf09c9823dda6194af60b673d799b2be31786b587f392ccc36f22c017",
+  "fs": 4096,
+  "latent_dimensions": [
+    4,
+    8
+  ],
+  "logvar_clip": [
+    -12.0,
+    8.0
+  ],
+  "mask_count": 576,
+  "mask_selection": "K576 stable top mean squared coefficient energy across training canonical-time waveforms only; no checkpoint/evidence waveform influences selection; prior training-only support audit determined count before fits",
+  "n": 2048,
+  "n_checkpoint_validation": 177,
+  "n_train": 1065,
+  "nf": 32,
+  "nt": 64,
+  "objective": "batch mean[0.5*sum_k((q_k-qhat_k)/s)^2 + beta*sum_j KL(N(mu_j,exp(logvar_j))||N(0,1))]; no feature-count division, capacity or hidden KL rescaling",
+  "optimizer": "Adam, globalgradient clip1, cosine lr1e-3 to1e-4 over8000updates",
+  "parity_helper_sha256": "8aedd96d30426bfa78ad7b180d70e70e3971607f0057f8f67cc29a6d8f0c6ffb",
+  "parity_report_sha256": "ba9dfd53b53b8b8a91499a87a8be0b039276e1b82f96af20c7099e362a2cf35d",
+  "preprocessing": "Time-domain Tukey0.2 energy normalization; fractional-grid embedding in 2048samples; fixed300\u2013800Hz/calibrationPSD gain; signed independent WDM coefficients divided by sqrt(N)",
+  "prior_wdm_helper_sha256": "56c525db4ea3724a05857e42b56ac078a2a6e02afbd5bb877121b6567c90ff43",
+  "protocol_sha256": "7a1b6e898ae88baadf506dc253bd20ff5dbc63ec5c51cd0f31479aee84ad2e8b",
+  "reference_archive_sha256": "5c746676d34fe3582d371fdc7f78f28b4787234b2170514e6cd80f326bf7e6e7",
+  "reference_detector": "H1",
+  "reference_episode": "H1_1258965492",
+  "scale_definition": "One scalar s=sqrt(mean_i,k((q_mask_ik-training_mean_k)^2)); no per-cell scaling",
+  "script_sha256": "495ecca412fdd419c1a8de76f60fc7003916d03482a2bb13e004439c5ed6ce4f",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "source_hashes": {
+    "checkpoint_validation": "14ba325c56816de8d62405a845943a1291bceb13dbaabe4075916dde3b33b5f5",
+    "train": "bd68fd76b89181a1de42c6821135b4e8872aca0672565ed92be92555def3a888"
+  },
+  "source_manifest_sha256": "886fa071c972eb6733eee97acbf9aa5164c390d3a6a1c8b94ee4fef2d184b368",
+  "status": "Training inputs frozen before any model fit or evidence-validation read",
+  "training_mask_floor_full_q_residual": {
+    "maximum": 3.9968028886505635e-15,
+    "median": 0.0,
+    "p90": 1.4432899320127035e-15
+  },
+  "updates": 8000,
+  "versions": {
+    "jax": "0.10.1",
+    "numpy": "2.4.6",
+    "optax": "0.2.8",
+    "wdm-transform": "0.5.0"
+  },
+  "wdm_package_source_sha256": {
+    "backends/jax_backend.py": "0d0bd1da5c4f6806f1cf7533a885bbb092bd8e8a454cd140517e43c422758974",
+    "datatypes/series.py": "f7d2ae3265fd5d7e489b4e1f97129c57ad05fc90294d12ee9396db90a9670da5",
+    "datatypes/wdm.py": "70a71e08d125d3c6c7c0e0fa9e241bb0c3b2eb0a2f9d2ad34dc5893ec6f45ed0",
+    "signal_processing.py": "6b1ba540d08e020aad80d1177f93d4e073d0f07faa06b7a05795eeb15385ac8b",
+    "transforms/__init__.py": "8e62bb65117e71bd9be57f57025a2ae41495217b5152c4b94e27b9515369bb34",
+    "transforms/jax_backend.py": "7b135fbdf7f8c91fe2a0a904ce58baea3266b1cd69e3022edd692d8e6489c5b5",
+    "transforms/xp_backend.py": "527c3639b53fcee0441603a17af781606a90cb27f7559dd6351c21dfc5e37489",
+    "windows.py": "a512d531d5436966928a98533244f32465180a792bcc769e67e9e48d9142e653"
+  }
+}

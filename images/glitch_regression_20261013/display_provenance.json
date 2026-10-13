@@ -1,0 +1,6 @@
+{
+  "event": "H1:1242469890",
+  "selection": "First training index before inspecting display",
+  "normalization": "Original complete-frame hRSS shape; sign aligned for display only",
+  "scope": "Physical estimated banks and conditional reused real-blip counts; not clean truth/FAR"
+}
