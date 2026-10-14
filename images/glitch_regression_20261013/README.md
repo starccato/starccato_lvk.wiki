@@ -1,6 +1,6 @@
 # Glitch-bank regression diagnosis: evidence bundle
 
-- [Short findings](../../Glitch_models.md#glitch-regression) · [Detailed methods and reproduction](source/README.md) · [Checksums](SHA256.json).
+- [Short findings](https://github.com/starccato/starccato_lvk/wiki/Glitch_models#glitch-regression) · [Detailed methods and reproduction](source/README.md) · [Checksums](SHA256.json).
 - Same 97 training indices and 25 historical real validation blips. Seven finite glitch banks share observations, covariance, physical amplitude, 33 arrivals and the original CCSN numerator. No retraining or reserved data reads.
 - Earlier grouped PCA/VAE controls misclassify 2/25 real blips, versus 5/25 or 8/25 for the new banks. A synthesis-only PSD-line mask gives 4/25 for both. This conditional comparison does not establish search performance.
 

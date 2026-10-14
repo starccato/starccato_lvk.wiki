@@ -1,6 +1,6 @@
 # Continuous PCA VAE evidence bundle
 
-14 October 2026. [Short findings](../../Likelihood_and_noise.md#continuous-pca-vae) ·
+14 October 2026. [Short findings](https://github.com/starccato/starccato_lvk/wiki/Likelihood_and_noise#continuous-pca-vae) ·
 [Detailed run record](source/README.md) · [Checksums](SHA256.json).
 
 - **Status:** eight development likelihood checks pass; the complete evidence gate remains unresolved. The original campaign is unscored.

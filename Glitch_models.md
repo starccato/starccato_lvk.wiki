@@ -1,6 +1,6 @@
 # Glitch models
 
-[Home](Home.md) · [Lab notebook](lab_notebook.md)
+[Home](https://github.com/starccato/starccato_lvk/wiki/Home) · [Lab notebook](https://github.com/starccato/starccato_lvk/wiki/lab_notebook)
 
 Signal/blip views, WDG glitch extraction and compression, and comparisons with earlier released models.
 
@@ -71,7 +71,7 @@ Each section retains the original dated study and its figures, results, limitati
 - **Aim:** an efficient signal/glitch model comparison method that could become a useful SMEE alternative.
 - **Pipeline tested:** raw Gravity Spy strain → signed Gaussian-Wilson (WDG) denoising → physical glitch bank → PCA/VAE compression → likelihood on original strain.
 - **Completed:** 97 training/25 historical O3a validation blips, 72 VAE fits, exact PCA4/8/16/32 and stronger denoising controls, plus 2,690 evidence cases. These are development tests; a blind search comparison remains open.
-- **Verdict:** PCA is the stronger compressor for these teacher estimates. A [matched follow-up](Glitch_models.md#glitch-regression) finds PSD-line amplification and major differences from earlier continuous/network inference; this pilot does not establish regression of the earlier model.
+- **Verdict:** PCA is the stronger compressor for these teacher estimates. A [matched follow-up](https://github.com/starccato/starccato_lvk/wiki/Glitch_models#glitch-regression) finds PSD-line amplification and major differences from earlier continuous/network inference; this pilot does not establish regression of the earlier model.
 - **Saved bank:** two training-only signed physical WDG banks and direct coefficient generators for PCA/VAE; event alignment and physical amplitude provenance are retained. [Deployment details](images/wdg_glitch_bank_20261013/README.md#signed-wdg-deployment).
 
 <a id="wdg-glitch-bank-what-worked-and-what-did-not"></a>
@@ -108,10 +108,10 @@ Each section retains the original dated study and its figures, results, limitati
 
 ### Next toward a paper
 
-- **First:** restore the earlier band/line-handling/normalization controls and compare equivalent waveform priors. The [regression diagnosis](Glitch_models.md#glitch-regression) shows why the current bank is not a direct continuation of the earlier model.
+- **First:** restore the earlier band/line-handling/normalization controls and compare equivalent waveform priors. The [regression diagnosis](https://github.com/starccato/starccato_lvk/wiki/Glitch_models#glitch-regression) shows why the current bank is not a direct continuation of the earlier model.
 - **Coverage:** then broaden training glitch classes, test out-of-bank cases, and retain adequate support and extraction uncertainty.
 - **Then:** freeze PCA16/32 and VAE challengers, test coherent signal/local glitch/joint hypotheses with evolving noise, and measure held-out sensitivity at a common background rate.
-- **SMEE comparison:** choose a published baseline, add long 3D CCSN families/both polarizations and independent background livetime. This pilot establishes an implementation and its limitations, not superiority over SMEE. [Baseline/design notes](Likelihood_and_noise.md#gaussian-window-smee).
+- **SMEE comparison:** choose a published baseline, add long 3D CCSN families/both polarizations and independent background livetime. This pilot establishes an implementation and its limitations, not superiority over SMEE. [Baseline/design notes](https://github.com/starccato/starccato_lvk/wiki/Likelihood_and_noise#gaussian-window-smee).
 - **Progress/evidence:** [figures, scalar tables, source snapshots, checksums and reproduction](images/wdg_glitch_bank_20261013/README.md). Physical bank/model archives stay in the local study output.
 
 ---
@@ -122,7 +122,7 @@ Each section retains the original dated study and its figures, results, limitati
 
 13 October 2026 — three previously selected development/calibration pairs.
 
-- **Next direction:** [denoise Gravity Spy strain and build a signed WDG glitch bank](Glitch_models.md#wdg-glitch-bank); these views currently include detector background.
+- **Next direction:** [denoise Gravity Spy strain and build a signed WDG glitch bank](https://github.com/starccato/starccato_lvk/wiki/Glitch_models#wdg-glitch-bank); these views currently include detector background.
 
 - **Settings:** same Gaussian tiling as the training study: 0.5 s, 4096 Hz, nt64/nf32 (2,048 independent coefficients), ν=0.5/support 16. Cell spacing 7.8125 ms × 64 Hz.
 - **CCSN examples:** compact time-localized structure near bounce, with frequency structure extending into the following oscillations.
@@ -141,4 +141,4 @@ Each section retains the original dated study and its figures, results, limitati
 ![Reference-weighted Gaussian-window views](images/wgd_views_20261013/reference_weighted.png)
 
 - [Full processing and source identities](images/wgd_views_20261013/provenance.json), [replay/commands](images/wgd_views_20261013/README.md), [independent checks](images/wgd_views_20261013/independent_display_audit.json), [checksums](images/wgd_views_20261013/SHA256SUMS).
-- [Direct Gaussian training results](Models_and_training.md#direct-gaussian-training); [signal/glitch modelling](Likelihood_and_noise.md#bayesian-wdm).
+- [Direct Gaussian training results](https://github.com/starccato/starccato_lvk/wiki/Models_and_training#direct-gaussian-training); [signal/glitch modelling](https://github.com/starccato/starccato_lvk/wiki/Likelihood_and_noise#bayesian-wdm).

@@ -1,6 +1,6 @@
 # Likelihood and noise
 
-[Home](Home.md) · [Lab notebook](lab_notebook.md)
+[Home](https://github.com/starccato/starccato_lvk/wiki/Home) · [Lab notebook](https://github.com/starccato/starccato_lvk/wiki/lab_notebook)
 
 Continuous-prior inference, covariance controls, SMEE comparisons and evolving-noise design.
 
@@ -65,9 +65,9 @@ numerical gate has not passed.
 [Numerical gate](images/continuous_pca_vae_20261014/source/numerical_gate.json) ·
 [Snapshot checksums](images/continuous_pca_vae_20261014/SHA256.json).
 
-Related: [previous Gaussian-window inference](Likelihood_and_noise.md#gaussian-window-inference),
-[SMEE scope and rationale](Likelihood_and_noise.md#gaussian-window-smee),
-[lab notebook](lab_notebook.md).
+Related: [previous Gaussian-window inference](https://github.com/starccato/starccato_lvk/wiki/Likelihood_and_noise#gaussian-window-inference),
+[SMEE scope and rationale](https://github.com/starccato/starccato_lvk/wiki/Likelihood_and_noise#gaussian-window-smee),
+[lab notebook](https://github.com/starccato/starccato_lvk/wiki/lab_notebook).
 
 ---
 
@@ -135,9 +135,9 @@ Related: [previous Gaussian-window inference](Likelihood_and_noise.md#gaussian-w
 - Then compare sensitivity at matched background acceptance, posterior calibration and total search cost against stronger PCA. A paper claim needs that performance evidence.
 - [Scalar/source bundle checksums](images/wgd_inference_20261012/SHA256.json). Raw strain, waveform pools and posterior draws stay local; original partial determinant-warning attempt is preserved.
 
-Related: [Gaussian-window/SMEE rationale](Likelihood_and_noise.md#gaussian-window-smee), [Bayesian WDM checks](Likelihood_and_noise.md#bayesian-wdm), [VAE/PCA investigation](Models_and_training.md#vae-regularisation).
+Related: [Gaussian-window/SMEE rationale](https://github.com/starccato/starccato_lvk/wiki/Likelihood_and_noise#gaussian-window-smee), [Bayesian WDM checks](https://github.com/starccato/starccato_lvk/wiki/Likelihood_and_noise#bayesian-wdm), [VAE/PCA investigation](https://github.com/starccato/starccato_lvk/wiki/Models_and_training#vae-regularisation).
 
-- 13 October follow-up: [direct Gaussian-window training proposal](Models_and_training.md#direct-gaussian-training); locality/sparsity and compact coefficient generation are the hypotheses to test.
+- 13 October follow-up: [direct Gaussian-window training proposal](https://github.com/starccato/starccato_lvk/wiki/Models_and_training#direct-gaussian-training); locality/sparsity and compact coefficient generation are the hypotheses to test.
 
 ---
 
@@ -145,10 +145,10 @@ Related: [Gaussian-window/SMEE rationale](Likelihood_and_noise.md#gaussian-windo
 
 ## Time, WDM and Bayesian signal–glitch modelling
 
-10 October 2026. Follow-up to the [WDM-VAE experiment](Models_and_training.md#direct-wdm-vae).
+10 October 2026. Follow-up to the [WDM-VAE experiment](https://github.com/starccato/starccato_lvk/wiki/Models_and_training#direct-wdm-vae).
 
-- **12 October follow-up:** [Gaussian-window implementation and SMEE comparison](Likelihood_and_noise.md#gaussian-window-smee).
-- **13 October clarification:** [unwhitened WGD models with an evolving PSD](Likelihood_and_noise.md#evolving-noise) — separate waveform learning from local noise estimation.
+- **12 October follow-up:** [Gaussian-window implementation and SMEE comparison](https://github.com/starccato/starccato_lvk/wiki/Likelihood_and_noise#gaussian-window-smee).
+- **13 October clarification:** [unwhitened WGD models with an evolving PSD](https://github.com/starccato/starccato_lvk/wiki/Likelihood_and_noise#evolving-noise) — separate waveform learning from local noise estimation.
 - **Question:** can WDM make compressed waveform searches cheaper or more robust to changing detector noise?
 - **Distinguish:** waveform representation, training objective, detector likelihood and signal/glitch priors are separate choices.
 - **Current limit:** the time-trained and direct WDM-trained VAEs used different losses and architectures. Their results do not isolate the effect of changing domain.
@@ -179,7 +179,7 @@ Related: [Gaussian-window/SMEE rationale](Likelihood_and_noise.md#gaussian-windo
 - **Signal hypothesis:** one shared source waveform/latent or template identity, projected into all detectors with common sky, polarization and consistent arrival delays.
 - **Glitch hypothesis:** detector-local waveform coordinates, amplitudes and arrival times; permit different glitches in different detectors. A learned blip model covers one glitch family, not all detector transients.
 - **Current code:** coherent CCSN versus independent local blip/noise hypotheses, with a Fourier likelihood. The direct WDM-VAE screen trained CCSN signals only; no WDM glitch model or classifier was assessed.
-- **Signal plus glitch:** include the additive model as well. A genuine signal can overlap an instrumental transient; exclusive signal-versus-glitch models can reject it for the wrong reason. The existing [joint PCA pilot](lab_notebook.md#15-september-2026--coherent-signal-overlapping-a-real-glitch-pca-pilot) tests this issue.
+- **Signal plus glitch:** include the additive model as well. A genuine signal can overlap an instrumental transient; exclusive signal-versus-glitch models can reject it for the wrong reason. The existing [joint PCA pilot](https://github.com/starccato/starccato_lvk/wiki/lab_notebook#15-september-2026--coherent-signal-overlapping-a-real-glitch-pca-pilot) tests this issue.
 - [BayesWave](https://arxiv.org/html/1410.3835v3#S3) supplies precedent for coherent signal and detector-local glitch models. Its Morlet–Gabor waveform representation is commonly evaluated in Fourier space; adopting wavelets and adopting a WDM likelihood are distinct choices.
 
 <a id="bayesian-wdm-bayesian-likelihood-in-wdm"></a>
@@ -221,7 +221,7 @@ For a normalized independent WDM transform \(W\), define \(r_W=W(d-h-g)\) and \(
 
 ## Gaussian-window models and the SMEE comparison
 
-12 October 2026. Follow-up to [Bayesian WDM](Likelihood_and_noise.md#bayesian-wdm).
+12 October 2026. Follow-up to [Bayesian WDM](https://github.com/starccato/starccato_lvk/wiki/Likelihood_and_noise#bayesian-wdm).
 
 - **Recommendation:** develop the Gaussian-window likelihood as an experimental option for short transients; keep Fourier and Meyer references.
 - **Aim:** compressed VAE/PCA models that preserve calibrated signal/glitch evidence while reducing total search cost, or improve sensitivity with a validated noise model.
@@ -287,8 +287,8 @@ For a normalized independent WDM transform \(W\), define \(r_W=W(d-h-g)\) and \(
 - **Then:** retrain direct Gaussian-coefficient models only if support/covariance tests justify them. VAE value could come from a better normalized waveform prior or cheaper inference; reconstruction alone cannot establish either.
 - Keep summed reconstruction loss in common physical noise units; changing feature count or feature scaling must not silently change beta's relative strength.
 - The existing sealed final partition remains reserved. A broader SMEE comparison needs a separately documented catalogue/split before evaluation.
-- **First inference screen completed:** 12 cases and 188 existing-model targets; exact Gaussian/Fourier parity holds. Prior/noise adequacy and many integrals fail the performance gates. [Results and next controls](Likelihood_and_noise.md#gaussian-window-inference).
-- **Glitch-bank follow-up completed:** raw O3a WDG denoising and 72 compression fits, then exact finite-bank evidence on original data. Strong PCA is more faithful/compact than tested VAEs; an unseen analytic glitch often wins the signal hypothesis. Broader glitch coverage is required before a useful SMEE-alternative claim. [Pilot results](Glitch_models.md#wdg-glitch-bank).
+- **First inference screen completed:** 12 cases and 188 existing-model targets; exact Gaussian/Fourier parity holds. Prior/noise adequacy and many integrals fail the performance gates. [Results and next controls](https://github.com/starccato/starccato_lvk/wiki/Likelihood_and_noise#gaussian-window-inference).
+- **Glitch-bank follow-up completed:** raw O3a WDG denoising and 72 compression fits, then exact finite-bank evidence on original data. Strong PCA is more faithful/compact than tested VAEs; an unseen analytic glitch often wins the signal hypothesis. Broader glitch coverage is required before a useful SMEE-alternative claim. [Pilot results](https://github.com/starccato/starccato_lvk/wiki/Glitch_models#wdg-glitch-bank).
 - [Study plan](images/wgd_feasibility_20261012/PLAN.md), [bundle checksums](images/wgd_feasibility_20261012/SHA256.json). Local experiment: `starccato_lvk/studies/wgd_feasibility_20261012/`; results: `starccato_lvk/out_wgd_feasibility_20261012/`.
 
 ---
@@ -299,11 +299,11 @@ For a normalized independent WDM transform \(W\), define \(r_W=W(d-h-g)\) and \(
 
 13 October 2026 — evolving-noise design, with a completed local-stationary pilot.
 
-- **Project focus clarified:** first extract and bank glitch morphology through [WDG denoising of Gravity Spy strain](Glitch_models.md#wdg-glitch-bank). This page describes the residual background likelihood used with that bank.
+- **Project focus clarified:** first extract and bank glitch morphology through [WDG denoising of Gravity Spy strain](https://github.com/starccato/starccato_lvk/wiki/Glitch_models#wdg-glitch-bank). This page describes the residual background likelihood used with that bank.
 
 - **Aim:** learn the physical signal/glitch once; use the current detector noise spectrum when scoring it.
 - **Two branches:** clean waveform → signed, unwhitened WGD → PCA/VAE; surrounding detector data → local noise estimate \(S(t,f)\) → WGD noise covariance.
-- **Current controls:** [direct training](Models_and_training.md#direct-gaussian-training) outputs unwhitened waveforms. The [WDG glitch-bank pilot](Glitch_models.md#wdg-glitch-bank) now compares direct WDG/time/Meyer compression and original-data evidence over eight fixed PSDs. Native long-grid covariance mapped through the actual crop/taper is essential; Gaussian/Fourier parity passes. Noise evolving within a candidate and PSD uncertainty remain untested.
+- **Current controls:** [direct training](https://github.com/starccato/starccato_lvk/wiki/Models_and_training#direct-gaussian-training) outputs unwhitened waveforms. The [WDG glitch-bank pilot](https://github.com/starccato/starccato_lvk/wiki/Glitch_models#wdg-glitch-bank) now compares direct WDG/time/Meyer compression and original-data evidence over eight fixed PSDs. Native long-grid covariance mapped through the actual crop/taper is essential; Gaussian/Fourier parity passes. Noise evolving within a candidate and PSD uncertainty remain untested.
 
 <a id="evolving-noise-likelihood"></a>
 
@@ -318,7 +318,7 @@ For independent real coordinates, let \(r_i=d_i-h_i(\theta)-g_i(\phi)\). If coef
 - **Variance:** \(v_i=[W C_t[S] W^T]_{ii}\), with the actual transform normalization, taper and retained data support. It is window-weighted noise power, not automatically the PSD sampled at a pixel centre.
 - **Gaussian window:** shorter time localization spreads the frequency response. Validate correlations near steep spectra/lines and rapid noise changes. Use the full supported covariance as the reference; retain correlations when needed. [Cornish covariance conditions](https://arxiv.org/abs/2511.10632).
 - **Consistent construction:** Cornish's positive Gram-factor dynamic-spectrum model supplies \(S(t,f)\to C_t\); project it through our Gaussian transform. Its published WDM formulas need adapting to our window. [Dynamic-spectrum model](https://arxiv.org/abs/2607.13168).
-- **Support:** public DC/Nyquist storage repeats coordinates; our independent vector retains each unique edge once. Fourier band projection introduces constraints. Count independent supported coordinates. [Existing covariance checks](Likelihood_and_noise.md#bayesian-wdm-bayesian-likelihood-in-wdm).
+- **Support:** public DC/Nyquist storage repeats coordinates; our independent vector retains each unique edge once. Fourier band projection introduces constraints. Count independent supported coordinates. [Existing covariance checks](https://github.com/starccato/starccato_lvk/wiki/Likelihood_and_noise#bayesian-wdm-bayesian-likelihood-in-wdm).
 
 <a id="evolving-noise-psd-estimation-and-bayes-factors"></a>
 

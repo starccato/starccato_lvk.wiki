@@ -1,6 +1,6 @@
 # Banks and compression
 
-[Home](Home.md) · [Lab notebook](lab_notebook.md)
+[Home](https://github.com/starccato/starccato_lvk/wiki/Home) · [Lab notebook](https://github.com/starccato/starccato_lvk/wiki/lab_notebook)
 
 Finite-bank compression, storage, waveform fidelity and scoring checks.
 
@@ -102,7 +102,7 @@ Each section retains the original dated study and its figures, results, limitati
 - Use enough independent calibration/evaluation backgrounds to resolve the operating point; 8 evaluation episodes are only a feasibility check.
 - **Next experiment:** validate tapered full covariance **and PSD/noise-scale treatment** on stationary noise controls, then rerun this fixed bank control. After that, add a coherent-versus-detector-local glitch denominator.
 - Keep continuous VAE-prior evidence and posterior sanity as separate extensions. This finite-bank control does not validate a Gaussian latent prior.
-- **Representation follow-up:** [WDM template-bank preflight](Banks_and_compression.md#wdm-template-bank); JAX parity checks pass, while sparse WDM does not beat weighted PCA32 in the first single-PSD storage/fidelity comparison. Search cost remains unmeasured.
+- **Representation follow-up:** [WDM template-bank preflight](https://github.com/starccato/starccato_lvk/wiki/Banks_and_compression#wdm-template-bank); JAX parity checks pass, while sparse WDM does not beat weighted PCA32 in the first single-PSD storage/fidelity comparison. Search cost remains unmeasured.
 
 <a id="compressed-search-bank-reproduce-and-inspect"></a>
 
@@ -113,7 +113,7 @@ Each section retains the original dated study and its figures, results, limitati
 - [Evidence index](https://raw.githubusercontent.com/wiki/starccato/starccato_lvk/images/compressed_bank_20261010/evidence_index.md), [Protocol](https://raw.githubusercontent.com/wiki/starccato/starccato_lvk/images/compressed_bank_20261010/PROTOCOL.md), [verification](https://raw.githubusercontent.com/wiki/starccato/starccato_lvk/images/compressed_bank_20261010/study_verification.json), [independent audit](https://raw.githubusercontent.com/wiki/starccato/starccato_lvk/images/compressed_bank_20261010/independent_audit.json), [fidelity CSV](https://raw.githubusercontent.com/wiki/starccato/starccato_lvk/images/compressed_bank_20261010/fidelity_summary.csv), [storage CSV](https://raw.githubusercontent.com/wiki/starccato/starccato_lvk/images/compressed_bank_20261010/storage_summary.csv).
 - Run from `starccato_lvk`: `uv run --no-sync python studies/compressed_bank_20261010/run.py`, then `uv run --no-sync python studies/compressed_bank_20261010/summarize.py`.
 - Production models/inference and the manuscript are unchanged; no cluster execution.
-- Related: [regularisation and posterior investigation](Models_and_training.md#vae-regularisation), [lab notebook](lab_notebook.md).
+- Related: [regularisation and posterior investigation](https://github.com/starccato/starccato_lvk/wiki/Models_and_training#vae-regularisation), [lab notebook](https://github.com/starccato/starccato_lvk/wiki/lab_notebook).
 
 ---
 
@@ -124,7 +124,7 @@ Each section retains the original dated study and its figures, results, limitati
 - **Status:** existing `wdm_transform` 0.5.0 JAX implementation reused; numerical parity and first sparsity comparison completed.
 - **Question:** does a sparse signed-coefficient bank save storage or scoring cost, and can learned compression improve it?
 - **Scope:** source-only development preflight. No real-noise search scores, throughput measurement or new WDM-VAE training.
-- **Follow-up:** [direct WDM-VAE training](Models_and_training.md#direct-wdm-vae) is a separate experiment; this page retains the completed preflight.
+- **Follow-up:** [direct WDM-VAE training](https://github.com/starccato/starccato_lvk/wiki/Models_and_training#direct-wdm-vae) is a separate experiment; this page retains the completed preflight.
 
 <a id="wdm-template-bank-jax-checks-passed"></a>
 
@@ -177,4 +177,4 @@ Each section retains the original dated study and its figures, results, limitati
 - Local code: `starccato_lvk/studies/wdm_bank_20261010/`; results: `starccato_lvk/out_wdm_bank_20261010/`.
 - [Protocol](https://raw.githubusercontent.com/wiki/starccato/starccato_lvk/images/wdm_bank_20261010/PROTOCOL.md), [white-noise checks](https://raw.githubusercontent.com/wiki/starccato/starccato_lvk/images/wdm_bank_20261010/parity_probe.json), [summary](https://raw.githubusercontent.com/wiki/starccato/starccato_lvk/images/wdm_bank_20261010/summary.json). Wiki assets exclude waveform/coefficient arrays.
 - Sources: [differentiable WDM implementation](https://arxiv.org/abs/2606.20269), [noise covariance](https://arxiv.org/abs/2511.10632), [sparse LISA templates](https://arxiv.org/abs/2609.28316); LISA gains are not a measured CCSN speedup.
-- Related: [compressed-bank pilot](Banks_and_compression.md#compressed-search-bank), [lab notebook](lab_notebook.md).
+- Related: [compressed-bank pilot](https://github.com/starccato/starccato_lvk/wiki/Banks_and_compression#compressed-search-bank), [lab notebook](https://github.com/starccato/starccato_lvk/wiki/lab_notebook).

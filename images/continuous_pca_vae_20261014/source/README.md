@@ -1,6 +1,6 @@
 # Continuous PCA VAE execution record
 
-14 October 2026. [Short wiki findings](../../../Likelihood_and_noise.md#continuous-pca-vae).
+14 October 2026. [Short wiki findings](https://github.com/starccato/starccato_lvk/wiki/Likelihood_and_noise#continuous-pca-vae).
 Local run: `starccato_lvk/out_continuous_pca_vae_20261014_v5/`.
 
 ## Protocol and data

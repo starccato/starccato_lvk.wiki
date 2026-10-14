@@ -1,6 +1,6 @@
 # WDG glitch-bank pilot: evidence bundle
 
-13 October 2026. [Short results page](../../Glitch_models.md#wdg-glitch-bank) · [Detailed methods, scope and reproduction](source/README.md) · [Snapshot checksums](SHA256.json).
+13 October 2026. [Short results page](https://github.com/starccato/starccato_lvk/wiki/Glitch_models#wdg-glitch-bank) · [Detailed methods, scope and reproduction](source/README.md) · [Snapshot checksums](SHA256.json).
 
 - 97 training/25 historical development-validation O3a blips; eight separate calibration-noise contexts. Data/PSD/episode overlap checks pass. No final/evaluation waveform or strain pool was used.
 - **Main result:** exact PCA16/32 beats the tested dense VAE compression. The original empirical glitch bank often misclassifies an unseen analytic pulse as signal. That coverage problem blocks a search-performance claim.

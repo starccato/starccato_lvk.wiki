@@ -1,6 +1,6 @@
 # Models and training
 
-[Home](Home.md) · [Lab notebook](lab_notebook.md)
+[Home](https://github.com/starccato/starccato_lvk/wiki/Home) · [Lab notebook](https://github.com/starccato/starccato_lvk/wiki/lab_notebook)
 
 VAE objectives, posterior sanity and matched time/Meyer/Gaussian training controls.
 
@@ -57,7 +57,7 @@ Each section retains the original dated study and its figures, results, limitati
 - **β=0 is not a general improvement.** It helps chirps but barely changes this Richers slice, while train KL rises to roughly **42–64 nats**. PCA16 reaches **0.0608** MSE on the same slice.
 - **Prior generation is still a problem:** for the d=4 chirp, both capacity and β=0 produce over **99%** of Gaussian-prior draws farther than mismatch 0.01 from the exact family. Shape proximity alone also does not check population coverage or density.
 - **Limits:** one split per family; only seven Richers test waveforms; two seeds are not population uncertainty. These are reconstruction/prior-shape checks, not event posterior, multimode or evidence tests.
-- **Later WDM control:** with summed, globally scaled feature error, beta1 improves aggregate median/tail fidelity over beta0 in all six pairs. VAE8 beats PCA8; PCA16/32 remain stronger. This changes the loss scale, architecture and representation, so it does not isolate a WDM benefit. [Direct WDM-VAE results](Models_and_training.md#direct-wdm-vae).
+- **Later WDM control:** with summed, globally scaled feature error, beta1 improves aggregate median/tail fidelity over beta0 in all six pairs. VAE8 beats PCA8; PCA16/32 remain stronger. This changes the loss scale, architecture and representation, so it does not isolate a WDM benefit. [Direct WDM-VAE results](https://github.com/starccato/starccato_lvk/wiki/Models_and_training#direct-wdm-vae).
 
 ![Paired reconstruction and KL checks](images/regularisation_20261010/results.png)
 
@@ -114,7 +114,7 @@ Each section retains the original dated study and its figures, results, limitati
 
 ### Evidence and reproduction
 
-- [Earlier studies and figures](lab_notebook.md): nonlinear compression, joint-catalogue evidence, time-marginal proposals and the learned-posterior pilot.
+- [Earlier studies and figures](https://github.com/starccato/starccato_lvk/wiki/lab_notebook): nonlinear compression, joint-catalogue evidence, time-marginal proposals and the learned-posterior pilot.
 - [Source/result index and independent checks](https://raw.githubusercontent.com/wiki/starccato/starccato_lvk/images/regularisation_20261010/evidence_index.md): local paths, checksums, methods and reproduction. These development studies should not be mistaken for a released evaluation campaign.
 - The new objective screen changes experimental files only. Existing model weights, production inference and the manuscript are unchanged.
 
@@ -160,7 +160,7 @@ Each section retains the original dated study and its figures, results, limitati
 - **Mask floor:** numerical zero; the result is not limited by dropped active coefficients.
 - Payload includes decoder, stored latents, feature mean/scale/mask and a 4,100 B reference gain for the WDM model. PCA uses a compact source basis; its downstream analysis gain is common metadata. Encoder bytes and archive overhead are recorded separately.
 - Small mean errors do not remove the remaining VAE tails. Reconstruction/latent statistics do not validate a Gaussian latent prior, posteriors or search performance.
-- Detector inference needs the retained covariance: these 576 band-limited WDM features have only 502 independent noise dimensions. [Bayesian WDM follow-up](Likelihood_and_noise.md#bayesian-wdm).
+- Detector inference needs the retained covariance: these 576 band-limited WDM features have only 502 independent noise dimensions. [Bayesian WDM follow-up](https://github.com/starccato/starccato_lvk/wiki/Likelihood_and_noise#bayesian-wdm).
 - **Independent audit:** all 90 hashes, 12 checkpoint selections and six paired initializations/random streams pass. Independent NumPy replay of all 31,592 case metrics differs by less than 1.1 × 10⁻⁶. [Audit](images/wdm_vae_20261010/independent_audit.json).
 
 <a id="direct-wdm-vae-inspect-and-next-step"></a>
@@ -171,8 +171,8 @@ Each section retains the original dated study and its figures, results, limitati
 - **Training check:** beta1 VAE8 checkpoints occur at updates 7,700/7,800/7,700 out of 8,000. The [learning curves](images/wdm_vae_20261010/training_diagnostics.png) do not establish convergence.
 - [All model/role results](images/wdm_vae_20261010/fidelity_summary.csv), [latent/checkpoint diagnostics](images/wdm_vae_20261010/model_diagnostics.csv), [protocol](images/wdm_vae_20261010/PROTOCOL.md), [reproduction and provenance](images/wdm_vae_20261010/run_README.md), [checksums](images/wdm_vae_20261010/SHA256.json).
 - Local protocol/code: `starccato_lvk/studies/wdm_vae_20261010/`; results: `starccato_lvk/out_wdm_vae_20261010/`.
-- Related: [WDM preflight](Banks_and_compression.md#wdm-template-bank), [regularisation investigation](Models_and_training.md#vae-regularisation).
-- Follow-up: [time/WDM comparison and Bayesian signal–glitch modelling](Likelihood_and_noise.md#bayesian-wdm).
+- Related: [WDM preflight](https://github.com/starccato/starccato_lvk/wiki/Banks_and_compression#wdm-template-bank), [regularisation investigation](https://github.com/starccato/starccato_lvk/wiki/Models_and_training#vae-regularisation).
+- Follow-up: [time/WDM comparison and Bayesian signal–glitch modelling](https://github.com/starccato/starccato_lvk/wiki/Likelihood_and_noise#bayesian-wdm).
 
 ---
 
@@ -182,8 +182,8 @@ Each section retains the original dated study and its figures, results, limitati
 
 13 October 2026 — completed and independently audited; local wiki update.
 
-- [What the signals and blips look like in WGD](Glitch_models.md#signal-glitch-views): full coefficients and reference-weighted views.
-- [Changing detector noise](Likelihood_and_noise.md#evolving-noise): keep the unwhitened models; update the likelihood's noise covariance without retraining.
+- [What the signals and blips look like in WGD](https://github.com/starccato/starccato_lvk/wiki/Glitch_models#signal-glitch-views): full coefficients and reference-weighted views.
+- [Changing detector noise](https://github.com/starccato/starccato_lvk/wiki/Likelihood_and_noise#evolving-noise): keep the unwhitened models; update the likelihood's noise covariance without retraining.
 
 - **Completed:** 60 time/Meyer/Gaussian/local/compact VAEs; dimensions 4/8, beta=0/1, three seeds. Exact training-only PCA4/8/16/32 under hybrid, physical-energy and pure-band losses.
 - **Data:** 1,065 training, 177 checkpoint-validation and 194 development CCSN waveforms. All fits froze before assessment; final waveforms/strain remain sealed. Development sources have historical exposure.
@@ -216,4 +216,4 @@ Each section retains the original dated study and its figures, results, limitati
 
 - **Inverse control:** Gaussian synthesis removes 3.32 MB projection storage but is 2.4–3.7× slower (separate 4,096-draw test). Retained as a memory/speed tradeoff.
 - **Audit passed:** checkpoints, PCA optima, metrics, bytes and scores replay; maximum deployment score change 1.15×10⁻⁵ nat. [Audit](images/wgd_training_20261013/audit.json), [source/commands](images/wgd_training_20261013/source/README.md), [checksums](images/wgd_training_20261013/SHA256SUMS).
-- **Paper:** audited development compression benchmark; stronger PCA stays the reference. Search gains need valid priors/noise and matched-background signal/glitch tests. [Inference gates](Likelihood_and_noise.md#gaussian-window-inference).
+- **Paper:** audited development compression benchmark; stronger PCA stays the reference. Search gains need valid priors/noise and matched-background signal/glitch tests. [Inference gates](https://github.com/starccato/starccato_lvk/wiki/Likelihood_and_noise#gaussian-window-inference).
