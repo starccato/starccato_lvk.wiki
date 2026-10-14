@@ -1,0 +1,32 @@
+.........................................................                [100%]
+=============================== warnings summary ===============================
+.venv/lib/python3.12/site-packages/gwpy/plot/gps.py:567
+  /Users/avi/Documents/projects/starccato_jax/starccato_lvk/.venv/lib/python3.12/site-packages/gwpy/plot/gps.py:567: PendingDeprecationWarning: The scale 'GPSScale' uses an 'axis' parameter in the constructors. This parameter is pending-deprecated since matplotlib 3.11. It will be fully deprecated in 3.13 and removed in 3.15. Starting with 3.11, 'register_scale()' accepts scales without the *axis* parameter.
+    register_scale(scale_class)
+
+.venv/lib/python3.12/site-packages/gwpy/plot/gps.py:567
+.venv/lib/python3.12/site-packages/gwpy/plot/gps.py:567
+.venv/lib/python3.12/site-packages/gwpy/plot/gps.py:567
+.venv/lib/python3.12/site-packages/gwpy/plot/gps.py:567
+.venv/lib/python3.12/site-packages/gwpy/plot/gps.py:567
+.venv/lib/python3.12/site-packages/gwpy/plot/gps.py:567
+.venv/lib/python3.12/site-packages/gwpy/plot/gps.py:567
+.venv/lib/python3.12/site-packages/gwpy/plot/gps.py:567
+.venv/lib/python3.12/site-packages/gwpy/plot/gps.py:567
+  /Users/avi/Documents/projects/starccato_jax/starccato_lvk/.venv/lib/python3.12/site-packages/gwpy/plot/gps.py:567: PendingDeprecationWarning: The scale '_gps_scale_factory.<locals>.FixedGPSScale' uses an 'axis' parameter in the constructors. This parameter is pending-deprecated since matplotlib 3.11. It will be fully deprecated in 3.13 and removed in 3.15. Starting with 3.11, 'register_scale()' accepts scales without the *axis* parameter.
+    register_scale(scale_class)
+
+.venv/lib/python3.12/site-packages/gwpy/plot/log.py:194
+  /Users/avi/Documents/projects/starccato_jax/starccato_lvk/.venv/lib/python3.12/site-packages/gwpy/plot/log.py:194: PendingDeprecationWarning: The scale 'LogScale' uses an 'axis' parameter in the constructors. This parameter is pending-deprecated since matplotlib 3.11. It will be fully deprecated in 3.13 and removed in 3.15. Starting with 3.11, 'register_scale()' accepts scales without the *axis* parameter.
+    register_scale(LogScale)
+
+.venv/lib/python3.12/site-packages/tensorflow_probability/python/internal/backend/jax/ops.py:684
+  /Users/avi/Documents/projects/starccato_jax/starccato_lvk/.venv/lib/python3.12/site-packages/tensorflow_probability/python/internal/backend/jax/ops.py:684: DeprecationWarning: jax.core.pytype_aval_mappings is deprecated.
+    jax.core.pytype_aval_mappings[onp.ndarray])
+
+.venv/lib/python3.12/site-packages/jaxns/nested_samplers/sharded/sharded_static.py:12
+  /Users/avi/Documents/projects/starccato_jax/starccato_lvk/.venv/lib/python3.12/site-packages/jaxns/nested_samplers/sharded/sharded_static.py:12: DeprecationWarning: jax.experimental.shard_map is deprecated in v0.8.0. Used jax.shard_map instead.
+    from jax.experimental.shard_map import shard_map
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+57 passed, 13 warnings in 8.19s

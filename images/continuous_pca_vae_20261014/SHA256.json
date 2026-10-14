@@ -1,0 +1,261 @@
+{
+  "excluded": "Strain, catalogue/model/projection/posterior arrays and checkpoints remain local",
+  "files": {
+    "README.md": {
+      "bytes": 961,
+      "sha256": "0656fbacb2e4a97092c518be1f3ee81df9433c3caf561c17616d55499c4c5152",
+      "navigation_history": [
+        {
+          "date": "2026-10-14",
+          "sha256": "f61fbc7bdadc2ddd9c47a4352dbf8d21f230f73c5940e75ae2544eb0661d6829",
+          "bytes": 946,
+          "change": "Wiki topic consolidation; page references updated, study content retained"
+        }
+      ]
+    },
+    "development_controls.pdf": {
+      "bytes": 24880,
+      "sha256": "c3aafa7c5ce8fca083858ad21153190cd50900b0dda787624621c5982feee12d"
+    },
+    "development_controls.png": {
+      "bytes": 109546,
+      "sha256": "34571abc256aa38d95fb244500c61f0d0b76d0ca6fd5fdde4d7c81ba6154532f"
+    },
+    "source/PROTOCOL.md": {
+      "bytes": 5114,
+      "sha256": "afea53eb855564b9eb12b3efc4df48d62561438781daefc3483ac5416e767dee"
+    },
+    "source/README.md": {
+      "bytes": 7215,
+      "sha256": "48606a30cfa8415dea3539d751e2744e4d5c9c369d37545fd866baba2b548d63",
+      "navigation_history": [
+        {
+          "date": "2026-10-14",
+          "sha256": "33793787f7417bee48db7d7e43c0138be1dcc2a91d736d4dc08d19c0e49af4e8",
+          "bytes": 7200,
+          "change": "Wiki topic consolidation; page references updated, study content retained"
+        }
+      ]
+    },
+    "source/audit.json": {
+      "bytes": 2175,
+      "sha256": "df97aba6a686d0a0a88af5c8977e41f1d0ab489b260549bbbcee53c44d76e329"
+    },
+    "source/audit_reuse.csv": {
+      "bytes": 1461,
+      "sha256": "46003de505a8c3a5c06ac0732d47a19054404913f68947768c1cfee831626aaf"
+    },
+    "source/checkpoint_precision.csv": {
+      "bytes": 678,
+      "sha256": "b9f81450b20fa294b44f9d109be3b644ef32a54606ff22e15b2b54656753e654"
+    },
+    "source/code/starccato_jax/src/starccato_jax/data/training_data.py": {
+      "bytes": 5599,
+      "sha256": "b1108d151e5704ec670012a0cfaf52ca5f6bd4cf2a816624df36c581a3e65a0d"
+    },
+    "source/code/starccato_jax/src/starccato_jax/vae/core/loss.py": {
+      "bytes": 2799,
+      "sha256": "866f619800a19e1278be83549406871ce9181991bf02e26b372a22e51c5a5f35"
+    },
+    "source/code/starccato_jax/src/starccato_jax/vae/core/model.py": {
+      "bytes": 8420,
+      "sha256": "07fafcdf84a563f1955047ce2bce0802f531139cff7d1efd4e8177a35135f7c9"
+    },
+    "source/code/starccato_lvk/src/starccato_lvk/analysis/multidet_data_prep.py": {
+      "bytes": 18455,
+      "sha256": "d9f8cbe8c386c74abb1939f712f54e6abec139793f1a341413857cbb00aaaedd"
+    },
+    "source/code/starccato_lvk/src/starccato_lvk/analysis/noise_evidence.py": {
+      "bytes": 4887,
+      "sha256": "99a84523f4b48776b4772ac540e276b73cd232cc97b39a8494e33d5d211bd402"
+    },
+    "source/code/starccato_lvk/studies/covariance_slice_sampler.py": {
+      "bytes": 3973,
+      "sha256": "6e83c41ec4ebcd3f5f99372d8f632538258316bc504569d4b2d9be2cb9284b47"
+    },
+    "source/code/starccato_lvk/studies/faithful_pca_vae.py": {
+      "bytes": 6404,
+      "sha256": "4d48cfe97e3582e3e16dc75bdd6e75b7570a5bbc0724a7a945851d643132ff0f"
+    },
+    "source/code/starccato_lvk/studies/faithful_pilot/__init__.py": {
+      "bytes": 84,
+      "sha256": "f6607f063d9d244a52067a589794188e5da2a8d98d245b27a2ef48bfdb846366"
+    },
+    "source/code/starccato_lvk/studies/faithful_pilot/candidate_gate.py": {
+      "bytes": 3218,
+      "sha256": "d330de210acccc70556a103d4d1fa5c84ff4b2f067f6472e38c7a9d0e40e89d2"
+    },
+    "source/code/starccato_lvk/studies/faithful_pilot/candidate_reference.py": {
+      "bytes": 14721,
+      "sha256": "a4b31d4777e508ba6e9dd2a0afb37edb6698104120b2f498ab2e2a419a2876d9"
+    },
+    "source/code/starccato_lvk/studies/faithful_pilot/candidate_statistics.py": {
+      "bytes": 10164,
+      "sha256": "2b7d1226c891f9364530903b7c8bcab372b5d0bd341a463cdcf9c6769e52bc51"
+    },
+    "source/code/starccato_lvk/studies/faithful_pilot/common.py": {
+      "bytes": 4442,
+      "sha256": "1ccf835cc1cdcfb85fee91b3bc7d4329f423ae10a077fc9e3c8b1020367bb4ae"
+    },
+    "source/code/starccato_lvk/studies/faithful_pilot/compare_evidence.py": {
+      "bytes": 5466,
+      "sha256": "7b59d598b15b4b60eb0683771533baf1bd1b59c6f0116f671ee9e9a0696d4b69"
+    },
+    "source/code/starccato_lvk/studies/faithful_pilot/continuous.py": {
+      "bytes": 52724,
+      "sha256": "2be5ae4687a8655b5978d87d4e8612333a8f360066726846c9e61d055a311f1d"
+    },
+    "source/code/starccato_lvk/studies/faithful_pilot/covariance_independent_sampler.py": {
+      "bytes": 3933,
+      "sha256": "c4018ab27e8fffec5485be106f4322db2c9a893fa11c1b45d12b898df6a0a751"
+    },
+    "source/code/starccato_lvk/studies/faithful_pilot/covariance_pca_reference.py": {
+      "bytes": 8991,
+      "sha256": "dcc23ab49ab4886e3d3b202df6ed69eb8f1a98e70ba7fd89158c4ffa6cb2870b"
+    },
+    "source/code/starccato_lvk/studies/faithful_pilot/covariance_sampler_refine.py": {
+      "bytes": 2039,
+      "sha256": "08326d86bfc3c94f26b8467703f2fe7fe2c0b26b9ea03f2b126ab8c3a02d2c4c"
+    },
+    "source/code/starccato_lvk/studies/faithful_pilot/data.py": {
+      "bytes": 12727,
+      "sha256": "f12abbdbace823b1cf2535630cea67c2276a2e7be1aac6c5a27aa03418cb48e5"
+    },
+    "source/code/starccato_lvk/studies/faithful_pilot/full_window_reference.py": {
+      "bytes": 5682,
+      "sha256": "94361f8fa002d874f59f531b2b15ea5f848f500e7812f8dcedfc91994e228a8c"
+    },
+    "source/code/starccato_lvk/studies/faithful_pilot/gaussian_evidence_audit.py": {
+      "bytes": 4478,
+      "sha256": "8df434984618356999d58983cb849b0ecd6b4097f6ed1d9b661035f038ba478e"
+    },
+    "source/code/starccato_lvk/studies/faithful_pilot/inference.py": {
+      "bytes": 5387,
+      "sha256": "c38a83b778a1f5d4258401d549343e2a2a8cba716851c153bd915edfd721d28c"
+    },
+    "source/code/starccato_lvk/studies/faithful_pilot/likelihood.py": {
+      "bytes": 8744,
+      "sha256": "99ab663a592bbd0d6ee8247f468903a55d486bfc3d14034032f4b6df6ad3f640"
+    },
+    "source/code/starccato_lvk/studies/faithful_pilot/models.py": {
+      "bytes": 6900,
+      "sha256": "1966abc0aa3f59b8776fec90a80f5c3bcb9c8f4e48e5064cd9d4f75e3bea3037"
+    },
+    "source/code/starccato_lvk/studies/faithful_pilot/preflight.py": {
+      "bytes": 7907,
+      "sha256": "62c6a61d7a1c92afafa8857f919aa6596ec304e5f896bee5de1de38b5510366b"
+    },
+    "source/code/starccato_lvk/studies/faithful_pilot/reliability_diagnostics.py": {
+      "bytes": 3903,
+      "sha256": "0d38b529b176bace283556e19d2545e9cd6f23ea6e9e4a35fb6763c1205c1f85"
+    },
+    "source/code/starccato_lvk/studies/faithful_pilot/sampler_reference.py": {
+      "bytes": 2240,
+      "sha256": "4c93963fd86de01f563d0b76ef93580a3a194afa34aedb18a9cd09b05eb06ce8"
+    },
+    "source/code/starccato_lvk/studies/faithful_pilot/sampling.py": {
+      "bytes": 8140,
+      "sha256": "02b099a105f903de317120c39bdc454210cb271a101d7902a50d18fe40feae7e"
+    },
+    "source/code/starccato_lvk/studies/faithful_pilot/train.py": {
+      "bytes": 9391,
+      "sha256": "3c8ba55f870b835f9b86fd13bccf1b50778c9044b9226d4ffbdb31c7de31d51e"
+    },
+    "source/code/starccato_lvk/studies/faithful_pilot/window_covariance_reference.py": {
+      "bytes": 3681,
+      "sha256": "2bf8a50bd89f1213654638c93acdc7f33fb5127b9abb47fea80dd5ca1cb4884d"
+    },
+    "source/code/starccato_lvk/studies/faithful_pilot/window_metric.py": {
+      "bytes": 9352,
+      "sha256": "1b8cf92a99bac8ef620ab548591ac3b4fd67b2bc0333dc3f2673b7ebe48245a1"
+    },
+    "source/code/starccato_lvk/studies/plot_continuous_controls.py": {
+      "bytes": 3400,
+      "sha256": "470addbb96e791700bd536bfa5641a4eedb860bb017c585d43961e6b8a1b1100"
+    },
+    "source/code/starccato_lvk/studies/run_continuous_candidate.sh": {
+      "bytes": 312,
+      "sha256": "6bdefcbb5672b338accf7249878ac361474114de56db55518ed99ec52d1f4bfd"
+    },
+    "source/code/starccato_lvk/tests/test_continuous_candidate.py": {
+      "bytes": 12693,
+      "sha256": "c12587d83e84b40ed260a4d907762db0bea589b6ddb5a6f018a7bab3fdbae910"
+    },
+    "source/covariance_controls.csv": {
+      "bytes": 3670,
+      "sha256": "1fbc813bc90a6867510a951a86ef2f1da87ccf9f5972da90454cf6390f4864de"
+    },
+    "source/deliverables_status.json": {
+      "bytes": 437,
+      "sha256": "bd01ae79c6cd07d305834d21c634a33358cc60c15b0ed416f81459121f11c95b"
+    },
+    "source/execution_amendments.json": {
+      "bytes": 292,
+      "sha256": "d270fbc71f185625b32e174c5700d400bb4da2aa6c29f51ed3ddd0cca923de13"
+    },
+    "source/failure_table.csv": {
+      "bytes": 1309,
+      "sha256": "cf9a34335e45de3cd49298bb07363b75344625723bb60a56c5b3da80d2bdd8b2"
+    },
+    "source/figure_source_manifest.json": {
+      "bytes": 457,
+      "sha256": "51c07023514bb270c1038d4e37ec6f045272b750f629fcc9c82f2793d1c8ebd8"
+    },
+    "source/injection_integrity.csv": {
+      "bytes": 728,
+      "sha256": "647d302a6182541df1a5af184d6970e49c12f911b933889a30abf8caefa407eb"
+    },
+    "source/likelihood_checks.csv": {
+      "bytes": 4152,
+      "sha256": "f64073bbf0749410a7043b3eda970f995d509fe5a4c29407d89907049ceafc89"
+    },
+    "source/model_selection.csv": {
+      "bytes": 10751,
+      "sha256": "31a24459b0d316d081ff5e143a2e68a00397c9ac21e0210a35e4000d6a677a58"
+    },
+    "source/numerical_gate.json": {
+      "bytes": 17140,
+      "sha256": "5bb3765d1a4f76b0621009218cb83b94e83a17dcd84e49815c7f709036ec0a21"
+    },
+    "source/preflight.json": {
+      "bytes": 451,
+      "sha256": "5ccd6ec10b51bc8c4f8bfa6671fee05542e346c959583c2029b4400df7bc3618"
+    },
+    "source/prior_predictive.json": {
+      "bytes": 216,
+      "sha256": "be82f89ea88ec194861f2d74b709b15f0bc63d46c1101a0a9037d3832dcf61d1"
+    },
+    "source/prior_predictive_draws.csv": {
+      "bytes": 105360,
+      "sha256": "336d1c36624ccdf2a572f3ecb93b6682007f0ca3785bd4836294f6a92fc441b1"
+    },
+    "source/provenance.json": {
+      "bytes": 16902,
+      "sha256": "975d2bd4e37c446504a5b038bf14e06b59432cfbc03ff614ffc89faf00d66b06"
+    },
+    "source/raw_evidence_attempts.csv": {
+      "bytes": 11417,
+      "sha256": "47052a6f5fc910e025637922fe04ab85dc04e34c43331a56c0d18bbd19f9dc5c"
+    },
+    "source/representation_curves.csv": {
+      "bytes": 7905,
+      "sha256": "e85f7baffd48662c7884cb18df54e9f59af67e6f6e3bb90a71bd7f6e99eb97a6"
+    },
+    "source/resolved_config.json": {
+      "bytes": 14114,
+      "sha256": "1cc75b72eb59a7013d830ead40f87309c1894387493bef40c91d514f32e653a6"
+    },
+    "source/runtime_table.csv": {
+      "bytes": 794,
+      "sha256": "f5cd7b5f9c31aa0ebe3cfcff43788ebc134966e3167a6f966e8421cb6d556261"
+    },
+    "source/tests.log": {
+      "bytes": 3002,
+      "sha256": "ddfa69cad63d1c5caabbf82270925b686e3fa6db88fc55fa52a6023dd015a0e1"
+    },
+    "source/verification.json": {
+      "bytes": 350,
+      "sha256": "19cbaa4f5e2a7483970d63c4fccb99a0e276b0f97fc9217c6a02204a11eed8b3"
+    }
+  }
+}

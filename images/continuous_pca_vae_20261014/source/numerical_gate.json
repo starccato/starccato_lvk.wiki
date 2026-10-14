@@ -1,0 +1,465 @@
+{
+  "attempted_targets": 4,
+  "attempts": 20,
+  "complete_attempts": 4,
+  "evaluation_scores_opened": false,
+  "gate": {
+    "passed": false,
+    "terms": {
+      "06a718648832299e27af71f76ef5792098646d2de98dc4d2f151f6b3cb98e234": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "0cce7bcc94ddb0960c870253a89676ef108bdb3e43f9b46b342b2e369c2860bb": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "0d7ff215efeed10ac2f449d465bdd051efbce8bee9da576dd5b10e876a3d9477": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "10ff294606e9f5166bafbb4fade064a795ae770c98ec15cf6c22d6865ae70316": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "1169a43e83d4c1e6bd6a44a15240618d4ca8189a69c7300fd7f75bf0c8961d2e": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "128b4fc06602be0e99304be6dcaaa45b273b96f797e77f867c5d508086bd43e8": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "15b7245e1a0879d6b7ebc90924b1c242d7e4234d2a20a116e8be6b261f8e8931": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "1ca299f2628cfff25a90d08521006ee01f13967c5a76ed92c237054ac7b3d0fb": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "241e63f3513438d8122a0e8104451315ba8cabeff1d7b8b4aed7788da040c84c": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "290be138d6b4aa68857f830e60fac444843b74edaefd5dcaef8e9de1588781cc": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "2e5e2930bcaf7d89b2ba24b96186df3dba49e54c77f05861a6eeebc2f2316476": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "350ae2b947ff1b93835e4afc2c2fdbc62fb57899aecfe0a9a8dd7e613abacb96": {
+        "attempts": 1,
+        "passed": false,
+        "reasons": [
+          "Incomplete integration or unchecked mode coverage",
+          "Independent estimator seeds missing",
+          "Likelihood not validated",
+          "Missing repeat or independent integration reference",
+          "Missing retained posterior identity",
+          "No genuinely different integration check",
+          "Nonfinite evidence/error",
+          "direct_error fails frozen tolerance",
+          "refinement_error fails frozen tolerance"
+        ]
+      },
+      "3e0dd146167c49616f7d93b3facc77af9389dcfcfbe5974d0fbfcbee068d9ef3": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "417d0313a8a63d4c1a8df87adfbc2299bd4e79723b3ee60c6ab2405d9ac8e606": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "4276787c8f2ec1b956f001a5d8ab89397f726581dac9b91f636053c85ef5ff0c": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "45ad251dd875f84018b7eb5f34e33f5cb23d86c2fd1667a177efdea753cbfea6": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "4c386dd30b0c3c6cde3e6da125ab491d09706c89e60533f552824fba1346dfbf": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "4c5980f6ccb337a32c3eb7482dfbf74008dfbe051c6e76449d2ba988ffaa50d3": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "4dc01ca5216d728d2125fc278ca5d8f2cfc923b2d9e1fa6c71f1189c6f387caf": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "52f543e5fd90ecf1830af5c7a11b8b39eaddcee1f5e163874598f316c8e3387e": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "5466bad86d96d609ed29573e9b3b976d4c7484fd1e059d33f60f011ce6857b9b": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "5724fa2b429dc55ef265ab22caed3238aa0ad22c4e8af68a1c9fe25ed2c6c12f": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "5b576b154ab12d7b921a683dff7c6ae8eebc726bb44aa6a3a5b7d5691b4bc447": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "5c4e38bf554f375a9bd442c02a77ed8397cd763056f333e7515211ab03e32472": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "729dd9523c68068c2efa4a90889a108bdcbf9bb46141ce08e8cdc35febb87d91": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "753d70537b5cb9bda8be2411a25c0b519eff960c21e5895e6aefaebe9126815d": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "8621d297de4693f73eaf513914b99c1c8167e7d1c4ef1c612e97f7a31240366a": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "89877b337bfca0550041576376cac989c149a3b9dc5df44150f5c9be1cb3b420": {
+        "attempts": 6,
+        "passed": false,
+        "reasons": [
+          "Evidence standard error exceeds frozen tolerance",
+          "Incomplete integration or unchecked mode coverage",
+          "Likelihood not validated",
+          "Missing retained posterior identity",
+          "Nonfinite evidence/error",
+          "direct_error fails frozen tolerance",
+          "refinement_error fails frozen tolerance"
+        ]
+      },
+      "89e58476e77c6d678b393edf01b3f2f831e3667b50606116ce3bd4dc918390dc": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "9422ede9cfcbbf278d9120e6cc5ee3611cdff7fe15cfdc22e1b0fe5ec219b2e3": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "95a613a47779f8c94a250f133a630d9ee5d6e2d9e3c928aabe6fbea3afb95c42": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "9923cb9599ffb6be023cbd7a49d46435e395b8c96003b6ad1501b606d5104653": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "a0b8dcc4f5b5e6202f171e1ce6bc836234b6488f2efb3569f173b03f96e6085c": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "a23e611331e2a69fafc939fddf49d0c255549a6abef003c3d58f7192707726e2": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "aa9fdb2ba8fe4686e4fab4075f5fa24b7986edf4a64c9025a5c8a6552815f374": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "ae0ddcdc573983d017b060fc0aab75075fec9a1c77482c56b359a3416c852951": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "b2e3f017adb81a2c72ed1bd97b2096f1b0ffd17cb3abb17edceb4fbc27b8a0d8": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "befb3b44919454c653019ca654bd4fb77c222b63faa1aa6c4f3b328fde74cda8": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "d065b28268b31ca74837f4eeef83b581c4643b76c3da61696f1a00631af05899": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "de04e66e460dc3d5588181fb1d5a42e872f5592375b3004b10dffbfa2e7edb9e": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "df6f90d3ff8f8ec8abdd5e28dbc054293148e17d3b3173377e620beeca1a6a0d": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "e1c972c3ff15fe4d30b0a0f75dc5a06e13e9aea395cba1ffcc7b85953a4e6529": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "e26a8410d75d6ab9a051ed4a80388f96a0e1deab5fe19380d0d3c0c7d8ce1287": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "e7a6bdf14b5d81408f344efa155b90a81b65ccbcee9c0f0eac6b30c4a905a058": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "f58c724447ad49e95271b09ffa32dbeaa41fb0e08443df47a77d6c072c78dd46": {
+        "attempts": 7,
+        "passed": false,
+        "reasons": [
+          "Incomplete integration or unchecked mode coverage",
+          "Likelihood not validated",
+          "Missing retained posterior identity",
+          "Nonfinite evidence/error",
+          "direct_error fails frozen tolerance",
+          "refinement_error fails frozen tolerance"
+        ]
+      },
+      "fad390f8299a5cfc98316b439cd5b4fbec7335d978fcfcf3ad285e7e9539253d": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "fb698925f5837a3662709113c3072d5b037896d68452e852118573fbf9aa9bb2": {
+        "attempts": 0,
+        "passed": false,
+        "reasons": [
+          "Independent estimator seeds missing",
+          "Missing repeat or independent integration reference",
+          "No genuinely different integration check"
+        ]
+      },
+      "fdd33e1bdb9c1d8d24f1d7f3bd30bfd350d9cfa05aba58ae9ac2a0a627830ca5": {
+        "attempts": 6,
+        "passed": false,
+        "reasons": [
+          "Evidence standard error exceeds frozen tolerance",
+          "Incomplete integration or unchecked mode coverage",
+          "Likelihood not validated",
+          "Missing retained posterior identity",
+          "Nonfinite evidence/error",
+          "direct_error fails frozen tolerance",
+          "refinement_error fails frozen tolerance"
+        ]
+      }
+    }
+  },
+  "passed": false,
+  "reason": "Cumulative resource cap; required targets, repeats, deterministic refinement and mode coverage incomplete; two checked errors exceed .05 nat. Import-path failures retained.",
+  "required_targets": 48,
+  "seconds": 207.96359608399652,
+  "status": "numerically unresolved"
+}

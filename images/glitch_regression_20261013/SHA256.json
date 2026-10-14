@@ -2,8 +2,16 @@
   "excluded": "Detector strain, model/bank/shape arrays and full per-case score/statistic tables remain local",
   "files": {
     "README.md": {
-      "bytes": 4445,
-      "sha256": "f87ac453c90bad864189d1e89f7cd054fae754593b31f8f373331341899c98c4"
+      "bytes": 4449,
+      "sha256": "d608d948911fb9070aa012ee028ed83b2731addabee97fc611a0bda60221c6c9",
+      "navigation_history": [
+        {
+          "date": "2026-10-14",
+          "sha256": "f87ac453c90bad864189d1e89f7cd054fae754593b31f8f373331341899c98c4",
+          "bytes": 4445,
+          "change": "Wiki topic consolidation; page references updated, study content retained"
+        }
+      ]
     },
     "acceptance.csv": {
       "bytes": 13678,

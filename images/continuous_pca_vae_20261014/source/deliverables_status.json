@@ -1,0 +1,10 @@
+{
+  "background_ranking_figure": "no validated rankings",
+  "efficiency_figure": "no valid endpoint",
+  "evidence_stability_figure": "no compatible full-odds reference",
+  "paired_metrics": "no complete paired evidence cohort",
+  "posterior_figure": "no same-target posterior",
+  "raw_evidence_attempts": "executed candidate attempts saved; full gate unresolved",
+  "scores": "evaluation sealed",
+  "thresholds": "calibration blocked"
+}

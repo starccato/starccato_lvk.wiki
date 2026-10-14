@@ -20,4 +20,4 @@ UV_CACHE_DIR=/private/tmp/starccato_uv_cache uv run --no-sync python studies/com
 - `completion.json` records implementation/input/result hashes and versions. `audits.json` retains each case's grid history and direct-Fourier checks.
 - `deployment/` contains float32 original/PCA/VAE payloads. Full waveform/model arrays stay local.
 - `failed_raw_rectangle/` preserves the first one-episode failed smoke. Exact raw model metadata was recovered; the original byte snapshots of its bank/reconstruction NPZs were not retained. The shared frozen source/model inputs remain available to reproduce their arrays.
-- The wiki note is `WIKI/Compressed_bank_investigation.md` in the outer workspace.
+- The wiki note is `WIKI/Banks_and_compression.md#compressed-search-bank` in the outer workspace.

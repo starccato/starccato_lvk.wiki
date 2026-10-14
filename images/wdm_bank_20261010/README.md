@@ -47,7 +47,7 @@ Illustrative shared-mask K256 shift diagnostic; all five shifts reuse the same 1
 - Local `deployment/` arrays retain representative sparse K32/64/128 and PCA banks; archive size/hash and numerical payload are verified separately.
 - `guard_summary.csv`: all five shift-specific quantiles. `guard_envelope.csv`: worst-shift medians/p90s; these are not pooled quantiles.
 - `summary.json`: input/code hashes, numerical gates, metric definitions and scope qualifications.
-- [Protocol](../studies/wdm_bank_20261010/PROTOCOL.md); `sparsity_probe.json`, `parity_probe.json` and `fidelity.csv` retain the underlying evidence.
+- [Protocol](PROTOCOL.md); `sparsity_probe.json`, `parity_probe.json` and `fidelity.csv` retain the underlying evidence.
 
 Reproduce from the LVK checkout with the existing WDM environment:
 

@@ -1,0 +1,6 @@
+- [Home](Home.md)
+- [Lab notebook](lab_notebook.md)
+- [Models and training](Models_and_training.md)
+- [Banks and compression](Banks_and_compression.md)
+- [Likelihood and noise](Likelihood_and_noise.md)
+- [Glitch models](Glitch_models.md)

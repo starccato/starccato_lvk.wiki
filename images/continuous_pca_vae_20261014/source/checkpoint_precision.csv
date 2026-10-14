@@ -1,0 +1,5 @@
+family,dimension,seed,parameter_dtypes,decoder_dtype,deterministic,objective,model_sha256
+pca_smee,32,0,float64,float64,True,exact training-only SVD,079d47d6a20b6c1c4ff5094ba1fc253a0faa3ed9694d16ba832adf8c22d715b1
+pca_gaussian,32,0,float64,float64,True,exact training-only SVD,08d541250b14edfd056473b35648acfbf0d08aeac5f99726aa29cfd5e6b44b45
+vae,4,0,['float32'],float32,True,capacity loss; beta=0 argument inactive; capacity12 beta_capacity5,63e605e6ab00038d8c3479dda8f7a457776c3fdc6869e6abaeb2380e7ac067c9
+vae,12,2,['float32'],float32,True,capacity loss; beta=0 argument inactive; capacity12 beta_capacity5,e063a96de7209b1e4f92cdee688ee69e959f773f160dd462e67b094cec92691f

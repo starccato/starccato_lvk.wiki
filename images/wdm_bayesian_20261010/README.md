@@ -1,6 +1,6 @@
 # Bayesian WDM evidence bundle
 
-- [Wiki investigation](../../WDM_Bayesian_modelling.md), [time/signed-WDM comparison](time_wdm_examples.png), [figure provenance](time_wdm_examples.json).
+- [Wiki investigation](../../Likelihood_and_noise.md#bayesian-wdm), [time/signed-WDM comparison](time_wdm_examples.png), [figure provenance](time_wdm_examples.json).
 - [Compact numerical summary](likelihood_summary.json), [all four likelihood cases](likelihood_probe.json), [actual retained-band rank](band_rank_probe.json), [independent audit](independent_audit.json).
 - [Reproduction](run_README.md), [colored probe code](likelihood_probe.py), [rank probe code](band_rank_probe.py), [figure code](plot_time_wdm_examples.py), [summary code](summarize_likelihood_probe.py).
 - Input manifests retain hashes and runtime/package provenance. All copied sources and scalar artifacts are listed in [sources.json](sources.json); [SHA256.json](SHA256.json) verifies this bundle.

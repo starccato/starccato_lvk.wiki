@@ -1,0 +1,7 @@
+{
+  "all_deterministic": true,
+  "candidates": 4,
+  "draws_per_candidate": 128,
+  "scope": "catalogue-support diagnostic; no universal physical-validity claim",
+  "status": "completed catalogue-support diagnostic"
+}

@@ -5,8 +5,16 @@
     "original_source": "/Users/avi/Documents/projects/starccato_jax/starccato_lvk/studies/wdm_vae_20261010/PROTOCOL.md"
   },
   "README.md": {
-    "sha256": "e3fa9ba04dcfb6250ffa701ce2bca70a1f13441d1b99d486acca3e7b941d68b9",
-    "bytes": 1126
+    "sha256": "9f667a8282f5900b1850315ddcccbb166af7b58d7e1bd5ff99cd1eef247a18c3",
+    "bytes": 1139,
+    "navigation_history": [
+      {
+        "date": "2026-10-14",
+        "sha256": "e3fa9ba04dcfb6250ffa701ce2bca70a1f13441d1b99d486acca3e7b941d68b9",
+        "bytes": 1126,
+        "change": "Wiki topic consolidation; page references updated, study content retained"
+      }
+    ]
   },
   "beta_effect.pdf": {
     "sha256": "79934f03bbd703a73c5e841f10342db99b7f7eceb65911ad651b62bd0b11f298",

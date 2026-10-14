@@ -1,0 +1,8 @@
+{
+  "inputs": {
+    "likelihood_checks.csv": "f64073bbf0749410a7043b3eda970f995d509fe5a4c29407d89907049ceafc89",
+    "prior_predictive_draws.csv": "336d1c36624ccdf2a572f3ecb93b6682007f0ca3785bd4836294f6a92fc441b1"
+  },
+  "scope": "Eight dependent development cases and 128 continuous draws/checkpoint. No candidate rankings, efficiency, or astrophysical calibration.",
+  "script_sha256": "470addbb96e791700bd536bfa5641a4eedb860bb017c585d43961e6b8a1b1100"
+}

@@ -1,0 +1,13 @@
+{
+  "corrected_target_max_error": 0.004390515971863351,
+  "covariance_target_max_error": 34.75571290507635,
+  "direct_compact_max_error": 3.82125061548777e-06,
+  "evaluation_scores_opened": false,
+  "numerical_reference_complete": false,
+  "passed": true,
+  "peak_process_memory_bytes": 1729134592,
+  "reasons": [],
+  "reference_cases_completed": 8,
+  "seconds": 355.62673258299765,
+  "status": "likelihood controls passed; full odds still pending"
+}

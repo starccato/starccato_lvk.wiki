@@ -1,0 +1,8 @@
+status,resource,path,reason
+completed/reusable,faithful catalogue and case manifests,/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae,Hash verified; split and source/PSD intervals rechecked
+completed/reusable,36 PCA and 21 VAE fits,/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/models,Checkpoint identities verified; no training repeated
+completed/reusable,grouped O3a continuous Gaussian PCA8,/Users/avi/Documents/projects/starccato_jax/blip_train_grouped/pca8.npz,"Hash, event split, training-only empirical covariance independently verified"
+numerically provisional,one-case covariance PCA4 reference,/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/normalization_audit,Historical error ~.099 nat exceeds preserved .05; different model/case and not full odds
+invalid for new target,diagonal PSD/noise-scale evidences and fixed-polarization IS pilot,/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_faithful_pca_vae/development_evidence,No full covariance or complete shared denominator validation
+pending,primary model selection and calibration/evaluation rankings,/Users/avi/Documents/projects/starccato_jax/starccato_lvk/out_continuous_pca_vae_20261014_v5,Complete likelihood/full-odds numerical gate required
+unavailable,validated historical complete-candidate timings,,Conditional/concurrent/cached timings cannot establish deployment cost

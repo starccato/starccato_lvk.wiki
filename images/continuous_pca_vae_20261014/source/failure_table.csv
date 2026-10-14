@@ -1,0 +1,8 @@
+stage,kind,reason,affected
+reference,numerical unresolved,"Cumulative resource cap; required targets, repeats, deterministic refinement and mode coverage incomplete; two checked errors exceed .05 nat. Import-path failures retained.",full target set; no primary configurations selected
+select,gate blocked,Full-odds independent numerical gate is not complete; no valid primary configurations frozen,all planned cases
+calibrate,gate blocked,Full-odds independent numerical gate is not complete; no valid primary configurations frozen,all planned cases
+evaluate,gate blocked,Full-odds independent numerical gate is not complete; no valid primary configurations frozen,all planned cases
+reference,geometry coverage,The two injection geometries have weak-detector SNR fractions .0289146 and .0001691; a balanced-response reference is still required.,full-network validation
+reference,operational launch defect,Top-level study sampler import needed PYTHONPATH=studies; repaired launch via run_continuous_candidate.sh. Failures and costs retained.,initial JAXNS attempts
+reference,metadata recovery,One completed metadata record was accidentally replaced while marking interruption status; rounded evidence/error restored from untouched log and posterior. Not validated.,one Dynesty Gaussian PCA32 reference

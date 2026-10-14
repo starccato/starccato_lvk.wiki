@@ -3,8 +3,16 @@
   "excluded": "Strain, model parameters, predictions, bank NPZs, per-case scores/joint tables and attempt archives remain local",
   "files": {
     "README.md": {
-      "bytes": 8083,
-      "sha256": "8b48b872f2494509917dabdb6fa2b98fbf2c0c12793c4a46390538ef3d1e0653"
+      "bytes": 8097,
+      "sha256": "00143dabe8585c5bff96dd136561ee86659e1c1c3e790eb0aabb63476cc8a6fb",
+      "navigation_history": [
+        {
+          "date": "2026-10-14",
+          "sha256": "8b48b872f2494509917dabdb6fa2b98fbf2c0c12793c4a46390538ef3d1e0653",
+          "bytes": 8083,
+          "change": "Wiki topic consolidation; page references updated, study content retained"
+        }
+      ]
     },
     "audit.json": {
       "bytes": 14366,

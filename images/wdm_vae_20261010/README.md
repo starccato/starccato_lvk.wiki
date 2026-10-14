@@ -1,6 +1,6 @@
 # Direct WDM-VAE evidence bundle
 
-- [Results and every seed](../../WDM_VAE_investigation.md), [compression plot](comparison.png), [paired beta plot](beta_effect.png), [learning curves](training_diagnostics.png).
+- [Results and every seed](../../Models_and_training.md#direct-wdm-vae), [compression plot](comparison.png), [paired beta plot](beta_effect.png), [learning curves](training_diagnostics.png).
 - [Protocol](PROTOCOL.md), [reproduction](run_README.md), [training/scoring code](run.py), [summary code](summarize.py).
 - [All fidelity summaries](fidelity_summary.csv), [latent/checkpoint diagnostics](model_diagnostics.csv), [paired differences](paired_beta_summary.csv).
 - [Independent audit](independent_audit.json), [model freeze](models_frozen.json), [assessment provenance](manifest.json), [preparation](prepare.json), [deployment accounting](deployments.json).

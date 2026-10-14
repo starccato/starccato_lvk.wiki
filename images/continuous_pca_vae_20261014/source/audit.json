@@ -1,0 +1,70 @@
+{
+  "cases": 384,
+  "catalogue_units": "Original labeled strain*distance; polyphase low-pass downsample by 16, interpolate to project 4096 Hz CSV grid. Exclude incomplete windows. No amplitude normalization until TrainValData.",
+  "cohort_counts": {
+    "calibration/glitch/H1/0.0": 24,
+    "calibration/glitch/L1/0.0": 24,
+    "calibration/noise/H1/0.0": 24,
+    "calibration/noise/L1/0.0": 24,
+    "evaluation/glitch/H1/0.0": 24,
+    "evaluation/glitch/L1/0.0": 24,
+    "evaluation/noise/H1/0.0": 24,
+    "evaluation/noise/L1/0.0": 24,
+    "evaluation/signal/H1/12.0": 24,
+    "evaluation/signal/H1/4.0": 24,
+    "evaluation/signal/H1/6.0": 24,
+    "evaluation/signal/H1/8.0": 24,
+    "evaluation/signal/L1/12.0": 24,
+    "evaluation/signal/L1/4.0": 24,
+    "evaluation/signal/L1/6.0": 24,
+    "evaluation/signal/L1/8.0": 24
+  },
+  "episodes": 96,
+  "evaluation_scores_opened": false,
+  "exact_sign_duplicate_groups": [],
+  "glitch_fit_preprocessing": "TrainValData fixed-split row standardization; float32 materialization, float64 SVD; sign augmentation stays in groups",
+  "glitch_gaussian_covariance_relative_error": 0.0,
+  "glitch_mean_max_error": 0.0,
+  "glitch_train_events": 97,
+  "glitch_validation_events": 25,
+  "historical_exposure": "development archive",
+  "identity_checks": [
+    {
+      "identity_verified": true,
+      "role": "train",
+      "waveforms": 1065
+    },
+    {
+      "identity_verified": true,
+      "role": "checkpoint_validation",
+      "waveforms": 177
+    },
+    {
+      "identity_verified": true,
+      "role": "evidence_validation",
+      "waveforms": 194
+    },
+    {
+      "identity_verified": true,
+      "role": "evaluation",
+      "waveforms": 269
+    }
+  ],
+  "independent_connected_groups": {
+    "calibration": 48,
+    "evaluation": 24
+  },
+  "psd_donor_cross_role_overlaps": 0,
+  "source_interval_overlaps": 0,
+  "status": "audit complete",
+  "unresolved": [
+    "full covariance likelihood adapter/reference across all continuous priors",
+    "full-odds independent evidence validation"
+  ],
+  "waveform_counts": {
+    "checkpoint_validation": 177,
+    "evaluation": 269,
+    "evidence_validation": 194,
+    "train": 1065
+  }
+}

@@ -1,0 +1,376 @@
+{
+  "amendments": {
+    "v1": "historical diagonal vs covariance error up to 34.75571290507635 nat",
+    "v2": "33-node timing Gram error up to .16082565791839443 nat",
+    "v3": "129-node timed Gram still exceeds .01 nat at audited loud prior points",
+    "v4": "final prescribed 257-node Gram refinement; no further automatic grid expansion; audit-only version",
+    "v5": "same 257-node metric; enforce resume accounting of all prior evidence attempts and distinct estimator seeds before any new runs"
+  },
+  "amplitude_prior": {
+    "coherent": "HalfNormal",
+    "justification": "Exact faithful protocol; coherent sign quotient preserves signed Normal with Uniform polarization. No log-amplitude bounds are specified by this prepared protocol.",
+    "local_glitch": "Normal",
+    "sigma": 1e-22
+  },
+  "conditioning": {
+    "band": [
+      300.0,
+      800.0
+    ],
+    "data_tukey_alpha": 0.2,
+    "demean": true,
+    "duration": 4.0,
+    "fs": 4096,
+    "line_threshold": 8.0,
+    "line_width_bins": 3,
+    "psd": "saved off-source full grid",
+    "saved_strain_filter": "no second highpass; faithful adapter",
+    "template_tukey_alpha": 0.2
+  },
+  "counts": {
+    "calibration/glitch/H1/0.0": 24,
+    "calibration/glitch/L1/0.0": 24,
+    "calibration/noise/H1/0.0": 24,
+    "calibration/noise/L1/0.0": 24,
+    "evaluation/glitch/H1/0.0": 24,
+    "evaluation/glitch/L1/0.0": 24,
+    "evaluation/noise/H1/0.0": 24,
+    "evaluation/noise/L1/0.0": 24,
+    "evaluation/signal/H1/12.0": 24,
+    "evaluation/signal/H1/4.0": 24,
+    "evaluation/signal/H1/6.0": 24,
+    "evaluation/signal/H1/8.0": 24,
+    "evaluation/signal/L1/12.0": 24,
+    "evaluation/signal/L1/4.0": 24,
+    "evaluation/signal/L1/6.0": 24,
+    "evaluation/signal/L1/8.0": 24
+  },
+  "exposure": {
+    "confirmation": "archive-specific benchmark only",
+    "historical_archive": "development-exposed",
+    "new_evaluation_scores_opened": false,
+    "waveform_roles": "training/checkpoint/evidence/evaluation as original; later development used evidence-validation inputs"
+  },
+  "glitch": {
+    "conditioning": "original grouped O3a signed physical shapes, no extra shape taper; native scale",
+    "family": "continuous empirical Gaussian PCA8",
+    "latent_prior": "Normal(0,I8)",
+    "mean_preserved": true,
+    "path": "/Users/avi/Documents/projects/starccato_jax/blip_train_grouped/pca8.npz",
+    "prior_provenance": "blip_train_grouped/selection.json; Gaussian coefficient scale from training only",
+    "sha256": "ab381c2d059052ed19d0fa0781f449955d41cb6aa46aac00d98388b5a31dbbcb",
+    "shape_fs": 4096,
+    "shape_samples": 512
+  },
+  "historical_contract": {
+    "amplitude_sigma": 1e-22,
+    "background_population_weights": {
+      "glitch": 0.5,
+      "noise": 0.5
+    },
+    "background_weights": {
+      "glitch": 0.25,
+      "independent_signal": 0.25,
+      "noise": 0.5
+    },
+    "band": [
+      300.0,
+      800.0
+    ],
+    "common_hrss_sigma": 3.1522251565362526e-23,
+    "data_tukey_alpha": 0.2,
+    "development_episodes": 6,
+    "duration": 4,
+    "evaluation_waveforms": 24,
+    "evidence": {
+      "direct_loglike_tolerance": 0.01,
+      "dlogz": 0.1,
+      "max_samples": 80000,
+      "nlive": 500,
+      "reference_error": 0.05,
+      "reference_logz_tolerance": 0.1,
+      "repeats": 2,
+      "slices": 10
+    },
+    "fs": 4096,
+    "highpass_hz": 50.0,
+    "highpass_order": 6,
+    "injection_snrs": [
+      4,
+      6,
+      8,
+      12
+    ],
+    "known_sky": true,
+    "main_cases": 384,
+    "noise_scale_prior": {
+      "distribution": "inverse_gamma",
+      "scale": 99.0,
+      "shape": 100.0
+    },
+    "pca_dimensions": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      24,
+      32
+    ],
+    "pca_gaussian": {
+      "center": true,
+      "covariance_ddof": 1
+    },
+    "pca_smee": {
+      "bound_padding_fraction": 0.1,
+      "center": false,
+      "coefficient_prior": "uniform",
+      "padding": "0.1 * (training max - min) at each endpoint"
+    },
+    "polarization_prior": [
+      0.0,
+      3.141592653589793
+    ],
+    "primary_snrs": [
+      6,
+      8
+    ],
+    "resource_policy": "Measure development costs and freeze a finite resource cap before releasing population inference",
+    "schema_version": 1,
+    "scope": "Historical-data development pilot, not blind confirmation",
+    "seed": 2026091801,
+    "selection": {
+      "median_regret_nats": 0.5,
+      "noise_realizations": 2,
+      "p90_regret_nats": 1.0,
+      "seed_tie_break": "lowest seed",
+      "validation_snrs": [
+        8,
+        17
+      ],
+      "validation_waveforms": 12
+    },
+    "source_cross_zero": true,
+    "target_background_acceptance": 0.1,
+    "template_tukey_alpha": 0.2,
+    "time_prior": [
+      -0.01,
+      0.01
+    ],
+    "training": {
+      "batch_size": 64,
+      "beta_capacity": 5.0,
+      "capacity": 12.0,
+      "capacity_warmup_updates": 500,
+      "checkpoint_metric": "deterministic mean squared error on checkpoint groups only",
+      "extension": "If any seed improves mean checkpoint-validation MSE by >1% in updates 7001-8000 versus 6001-7000, extend all three seeds at that dimension to 16000",
+      "final_lr_fraction": 0.1,
+      "gradient_clip": 1.0,
+      "initial_updates": 8000,
+      "learning_rate": 0.0003,
+      "maximum_updates": 16000,
+      "normalize_decoder_output": true
+    },
+    "training_seeds": [
+      0,
+      1,
+      2
+    ],
+    "vae_dimensions": [
+      2,
+      4,
+      5,
+      6,
+      8,
+      12,
+      16
+    ],
+    "waveform_samples": 407,
+    "waveform_time_start": -0.0495669059455395
+  },
+  "nuisance_priors": {
+    "known_sky": true,
+    "noise_scale": {
+      "distribution": "inverse_gamma",
+      "scale": 99.0,
+      "shape": 100.0
+    },
+    "plus_only": true,
+    "polarization": [
+      0.0,
+      3.141592653589793
+    ],
+    "time": [
+      -0.01,
+      0.01
+    ]
+  },
+  "numerical": {
+    "correlation_oversample": 32,
+    "covariance_control_z_limit": 5.0,
+    "covariance_seed": 2026101402,
+    "covariance_simulations": 256,
+    "deterministic_refinement": 0.02,
+    "direct_tolerance": 0.01,
+    "final_evidence_error": 0.05,
+    "full_score_disagreement": 0.5,
+    "gram_nodes": 257,
+    "independent_method": "Dynesty on identical validated target",
+    "likelihood": "shared finite-grid window covariance with mean correction and timed Gram matrices; historical diagonal target invalidated",
+    "precision": "float64 likelihood/evidence; original float32 VAE weights and decoder",
+    "profiles": [
+      {
+        "dlogz": 0.1,
+        "max_samples": 80000,
+        "nlive": 500,
+        "repeats": 2,
+        "slices": 10
+      },
+      {
+        "dlogz": 0.05,
+        "max_samples": 160000,
+        "nlive": 1000,
+        "repeats": 2,
+        "slices": 20
+      },
+      {
+        "dlogz": 0.025,
+        "max_samples": 320000,
+        "nlive": 2000,
+        "repeats": 1,
+        "slices": 20
+      }
+    ],
+    "projection_half_time": 0.028,
+    "reference_disagreement": 0.1
+  },
+  "original_manifest_sha256": "886fa071c972eb6733eee97acbf9aa5164c390d3a6a1c8b94ee4fef2d184b368",
+  "prior_predictive": {
+    "catalogue_role": "evidence_validation",
+    "draws": 128,
+    "purpose": "catalogue-support diagnostic; no universal physical-validity claim",
+    "reference_metric": "flat-PSD 300-800 Hz; sign-optimized, timing fixed",
+    "seed": 2026101403
+  },
+  "reference_case_ids": [
+    "reference_H1_409_noise",
+    "reference_H1_409_glitch",
+    "reference_L1_1122_noise",
+    "reference_L1_1122_glitch",
+    "reference_H1_409_signal_4",
+    "reference_H1_409_signal_12",
+    "reference_H1_838_signal_4",
+    "reference_H1_838_signal_12"
+  ],
+  "resources": {
+    "local_wall_seconds": 900,
+    "memory_gib": 8,
+    "omp_threads": 1,
+    "on_gate_failure": "stop dependent evidence/ranking; finish independent checks and report",
+    "openblas_threads": 1,
+    "per_attempt_wall_seconds": 180,
+    "previous_preflight_seconds": {
+      "v1": 22.93784529199911,
+      "v2": 100.21719020899764,
+      "v3": 213.26470062500084
+    },
+    "remote_submission": false,
+    "workers": 1
+  },
+  "schema_version": 2,
+  "score": {
+    "gaussian_coefficient_radius_normalized": false,
+    "independent_ccsn_terms": false,
+    "local_glitch_weight": 0.5,
+    "local_noise_weight": 0.5,
+    "top_level_odds": 1.0
+  },
+  "selection": {
+    "development_cases": "reference_cases.json",
+    "evidence": "highest valid development efficiency at .10 mixed acceptance; within .05 use validated full-candidate cost, dimension, seed",
+    "primary_models": null,
+    "rule": "bounded task fallback",
+    "seed_robustness_cases": "first two metadata-selected development injections",
+    "shortlist": "best median and smallest dimension within .01; at most two per family",
+    "shortlist_metric": "existing checkpoint-validation flat-PSD 300-800 Hz mismatch",
+    "status": "not selected; no evaluation exposure",
+    "vae_seed": "checkpoint MSE then seed ID"
+  },
+  "source_sha256": {
+    "starccato_jax/src/starccato_jax/data/training_data.py": "b1108d151e5704ec670012a0cfaf52ca5f6bd4cf2a816624df36c581a3e65a0d",
+    "starccato_jax/src/starccato_jax/vae/core/loss.py": "866f619800a19e1278be83549406871ce9181991bf02e26b372a22e51c5a5f35",
+    "starccato_jax/src/starccato_jax/vae/core/model.py": "07fafcdf84a563f1955047ce2bce0802f531139cff7d1efd4e8177a35135f7c9",
+    "starccato_lvk/src/starccato_lvk/analysis/multidet_data_prep.py": "d9f8cbe8c386c74abb1939f712f54e6abec139793f1a341413857cbb00aaaedd",
+    "starccato_lvk/src/starccato_lvk/analysis/noise_evidence.py": "99a84523f4b48776b4772ac540e276b73cd232cc97b39a8494e33d5d211bd402",
+    "starccato_lvk/studies/covariance_slice_sampler.py": "6e83c41ec4ebcd3f5f99372d8f632538258316bc504569d4b2d9be2cb9284b47",
+    "starccato_lvk/studies/faithful_pca_vae.py": "4d48cfe97e3582e3e16dc75bdd6e75b7570a5bbc0724a7a945851d643132ff0f",
+    "starccato_lvk/studies/faithful_pilot/__init__.py": "f6607f063d9d244a52067a589794188e5da2a8d98d245b27a2ef48bfdb846366",
+    "starccato_lvk/studies/faithful_pilot/candidate_gate.py": "d330de210acccc70556a103d4d1fa5c84ff4b2f067f6472e38c7a9d0e40e89d2",
+    "starccato_lvk/studies/faithful_pilot/candidate_reference.py": "a4b31d4777e508ba6e9dd2a0afb37edb6698104120b2f498ab2e2a419a2876d9",
+    "starccato_lvk/studies/faithful_pilot/candidate_statistics.py": "2b7d1226c891f9364530903b7c8bcab372b5d0bd341a463cdcf9c6769e52bc51",
+    "starccato_lvk/studies/faithful_pilot/common.py": "1ccf835cc1cdcfb85fee91b3bc7d4329f423ae10a077fc9e3c8b1020367bb4ae",
+    "starccato_lvk/studies/faithful_pilot/compare_evidence.py": "7b59d598b15b4b60eb0683771533baf1bd1b59c6f0116f671ee9e9a0696d4b69",
+    "starccato_lvk/studies/faithful_pilot/continuous.py": "2be5ae4687a8655b5978d87d4e8612333a8f360066726846c9e61d055a311f1d",
+    "starccato_lvk/studies/faithful_pilot/covariance_independent_sampler.py": "c4018ab27e8fffec5485be106f4322db2c9a893fa11c1b45d12b898df6a0a751",
+    "starccato_lvk/studies/faithful_pilot/covariance_pca_reference.py": "dcc23ab49ab4886e3d3b202df6ed69eb8f1a98e70ba7fd89158c4ffa6cb2870b",
+    "starccato_lvk/studies/faithful_pilot/covariance_sampler_refine.py": "08326d86bfc3c94f26b8467703f2fe7fe2c0b26b9ea03f2b126ab8c3a02d2c4c",
+    "starccato_lvk/studies/faithful_pilot/data.py": "f12abbdbace823b1cf2535630cea67c2276a2e7be1aac6c5a27aa03418cb48e5",
+    "starccato_lvk/studies/faithful_pilot/full_window_reference.py": "94361f8fa002d874f59f531b2b15ea5f848f500e7812f8dcedfc91994e228a8c",
+    "starccato_lvk/studies/faithful_pilot/gaussian_evidence_audit.py": "8df434984618356999d58983cb849b0ecd6b4097f6ed1d9b661035f038ba478e",
+    "starccato_lvk/studies/faithful_pilot/inference.py": "c38a83b778a1f5d4258401d549343e2a2a8cba716851c153bd915edfd721d28c",
+    "starccato_lvk/studies/faithful_pilot/likelihood.py": "99ab663a592bbd0d6ee8247f468903a55d486bfc3d14034032f4b6df6ad3f640",
+    "starccato_lvk/studies/faithful_pilot/models.py": "1966abc0aa3f59b8776fec90a80f5c3bcb9c8f4e48e5064cd9d4f75e3bea3037",
+    "starccato_lvk/studies/faithful_pilot/preflight.py": "62c6a61d7a1c92afafa8857f919aa6596ec304e5f896bee5de1de38b5510366b",
+    "starccato_lvk/studies/faithful_pilot/reliability_diagnostics.py": "0d38b529b176bace283556e19d2545e9cd6f23ea6e9e4a35fb6763c1205c1f85",
+    "starccato_lvk/studies/faithful_pilot/sampler_reference.py": "4c93963fd86de01f563d0b76ef93580a3a194afa34aedb18a9cd09b05eb06ce8",
+    "starccato_lvk/studies/faithful_pilot/sampling.py": "02b099a105f903de317120c39bdc454210cb271a101d7902a50d18fe40feae7e",
+    "starccato_lvk/studies/faithful_pilot/train.py": "3c8ba55f870b835f9b86fd13bccf1b50778c9044b9226d4ffbdb31c7de31d51e",
+    "starccato_lvk/studies/faithful_pilot/window_covariance_reference.py": "2bf8a50bd89f1213654638c93acdc7f33fb5127b9abb47fea80dd5ca1cb4884d",
+    "starccato_lvk/studies/faithful_pilot/window_metric.py": "1b8cf92a99bac8ef620ab548591ac3b4fd67b2bc0333dc3f2673b7ebe48245a1"
+  },
+  "split_identities": {
+    "cases.json": "85a02df2a579a2211ee331a174b7f134a6c87d40a47d683f6272f98145b7f91f",
+    "development.json": "1f1227ab72c4d496310a913fea246821b9dd35929606f40361a7935122eaefad",
+    "episodes.json": "be056031e7558383c57ad5eac8f0d5b087e47376d773de5816aa426494873721",
+    "waveform_split.json": "07a9df49eac8217a35856fe70b9df3684b7939a678f14330364d1ab7a77b839a"
+  },
+  "statistics": {
+    "alpha_bg": 0.1,
+    "background_class_weights": {
+      "glitch": 0.5,
+      "noise": 0.5
+    },
+    "background_host_weights": {
+      "H1": 0.5,
+      "L1": 0.5
+    },
+    "bootstrap_replicates": 2000,
+    "bootstrap_seed": 2026101401,
+    "delta_eff": 0.05,
+    "geometry": "retain original design, report actual weak-partner SNR",
+    "grouping": "connected episode, waveform and donor dependencies; stratify group membership signatures; conditional on represented catalogue",
+    "intervals": 0.95,
+    "signal_host_weights": {
+      "H1": 0.5,
+      "L1": 0.5
+    },
+    "signal_snr_weights": {
+      "12": 0.25,
+      "4": 0.25,
+      "6": 0.25,
+      "8": 0.25
+    }
+  },
+  "study": "continuous_pca_vae_20261014_v5"
+}

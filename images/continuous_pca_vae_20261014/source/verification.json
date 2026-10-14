@@ -1,0 +1,13 @@
+{
+  "evaluation_scores_opened": false,
+  "figure_png_visually_checked": true,
+  "focused_tests": 57,
+  "scientific_gate_passed": false,
+  "scope": [
+    "continuous candidate",
+    "faithful pilot",
+    "likelihood normalization",
+    "window covariance"
+  ],
+  "test_log_sha256": "ddfa69cad63d1c5caabbf82270925b686e3fa6db88fc55fa52a6023dd015a0e1"
+}

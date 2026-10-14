@@ -1,0 +1,4 @@
+{
+  "continuation": "No further inference after the cumulative cap; do not silently reset the budget",
+  "worker_import": "Existing top-level covariance_slice_sampler requires the studies directory on PYTHONPATH. Source/statistical model unchanged; failed attempts and all costs retained."
+}

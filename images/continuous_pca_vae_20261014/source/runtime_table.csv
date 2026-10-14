@@ -1,0 +1,7 @@
+component,seconds,scope
+earlier failed covariance/timing controls,336.4197361259976,versions 1-3; charged to cumulative cap
+final preflight including prior checks/setup,355.62673258299765,"eight dependent cases; worker1/thread1; separate diagnosis briefly overlapped earlier controls, so not a deployment benchmark"
+completed reference attempts,99.73453887600189,cold load/compile/inference combined; no warm complete-candidate comparison
+failed reference attempts,108.22905720799463,launch errors and bounded interruption retained
+total charged scientific execution,900.0100647929918,"approximately 900s cap; audit, tests and untimed diagnosis separate"
+historical training and audit/diagnosis costs,unknown aggregate,per-fit VAE times remain in original fit records; no invented total

@@ -1,7 +1,15 @@
 {
   "README.md": {
-    "sha256": "b44a0a8024bc63aa7cd814e0c441622e2b3c8d293c097781ac2f375c3aa0acac",
-    "bytes": 1242
+    "sha256": "517fc62b414cc49e22b71bcf2a81e7bb4114c9f27808778285f954b1f01dfb87",
+    "bytes": 1253,
+    "navigation_history": [
+      {
+        "date": "2026-10-14",
+        "sha256": "b44a0a8024bc63aa7cd814e0c441622e2b3c8d293c097781ac2f375c3aa0acac",
+        "bytes": 1242,
+        "change": "Wiki topic consolidation; page references updated, study content retained"
+      }
+    ]
   },
   "README_examples.md": {
     "sha256": "e2f829c83cd9b998646708e0856f275d1a720e37dadab428b16bf7ef3e49e533",
