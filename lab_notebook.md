@@ -8,6 +8,34 @@
 
  ​​[https://colab.research.google.com/drive/1EvaOD2VjHdi6x1J2QflEj0rsjVztPtpL](https://colab.research.google.com/drive/1EvaOD2VjHdi6x1J2QflEj0rsjVztPtpL)
 
+### 2026-10-15 — L1 timing resolved; bounded continuation stops at H1
+
+**Question:** Can the L1 timing discrepancy be resolved with the priors and gates retained, then the frozen five-case pilot continued?
+
+**Changed:** Replaced timing indicators with per-run conditional expectations for exactly zero-mean local Gaussian targets; added convergent quadrature checks. Optimized an equivalent posterior contraction and verified historical source snapshots. Original evidence, priors, samples, bins and thresholds stayed fixed.
+
+**Observed:** Run `out_continuous_pca_vae_20261014_pilot_v6_r1` reduces maximum L1 timing TV to **0.007780**; raw **0.104018** remains recorded. Ordinary-noise PCA/VAE scores **0.091673/0.268321** pass full-odds checks. The continuation totals **39 attempts, 36 integrations, 8/20 attempted targets, 5/20 validated terms, 1/5 complete observations**. H1 VAE error **0.059662 nat** and best local error **0.198468 nat** exceed **0.05**; the final local refinement timed out. **93 tests pass**.
+
+**Limit:** The other three observations were not inferred. No classification, calibrated threshold or posterior-coverage result follows. Stop reached the original resource boundary; 0.1-nat numerical agreement is an accuracy standard.
+
+**Decision:** Stop dependent cases; further bounded work must resolve H1 precision, independent-reference completion and timing convergence. [Home](https://github.com/starccato/starccato_lvk/wiki/Home) remains authoritative.
+
+**Evidence:** [Canonical report](https://github.com/starccato/starccato_lvk/wiki/Continuous_PCA_VAE_pilot_report) · Attempts (`pilot_results.csv`, retained locally) · Verified review (`out_continuous_pca_vae_20261014_pilot_v6_r1_review_r3.zip`, retained locally).
+
+### 2026-10-14 — Repaired workflow reaches a posterior-consistency limit
+
+**Question:** Can Gaussian PCA32 and frozen VAE4/seed0 independently validate complete coherent versus local-glitch/noise odds?
+
+**Changed:** Repaired validation, resume, reporting and downstream dispatch; fixed the VAE decoder closure and posterior diagnostic defects. Priors, covariance likelihood and weights stayed fixed. Five development cases were frozen, including a metadata-selected balanced SNR-12 control.
+
+**Observed:** Run `out_continuous_pca_vae_20261014_pilot_v6_r1` completed **16 integrations from 18 attempts** across **4/20 targets**. Three terms validate; L1 glitch timing TV **0.104018** exceeds the predeclared **0.10** limit after the final profile. Thus **0/5 observations** have validated full odds. **89 focused software/control tests pass**, including synthetic downstream success.
+
+**Limit:** Evidence precision/agreement does not establish posterior consistency. The other four cases were not inferred; classification, calibrated thresholds and posterior coverage remain open. The stop was numerical, not the resource cap.
+
+**Decision:** Audit the retained L1 timing posterior and Monte Carlo uncertainty before another same-target amendment; require complete ordinary-noise odds before the next case. [Home](https://github.com/starccato/starccato_lvk/wiki/Home) is authoritative for the current decision.
+
+**Evidence:** Report in the local r2 review snapshot · Attempts/diagnostics (`pilot_results.csv`, retained locally) · Review archive (`out_continuous_pca_vae_20261014_pilot_v6_r1_review_r2.zip`, retained locally).
+
 ## 14 October 2026 — continuous PCA–VAE candidate study
 
 - **Question:** compare continuous VAE and training-only PCA priors at 10% mixed-background acceptance, using the prepared known-sky H1/L1 rotating-collapse campaign.
@@ -18,6 +46,8 @@
 - [Short findings and diagnostic figure](https://github.com/starccato/starccato_lvk/wiki/Likelihood_and_noise#continuous-pca-vae) · [Detailed record and reproduction](images/continuous_pca_vae_20261014/source/README.md) · [Evidence bundle and checksums](images/continuous_pca_vae_20261014/README.md).
 
 ## 13 October 2026 — consolidated project summary
+
+> **14 October 2026 — superseded decision:** The earlier choice among compression, continuous priors and WDG/noise is historical. The selected paper question is now continuous waveform-prior inference. Use [Home](https://github.com/starccato/starccato_lvk/wiki/Home) for the current decision; the original dated summary below is preserved.
 
 - **Goal:** useful compressed CCSN and glitch models for Bayesian searches, with VAE and PCA evaluated as a possible SMEE alternative.
 - **Current conclusion:** VAE has small-dimension reconstruction gains; stronger PCA usually wins fidelity/storage/scoring. A VAE search advantage or superiority to SMEE remains unproven.

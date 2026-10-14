@@ -18,6 +18,21 @@ Each section retains the original dated study and its figures, results, limitati
 
 ## Continuous PCA VAE candidate study
 
+15 October 2026 — L1 timing resolved; bounded continuation stops at H1 blip.
+
+The ordinary-noise observation now validates complete Gaussian PCA32 and VAE4/seed0 odds. All seven retained L1 integrations give conditional timing marginals within **0.007780 TV**, below the unchanged **0.10** gate; the original **0.104018** raw histogram failure remains in history. Independent normalized-target quadrature supports finite histogram sampling variation. Priors, evidence values, bins and numerical thresholds are unchanged. An equivalent faster posterior contraction preserves the full retained PCA control to **5.33e-15**.
+
+The continued pilot completed **36 integrations from 39 attempts**, reaching **8/20 targets** and validating **5/20 terms**, but only **1/5 full observations**. H1 VAE error **0.059662 nat** and best H1 local error **0.198468 nat** exceed **0.05**; the final local refinement timed out at the original cap/reserve boundary. Strong-target conditional timing convergence remains unresolved. L1 blip and both injections were not inferred. **93 focused tests pass**; calibrated classification, posterior coverage and production cost remain unknown.
+
+[Current decision](https://github.com/starccato/starccato_lvk/wiki/Home) · [Canonical report and tables](https://github.com/starccato/starccato_lvk/wiki/Continuous_PCA_VAE_pilot_report) · Verified review bundle (`out_continuous_pca_vae_20261014_pilot_v6_r1_review_r3.zip`, retained locally).
+
+<details>
+<summary>Earlier 14 October v5 record, figures and anchors (preserved)</summary>
+
+
+
+## Continuous PCA VAE candidate study
+
 14 October 2026 — likelihood checks repaired; full evidence comparison unresolved.
 
 Can a continuous VAE prior recover held-out rotating-collapse signals as
@@ -70,6 +85,9 @@ Related: [previous Gaussian-window inference](https://github.com/starccato/starc
 [lab notebook](https://github.com/starccato/starccato_lvk/wiki/lab_notebook).
 
 ---
+
+
+</details>
 
 <a id="gaussian-window-inference"></a>
 
