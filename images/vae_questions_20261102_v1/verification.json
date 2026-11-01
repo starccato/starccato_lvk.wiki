@@ -1,0 +1,8 @@
+{
+  "date": "2026-11-02",
+  "timezone": "Pacific/Auckland",
+  "wiki_links_and_asset_targets_checked": 18,
+  "input_copies_sha256_match": true,
+  "rendering": "Both exported PNGs inspected visually; beta legend overlap and clipped low-error PCA points corrected. Final figures show all selected points, readable labels and source limits. White image background and marker/fill differences preserve meaning without color.",
+  "scope": "Existing-result presentation only; no new training/inference and no population confidence intervals."
+}

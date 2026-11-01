@@ -1,0 +1,10 @@
+{
+  "scope": "Replotting archived results only; no new training or inference",
+  "beta_checks": "All plotted neural medians reproduce the saved summary to rtol=1e-12; two seeds per neural cell, exact PCA controls, test counts checked",
+  "proposal_checks": "All 24 selected case/pilot rows retained; 4/8, 8/8, 8/8 pass counts and four evaluation batches verified",
+  "uncertainty": "Beta whiskers show only the two-seed range; proposal points show separate case/pilot estimates, not confidence intervals",
+  "versions": {
+    "matplotlib": "3.11.0",
+    "numpy": "2.5.0"
+  }
+}

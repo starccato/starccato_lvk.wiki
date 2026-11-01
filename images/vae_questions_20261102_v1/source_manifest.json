@@ -1,0 +1,14 @@
+{
+  "regularisation_metrics.csv": {
+    "source": "starccato_jax/docs/studies/regularisation_20261010/results/metrics.csv",
+    "sha256": "50555f99f28356f6aec0f4f9151cc15afef5cd77032ee4a1d5004b921ffba805"
+  },
+  "regularisation_summary.csv": {
+    "source": "starccato_jax/docs/studies/regularisation_20261010/results/summary.csv",
+    "sha256": "2c149f24e421d935450f5535c69c1f0f84a1ddc9b90e713a0631a1b05e368873"
+  },
+  "proposal_checks.csv": {
+    "source": "starccato_lvk/out_time_marginal_followup/validated_comparison.csv",
+    "sha256": "6216be10857cbe5b6d2765b0f2a7cf021e91a3014e15acaa04bd6ff083c00ecd"
+  }
+}

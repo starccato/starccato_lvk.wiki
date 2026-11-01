@@ -6,6 +6,8 @@ VAE objectives, posterior sanity and matched time/Meyer/Gaussian training contro
 
 Each section retains the original dated study and its figures, results, limitations and reproduction links.
 
+**For a short explanation:** [VAE regularisation and posteriors — answers for the meeting](https://github.com/starccato/starccato_lvk/wiki/VAE_regularisation_and_posteriors), updated 2 November 2026, with two figures from the saved experiments. [Home](https://github.com/starccato/starccato_lvk/wiki/Home) remains authoritative for current campaign status.
+
 - [VAE regularisation and posterior sanity](#vae-regularisation)
 - [Direct WDM-VAE — 10 October 2026](#direct-wdm-vae)
 - [Training directly on Gaussian-window coefficients](#direct-gaussian-training)
@@ -16,7 +18,7 @@ Each section retains the original dated study and its figures, results, limitati
 
 ## VAE regularisation and posterior sanity
 
-10 October 2026. Review of the [29 September meeting slides](https://github.com/user-attachments/files/32790784/VAE-LnZ.Updates.29.Sept.2026.pdf), saved September/October studies and current code, plus a new matched objective check.
+Historical snapshot, 10 October 2026. Review of the [29 September meeting slides](https://github.com/user-attachments/files/32790784/VAE-LnZ.Updates.29.Sept.2026.pdf), saved September/October studies and code at that date, plus a matched objective check. The campaign status below is historical; use [Home](https://github.com/starccato/starccato_lvk/wiki/Home) for current status.
 
 <a id="vae-regularisation-where-we-are"></a>
 

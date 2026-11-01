@@ -1,6 +1,7 @@
 - [Home](https://github.com/starccato/starccato_lvk/wiki/Home)
 - [Lab notebook](https://github.com/starccato/starccato_lvk/wiki/lab_notebook)
 - [Models and training](https://github.com/starccato/starccato_lvk/wiki/Models_and_training)
+- [VAE meeting questions](https://github.com/starccato/starccato_lvk/wiki/VAE_regularisation_and_posteriors)
 - [Banks and compression](https://github.com/starccato/starccato_lvk/wiki/Banks_and_compression)
 - [Likelihood and noise](https://github.com/starccato/starccato_lvk/wiki/Likelihood_and_noise)
 - [Glitch models](https://github.com/starccato/starccato_lvk/wiki/Glitch_models)
