@@ -1,0 +1,56 @@
+{
+  "inputs": {
+    "metrics": {
+      "source": "WIKI/images/regularisation_20261010/metrics.csv",
+      "sha256": "33fd60efc434eb3aa507868b718b382999d54a7c11d0e32375322a5c956e91ac"
+    },
+    "prior": {
+      "source": "WIKI/images/regularisation_20261010/prior_shape.csv",
+      "sha256": "081f619370aeba667474b363647572c8d0e92f919d80584ff26d578687b375dd"
+    },
+    "scores": {
+      "source": "starccato_lvk/out_native_roc_20261102_status_r1/returned_r1/extracted/deployment_cost/scores.json",
+      "sha256": "d36231e525d2ecde747ef27adc6da71ad840488ffc9a2cba98d5a32ec7f88762"
+    }
+  },
+  "plotted_seed_values": {
+    "chirp/time_mse_median/capacity": [
+      0.06845941445588465,
+      0.049188405896508115
+    ],
+    "chirp/time_mse_median/beta0": [
+      0.05821151917285018,
+      0.04513407047192819
+    ],
+    "chirp/time_mse_median/beta1": [
+      1.9215967405046617,
+      2.0044642520630997
+    ],
+    "chirp/nearest_family_mismatch_median/capacity": [
+      0.18095084780754533,
+      0.16737183556234986
+    ],
+    "chirp/nearest_family_mismatch_median/beta0": [
+      0.18303124532532627,
+      0.1885149626640693
+    ],
+    "chirp/nearest_family_mismatch_median/beta1": [
+      0.765821921706814,
+      0.6721940269570844
+    ],
+    "richers_SFHo_A300/time_mse_median/capacity": [
+      0.11654582455735586,
+      0.0999109110447389
+    ],
+    "richers_SFHo_A300/time_mse_median/beta0": [
+      0.10916188033099093,
+      0.11225341991907115
+    ],
+    "richers_SFHo_A300/time_mse_median/beta1": [
+      0.5387640663113624,
+      0.539447121766844
+    ]
+  },
+  "pilot_cases": 8,
+  "scope": "Replots of existing results; no new fits or inference."
+}

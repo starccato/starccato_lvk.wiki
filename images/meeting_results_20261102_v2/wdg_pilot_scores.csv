@@ -1,0 +1,9 @@
+case_id,label,family,domain,log_BCR,reported_internal_SE_nat
+signal4_H1_838_CCSN1367,"Signal, SNR 4",pca_gaussian,gaussian,-58.09136973725484,1.0496494332838806
+signal48_H1_838_CCSN1367,"Signal, SNR 48",pca_gaussian,gaussian,-15.754064149828626,1.2996016779073405
+glitch_L1_315,Glitch,pca_gaussian,gaussian,-28.473303603720243,0.8032072741033701
+noise_L1_781,Noise,pca_gaussian,gaussian,-14.217793365618315,0.8575461931233861
+signal4_H1_838_CCSN1367,"Signal, SNR 4",vae,gaussian,-83.69604349822677,0.998797751724392
+signal48_H1_838_CCSN1367,"Signal, SNR 48",vae,gaussian,-33.583280613256456,1.1515085167741654
+glitch_L1_315,Glitch,vae,gaussian,-19.248268435955687,0.7672169543350283
+noise_L1_781,Noise,vae,gaussian,-17.326699812250727,0.6963520675473813
